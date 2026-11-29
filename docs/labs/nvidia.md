@@ -1,7 +1,7 @@
 # NVIDIA Papers
 
 - Region: `US`
-- Papers: `2311`
+- Papers: `2313`
 - Latest: `2026-11-25`
 - [Back to README](../../README.md#nvidia)
 
@@ -23,6 +23,7 @@
 | 2026‑11‑25 | [Artificial intelligence and machine learning for short-to-medium range weather prediction](<https://doi.org/10.1038/s43017-026-00849-0>) | Review | OpenAlex |
 | 2026‑11‑25 | [SOLVE\: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator](<https://arxiv.org/abs/2611.34750v1>) | Paper | Verified affiliation |
 | 2026‑11‑25 | [Improving Tail-Augmented Speculative Drafting with Hidden State Mixing and Gradient Detach](<https://arxiv.org/abs/2611.34092v1>) | Paper | Verified affiliation |
+| 2026‑11‑25 | [Agentic LongLive\: Asynchronous Agentic Memory for Long Video Generation](<https://arxiv.org/abs/2611.34907v1>) | Paper | Verified affiliation |
 | 2026‑11‑24 | [TimeTravelContainer\: A Live Forking Sandbox for Stateful Agent Exploration](<https://arxiv.org/abs/2611.32255>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [ShellBench\: What Matters More for AI Agents, Models, or Harness for Everyday Tasks](<https://arxiv.org/abs/2611.32946>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Regularizing elastic full-waveform inversion using a conditional denoising probabilistic model](<https://doi.org/10.36922/jse026230099>) | Article | OpenAlex |
@@ -105,6 +106,7 @@
 | 2026‑11‑07 | [They Can See It but Not Say It\: Iterative Self Knowledge Re-expression in Visual Reasoning Relative Pose Identification](<https://arxiv.org/abs/2611.10483>) | Preprint | OpenAlex |
 | 2026‑11‑07 | [Pandemonium\: Longform Target-Speaker Speech Recognition with Cross-Speaker Interactions](<https://arxiv.org/abs/2611.10659>) | Preprint | OpenAlex |
 | 2026‑11‑06 | [SIFR\: Stable Signed Flow Reinforcement](<https://arxiv.org/abs/2611.09175v1>) | Paper | Verified affiliation |
+| 2026‑11‑06 | [A Controlled Study of Models, Skills, Feedback, and Curriculum in Agentic Robotics](<https://arxiv.org/abs/2611.09030v1>) | Paper | Verified affiliation |
 | 2026‑11‑05 | [VFlash\: Fast, Accurate Visual Planning via Flash Primitive Decoding](<https://huggingface.co/papers/2611.08449>) | Paper | Hugging Face |
 | 2026‑11‑05 | [Bridging VLMs and Embodied Intelligence with Deliberate Practice Policy Optimization](<http://arxiv.org/abs/2511.16602>) | Conference paper | OpenAlex |
 | 2026‑11‑05 | [AutoCompress\: Automated Hardware-Guided Model Compression](<https://huggingface.co/papers/2611.08290>) | Paper | Hugging Face |

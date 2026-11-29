@@ -147,8 +147,8 @@
 | 2026‑11‑05 | [SMP Challenge - Social Media Popularity Prediction for Images and Videos](<https://doi.org/10.1145/3767308.3838606>) | Conference paper | OpenAlex |
 | 2026‑11‑05 | [QoEVMA\: 4th Workshop on Quality of Experience (QoE) in Visual Multimedia Applications](<https://doi.org/10.1145/3767308.3842127>) | Conference paper | OpenAlex |
 | 2026‑11‑05 | [Video \* Bench\: Benchmarking Fine-grained Video Perception with "Think with Videos"](<https://doi.org/10.1145/3767308.3836293>) | Conference paper | OpenAlex |
-| 2026‑11‑05 | [Uncovering Systematic Blind Spots in Graph Database Testing through Integration and Process-Level Analysis](<https://arxiv.org/abs/2611.07754>) | Preprint | OpenAlex |
 | 2026‑11‑05 | [Training-Free Image Editing with Visual Context Integration and Concept Alignment](<http://arxiv.org/abs/2604.04487>) | Conference paper | OpenAlex |
+| 2026‑11‑05 | [Uncovering Systematic Blind Spots in Graph Database Testing through Integration and Process-Level Analysis](<https://arxiv.org/abs/2611.07754>) | Preprint | OpenAlex |
 | 2026‑11‑05 | [SAVeR$^2$\: Reasoning-based Safety Alignment for Large Reasoning Models via Verifiable Rewards](<https://arxiv.org/abs/2611.07482>) | Preprint | OpenAlex |
 | 2026‑11‑05 | [QAQ\: Query-based Attack for Query-based Object Detection](<https://doi.org/10.1145/3767308.3836471>) | Conference paper | OpenAlex |
 | 2026‑11‑05 | [NINJA\: A Navigator-Inspector Joint Architecture for Context-Efficient Issue Localization](<https://arxiv.org/abs/2611.10027>) | Preprint | OpenAlex |

@@ -1,7 +1,7 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `3929`
+- Papers: `3931`
 - Latest: `2026-11-27`
 - [Back to README](../../README.md#amazon)
 
@@ -23,6 +23,7 @@
 | 2026‑11‑25 | [Anatomical Priors and Voxel Selection as Interchangeable Dimensionality Controls in fMRI Decoding\: A Leakage-Free Study](<https://doi.org/10.21203/rs.3.rs-10828698/v2>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [fork() for Agents\: Agent Kernel for Non-blocking LLM Orchestration](<https://arxiv.org/abs/2611.31727>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Sound Distributed Runtime Verification under Incomplete Evidence](<https://arxiv.org/abs/2611.32868>) | Preprint | OpenAlex |
+| 2026‑11‑24 | [PhysMend\: Verification-Guided Program Refinement for Physics-Aware Video Generation](<https://arxiv.org/abs/2611.32821>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [MELODI\: Similarity-Identity Decoupling for Lightweight Ranking](<https://arxiv.org/abs/2611.31940>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [Wavefront\: Low-Rank Drafting with Parallel Causal Refinement for Speculative Decoding](<https://arxiv.org/abs/2611.31638>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [Ultrasound Watermark\: Real-time Acoustic Watermarking against Voice Scams on Smartphones](<https://arxiv.org/abs/2611.30106>) | Preprint | OpenAlex |
@@ -91,6 +92,7 @@
 | 2026‑11‑04 | [FrontierPhysics\: Evaluating Agents for End-to-End Physics Research](<https://arxiv.org/abs/2611.06910>) | Preprint | OpenAlex |
 | 2026‑11‑04 | [Echoes of hyperinflation\: The link between past exposure and formation of expectations](<https://doi.org/10.1016/j.jebo.2026.107813>) | Article | OpenAlex |
 | 2026‑11‑04 | [$D^2$-OPD\: Separating Direction and Distance in Extrapolative On-Policy Distillation](<https://arxiv.org/abs/2611.07241>) | Preprint | OpenAlex |
+| 2026‑11‑04 | [Learning When Human Decisions Matter\: Executor-Relative Consultation Value for LLM Agents](<https://arxiv.org/abs/2611.05814v1>) | Paper | Verified affiliation |
 | 2026‑11‑03 | [GRAIL 2026\: Workshop on Generative, Retrieval-augmented, and Agentic Intelligence for Personalization](<https://doi.org/10.1145/3799682.3839287>) | Conference paper | OpenAlex |
 | 2026‑11‑03 | [DuoZone\: A User-Centric, LLM-Guided Mixed-Initiative XR Window Management System](<http://arxiv.org/abs/2511.15676>) | Article | OpenAlex |
 | 2026‑11‑03 | [Beyond Exposure\: Dynamic Income-Fair Ranking under Time-Varying Provider Value](<https://arxiv.org/abs/2602.03345>) | Conference paper | OpenAlex |
@@ -995,6 +997,7 @@
 | 2026 | [From Unstructured to Structured\: LLM-Guided Attribute Graphs for Entity Search and Ranking](<https://arxiv.org/abs/2604.27410>) | Article | Official page, OpenAlex |
 | 2026 | [Accelerating personalization signal learning via synthetic data](<https://www.amazon.science/publications/accelerating-personalization-signal-learning-via-synthetic-data>) | Publication | Official page, OpenAlex |
 | 2026 | [A modular LLM framework for explainable price outlier detection](<https://www.amazon.science/publications/a-modular-llm-framework-for-explainable-price-outlier-detection>) | Publication | Official page |
+| 2026 | [AutoResearch at production scale\: Failure modes and a multi-agent framework](<https://www.amazon.science/publications/autoresearch-at-production-scale-failure-modes-and-a-multi-agent-framework>) | Publication | OpenAlex, Hugging Face, Official page |
 | 2026 | [When LLMs get significantly worse\: A statistical approach to detect model degradations](<https://www.amazon.science/publications/when-llms-get-significantly-worse-a-statistical-approach-to-detect-model-degradations>) | Publication | Official page, Verified affiliation |
 | 2026 | [Vision-guided iterative refinement for frontend code generation](<https://www.amazon.science/publications/vision-guided-iterative-refinement-for-frontend-code-generation>) | Publication | Official page |
 | 2026 | [ViG-LLM\: Enhancing visual grounding capabilities in closed-box LLMs for document information extraction without OCR dependencies](<https://www.amazon.science/publications/vig-llm-enhancing-visual-grounding-capabilities-in-closed-box-llms-for-document-information-extraction-without-ocr-dependencies>) | Publication | Official page |
@@ -1027,7 +1030,6 @@
 | 2026 | [CASPER\: Bridging discrete and continuous prompt optimization through feedback-guided gradient descent](<https://www.amazon.science/publications/casper-bridging-discrete-and-continuous-prompt-optimization-through-feedback-guided-gradient-descent>) | Publication | Official page |
 | 2026 | [ByteFlow\: Language modeling through adaptive byte compression without a tokenizer](<https://www.amazon.science/publications/byteflow-language-modeling-through-adaptive-byte-compression-without-a-tokenizer>) | Publication | Official page |
 | 2026 | [Automated cricket scene classification using vision-language model](<https://www.amazon.science/publications/automated-cricket-scene-classification-using-vision-language-model>) | Publication | Official page |
-| 2026 | [AutoResearch at production scale\: Failure modes and a multi-agent framework](<https://www.amazon.science/publications/autoresearch-at-production-scale-failure-modes-and-a-multi-agent-framework>) | Publication | OpenAlex, Hugging Face, Official page |
 | 2026 | [Agentic simulacra for synthetic construction management data generation](<https://www.amazon.science/publications/agentic-simulacra-for-synthetic-construction-management-data-generation>) | Publication | Official page |
 | 2026 | [Agentic prompt optimization with visual contrastive reasoning for fine-grained classification](<https://www.amazon.science/publications/agentic-prompt-optimization-with-visual-contrastive-reasoning-for-fine-grained-classification>) | Publication | Official page |
 | 2026 | [Agent-Ops\: A multi-agent orchestration framework for end-to-end SOP automation in e-commerce operations](<https://www.amazon.science/publications/agent-ops-a-multi-agent-orchestration-framework-for-end-to-end-sop-automation-in-e-commerce-operations>) | Publication | Official page, OpenAlex |

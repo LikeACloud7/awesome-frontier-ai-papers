@@ -1,7 +1,7 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1168`
+- Papers: `1169`
 - Latest: `2026-11-24`
 - [Back to README](../../README.md#baidu)
 
@@ -15,6 +15,7 @@
 | 2026‑11‑21 | [X-AQA\: Unifying Action Quality Assessment with Multimodal Large Language Models and Multi-Domain Learning](<https://arxiv.org/abs/2611.28548>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [OmniMorpher\: Zero-Inversion and Zero-Tuning 3D Morphing via Rectified-Flow Interpolation](<https://doi.org/10.1109/tvcg.2026.3756111>) | Article | OpenAlex |
 | 2026‑11‑19 | [Unsupervised unified thin cloud removal via physics-based decoupling and infrared-assisted adversarial learning](<https://doi.org/10.1016/j.isprsjprs.2026.10.026>) | Article | OpenAlex |
+| 2026‑11‑19 | [Mind2Act World\: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](<https://arxiv.org/abs/2611.26444v1>) | Paper | Verified affiliation |
 | 2026‑11‑19 | [HiUni\: Harmonizing Understanding and Generation in Shared Visual Space](<https://arxiv.org/abs/2611.26107v1>) | Paper | Verified affiliation |
 | 2026‑11‑18 | [Multi-Band Galaxy Novel-View Synthesis with Radiative Gaussian Fields](<https://arxiv.org/abs/2611.24723>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [VidRouteBench\: A Benchmark for Budgeted Video-Generation Routing](<https://arxiv.org/abs/2611.28099>) | Preprint | OpenAlex |
