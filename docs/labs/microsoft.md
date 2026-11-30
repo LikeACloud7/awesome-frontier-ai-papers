@@ -1,8 +1,8 @@
 # Microsoft Papers
 
 - Region: `US`
-- Papers: `4515`
-- Latest: `2026-11-26`
+- Papers: `4518`
+- Latest: `2026-11-27`
 - [Back to README](../../README.md#microsoft)
 
 ## No date
@@ -298,12 +298,14 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑11‑27 | [AI‐Based Generative Search for New Altermagnetic Candidates With Large Spin Splitting](<https://doi.org/10.1002/adma.75804>) | Article | OpenAlex |
 | 2026‑11‑26 | [Towards Whole-Wavefield Inversion in Highly Scattering Volcanic Environments using Fourier Neural Operators](<https://eartharxiv.org/repository/object/11151/download/21906/>) | Article | OpenAlex |
 | 2026‑11‑25 | [SEEK\: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation](<https://arxiv.org/abs/2611.33915>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [Failure Broadens, Success Sharpens\: Continual Adaptation of Tool-Use Agents Across Diverse Tasks with Dual-Polarity Memory](<https://arxiv.org/abs/2611.33612>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [Concept Generalization in Visual Brain Decoding via Encoder-Generated fMRI](<https://arxiv.org/abs/2611.33870>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [VoxelSlicer\: Adaptive Voxel-wise Slicer for Deformable Image Registration](<https://doi.org/10.1109/tmi.2026.3757072>) | Article | OpenAlex |
 | 2026‑11‑24 | [Sample-Efficient In-Context Adaptation via Sleep](<https://arxiv.org/abs/2611.32802>) | Preprint | OpenAlex |
+| 2026‑11‑24 | [MoGe-4D\: Efficient, Flexible, and Unified Dense 4D Reconstruction and Tracking](<https://arxiv.org/abs/2611.32198>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Draft Calibration for Speculative Decoding\: Accelerating LLM Serving by Matching Draft and Target Distributions](<https://arxiv.org/abs/2611.33111>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Collaborative Language Models for Semantic IoT Data Processing\: Validation through Zero-Shot Human Activity Recognition](<https://arxiv.org/abs/2611.33411>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Auditing the Judge\: Human-Derived Bias Discovery, Quantification, and Mitigation in LLM Judges](<https://arxiv.org/abs/2611.33065>) | Preprint | OpenAlex |
@@ -380,6 +382,7 @@
 | 2026‑11‑09 | [AnyStyle\: Single-Pass Multimodal Stylization for 3D Gaussian Splatting](<https://arxiv.org/abs/2602.04043>) | Conference paper | OpenAlex |
 | 2026‑11‑09 | [AI Adoption Survey Experiment](<https://doi.org/10.1257/rct.20199-1.0>) | Study registration | OpenAlex |
 | 2026‑11‑08 | [Perturbing Inputs Improves Pretraining Distillation](<https://www.microsoft.com/en-us/research/publication/perturbing-inputs-improves-pretraining-distillation/>) | Publication | OpenAlex, Official page |
+| 2026‑11‑08 | [Not Your Average Agent\: Play-style Conditioned Decision Transformers](<https://doi.org/10.1609/aiide.v22i1.43569>) | Conference paper | OpenAlex |
 | 2026‑11‑07 | [WordEval\: Evaluating Word-Native Operation Fidelity in Document Editing](<https://www.microsoft.com/en-us/research/publication/wordeval-evaluating-word-native-operation-fidelity-in-document-editing/>) | Publication | Official page, Verified affiliation, OpenAlex |
 | 2026‑11‑07 | [Tiresias\: Towards Language-Conditioned World Models](<https://www.microsoft.com/en-us/research/publication/tiresias-towards-language-conditioned-world-models/>) | Publication | OpenAlex, Official page |
 | 2026‑11‑07 | [LongCapHarness\: Capability-Guided Auto-Harnessing for Long-Context Reasoning](<https://www.microsoft.com/en-us/research/publication/longcapharness-capability-guided-auto-harnessing-for-long-context-reasoning/>) | Publication | OpenAlex, Official page |

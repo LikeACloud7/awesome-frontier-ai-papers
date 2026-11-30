@@ -1,8 +1,8 @@
 # StepFun Papers
 
 - Region: `China`
-- Papers: `171`
-- Latest: `2026-11-23`
+- Papers: `173`
+- Latest: `2026-11-27`
 - [Back to README](../../README.md#stepfun)
 
 ## No date
@@ -17,6 +17,8 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑11‑27 | [AutoAlphaBench\: Can an Agent Find Alpha that Survives the Future?](<https://arxiv.org/abs/2611.37610v1>) | Paper | Verified affiliation |
+| 2026‑11‑25 | [Routing and Cache Retention for Multi-Turn LLM Inference\: Theory and Implementation](<https://arxiv.org/abs/2611.34584>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [GHC\:Expanding Residual Interfaces in Hyper-Connections](<https://arxiv.org/abs/2611.31350>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [ArcTrace\: Black-Box Ownership Verification of LLM-Based Forecasting Models via Learned Numeric Preferences](<https://doi.org/10.21203/rs.3.rs-11528359/v1>) | Preprint | OpenAlex |
 | 2026‑11‑11 | [eDMD\: Endpoint Distribution Matching for Few-Step Diffusion Distillation](<https://huggingface.co/papers/2611.17194>) | Preprint | Verified affiliation, OpenAlex, Official page |

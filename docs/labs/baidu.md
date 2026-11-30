@@ -1,14 +1,15 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1169`
-- Latest: `2026-11-24`
+- Papers: `1170`
+- Latest: `2026-11-25`
 - [Back to README](../../README.md#baidu)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑11‑25 | [CryoDINO\: A generalizable 3D foundation model for cryo-electron tomography](<https://arxiv.org/abs/2611.35228v1>) | Paper | Verified affiliation |
 | 2026‑11‑24 | [RecurSciBench\: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](<https://arxiv.org/abs/2611.32508>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [Do learned image captioning metrics generalize? Auditing duplicated samples in human-judgment benchmarks](<https://arxiv.org/abs/2611.30488>) | Preprint | OpenAlex |
 | 2026‑11‑21 | [VICA\: Video Contextual Agreement for AIGC Video Detection and Localization](<https://arxiv.org/abs/2611.28485>) | Preprint | OpenAlex |

@@ -1,7 +1,7 @@
 # Huawei/Noah Papers
 
 - Region: `China`
-- Papers: `4297`
+- Papers: `4299`
 - Latest: `2026-11-27`
 - [Back to README](../../README.md#huaweinoah)
 
@@ -17,6 +17,7 @@
 |---|---|---|---|
 | 2026‑11‑27 | [A Generalized Primary Data Share Method for Life Cycle Assessment Including Activity Data](<https://doi.org/10.37394/23201.2027.26.2>) | Article | OpenAlex |
 | 2026‑11‑26 | [Parallel Scan on Ascend AI accelerators](<https://doi.org/10.1145/3872175>) | Article | OpenAlex |
+| 2026‑11‑25 | [Rehearse in 3D, Render in 2D\: Physically Consistent and Editable Robot World Models](<https://arxiv.org/abs/2611.34288>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [BReD\: Block Replay Dithering for Stable Low-Bit EMA Optimizer States](<https://arxiv.org/abs/2611.33951>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [Agentic Waterfall\: An Intent-Driven Information Discovery Framework for Reclaiming User Control in the Attention Economy](<https://arxiv.org/abs/2611.34407>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [FlipVLA\: Backdoor Attacks on Vision-Language-Action(VLA) Models Only Through Bit Flips](<https://arxiv.org/abs/2611.33810v1>) | Paper | Verified affiliation |
@@ -101,12 +102,13 @@
 | 2026‑11‑06 | [Multimodal-Guided Diffusion Model for Composite Image Lighting Adaptation via Curriculum Lighting Learning](<https://doi.org/10.1145/3767308.3835090>) | Conference paper | OpenAlex |
 | 2026‑11‑06 | [From Structure to Details\: Asynchronous Diffusion Refinement for Multispectral and Panchromatic Image Fusion](<https://doi.org/10.1145/3767308.3835305>) | Conference paper | OpenAlex |
 | 2026‑11‑06 | [Continuous Masked Diffusion for Autonomous Driving](<https://doi.org/10.1145/3767308.3835501>) | Conference paper | OpenAlex |
+| 2026‑11‑06 | [Arguing Residual Risk Acceptance for E2E AI Automated Driving Systems Using Black-Box Risk-Based Testing](<https://doi.org/10.1609/aaaiss.v10i1.43408>) | Conference paper | OpenAlex |
 | 2026‑11‑06 | [Adaptive Scheduling Pipeline for Multi-Instance Asynchronous Reinforcement Learning](<https://arxiv.org/abs/2611.08864>) | Preprint | OpenAlex |
 | 2026‑11‑05 | [Agentic Software Engineering\: Foundational Pillars and a Research Roadmap](<https://arxiv.org/abs/2509.06216>) | Article | OpenAlex |
+| 2026‑11‑05 | [La-JEPA\: Compact Robot Policies with Latent World Modeling](<https://arxiv.org/abs/2611.08156>) | Preprint | OpenAlex |
 | 2026‑11‑05 | [NeuroMM 2026\: Interictal Epileptiform Discharge Detection and Localization in Multimodal Neuro-Signals](<https://doi.org/10.1145/3767308.3837694>) | Conference paper | OpenAlex |
 | 2026‑11‑05 | [GS-STVSR\: Ultra-Efficient Continuous Spatio-Temporal Video Super-Resolution via 2D Gaussian Splatting](<https://arxiv.org/abs/2604.18047>) | Conference paper | OpenAlex |
 | 2026‑11‑05 | [SpeedyGS\: Content-Aware 3D Gaussian Splatting Compression via Two-Stage Optimization](<https://arxiv.org/abs/2607.12656>) | Conference paper | OpenAlex |
-| 2026‑11‑05 | [La-JEPA\: Compact Robot Policies with Latent World Modeling](<https://arxiv.org/abs/2611.08156>) | Preprint | OpenAlex |
 | 2026‑11‑05 | [UpCLIP\: Upcycling CLIP with Shared and Fine-grained Experts](<https://doi.org/10.1145/3767308.3836244>) | Conference paper | OpenAlex |
 | 2026‑11‑05 | [Sparse Retrieval Memory with Dynamic Expansion for Class-Incremental Learning](<https://doi.org/10.1145/3767308.3835874>) | Conference paper | OpenAlex |
 | 2026‑11‑05 | [SEROA\: Stable Encrypted-Traffic Representation and Online Adaptation for Service-Aware Networks](<https://arxiv.org/abs/2611.07550>) | Preprint | OpenAlex |

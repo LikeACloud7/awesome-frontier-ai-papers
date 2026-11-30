@@ -1,8 +1,8 @@
 # Alibaba/Qwen Papers
 
 - Region: `China`
-- Papers: `4197`
-- Latest: `2026-11-26`
+- Papers: `4203`
+- Latest: `2026-11-30`
 - [Back to README](../../README.md#alibabaqwen)
 
 ## No date
@@ -19,13 +19,18 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑11‑30 | [DRFAF\: Sparse-Aware Service Bundle Recommendation with Dual Receptive Field and Adaptive Fusion](<https://doi.org/10.1007/978-981-92-8606-5_8>) | Conference paper | OpenAlex |
+| 2026‑11‑26 | [DMTP\: A Better First Token for Block Drafting via MTP](<https://huggingface.co/papers/2611.37561>) | Preprint | Official page |
 | 2026‑11‑26 | [A Semantic Compression and Lyapunov Adaptive Fusion Framework for Bandwidth-Limited Cloud-Edge Collaborative Sensing](<https://doi.org/10.3390/a19121037>) | Article | OpenAlex |
 | 2026‑11‑25 | [Sports Agent\: A Self-Evolving System for Conversational Data Analytics](<https://arxiv.org/abs/2611.33700>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [OneQuery\: Unified Sequence-to-Structure Generation for Multilingual E-commerce Query Understanding](<https://arxiv.org/abs/2611.33653>) | Preprint | OpenAlex |
+| 2026‑11‑25 | [Hybrid Reinforcement Learning for One-step Degraded Infrared and Visible Image Fusion](<https://arxiv.org/abs/2611.33857>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [HoMe\: Toward Practical Harness Optimization of Memory Systems for AI Assistants](<https://arxiv.org/abs/2611.34624>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [An efficient high-precision surrogate model for calculating the failure probability of gas pipelines](<https://doi.org/10.1016/j.engstruct.2026.124188>) | Article | OpenAlex |
 | 2026‑11‑24 | [RubikSQL-HB\: Agentic Text-to-SQL with Knowledge in the Loop](<https://arxiv.org/abs/2611.32772>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [RWKV-MIL\: Efficient Weakly Supervised Histopathology Image Segmentation via Hilbert Curve-Based Linear Attention](<https://doi.org/10.3390/diagnostics16233950>) | Article | OpenAlex |
+| 2026‑11‑24 | [STAR\: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation](<https://arxiv.org/abs/2611.32472>) | Preprint | OpenAlex |
+| 2026‑11‑24 | [RFW-W\: Scaling Physical Asset Universes for Generative Embodied Simulation](<https://arxiv.org/abs/2611.33013>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [RELAY\: Learning Compatible Representations One Encoder at a Time](<https://arxiv.org/abs/2611.31882>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Making Evaluation Explicit Is Not Enough\: Supervising the Evaluation Process in Generative Reward Models](<https://arxiv.org/abs/2611.32161>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [LazUnirec\: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation](<https://arxiv.org/abs/2611.32590>) | Preprint | OpenAlex |
@@ -33,6 +38,7 @@
 | 2026‑11‑24 | [ExpGuard\: Guarding Long-Horizon LLM Agents against Corrupted Experience](<https://arxiv.org/abs/2611.32085>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Evolve to Learn\: Gradient-aligned experience evolution for model self-improvement](<https://arxiv.org/abs/2611.32390>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration](<https://arxiv.org/abs/2611.32993>) | Preprint | OpenAlex |
+| 2026‑11‑23 | [SVUBench\: A Comprehensive Benchmark for Proactive Streaming Video Understanding](<https://arxiv.org/abs/2611.30541>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [REACT\: Response-based Expert Assembly from Contextual Trajectories](<https://arxiv.org/abs/2611.30366>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [GC-MoE K3\: A Green-Context Role Graph for Latent Mixture-of-Experts Decode](<https://arxiv.org/abs/2611.30542>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [Draft Forcing\: Target-guided Speculative Drafting and Learned Verifier for Autoregressive Video Generation](<https://arxiv.org/abs/2611.30328>) | Preprint | OpenAlex |
@@ -74,9 +80,9 @@
 | 2026‑11‑17 | [SpatialCrafter\: Single-Image World Modeling with Generative 3D Proxies](<https://arxiv.org/abs/2608.27073>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [Mutual Forcing\: Dual-Mode Self-Evolution for Fast Autoregressive Audio-Video Character Generation](<https://arxiv.org/abs/2604.25819>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [COTTI\: Contrastive Training and Time-Aware Inference for Robust Industrial Recommendation under Promotional Drift](<https://arxiv.org/abs/2611.22597v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑11‑17 | [RFW-S\: Everyday Deformable Objects with Independent Simulation Verification](<https://arxiv.org/abs/2611.23056>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [When Anchors Shift the Target\: Advantage-Gated Adaptation for Diffusion Reinforcement Learning](<https://arxiv.org/abs/2611.23038>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [SciWorkBench\: A Benchmark for Real Scientific Workflows](<https://arxiv.org/abs/2611.22490>) | Preprint | OpenAlex |
-| 2026‑11‑17 | [RFW-S\: Everyday Deformable Objects with Independent Simulation Verification](<https://arxiv.org/abs/2611.23056>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [PURE\: A Diagnostic Benchmark for Multi-Granularity Multimodal Identity Matching](<https://arxiv.org/abs/2611.22343>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [MIPR\: A Benchmark for Reasoning-Intensive Multimodal Intent-to-Product Retrieval with Multi-Category Solutions](<https://arxiv.org/abs/2611.22509>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [IntentGR\: Enhancing Intent for End-to-End Personalized Generative Retrieval in Search](<https://arxiv.org/abs/2611.22788>) | Preprint | OpenAlex |
@@ -705,9 +711,9 @@
 | 2026‑08‑10 | [Beyond Hazard Resemblance\: Contrastive Event Adjudication for Training-Free Video Anomaly Detection](<https://arxiv.org/abs/2608.09908>) | Preprint | OpenAlex |
 | 2026‑08‑10 | [OpenCodeReview\: Determinism over Non-Determinism for Cost-Effective Agent-Based Code Review](<https://arxiv.org/abs/2608.09290v2>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑08‑10 | [Bidirectional Context Self-Distillation for Reinforcement Learning of Skill-Based LLM Agents](<https://arxiv.org/abs/2608.09555v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑08‑09 | [Evidence-Calibrated Runtime Reconstruction for Agent Skills Across Heterogeneous Coding Agents](<https://arxiv.org/abs/2608.08793>) | Preprint | OpenAlex |
 | 2026‑08‑09 | [UniMoMo\: Expert Merging-Based MoE Acceleration for Large Recommendation Models](<https://arxiv.org/abs/2608.08627>) | Preprint | OpenAlex |
 | 2026‑08‑09 | [Improving Generalization Robustness of Multimodal RLVR](<https://arxiv.org/abs/2608.08802>) | Preprint | OpenAlex |
-| 2026‑08‑09 | [Evidence-Calibrated Runtime Reconstruction for Agent Skills Across Heterogeneous Coding Agents](<https://arxiv.org/abs/2608.08793>) | Preprint | OpenAlex |
 | 2026‑08‑09 | [C2C-Explorer\: An Exploration Framework for Chip-to-Chip Interconnect Architectures in LLM Cloud Computing Systems](<https://arxiv.org/abs/2608.08611>) | Preprint | OpenAlex |
 | 2026‑08‑09 | [Business Arena\: Benchmarking LLM Agents in a Realistic Marketplace](<https://arxiv.org/abs/2608.08621>) | Preprint | OpenAlex |
 | 2026‑08‑09 | [Beyond Reconstruction\: Full-Context Generative DiT for Music Generation](<https://arxiv.org/abs/2608.08787>) | Preprint | OpenAlex |
@@ -2668,8 +2674,8 @@
 | 2025‑02‑08 | [Can Large Language Models Be Query Optimizer for Relational Databases?](<https://doi.org/10.1145/3769771>) | Article | OpenAlex |
 | 2025‑02‑06 | [Concerto\: Automatic Communication Optimization and Scheduling for Large-Scale Deep Learning](<https://doi.org/10.1145/3669940.3707223>) | Conference paper | OpenAlex |
 | 2025‑02‑06 | [QExplorer\: Large Language Model Based Query Extraction for Toxic Content Exploration](<http://arxiv.org/abs/2502.18480>) | Preprint | OpenAlex |
-| 2025‑02‑05 | [SymAgent\: A Neural-Symbolic Self-Learning Agent Framework for Complex Reasoning over Knowledge Graphs](<https://doi.org/10.1145/3696410.3714768>) | Article | OpenAlex |
 | 2025‑02‑05 | [Large Language Model as Universal Retriever in Industrial-Scale Recommender System](<http://arxiv.org/abs/2502.03041>) | Preprint | OpenAlex |
+| 2025‑02‑05 | [SymAgent\: A Neural-Symbolic Self-Learning Agent Framework for Complex Reasoning over Knowledge Graphs](<https://doi.org/10.1145/3696410.3714768>) | Article | OpenAlex |
 | 2025‑02‑04 | [STAIR\: Improving Safety Alignment with Introspective Reasoning](<http://arxiv.org/abs/2502.02384>) | Preprint | OpenAlex |
 | 2025‑02‑03 | [CLIP-DQA\: Blindly Evaluating Dehazed Images from Global and Local Perspectives Using CLIP](<https://doi.org/10.1109/iscas56072.2025.11043366>) | Conference paper | OpenAlex |
 | 2025‑02‑02 | [Accuracy, satisfaction, and impact of custom GPT in acquiring clinical knowledge\: Potential for AI-assisted medical education](<https://doi.org/10.1080/0142159x.2025.2458808>) | Article | OpenAlex |

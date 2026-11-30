@@ -1,7 +1,7 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `3931`
+- Papers: `3932`
 - Latest: `2026-11-27`
 - [Back to README](../../README.md#amazon)
 
@@ -19,6 +19,7 @@
 | 2026‑11‑27 | [Cost-Effective Quality Evaluation Challenges for Evolving Knowledge Graphs](<https://doi.org/10.1145/3836769>) | Article | OpenAlex |
 | 2026‑11‑25 | [Reliable User Simulation in Complex Multi-Step Workflows](<https://arxiv.org/abs/2611.34044>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [FORK\: Co-Evolving Safe Disclosure and Decision Skills Against Attackers Who Read Every Refusal](<https://arxiv.org/abs/2611.33879>) | Preprint | OpenAlex |
+| 2026‑11‑25 | [EgoCARBS\: Egocentric Video Meets Active Acoustics for Kitchen Action Understanding](<https://arxiv.org/abs/2611.33565>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [Efficient Indirect LLM Jailbreak by Leveraging Visual Modality](<https://doi.org/10.1109/tpami.2026.3757178>) | Article | OpenAlex |
 | 2026‑11‑25 | [Anatomical Priors and Voxel Selection as Interchangeable Dimensionality Controls in fMRI Decoding\: A Leakage-Free Study](<https://doi.org/10.21203/rs.3.rs-10828698/v2>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [fork() for Agents\: Agent Kernel for Non-blocking LLM Orchestration](<https://arxiv.org/abs/2611.31727>) | Preprint | OpenAlex |
