@@ -1,8 +1,8 @@
 # OpenAI Papers
 
 - Region: `US`
-- Papers: `553`
-- Latest: `2026-11-22`
+- Papers: `556`
+- Latest: `2026-11-30`
 - [Back to README](../../README.md#openai)
 
 ## No date
@@ -19,6 +19,8 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑11‑30 | [Treatment Allocation Under Uncertain Costs](<https://arxiv.org/abs/2103.11066>) | Article | OpenAlex |
+| 2026‑11‑30 | [Fisheries are smarter — but will they be sustainable?](<https://doi.org/10.1038/d41586-026-03886-3>) | Article | OpenAlex |
 | 2026‑11‑22 | [Perplexity and Intelligence](<https://openai.com/index/perplexity-and-intelligence>) | Research post | Official page |
 | 2026‑11‑20 | [Can AI help scientists identify promising drug candidates?](<https://openai.com/index/introducing-medchembench>) | Research post | Official page |
 | 2026‑11‑18 | [Research acceleration\: The jagged frontier](<https://openai.com/index/research-acceleration-jagged-frontier>) | Research post | Official page |
@@ -29,6 +31,7 @@
 | 2026‑11‑16 | [Science at the Frontier\: How scientists use ChatGPT](<https://openai.com/index/science-at-the-frontier>) | Research post | Official page |
 | 2026‑11‑16 | [Our first phase of embedded assessments](<https://openai.com/index/our-first-phase-of-embedded-assessments>) | Research post | Official page |
 | 2026‑11‑16 | [Broadening access to AI for scientists](<https://openai.com/index/expanding-chatgpt-for-academic-researchers>) | Research post | Official page |
+| 2026‑11‑12 | [From More to Better\: Causal Inference and Digital Experimentation in the Age of AI](<https://arxiv.org/abs/2611.16335>) | Preprint | OpenAlex |
 | 2026‑11‑12 | [Gradient-Guided Hardware-Native MIXFP4](<https://arxiv.org/abs/2611.18769>) | Preprint | OpenAlex |
 | 2026‑11‑10 | [Deep Personalization\: Continuous Context Observation for Local Proactive Agents](<https://arxiv.org/abs/2611.13457>) | Preprint | OpenAlex |
 | 2026‑11‑10 | [Brains Get a Causal Boost, Bots on Call Any Creative Ideas?](<https://doi.org/10.1257/rct.20213>) | Study registration | OpenAlex |

@@ -1,14 +1,16 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1170`
-- Latest: `2026-11-25`
+- Papers: `1172`
+- Latest: `2026-11-27`
 - [Back to README](../../README.md#baidu)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑11‑27 | [InstructMontage\: Beat-Aware Learning for Instruction-Guided Multi-Track Video Editing](<https://arxiv.org/abs/2611.36998>) | Preprint | OpenAlex |
+| 2026‑11‑26 | [Remembering with Foresight\: Pseudo-Query Guided Memory for Streaming Video Understanding](<https://arxiv.org/abs/2611.36475>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [CryoDINO\: A generalizable 3D foundation model for cryo-electron tomography](<https://arxiv.org/abs/2611.35228v1>) | Paper | Verified affiliation |
 | 2026‑11‑24 | [RecurSciBench\: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research](<https://arxiv.org/abs/2611.32508>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [Do learned image captioning metrics generalize? Auditing duplicated samples in human-judgment benchmarks](<https://arxiv.org/abs/2611.30488>) | Preprint | OpenAlex |
@@ -16,14 +18,14 @@
 | 2026‑11‑21 | [X-AQA\: Unifying Action Quality Assessment with Multimodal Large Language Models and Multi-Domain Learning](<https://arxiv.org/abs/2611.28548>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [OmniMorpher\: Zero-Inversion and Zero-Tuning 3D Morphing via Rectified-Flow Interpolation](<https://doi.org/10.1109/tvcg.2026.3756111>) | Article | OpenAlex |
 | 2026‑11‑19 | [Unsupervised unified thin cloud removal via physics-based decoupling and infrared-assisted adversarial learning](<https://doi.org/10.1016/j.isprsjprs.2026.10.026>) | Article | OpenAlex |
-| 2026‑11‑19 | [Mind2Act World\: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](<https://arxiv.org/abs/2611.26444v1>) | Paper | Verified affiliation |
+| 2026‑11‑19 | [Mind2Act World\: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](<https://arxiv.org/abs/2611.26444v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑19 | [HiUni\: Harmonizing Understanding and Generation in Shared Visual Space](<https://arxiv.org/abs/2611.26107v1>) | Paper | Verified affiliation |
 | 2026‑11‑18 | [Multi-Band Galaxy Novel-View Synthesis with Radiative Gaussian Fields](<https://arxiv.org/abs/2611.24723>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [VidRouteBench\: A Benchmark for Budgeted Video-Generation Routing](<https://arxiv.org/abs/2611.28099>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [DOOM-GS\: Dynamic Out-of-core Optimization for Massive Gaussian Splatting](<https://arxiv.org/abs/2611.22805>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [CRAFT\: Constrained Reward via Attention Fine-Tuning for Subject Personalization without Composed Targets](<https://arxiv.org/abs/2608.14403>) | Conference paper | OpenAlex |
 | 2026‑11‑16 | [SWE-OPD\: On-Policy Distillation for Agentic Coding](<https://arxiv.org/abs/2611.21020v1>) | Paper | Verified affiliation, OpenAlex |
-| 2026‑11‑16 | [IndustrialKnowEval\: A Benchmark for Evaluating Multi-Level Industrial Knowledge in LLMs](<https://arxiv.org/abs/2611.20695v1>) | Paper | Verified affiliation |
+| 2026‑11‑16 | [IndustrialKnowEval\: A Benchmark for Evaluating Multi-Level Industrial Knowledge in LLMs](<https://arxiv.org/abs/2611.20695v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑16 | [ExRel\: Learning Directed Reuse Relevance between Rich-Text K-12 Question Images with Executable Relation Contracts](<https://arxiv.org/abs/2611.21461v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑12 | [Folio\: Recoverable Multi-Resolution Context Folding for Long-Horizon Language Agents](<https://arxiv.org/abs/2611.16627>) | Preprint | OpenAlex |
 | 2026‑11‑12 | [Actor, Judge, or Teacher? Understanding Decision Models in Long-Horizon Agents](<https://arxiv.org/abs/2611.17167>) | Preprint | OpenAlex |

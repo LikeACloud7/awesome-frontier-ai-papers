@@ -1,7 +1,7 @@
 # xAI Papers
 
 - Region: `US`
-- Papers: `14`
+- Papers: `19`
 - Latest: `2026-10-27`
 - [Back to README](../../README.md#xai)
 
@@ -11,8 +11,10 @@
 |---|---|---|---|
 | 2026‑10‑27 | [White House Accord on Super Intelligence\: Joint Commitment on Frontier Responsibilities](<https://doi.org/10.70777/si.v3i4.18908>) | Article | OpenAlex |
 | 2026‑06‑04 | [SJD++\: Improved Speculative Jacobi Decoding for Training-Free Acceleration of Discrete Auto-Regressive Text-to-Image Generation](<https://doi.org/10.1109/tpami.2026.3700227>) | Article | OpenAlex |
+| 2026‑05‑06 | [Almost-Orthogonality in Lp Spaces\: A Case Study with Grok](<https://arxiv.org/abs/2605.05192>) | Preprint | OpenAlex |
 | 2026‑03‑06 | [Test-Time Adaptation via Many-Shot Prompting\: Benefits, Limits, and Pitfalls](<http://arxiv.org/abs/2603.05829>) | Preprint | OpenAlex |
 | 2026‑02‑19 | [Meta-designing quantum experiments with language models](<http://arxiv.org/abs/2406.02470>) | Article | OpenAlex |
+| 2026‑02‑09 | [Agent Banana\: High-Fidelity Image Editing with Agentic Thinking and Tooling](<http://arxiv.org/abs/2602.09084>) | Preprint | OpenAlex |
 
 ## 2025
 
@@ -24,12 +26,15 @@
 | 2025‑01‑01 | [PaTH Attention\: Position Encoding via Accumulating Householder Transformations](<https://www.microsoft.com/en-us/research/publication/path-attention-position-encoding-via-accumulating-householder-transformations/>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [Perception Encoder\: The best visual embeddings are not at the output of the network](<https://ai.meta.com/research/publications/perception-encoder-the-best-visual-embeddings-are-not-at-the-output-of-the-network/>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [Can Diffusion Models Disentangle? A Theoretical Perspective](<https://doi.org/10.52202/085713-0015>) | Conference paper | OpenAlex |
+| 2025‑01‑01 | [Face Morphing Attacks\: Generation, Data Augmentation and Detection](<https://hdl.handle.net/11250/3199380>) | Dissertation | OpenAlex |
+| 2025‑01‑01 | [Evaluating XAI methods' contributions when predicting DQN intentions](<https://hdl.handle.net/11250/3208087>) | Dissertation | OpenAlex |
 
 ## 2024
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2024‑11‑29 | [How Much Does AI Impact Development Speed? an Enterprise-Based Randomized Controlled Trial](<https://doi.org/10.1109/icse-seip66354.2025.00060>) | Conference paper | OpenAlex |
+| 2024‑11‑24 | [PIANIST\: Learning Partially Observable World Models with LLMs for Multi-Agent Decision Making](<http://arxiv.org/abs/2411.15998>) | Preprint | OpenAlex |
 | 2024‑06‑01 | [Splitwise\: Efficient generative LLM inference using phase splitting](<https://www.microsoft.com/en-us/research/publication/splitwise-efficient-generative-llm-inference-using-phase-splitting/>) | Publication | Official page, OpenAlex |
 | 2024‑04‑18 | [RealWorldQA Benchmark Dataset Card](<https://huggingface.co/datasets/xai-org/RealworldQA>) | Benchmark dataset card | Official report |
 | 2024‑03‑28 | [Grok-1 Open-Weights Model Card](<https://huggingface.co/xai-org/grok-1>) | Model card | Official report |
