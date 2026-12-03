@@ -1,8 +1,8 @@
 # Tencent/Hunyuan Papers
 
 - Region: `China`
-- Papers: `4069`
-- Latest: `2026-11-29`
+- Papers: `4076`
+- Latest: `2026-12-01`
 - [Back to README](../../README.md#tencenthunyuan)
 
 ## No date
@@ -26,6 +26,11 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑01 | [VulnBridge\: Program Semantics Guided Agents for Vulnerability Discovery](<https://doi.org/10.1145/3860539>) | Article | OpenAlex |
+| 2026‑11‑30 | [TAR\: Tool-Attributed Regularization for Search-Efficient Multimodal Agents](<https://arxiv.org/abs/2611.40947>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [Palimpsest\: Spatial Belief Improvement through Self-Evolving Agents](<https://arxiv.org/abs/2611.40627>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [Explaining Length Extrapolation Across Attention Architectures](<https://arxiv.org/abs/2611.40623>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [EpiStream\: Utility-Aware Temporal Abstraction for Dense-Action Streams](<https://arxiv.org/abs/2611.40515>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [Youtu-VL 2\.0\: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory](<https://huggingface.co/papers/2611.40926>) | Preprint | Official page |
 | 2026‑11‑29 | [LiT\: Towards Efficient Training for Continual Learning Intelligence](<https://huggingface.co/papers/2611.41224>) | Preprint | Official page |
 | 2026‑11‑27 | [Mining and Simulating Engineer Workflows for Agentic CAD Modeling](<https://huggingface.co/papers/2611.38444>) | Preprint | Official page |
@@ -37,6 +42,7 @@
 | 2026‑11‑27 | [CodingVBench\: Rethinking Video Quality Evaluation Beyond Generative Models](<https://arxiv.org/abs/2611.36927>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [CoPlay\: Learning When to Speak and What to Say as Game Companions](<https://arxiv.org/abs/2611.37162>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [Automated Identification of Teacher Autonomy-Supportive Behaviors Based on Self-Determination Theory\: A Deep Learning-Based Text Modeling Approach](<https://doi.org/10.3390/bs16122274>) | Article | OpenAlex |
+| 2026‑11‑27 | [Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning](<https://arxiv.org/abs/2611.36990>) | Paper | Verified affiliation |
 | 2026‑11‑26 | [Native Position Reindexing for Sparse Attention](<https://huggingface.co/papers/2611.37952>) | Preprint | Official page, OpenAlex |
 | 2026‑11‑26 | [SeGo-WAM\: Does Action Need Appearance? Semantics and Geometry Suffice](<https://arxiv.org/abs/2611.35609>) | Preprint | OpenAlex |
 | 2026‑11‑26 | [BlenderFaceBench\: Evaluating Multimodal Coding Agents on Interactive Fine-Grained 3D Head Reconstruction](<https://arxiv.org/abs/2611.36353>) | Preprint | OpenAlex |
@@ -48,6 +54,7 @@
 | 2026‑11‑25 | [One Ocean, Many Tasks\: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics](<https://arxiv.org/abs/2611.34925>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [Narrative Action Evaluation With Contrastive Text Generation](<https://doi.org/10.1109/tpami.2026.3756994>) | Article | OpenAlex |
 | 2026‑11‑25 | [InstructTTS-OPD\: On-Policy Distillation for Multi-Objective Instruction-Following TTS](<https://arxiv.org/abs/2611.33937>) | Preprint | OpenAlex |
+| 2026‑11‑25 | [De novo design of high-potency dual-target therapeutic peptides with ORIDTP](<https://doi.org/10.1038/s41586-026-11338-1>) | Article | OpenAlex |
 | 2026‑11‑25 | [DRBench Pro\: A Knowledge-Centric Benchmark for Professional Deep Research Agents](<https://arxiv.org/abs/2611.34852>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [DFly2\: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity](<https://arxiv.org/abs/2611.34776>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [An automatic generation method of piano fingerings based on BiGRU and model reinforcement learning](<https://doi.org/10.1007/s44163-026-02763-2>) | Article | OpenAlex |

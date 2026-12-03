@@ -1,14 +1,18 @@
 # Apple Papers
 
 - Region: `US`
-- Papers: `1584`
-- Latest: `2026-11-25`
+- Papers: `1590`
+- Latest: `2026-12-01`
 - [Back to README](../../README.md#apple)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑01 | [TranscribePsy-250M\: Pareto-Optimal Multilingual Speech Recognition for On-Device Use](<https://arxiv.org/abs/2612.01891v1>) | Paper | Verified affiliation |
+| 2026‑11‑30 | [On the Efficiency of Structured Pruning in Small Language Model Pretraining](<https://machinelearning.apple.com/research/efficiency-structured-pruning>) | Publication | Official page |
+| 2026‑11‑30 | [Do VLMs Answer Without Looking? Quantifying Language Prior Bias via Shapley Attribution](<https://arxiv.org/abs/2611.40609>) | Preprint | OpenAlex |
+| 2026‑11‑27 | [Explanation-Guided Distillation for Human-Aligned LLM-Judges](<https://arxiv.org/abs/2611.37828v1>) | Paper | Verified affiliation |
 | 2026‑11‑25 | [Tune for Retention, Not Just Gain\: SFT Forgets Far Less than You Think](<https://arxiv.org/abs/2611.34579>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [Starlight\: Predicting Design Ranking Reversals in an Autonomous Cars from Measured Steering Gains](<https://doi.org/10.21203/rs.3.rs-11830339/v1>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [BRAG\: Bayesian Retrieval Augmented Generation](<https://arxiv.org/abs/2611.31656v1>) | Paper | Verified affiliation |
@@ -25,11 +29,13 @@
 | 2026‑11‑12 | [Theoretical Limits of Language Model Alignment](<https://machinelearning.apple.com/research/theoretical-limits-alignment>) | Publication | Official page |
 | 2026‑11‑12 | [Split-and-Scale Latent 3D Representations](<https://machinelearning.apple.com/research/split-scale-latent-3d>) | Publication | Verified affiliation, Official page |
 | 2026‑11‑12 | [JudgeMix\: Judge-Guided Mixed-Rollout Data Synthesis for LLM Agents](<https://arxiv.org/abs/2611.16174v1>) | Paper | Verified affiliation |
+| 2026‑11‑11 | [TIDE\: Every Layer Knows the Token Beneath the Context](<https://machinelearning.apple.com/research/tide-token-embedding>) | Publication | Official page |
 | 2026‑11‑11 | [Do Multimodal Models Imagine Electric Sheep?](<https://machinelearning.apple.com/research/multimodal-models-imagine-sheep>) | Publication | Official page |
 | 2026‑11‑10 | [On Evaluating Performance of LLM Inference Systems](<http://arxiv.org/abs/2507.09019>) | Conference paper | OpenAlex |
 | 2026‑11‑10 | [Weighted State Souping for Efficient Long-Context Retrieval](<https://machinelearning.apple.com/research/weighted-state-souping>) | Publication | Official page |
 | 2026‑11‑10 | [Toward a Theory of Evaluability](<https://machinelearning.apple.com/research/theory-evaluability>) | Publication | Official page |
 | 2026‑11‑10 | [On the Importance of Gating\: Memorization vs\. In-Context Learning in State Space Models](<https://machinelearning.apple.com/research/gating-memorization-in-context>) | Publication | Official page |
+| 2026‑11‑10 | [OmniDiMM\: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling](<https://machinelearning.apple.com/research/omnidimm-multimodal-modeling>) | Publication | Official page |
 | 2026‑11‑10 | [Evaluating the Evaluators\: Investigating LLM Judges for Personalized Writing Style Assessment](<https://machinelearning.apple.com/research/evaluating-evaluators-llm-judges>) | Publication | Official page |
 | 2026‑11‑10 | [Complexity of Differentially Private Selection via Federated APIs](<https://machinelearning.apple.com/research/differentially-private-selection>) | Publication | Official page |
 | 2026‑11‑10 | [EngineAgent\: Agentizing On-Device LLM Inference Engines with Inference Stack Hierarchy Awareness and Hardware Abilities](<https://arxiv.org/abs/2611.14356>) | Preprint | OpenAlex |
@@ -97,7 +103,7 @@
 | 2026‑09‑28 | [Cartridges++\: KV Cache Compression without Off-Context Derailment](<https://arxiv.org/abs/2609.35621v1>) | Paper | Verified affiliation |
 | 2026‑09‑26 | [SCLATE\: A Substrate for Continual-Learning Agent Training and Evaluation](<https://machinelearning.apple.com/research/sclate-agent-training-evaluation>) | Publication | Official page, Verified affiliation |
 | 2026‑09‑26 | [KV-Lingo\: Learning KV-Cache Translators with Distillation](<https://arxiv.org/abs/2609.32610v1>) | Paper | Verified affiliation |
-| 2026‑09‑25 | [Brenier Meets Adversarial Training\: Optimal Transport Geometry for Robust Learning](<https://arxiv.org/abs/2609.31363>) | Preprint | OpenAlex |
+| 2026‑09‑25 | [Brenier Meets Adversarial Training\: Optimal Transport Geometry for Robust Learning](<https://machinelearning.apple.com/research/brenier-adversarial-training>) | Publication | OpenAlex, Official page |
 | 2026‑09‑24 | [Audio LLMs Know When They Can't Hear You](<https://arxiv.org/abs/2609.30625>) | Preprint | OpenAlex |
 | 2026‑09‑23 | [How to Guide Your Language Flow](<https://machinelearning.apple.com/research/guide-language-flow>) | Publication | Official page |
 | 2026‑09‑21 | [A Practical Recipe for Semi-Supervised Federated ASR\: Online Pseudo-Labels with Server Update Stabilization](<https://machinelearning.apple.com/research/practical-recipe-federated-asr>) | Publication | Official page, Verified affiliation |

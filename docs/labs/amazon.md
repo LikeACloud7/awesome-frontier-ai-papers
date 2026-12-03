@@ -1,8 +1,8 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `3953`
-- Latest: `2026-11-27`
+- Papers: `3963`
+- Latest: `2026-12-02`
 - [Back to README](../../README.md#amazon)
 
 ## No date
@@ -16,6 +16,14 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑02 | [Safety-Conditioned Motion Tracking for Humanoid Robots](<https://arxiv.org/abs/2612.03087v1>) | Paper | Verified affiliation |
+| 2026‑12‑01 | [Forecast Information\: A Practitioner's Guide to Incorporating AI Predictions Into Empirical Measurement](<https://arxiv.org/abs/2612.02894v1>) | Paper | Verified affiliation |
+| 2026‑11‑30 | [JARVIS-Bench\: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](<https://www.microsoft.com/en-us/research/publication/jarvis-bench-benchmarking-personal-intelligence-agents-on-long-horizon-real-user-daily-traces/>) | Publication | OpenAlex, Official page |
+| 2026‑11‑30 | [Workforce Training Needs for the Use of AI in Public Health in the United States\: Cross-Sectional Job Analysis](<https://doi.org/10.2196/95568>) | Article | OpenAlex |
+| 2026‑11‑30 | [Prefix-LM\: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference](<https://arxiv.org/abs/2611.41819>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [Holosoma-Tracker\: Open, Reproducible, and Deployable Humanoid Whole-body Tracking](<https://arxiv.org/abs/2611.40248>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?](<https://arxiv.org/abs/2611.40349>) | Preprint | OpenAlex |
+| 2026‑11‑28 | [Bootstrap Once, Then Update Conservatively\: Simplifying State-based Online 3D Reconstruction](<https://arxiv.org/abs/2611.39108>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [REE-BoN\: Efficient Best-of-N Scoring via Depth-wise Retrieve-Rerank](<https://arxiv.org/abs/2611.37705>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [Gated Recursive Self-Improvement for Robot Policies\: From Self-Practice to Program Adaptation](<https://arxiv.org/abs/2611.36868>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [Cost-Effective Quality Evaluation Challenges for Evolving Knowledge Graphs](<https://doi.org/10.1145/3836769>) | Article | OpenAlex |
@@ -23,7 +31,6 @@
 | 2026‑11‑26 | [RebaseKV\: Hiding Prefill Latency in Multi-Agent LLMs via Optimistic Cache Alignment](<https://arxiv.org/abs/2611.35764>) | Preprint | OpenAlex |
 | 2026‑11‑26 | [MemJev\: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory](<https://arxiv.org/abs/2611.35688>) | Preprint | OpenAlex |
 | 2026‑11‑26 | [CommitQuant\: Commitment-Aware Quantization for Multimodal Diffusion Language Models](<https://arxiv.org/abs/2611.35760>) | Preprint | OpenAlex |
-| 2026‑11‑25 | [Reliable User Simulation in Complex Multi-Step Workflows](<https://arxiv.org/abs/2611.34044>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [FORK\: Co-Evolving Safe Disclosure and Decision Skills Against Attackers Who Read Every Refusal](<https://arxiv.org/abs/2611.33879>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [EgoCARBS\: Egocentric Video Meets Active Acoustics for Kitchen Action Understanding](<https://arxiv.org/abs/2611.33565>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [Efficient Indirect LLM Jailbreak by Leveraging Visual Modality](<https://doi.org/10.1109/tpami.2026.3757178>) | Article | OpenAlex |
@@ -1074,6 +1081,7 @@
 | 2026 | [When safety critics fail silently\: Benchmarking guardrail degradation in production tool ecosystems](<https://www.amazon.science/publications/when-safety-critics-fail-silently-benchmarking-guardrail-degradation-in-production-tool-ecosystems>) | Publication | Official page |
 | 2026 | [When rubrics fail\: Error enumeration as reward in reference-free RL post-training for virtual try-on](<https://www.amazon.science/publications/when-rubrics-fail-error-enumeration-as-reward-in-reference-free-rl-post-training-for-virtual-try-on>) | Publication | Official page |
 | 2026 | [When retrieval metrics mislead\: Measuring policy signal in long-horizon tool-use agents](<https://www.amazon.science/publications/when-retrieval-metrics-mislead-measuring-policy-signal-in-long-horizon-tool-use-agents>) | Publication | Official page |
+| 2026 | [When forecast stability changes decisions\: Evaluating time-series foundation models under intermittent demand](<https://www.amazon.science/publications/when-forecast-stability-changes-decisions-evaluating-time-series-foundation-models-under-intermittent-demand>) | Publication | Official page |
 | 2026 | [When does multimodality lead to better time series forecasting?](<https://www.amazon.science/publications/when-does-multimodality-lead-to-better-time-series-forecasting>) | Publication | Official page |
 | 2026 | [When critics go stale\: Benchmarking safety guardrail degradation under environment drift](<https://www.amazon.science/publications/when-critics-go-stale-benchmarking-safety-guardrail-degradation-under-environment-drift>) | Publication | Official page |
 | 2026 | [When LLMs read tables carelessly\: Measuring and reducing data referencing errors](<https://www.amazon.science/publications/when-llms-read-tables-carelessly-measuring-and-reducing-data-referencing-errors>) | Publication | Official page, OpenAlex |
@@ -1179,6 +1187,7 @@
 | 2026 | [Rethinking evaluation for LLM hallucination detection\: A desiderata, a new RAG-based benchmark, new insights](<https://www.amazon.science/publications/rethinking-evaluation-for-llm-hallucination-detection-a-desiderata-a-new-rag-based-benchmark-new-insights>) | Publication | Official page, Verified affiliation, OpenAlex |
 | 2026 | [Restore-R1\: Efficient image restoration agents via reinforcement learning with multimodal LLM perceptual feedback](<https://www.amazon.science/publications/restore-r1-efficient-image-restoration-agents-via-reinforcement-learning-with-multimodal-llm-perceptual-feedback>) | Publication | Official page |
 | 2026 | [Replication as learning\: Scalable knowledge distillation for multimodal enterprise agents](<https://www.amazon.science/publications/replication-as-learning-scalable-knowledge-distillation-for-multimodal-enterprise-agents>) | Publication | Official page |
+| 2026 | [Reliable user simulation in complex multi-step workflows](<https://www.amazon.science/publications/reliable-user-simulation-in-complex-multi-step-workflows>) | Publication | OpenAlex, Official page |
 | 2026 | [Relatron\: Automating relational machine learning over relational databases](<https://www.amazon.science/publications/relatron-automating-relational-machine-learning-over-relational-databases>) | Publication | Official page |
 | 2026 | [Reinforcing structured chain-of-thought for video understanding](<https://www.amazon.science/publications/reinforcing-structured-chain-of-thought-for-video-understanding>) | Publication | Official page |
 | 2026 | [Reflect and retrieve\: Multimodal agentic retrieval with reflection and query agents for document search](<https://www.amazon.science/publications/reflect-and-retrieve-multimodal-agentic-retrieval-with-reflection-and-query-agents-for-document-search>) | Publication | Official page |
@@ -1446,6 +1455,7 @@
 | 2026 | [Better literary translation\: A multi-aspect data generation and LLM training approach](<https://www.amazon.science/publications/better-literary-translation-a-multi-aspect-data-generation-and-llm-training-approach>) | Publication | Official page, OpenAlex |
 | 2026 | [Benchmarking multilingual temporal reasoning in LLMs\: The temporal reasoning dataset](<https://www.amazon.science/publications/benchmarking-multilingual-temporal-reasoning-in-llms-the-temporal-reasoning-dataset>) | Publication | Official page |
 | 2026 | [Benchmarking deflection and hallucination in large vision-language models](<https://www.amazon.science/publications/benchmarking-deflection-and-hallucination-in-large-vision-language-models>) | Publication | Official page, OpenAlex |
+| 2026 | [Benchmarking continual learning in orchestration agents](<https://www.amazon.science/publications/benchmarking-continual-learning-in-orchestration-agents>) | Publication | Official page |
 | 2026 | [Bee private compute\: Privacy-preserving intelligence for Bee](<https://www.amazon.science/publications/bee-private-compute-privacy-preserving-intelligence-for-bee>) | Publication | Official page |
 | 2026 | [BasketFormer\: Contrastive masked language modeling with temporal encoding and repeat-explore gating for next-basket recommendation](<https://www.amazon.science/publications/basketformer-contrastive-masked-language-modeling-with-temporal-encoding-and-repeat-explore-gating-for-next-basket-recommendation>) | Publication | Official page, OpenAlex |
 | 2026 | [Balancing classification and calibration performance in decision-making LLMs via calibration aware reinforcement learning](<https://www.amazon.science/publications/balancing-classification-and-calibration-performance-in-decision-making-llms-via-calibration-aware-reinforcement-learning>) | Publication | Official page, OpenAlex |

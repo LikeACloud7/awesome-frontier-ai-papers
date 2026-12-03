@@ -1,8 +1,8 @@
 # Microsoft Papers
 
 - Region: `US`
-- Papers: `4537`
-- Latest: `2026-11-30`
+- Papers: `4554`
+- Latest: `2026-12-01`
 - [Back to README](../../README.md#microsoft)
 
 ## No date
@@ -30,6 +30,7 @@
 | n\.d\. | [Video-Based Reward Modeling for Computer-Use Agents](<https://www.microsoft.com/en-us/research/publication/video-based-reward-modeling-for-computer-use-agents/>) | Publication | Official page |
 | n\.d\. | [ViaRL\: Adaptive Temporal Grounding via Visual Iterated Amplification Reinforcement Learning](<https://www.microsoft.com/en-us/research/publication/viarl-adaptive-temporal-grounding-via-visual-iterated-amplification-reinforcement-learning/>) | Publication | Official page |
 | n\.d\. | [VeruSAGE-Bench\: A Benchmark Suite for Rust System Verification](<https://www.microsoft.com/en-us/research/publication/verusage-bench-a-benchmark-suite-for-rust-system-verification/>) | Publication | Official page |
+| n\.d\. | [VerifyThisBench\: Joint Evaluation of Code, Specifications, and Proofs](<https://www.microsoft.com/en-us/research/publication/verifythisbench-joint-evaluation-of-code-specifications-and-proofs/>) | Publication | Official page |
 | n\.d\. | [VLaRL\: Augmenting Vision-Language-Action Models with Simulation-Trained Latent-Conditioned Residual RL](<https://www.microsoft.com/en-us/research/publication/vlarl-augmenting-vision-language-action-models-with-simulation-trained-latent-conditioned-residual-rl/>) | Publication | Official page |
 | n\.d\. | [VLMGuard\: Bootstrapping Malicious Prompt Detectors from Unlabeled Vision-Language Prompts in the Wild](<https://www.microsoft.com/en-us/research/publication/vlmguard-bootstrapping-malicious-prompt-detectors-from-unlabeled-vision-language-prompts-in-the-wild/>) | Publication | Official page |
 | n\.d\. | [VEM\: Environment-Free Exploration for Training GUI Agent with Value Environment Model](<https://www.microsoft.com/en-us/research/publication/vem-environment-free-exploration-for-training-gui-agent-with-value-environment-model/>) | Publication | Official page |
@@ -125,6 +126,7 @@
 | n\.d\. | [OrthoTrack\: Continuous 6-DoF UAV Trajectory Estimation via Orthophoto-Anchored Tracking](<https://www.microsoft.com/en-us/research/publication/orthotrack-continuous-6-dof-uav-trajectory-estimation-via-orthophoto-anchored-tracking/>) | Publication | Official page |
 | n\.d\. | [Orbit\: Efficient Agentic Inference using Priority Scheduling](<https://www.microsoft.com/en-us/research/publication/orbit-efficient-agentic-inference-using-priority-scheduling/>) | Publication | Official page |
 | n\.d\. | [Optical spectra prediction using three-body information](<https://www.microsoft.com/en-us/research/publication/optical-spectra-prediction-using-three-body-information/>) | Publication | Official page |
+| n\.d\. | [OptiMind\: Improving Small Language Models for Optimization Modeling through Formulation Guidance and Multi-Turn Learning](<https://www.microsoft.com/en-us/research/publication/optimind-improving-small-language-models-for-optimization-modeling-through-formulation-guidance-and-multi-turn-learning/>) | Publication | Official page |
 | n\.d\. | [OpenRCA\: Can Large Language Models Locate the Root Cause of Software Failures?](<https://www.microsoft.com/en-us/research/publication/openrca-can-large-language-models-locate-the-root-cause-of-software-failures/>) | Publication | Official page |
 | n\.d\. | [On the Trustworthiness of Generative Foundation Models\: Guideline, Assessment, and Perspective](<https://www.microsoft.com/en-us/research/publication/on-the-trustworthiness-of-generative-foundation-models-guideline-assessment-and-perspective/>) | Publication | Official page |
 | n\.d\. | [On the Regulatory Potential of User Interfaces for AI Agent Governance](<https://www.microsoft.com/en-us/research/publication/on-the-regulatory-potential-of-user-interfaces-for-ai-agent-governance/>) | Publication | Official page |
@@ -178,6 +180,7 @@
 | n\.d\. | [Improving Large Models with Small models\: Lower Costs and Better Performance](<https://www.microsoft.com/en-us/research/publication/improving-large-models-with-small-models-lower-costs-and-better-performance/>) | Publication | Official page |
 | n\.d\. | [ICRL\: Learning to Internalize Self-Critique with Reinforcement Learning](<https://www.microsoft.com/en-us/research/publication/icrl-learning-to-internalize-self-critique-with-reinforcement-learning/>) | Publication | Official page |
 | n\.d\. | [ICL-Bandit\: Relevance Labeling in Advertisement Recommendation Systems via LLM](<https://www.microsoft.com/en-us/research/publication/icl-bandit-relevance-labeling-in-advertisement-recommendation-systems-via-llm/>) | Publication | Official page |
+| n\.d\. | [HybridCache\: Enhancing Prefix Caching for Linear-Softmax Language Models](<https://www.microsoft.com/en-us/research/publication/hybridcache-enhancing-prefix-caching-for-linear-softmax-language-models/>) | Publication | Official page |
 | n\.d\. | [How Deep Is Representational Bias in LLMs? The Cases of Caste and Religion](<https://www.microsoft.com/en-us/research/publication/how-deep-is-representational-bias-in-llms-the-cases-of-caste-and-religion/>) | Publication | Official page |
 | n\.d\. | [HomoGen\: Enhanced Video Inpainting via Homography Propagation and Diffusion](<https://www.microsoft.com/en-us/research/publication/homogen-enhanced-video-inpainting-via-homography-propagation-and-diffusion/>) | Publication | Official page |
 | n\.d\. | [HoloCode\: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation](<https://www.microsoft.com/en-us/research/publication/holocode-a-code-centric-multi-agent-framework-for-image-to-3d-scene-generation/>) | Publication | Official page |
@@ -304,7 +307,20 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑01 | [Freehand\: The Bitter Lesson Comes to Agent Harnesses](<https://huggingface.co/papers/2612.02442>) | Paper | Hugging Face |
+| 2026‑12‑01 | [Beyond Bits\: Analog Computing for Real-Time Control](<https://doi.org/10.1145/3820506>) | Article | OpenAlex |
+| 2026‑12‑01 | [Evaluating and Improving Concept Prediction Models for Histopathological Discovery](<https://arxiv.org/abs/2612.02224v1>) | Paper | Verified affiliation |
+| 2026‑11‑30 | [JARVIS-Bench\: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](<https://www.microsoft.com/en-us/research/publication/jarvis-bench-benchmarking-personal-intelligence-agents-on-long-horizon-real-user-daily-traces/>) | Publication | OpenAlex, Official page |
 | 2026‑11‑30 | [Generative pseudo-force fields for molecular generation](<https://arxiv.org/abs/2605.19050>) | Article | OpenAlex |
+| 2026‑11‑30 | [TwinScaler\: Scaling Up Real-world Robot Demonstrations via Automated Digital Twin Reconstruction, Identification, and Simulation](<https://arxiv.org/abs/2611.41005>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [Scaffold3D\: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction](<https://arxiv.org/abs/2611.41905>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [Reciprocal World Models\: Mutual Refinement of Planning and Imagination](<https://arxiv.org/abs/2611.41827>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [Flowsh\: An Information Flow-Controlled Shell for AI Agents](<https://arxiv.org/abs/2611.41839>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [EnvOpt\: Closed-Loop Environment Optimization for Agent Post-Training](<https://arxiv.org/abs/2611.41901>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [Setting the Tone\: An observational study of style cues in human--AI co-writing](<https://arxiv.org/abs/2612.00474v1>) | Paper | Verified affiliation |
+| 2026‑11‑29 | [Learning from Failures\: When Contrastive Post-Training Beats Success Conditioning](<https://arxiv.org/abs/2611.39411>) | Preprint | OpenAlex |
+| 2026‑11‑28 | [OMNIA\: Universal Neural Samplers for Atomistic Simulation](<https://arxiv.org/abs/2611.39058>) | Preprint | OpenAlex |
+| 2026‑11‑28 | [DescOver\: Descriptor Overlap Leaks the Image](<https://arxiv.org/abs/2611.39084>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [Disentangling Policy Design in Task-Driven MRI Acquisition](<https://arxiv.org/abs/2611.37548>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [CogACT2\: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation](<https://arxiv.org/abs/2611.37948>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [AI‐Based Generative Search for New Altermagnetic Candidates With Large Spin Splitting](<https://doi.org/10.1002/adma.75804>) | Article | OpenAlex |
@@ -315,6 +331,7 @@
 | 2026‑11‑25 | [SEEK\: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation](<https://arxiv.org/abs/2611.33915>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [Failure Broadens, Success Sharpens\: Continual Adaptation of Tool-Use Agents Across Diverse Tasks with Dual-Polarity Memory](<https://arxiv.org/abs/2611.33612>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [Concept Generalization in Visual Brain Decoding via Encoder-Generated fMRI](<https://arxiv.org/abs/2611.33870>) | Preprint | OpenAlex |
+| 2026‑11‑24 | [Building a Unified Inline Code Editing Model for GitHub Copilot](<https://www.microsoft.com/en-us/research/publication/building-a-unified-inline-code-editing-model-for-github-copilot/>) | Publication | Verified affiliation, Official page |
 | 2026‑11‑24 | [VoxelSlicer\: Adaptive Voxel-wise Slicer for Deformable Image Registration](<https://doi.org/10.1109/tmi.2026.3757072>) | Article | OpenAlex |
 | 2026‑11‑24 | [Sample-Efficient In-Context Adaptation via Sleep](<https://arxiv.org/abs/2611.32802>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [MoGe-4D\: Efficient, Flexible, and Unified Dense 4D Reconstruction and Tracking](<https://arxiv.org/abs/2611.32198>) | Preprint | OpenAlex |
@@ -323,7 +340,6 @@
 | 2026‑11‑24 | [Collaborative Language Models for Semantic IoT Data Processing\: Validation through Zero-Shot Human Activity Recognition](<https://arxiv.org/abs/2611.33411>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Auditing the Judge\: Human-Derived Bias Discovery, Quantification, and Mitigation in LLM Judges](<https://arxiv.org/abs/2611.33065>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [AGL-SKILL\: Coding Harnesses as Agentic Optimizers](<https://arxiv.org/abs/2611.31794>) | Preprint | OpenAlex |
-| 2026‑11‑24 | [Building a Unified Inline Code Editing Model for GitHub Copilot](<https://arxiv.org/abs/2611.33314v1>) | Paper | Verified affiliation |
 | 2026‑11‑23 | [PazaBench\: Large-Scale ASR Benchmark for Low-Resource Languages in Africa](<https://www.microsoft.com/en-us/research/publication/pazabench-large-scale-asr-benchmark-for-low-resource-languages-in-africa/>) | Publication | Official page, OpenAlex |
 | 2026‑11‑23 | [Scalable and Accurate Generative Sampling of Molecular Equilibrium Ensembles](<https://arxiv.org/abs/2611.35022>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [Look Before You Leap\: Re-Architecting Disk-Resident Vector Search with TriVS](<https://arxiv.org/abs/2611.29948>) | Preprint | OpenAlex |
@@ -361,6 +377,7 @@
 | 2026‑11‑16 | [A Taxonomy and Taxonomy-Guided Benchmark Reduction for Spreadsheet Tasks](<https://arxiv.org/abs/2611.21452v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑16 | [Pathology Randomization for Synthetic Priors and Zero-Shot Detection](<https://arxiv.org/abs/2611.21975>) | Preprint | OpenAlex |
 | 2026‑11‑16 | [A Crowd-Audited Atlas of Implicit Bias in LLM-Powered Agents](<https://arxiv.org/abs/2611.21376>) | Preprint | OpenAlex |
+| 2026‑11‑14 | [LogT\: Logically Think with Images for Visual Search](<https://www.microsoft.com/en-us/research/publication/logt-logically-think-with-images-for-visual-search/>) | Publication | OpenAlex, Official page |
 | 2026‑11‑14 | [OpenNetLab\: An Open Platform for AI-Based Bandwidth Estimation in Real-Time Communications](<https://doi.org/10.1145/3828523.3857037>) | Conference paper | OpenAlex |
 | 2026‑11‑14 | [Mosaic\: Efficient CPU–GPU Coordinated Block-Sparse Attention for Long-Context Decoding](<https://doi.org/10.1145/3828523.3857033>) | Conference paper | OpenAlex |
 | 2026‑11‑14 | [All Together Now\: Joint Codon Alignment, Ohmic Networks, and Error-Controlled Selection Inference in HyPhy 3](<https://doi.org/10.64898/2026.11.06.764988>) | Preprint | OpenAlex |

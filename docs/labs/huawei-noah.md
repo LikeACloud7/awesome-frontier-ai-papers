@@ -1,8 +1,8 @@
 # Huawei/Noah Papers
 
 - Region: `China`
-- Papers: `4305`
-- Latest: `2026-11-27`
+- Papers: `4314`
+- Latest: `2026-11-30`
 - [Back to README](../../README.md#huaweinoah)
 
 ## No date
@@ -15,15 +15,24 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑11‑30 | [Trust Matters\: Unbiased Interleaving for Ranker Selection Under User Trust Bias](<https://arxiv.org/abs/2611.41307>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management\. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026](<https://arxiv.org/abs/2611.41223>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [Need-Aware Multi-Objective Reinforcement Learning for Emotionally Intelligent LLM Agents](<https://arxiv.org/abs/2611.40462>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [Beyond Scores and Rankings\: Diagnostic Fidelity for Efficient Multilingual Evaluation](<https://arxiv.org/abs/2611.40346>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [Adapting Graph Construction with Learned Matrices for Cross-Modal Vector Search](<https://arxiv.org/abs/2611.40712>) | Preprint | OpenAlex |
+| 2026‑11‑29 | [Learning While Searching\: Inverse Design through Online Refinement and Offline Reuse](<https://arxiv.org/abs/2611.40053>) | Preprint | OpenAlex |
+| 2026‑11‑28 | [VeriSegue\: Local RL and Cloud LLM Collaborative Verification Across RISC-V Processors and AI Accelerators](<https://arxiv.org/abs/2611.38811v1>) | Paper | Verified affiliation |
 | 2026‑11‑27 | [Parvulus\: A 10M-Scale World Action Model for Robot Manipulation](<https://arxiv.org/abs/2611.37870>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [InstanceRecon\: Instance-Decomposed Scene Reconstruction from Sparse Views](<https://arxiv.org/abs/2611.37891>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [A Generalized Primary Data Share Method for Life Cycle Assessment Including Activity Data](<https://doi.org/10.37394/23201.2027.26.2>) | Article | OpenAlex |
+| 2026‑11‑26 | [Diff4Diff\: Differential Activation Quantization for Diffusion Transformers](<https://huggingface.co/papers/2611.36272>) | Paper | Hugging Face |
 | 2026‑11‑26 | [Parallel Scan on Ascend AI accelerators](<https://doi.org/10.1145/3872175>) | Article | OpenAlex |
 | 2026‑11‑26 | [Navigating the Boolean Hypercube\: Sharpness-Aware Minimization Directly in Discrete Loss Landscapes](<https://arxiv.org/abs/2611.36343>) | Preprint | OpenAlex |
 | 2026‑11‑26 | [Memory-Aware Scheduling of Large Task Graphs](<https://arxiv.org/abs/2611.36304>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [Rehearse in 3D, Render in 2D\: Physically Consistent and Editable Robot World Models](<https://arxiv.org/abs/2611.34288>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [BReD\: Block Replay Dithering for Stable Low-Bit EMA Optimizer States](<https://arxiv.org/abs/2611.33951>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [Agentic Waterfall\: An Intent-Driven Information Discovery Framework for Reclaiming User Control in the Attention Economy](<https://arxiv.org/abs/2611.34407>) | Preprint | OpenAlex |
+| 2026‑11‑25 | [When LLMs Meet SBFL\: Combining Semantics and Spectra for RTL Bug Localization](<https://arxiv.org/abs/2612.02483v1>) | Paper | Verified affiliation |
 | 2026‑11‑25 | [FlipVLA\: Backdoor Attacks on Vision-Language-Action(VLA) Models Only Through Bit Flips](<https://arxiv.org/abs/2611.33810v1>) | Paper | Verified affiliation |
 | 2026‑11‑24 | [VC-OPD\: Learning to See What Matters via Visual Cue On-Policy Self-Distillation](<https://arxiv.org/abs/2611.32292>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Towards a Multimodal Aesthetic Agent for Photographic Reference Grading](<https://arxiv.org/abs/2611.32299>) | Preprint | OpenAlex |
@@ -1291,7 +1300,7 @@
 | 2026‑01‑08 | [Precision over Diversity\: High-Precision Reward Generalizes to Robust Instruction Following](<http://arxiv.org/abs/2601.04954>) | Preprint | OpenAlex |
 | 2026‑01‑08 | [JuDi\: Revisiting Judge Decoding from First Principles via Training-Free Distributional Divergence](<https://arxiv.org/abs/2601.04766>) | Preprint | OpenAlex |
 | 2026‑01‑08 | [Exploring Recommender System Evaluation\: A Multi-Modal User Agent Framework for A/B Testing](<http://arxiv.org/abs/2601.04554>) | Preprint | OpenAlex |
-| 2026‑01‑08 | [Agent-as-a-Judge](<http://arxiv.org/abs/2601.05111>) | Preprint | OpenAlex |
+| 2026‑01‑08 | [Agent-as-a-Judge](<https://arxiv.org/abs/2611.18067v1>) | Paper | OpenAlex, Verified affiliation |
 | 2026‑01‑08 | [Learning from Mistakes\: Negative Reasoning Samples Enhance Out-of-Domain Generalization](<https://huggingface.co/papers/2601.04992>) | Paper | Hugging Face |
 | 2026‑01‑07 | [MemGuide\: Intent-Driven Memory Selection for Goal-Oriented Multi-Session LLM Agents](<https://doi.org/10.1609/aaai.v40i36.40313>) | Article | OpenAlex |
 | 2026‑01‑07 | [HiViTrack\: Hierarchical vision transformer with efficient target-prompt update for visual object tracking](<https://doi.org/10.1016/j.patcog.2025.112992>) | Article | OpenAlex |
