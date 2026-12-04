@@ -1,17 +1,19 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1178`
-- Latest: `2026-12-01`
+- Papers: `1181`
+- Latest: `2026-12-02`
 - [Back to README](../../README.md#baidu)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑02 | [MSPGL\: multi-stage pyramid graph learning for point-level browsing target identification in virtual trajectories](<https://doi.org/10.1080/10095020.2026.2758470>) | Article | OpenAlex |
+| 2026‑12‑02 | [AutoModelX\: Long-Horizon AutoResearch for Industrial Machine Learning](<https://arxiv.org/abs/2612.03221>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Towards trustworthy person re-identification\: A frequency-domain approach for backdoor vulnerability analysis](<https://doi.org/10.1016/j.neucom.2026.135844>) | Article | OpenAlex |
 | 2026‑11‑30 | [AeroSkill\: From Composable Skills to Long-Horizon Aerial Autonomy](<https://arxiv.org/abs/2611.40566>) | Preprint | OpenAlex |
-| 2026‑11‑29 | [DramaFlow\: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production](<https://huggingface.co/papers/2612.00084>) | Preprint | Official page |
+| 2026‑11‑29 | [DramaFlow\: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production](<https://huggingface.co/papers/2612.00084>) | Preprint | Official page, OpenAlex |
 | 2026‑11‑29 | [PACT\: Paper Implementation with Artifact Consistency and Traceability](<https://arxiv.org/abs/2611.39686>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [DFM-WAM\: Discrete Flow Matching World-Action Models from Pretraining to Post-Training](<https://arxiv.org/abs/2611.39651>) | Preprint | OpenAlex |
 | 2026‑11‑28 | [Agentic Social Strategy Discovery\: Learning What Matters from Branched Futures](<https://arxiv.org/abs/2611.39019>) | Preprint | OpenAlex |
@@ -38,6 +40,7 @@
 | 2026‑11‑09 | [Hallo-Live\: Real-Time Streaming Joint Audio-Video Avatar Generation with Asynchronous Dual-Stream and Human-Centric Preference Distillation](<https://arxiv.org/abs/2604.23632>) | Conference paper | OpenAlex |
 | 2026‑11‑09 | [SWE-Time\: Benchmarking Temporal Repository Understanding](<https://arxiv.org/abs/2611.12083>) | Preprint | OpenAlex |
 | 2026‑11‑09 | [Agentic-OPD\: Recovering Forgotten Agent Capabilities via On-Policy Distillation for Agentic Tasks](<https://arxiv.org/abs/2611.12799>) | Preprint | OpenAlex |
+| 2026‑11‑08 | [Partition, Refine, and Detect\: Preserving Novel Category Capacity in Open-Vocabulary Object Detection](<https://arxiv.org/abs/2611.12976v1>) | Paper | Verified affiliation |
 | 2026‑11‑07 | [RoadState\: A Domain-Prior-Enhanced Vision-Language System for Industrial-Grade Lane-Level Map Updating](<https://huggingface.co/papers/2611.10746>) | Preprint | Verified affiliation, OpenAlex, Official page |
 | 2026‑11‑07 | [From User Behaviors to Satisfaction Judgments\: Reasoning about User Satisfaction with AI Overviews](<https://arxiv.org/abs/2611.10715>) | Preprint | OpenAlex |
 | 2026‑11‑06 | [Rethinking Latent Reasoning for Generative Recommendation\: Beyond Teacher-Generated CoT and Recurrent Hidden-State Feedback](<https://arxiv.org/abs/2611.09006>) | Preprint | OpenAlex |

@@ -1,7 +1,7 @@
 # MiniMax Papers
 
 - Region: `China`
-- Papers: `32`
+- Papers: `33`
 - Latest: `2026-11-24`
 - [Back to README](../../README.md#minimax)
 
@@ -11,6 +11,7 @@
 |---|---|---|---|
 | n\.d\. | [paper PDF](<https://github.com/MoonshotAI/TCSExam/blob/master/paper.pdf>) | Technical report | Official repo |
 | n\.d\. | [MiniMax GitHub Page](<https://github.com/MiniMax-AI/MiniMax-AI.github.io/blob/main/tts_tech_report/MiniMax_Speech.pdf>) | Technical report | Official repo |
+| n\.d\. | [MiniMax-M4 Technical Report (PDF)](<https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf>) | Technical report | Official repo |
 
 ## 2026
 

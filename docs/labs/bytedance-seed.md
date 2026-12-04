@@ -35,9 +35,9 @@
 | 2026‑11‑18 | [On-Policy Morphing into Hybrid Attention Models](<https://arxiv.org/abs/2611.24809>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [Homeward\: No Place Like the Training View](<https://doi.org/10.48550/arxiv.2611.24455>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [SCRIPT\: Scalable Diffusion Policy with Multi-stage Training for Language-driven Physics-Based Humanoid Control](<https://arxiv.org/abs/2605.22894>) | Conference paper | OpenAlex |
+| 2026‑11‑17 | [SEAM\: Computer-Use Agents Know the Harm Between Screens, and Commit It Anyway](<https://arxiv.org/abs/2611.22971>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [DanceHMR\: Hand-Aware Whole-Body Human Mesh Recovery from Monocular Videos](<https://arxiv.org/abs/2605.18102>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [TexSpot\: 3D Texture Enhancement with Spatially-uniform Point Latent Representation](<http://arxiv.org/abs/2602.12157>) | Conference paper | OpenAlex |
-| 2026‑11‑17 | [SEAM\: Computer-Use Agents Know the Harm Between Screens, and Commit It Anyway](<https://arxiv.org/abs/2611.22971>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [VideoGym\: An Adaptive RL Environment for Long-Video Agents](<https://arxiv.org/abs/2611.28102>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [The Resolution Hypothesis\: Agent Evolution's Key Is Identifying Improvements](<https://arxiv.org/abs/2611.23068>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [ArtiAtlas\: A Holistic Ecosystem for Diverse 3D Articulation Modeling](<https://doi.org/10.1145/3829340.3842377>) | Conference paper | OpenAlex |
@@ -1362,6 +1362,7 @@
 | 2025‑01‑01 | [SensorLM\: Learning the Language of Wearable Sensors](<http://arxiv.org/abs/2506.09108>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [Q-Insight\: Understanding Image Quality via Visual Reinforcement Learning](<http://arxiv.org/abs/2503.22679>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [PartCrafter\: Structured 3D Mesh Generation via Compositional Latent Diffusion Transformers](<http://arxiv.org/abs/2506.05573>) | Conference paper | OpenAlex |
+| 2025‑01‑01 | [MoonCast\: High-Quality Zero-Shot Podcast Generation](<https://doi.org/10.52202/085713-0220>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [SoRFT\: Issue Resolving with Subtask-oriented Reinforced Fine-Tuning](<https://doi.org/10.18653/v1/2025.acl-long.559>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [SAM-R1\: Leveraging SAM for Reward Feedback in Multimodal Segmentation via Reinforcement Learning](<http://arxiv.org/abs/2505.22596>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [Complete Chess Games Enable LLM Become A Chess Master](<https://doi.org/10.18653/v1/2025.naacl-short.1>) | Conference paper | OpenAlex |
@@ -1456,7 +1457,6 @@
 | 2025‑01‑01 | [ORIGAMISPACE\: Benchmarking Multimodal LLMs in Multi-Step Spatial Reasoning with Mathematical Constraints](<https://doi.org/10.52202/085713-4792>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [Multi-agent KTO\: Enhancing Strategic Interactions of Large Language Model in Language Game](<https://doi.org/10.52202/085713-3638>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [MuRating\: A High Quality Data Selecting Approach to Multilingual Large Language Model Pretraining](<http://arxiv.org/abs/2507.01785>) | Conference paper | OpenAlex |
-| 2025‑01‑01 | [MoonCast\: High-Quality Zero-Shot Podcast Generation](<https://doi.org/10.52202/085713-0220>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [ModuLM\: Enabling Modular and Multimodal Molecular Relational Learning with Large Language Models](<http://arxiv.org/abs/2506.00880>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [MoORE\: SVD-based Model MoE-ization for Conflict- and Oblivion-Resistant Multi-Task Adaptation](<https://doi.org/10.52202/085713-1795>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [MindOmni\: Unleashing Reasoning Generation in Vision Language Models with RGPO](<http://arxiv.org/abs/2505.13031>) | Conference paper | OpenAlex |

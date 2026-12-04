@@ -1,28 +1,34 @@
 # Apple Papers
 
 - Region: `US`
-- Papers: `1590`
-- Latest: `2026-12-01`
+- Papers: `1596`
+- Latest: `2026-12-03`
 - [Back to README](../../README.md#apple)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑03 | [Points That Matter\: Informative Point Selection for Training-Free Referring Segmentation](<https://machinelearning.apple.com/research/informative-point-selection>) | Publication | Official page |
+| 2026‑12‑03 | [HyperTransport\: Amortized Conditioning of T2I Generative Models](<https://machinelearning.apple.com/research/hypertransport-amortized-conditioning>) | Publication | Official page |
+| 2026‑12‑03 | [FastFrames\: Video Generation at Interactive Latency](<https://machinelearning.apple.com/research/fastframes-video-generation>) | Publication | Official page |
+| 2026‑12‑01 | [Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning](<https://arxiv.org/abs/2612.02448>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [TranscribePsy-250M\: Pareto-Optimal Multilingual Speech Recognition for On-Device Use](<https://arxiv.org/abs/2612.01891v1>) | Paper | Verified affiliation |
 | 2026‑11‑30 | [On the Efficiency of Structured Pruning in Small Language Model Pretraining](<https://machinelearning.apple.com/research/efficiency-structured-pruning>) | Publication | Official page |
+| 2026‑11‑30 | [FROST\: A Free-Energy Framework for Reducing Capability Transfer Under Black-Box Querying](<https://arxiv.org/abs/2612.00282>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Do VLMs Answer Without Looking? Quantifying Language Prior Bias via Shapley Attribution](<https://arxiv.org/abs/2611.40609>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [Explanation-Guided Distillation for Human-Aligned LLM-Judges](<https://arxiv.org/abs/2611.37828v1>) | Paper | Verified affiliation |
 | 2026‑11‑25 | [Tune for Retention, Not Just Gain\: SFT Forgets Far Less than You Think](<https://arxiv.org/abs/2611.34579>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [Starlight\: Predicting Design Ranking Reversals in an Autonomous Cars from Measured Steering Gains](<https://doi.org/10.21203/rs.3.rs-11830339/v1>) | Preprint | OpenAlex |
+| 2026‑11‑23 | [Statistically Optimal and Near Linear Time Hypothesis Selection](<https://machinelearning.apple.com/research/optimal-hypothesis-selection>) | Publication | Official page, OpenAlex |
 | 2026‑11‑23 | [BRAG\: Bayesian Retrieval Augmented Generation](<https://arxiv.org/abs/2611.31656v1>) | Paper | Verified affiliation |
 | 2026‑11‑22 | [Who Makes the Decision? Auditing an Agentic LLM Pipeline for Illicit Cryptocurrency Transaction Monitoring](<https://arxiv.org/abs/2611.29829>) | Preprint | OpenAlex |
 | 2026‑11‑21 | [Population-Based Post-Training for Large Language Models](<https://arxiv.org/abs/2611.29014>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [Composable Soft-Prompt Distillation of RL Experts\: Toward Continual Post-Training](<https://arxiv.org/abs/2611.27376>) | Preprint | OpenAlex |
 | 2026‑11‑19 | [Depth Pro 2\: Sharp and Temporally Consistent Metric Monocular Depth](<https://machinelearning.apple.com/research/depth-pro-2-monocular>) | Publication | Official page, Verified affiliation, Hugging Face |
+| 2026‑11‑18 | [Bridging vision-language reasoning and learned control for legged navigation in the wild](<https://doi.org/10.1126/scirobotics.aee1549>) | Article | OpenAlex |
 | 2026‑11‑18 | [Fill-Distance-Guided Active Learning for Causal Function Recovery under Network Interference](<https://arxiv.org/abs/2611.24143>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [Exemplarism for the AI age](<https://doi.org/10.1007/s43681-026-01456-x>) | Article | OpenAlex |
-| 2026‑11‑18 | [Bridging vision-language reasoning and learned control for legged navigation in the wild](<https://doi.org/10.1126/scirobotics.aee1549>) | Article | OpenAlex |
 | 2026‑11‑15 | [Where Should LLM Agents Adapt at Test Time? In Context, in Weights, or Both](<https://arxiv.org/abs/2611.19700>) | Preprint | OpenAlex |
 | 2026‑11‑14 | [HospitalBench\: Diagnosing Where and Why Embodied Agents Fail on Long Hospital Task Chains](<https://arxiv.org/abs/2611.19274v1>) | Paper | Verified affiliation |
 | 2026‑11‑13 | [SpecRelay\: Amortize or Avoid the Round Trip in Edge-Cloud Speculative Decoding](<https://arxiv.org/abs/2611.18963>) | Preprint | OpenAlex |

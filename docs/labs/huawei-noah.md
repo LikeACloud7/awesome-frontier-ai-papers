@@ -1,8 +1,8 @@
 # Huawei/Noah Papers
 
 - Region: `China`
-- Papers: `4314`
-- Latest: `2026-11-30`
+- Papers: `4329`
+- Latest: `2026-12-02`
 - [Back to README](../../README.md#huaweinoah)
 
 ## No date
@@ -15,17 +15,32 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑02 | [DLA\: Decomposed Latent Attention for Looped Language Models](<https://arxiv.org/abs/2612.02990>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [VeriPower\: A Spiral Approach to Agentic Chip Design and Verification](<https://arxiv.org/abs/2612.01084>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Re-enact, Don't Reconstruct\: Compiling Human Videos into Physically Grounded Humanoid Data](<https://arxiv.org/abs/2612.01632>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [LegoReview\: Scaling Code Review Data with Verification from Pull Request Histories](<https://arxiv.org/abs/2612.00862>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Duet-PRM\: Factorizing Plan Reliability and Step Correctness in Process Reward Models](<https://arxiv.org/abs/2612.02167>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [CoMeT-VLA\: Towards Compact Driving Decisions through Trajectory Feedback](<https://arxiv.org/abs/2612.01352>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [CP-MOPD\: Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation](<https://arxiv.org/abs/2612.01698>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [4K4World\: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution](<https://arxiv.org/abs/2612.01299>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Trust Matters\: Unbiased Interleaving for Ranker Selection Under User Trust Bias](<https://arxiv.org/abs/2611.41307>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management\. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026](<https://arxiv.org/abs/2611.41223>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Need-Aware Multi-Objective Reinforcement Learning for Emotionally Intelligent LLM Agents](<https://arxiv.org/abs/2611.40462>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [Direct, confidential, and efficient LLM loading from cloud storage to NPU on CPU-NPU platforms](<https://doi.org/10.1007/s11432-026-5167-8>) | Article | OpenAlex |
 | 2026‑11‑30 | [Beyond Scores and Rankings\: Diagnostic Fidelity for Efficient Multilingual Evaluation](<https://arxiv.org/abs/2611.40346>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Adapting Graph Construction with Learned Matrices for Cross-Modal Vector Search](<https://arxiv.org/abs/2611.40712>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [Learning While Searching\: Inverse Design through Online Refinement and Offline Reuse](<https://arxiv.org/abs/2611.40053>) | Preprint | OpenAlex |
+| 2026‑11‑28 | [Tafsut\: Temporal Abstractions for Forecasting through Syntheticity, Universality, and Transfer](<https://arxiv.org/abs/2611.38847>) | Preprint | OpenAlex |
+| 2026‑11‑28 | [Scaling to Adapt\: Amortized In-Context Dynamics Adaptation in Visual World Models](<https://arxiv.org/abs/2611.38657>) | Preprint | OpenAlex |
+| 2026‑11‑28 | [SIRCA\: Root Cause Attribution in LLM Agent Trajectories via Static Interventions](<https://arxiv.org/abs/2611.38588>) | Preprint | OpenAlex |
+| 2026‑11‑28 | [Efficient and Reliable Sound Bubble Extraction for Hearables](<https://arxiv.org/abs/2611.38867>) | Preprint | OpenAlex |
 | 2026‑11‑28 | [VeriSegue\: Local RL and Cloud LLM Collaborative Verification Across RISC-V Processors and AI Accelerators](<https://arxiv.org/abs/2611.38811v1>) | Paper | Verified affiliation |
+| 2026‑11‑27 | [StateForge\: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision](<https://arxiv.org/abs/2611.38108>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [Parvulus\: A 10M-Scale World Action Model for Robot Manipulation](<https://arxiv.org/abs/2611.37870>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [InstanceRecon\: Instance-Decomposed Scene Reconstruction from Sparse Views](<https://arxiv.org/abs/2611.37891>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [A Generalized Primary Data Share Method for Life Cycle Assessment Including Activity Data](<https://doi.org/10.37394/23201.2027.26.2>) | Article | OpenAlex |
 | 2026‑11‑26 | [Diff4Diff\: Differential Activation Quantization for Diffusion Transformers](<https://huggingface.co/papers/2611.36272>) | Paper | Hugging Face |
+| 2026‑11‑26 | [TextCanvasBench\: A Comprehensive Benchmark for Complex and Long-Text Image Generation](<https://arxiv.org/abs/2611.38066>) | Preprint | OpenAlex |
 | 2026‑11‑26 | [Parallel Scan on Ascend AI accelerators](<https://doi.org/10.1145/3872175>) | Article | OpenAlex |
 | 2026‑11‑26 | [Navigating the Boolean Hypercube\: Sharpness-Aware Minimization Directly in Discrete Loss Landscapes](<https://arxiv.org/abs/2611.36343>) | Preprint | OpenAlex |
 | 2026‑11‑26 | [Memory-Aware Scheduling of Large Task Graphs](<https://arxiv.org/abs/2611.36304>) | Preprint | OpenAlex |
@@ -72,11 +87,11 @@
 | 2026‑11‑16 | [Augmenting Pretrained Language Models with N-gram Embeddings through Incremental Training](<https://arxiv.org/abs/2611.20415>) | Preprint | OpenAlex |
 | 2026‑11‑15 | [Mitigating Physical Threats to AI Supernodes with Dynamic Trust Domains](<https://doi.org/10.1145/3847193.3847998>) | Conference paper | OpenAlex |
 | 2026‑11‑14 | [FlexMARL\: Graph-Driven Rollout-Training Co-Design for LLM-Based Multi-Agent Reinforcement Learning](<https://arxiv.org/abs/2602.09578>) | Conference paper | OpenAlex |
+| 2026‑11‑14 | [DeltaBox\: Millisecond-Scale Sandbox Checkpoint and Rollback for Stateful AI Agents](<https://doi.org/10.1145/3828523.3857015>) | Conference paper | OpenAlex |
 | 2026‑11‑14 | [RoboCoEvo\: Expanding Robot Capabilities through Agent-Policy Co-Evolution](<https://arxiv.org/abs/2611.19081>) | Preprint | OpenAlex |
 | 2026‑11‑14 | [EMDedup\: Accelerating DLRM via In-Network EMbedding Layer Deduplication](<https://doi.org/10.1145/3828523.3857124>) | Conference paper | OpenAlex |
 | 2026‑11‑14 | [DittoCache\: From CPU-Orchestrated to GPU-Centric KVCache for Efficient LLM Decoding](<https://doi.org/10.1145/3828523.3857042>) | Conference paper | OpenAlex |
 | 2026‑11‑14 | [Detecting and Localizing Network Faults in RoCE-Based AI Clouds under Restricted Telemetry](<https://doi.org/10.1145/3828523.3857027>) | Conference paper | OpenAlex |
-| 2026‑11‑14 | [DeltaBox\: Millisecond-Scale Sandbox Checkpoint and Rollback for Stateful AI Agents](<https://doi.org/10.1145/3828523.3857015>) | Conference paper | OpenAlex |
 | 2026‑11‑14 | [DAG-KV\: DAG-Guided KV Propagation for Structure-Aware Knowledge Reuse](<https://doi.org/10.1145/3828523.3857074>) | Conference paper | OpenAlex |
 | 2026‑11‑14 | [Attribution-Guided Shared-Private Decoupling for Noise-Reduced Audio-Visual Representation Learning](<https://arxiv.org/abs/2611.19236>) | Preprint | OpenAlex |
 | 2026‑11‑14 | [AgentMesh\: Toward Redundancy- and Barrier-Free Dataflow in Multi-Agent Systems](<https://doi.org/10.1145/3828523.3857023>) | Conference paper | OpenAlex |

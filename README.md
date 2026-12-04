@@ -26,12 +26,12 @@
 
 | Publications in the index | Tracked labs | Archive window | Latest snapshot |
 |:---:|:---:|:---:|:---:|
-| **36,484** | **19** · 9 US / 10 China | **2024 → present** | **2026-12-03** |
+| **36,601** | **19** · 9 US / 10 China | **2024 → present** | **2026-12-04** |
 
 AI research by the tracked labs, with links back to the source. Publication counts include papers, research posts, technical reports, and model or system cards.
 
 > [!NOTE]
-> **Collection is still catching up.** 40 sources need attention and 1478 records await metadata. [View collection status](public/data/collection_health.json).
+> **Collection is still catching up.** 34 sources need attention and 1461 records await metadata. [View collection status](public/data/collection_health.json).
 
 ## Latest Across Labs
 
@@ -39,26 +39,26 @@ The 20 newest entries. Use the [web explorer](https://likeacloud7.github.io/awes
 
 | Date | Lab | Paper | Type | Source |
 |---|---|---|---|---|
+| 2026‑12‑03 | Apple | [Points That Matter\: Informative Point Selection for Training-Free Referring Segmentation](<https://machinelearning.apple.com/research/informative-point-selection>) | Publication | Official page |
+| 2026‑12‑03 | Apple | [HyperTransport\: Amortized Conditioning of T2I Generative Models](<https://machinelearning.apple.com/research/hypertransport-amortized-conditioning>) | Publication | Official page |
+| 2026‑12‑03 | Apple | [FastFrames\: Video Generation at Interactive Latency](<https://machinelearning.apple.com/research/fastframes-video-generation>) | Publication | Official page |
+| 2026‑12‑03 | Tencent/Hunyuan | [TraceMetis\: Towards Agent Comprehensibility](<https://arxiv.org/abs/2612.05953v1>) | Paper | Verified affiliation |
+| 2026‑12‑03 | Alibaba/Qwen | [CurveK\: Throughput-Curve Estimation for Batched Speculative Decoding](<https://arxiv.org/abs/2612.05252v1>) | Paper | Verified affiliation |
+| 2026‑12‑03 | NVIDIA | [Celeritas\: Architecture-Aware FHE Kernel Generation Across Diverse GPUs](<https://arxiv.org/abs/2612.06132v1>) | Paper | Verified affiliation |
+| 2026‑12‑03 | NVIDIA | [ArticuLatent\: Grounding Articulation in Generative Latent Space](<https://arxiv.org/abs/2612.04937v1>) | Paper | Verified affiliation |
 | 2026‑12‑02 | Google/DeepMind | [Gemini 4 Audio (Live, Live Translate) Model Card](<https://deepmind.google/models/model-cards/gemini-4-audio/>) | Model card | Official page |
 | 2026‑12‑02 | OpenAI | [The demand for frontier intelligence](<https://openai.com/index/the-demand-for-frontier-intelligence>) | Research post | Official page |
-| 2026‑12‑02 | Amazon | [Safety-Conditioned Motion Tracking for Humanoid Robots](<https://arxiv.org/abs/2612.03087v1>) | Paper | Verified affiliation |
-| 2026‑12‑01 | Microsoft | [Freehand\: The Bitter Lesson Comes to Agent Harnesses](<https://huggingface.co/papers/2612.02442>) | Paper | Hugging Face |
-| 2026‑12‑01 | Tencent/Hunyuan | [VulnBridge\: Program Semantics Guided Agents for Vulnerability Discovery](<https://doi.org/10.1145/3860539>) | Article | OpenAlex |
-| 2026‑12‑01 | Baidu | [Towards trustworthy person re-identification\: A frequency-domain approach for backdoor vulnerability analysis](<https://doi.org/10.1016/j.neucom.2026.135844>) | Article | OpenAlex |
-| 2026‑12‑01 | Meta/FAIR | [Remote Haptic Localization Through Wrist‐Based Actuation\: Experimental Characterization and Biomechanical Modeling](<https://doi.org/10.1002/aisy.70667>) | Article | OpenAlex |
-| 2026‑12‑01 | NVIDIA | [Bidirectional human-AI collaboration in brain tumour assessment improves both expert human and AI agent performance](<https://discovery.ucl.ac.uk/id/eprint/10233254/>) | Article | OpenAlex |
-| 2026‑12‑01 | Microsoft | [Beyond Bits\: Analog Computing for Real-Time Control](<https://doi.org/10.1145/3820506>) | Article | OpenAlex |
-| 2026‑12‑01 | Apple | [TranscribePsy-250M\: Pareto-Optimal Multilingual Speech Recognition for On-Device Use](<https://arxiv.org/abs/2612.01891v1>) | Paper | Verified affiliation |
-| 2026‑12‑01 | Amazon | [Forecast Information\: A Practitioner's Guide to Incorporating AI Predictions Into Empirical Measurement](<https://arxiv.org/abs/2612.02894v1>) | Paper | Verified affiliation |
-| 2026‑12‑01 | Microsoft | [Evaluating and Improving Concept Prediction Models for Histopathological Discovery](<https://arxiv.org/abs/2612.02224v1>) | Paper | Verified affiliation |
-| 2026‑12 | NVIDIA | [Test-time scaling of diffusions with flow maps](<https://research.nvidia.com/publication/2026-12_test-time-scaling-diffusions-flow-maps>) | Publication | Official page |
-| 2026‑12 | NVIDIA | [SpatialClaw\: Rethinking Action Interface for Agentic Spatial Reasoning](<https://research.nvidia.com/publication/2026-12_spatialclaw-rethinking-action-interface-agentic-spatial-reasoning>) | Publication | Official page |
-| 2026‑12 | NVIDIA | [Hide to See\: Reasoning-prefix Masking for Visual-anchored Thinking in VLM Distillation](<https://research.nvidia.com/publication/2026-12_hide-see-reasoning-prefix-masking-visual-anchored-thinking-vlm-distillation>) | Publication | Official page |
-| 2026‑12 | NVIDIA | [DiLaDiff\: Distilled Latent-Augmented Diffusion for Language Modeling](<https://research.nvidia.com/publication/2026-12_diladiff-distilled-latent-augmented-diffusion-language-modeling>) | Publication | Official page |
-| 2026‑12 | NVIDIA | [Agent Explorative Policy Optimization for Multimodal Agentic Reasoning](<https://research.nvidia.com/publication/2026-12_agent-explorative-policy-optimization-multimodal-agentic-reasoning>) | Publication | Official page |
-| 2026‑12 | NVIDIA | [Imitation Learning of Avoidance Modes for Efficient Multimodal Model Predictive Control](<https://research.nvidia.com/publication/2026-12_imitation-learning-avoidance-modes-efficient-multimodal-model-predictive>) | Publication | Official page |
-| 2026‑11‑30 | Google/DeepMind, Microsoft, Amazon, NVIDIA | [JARVIS-Bench\: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](<https://www.microsoft.com/en-us/research/publication/jarvis-bench-benchmarking-personal-intelligence-agents-on-long-horizon-real-user-daily-traces/>) | Publication | OpenAlex, Official page |
-| 2026‑11‑30 | OpenAI | [Treatment Allocation Under Uncertain Costs](<https://arxiv.org/abs/2103.11066>) | Article | OpenAlex |
+| 2026‑12‑02 | Amazon, NVIDIA | [Safety-Conditioned Motion Tracking for Humanoid Robots](<https://arxiv.org/abs/2612.03087v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑12‑02 | Google/DeepMind | [Seen, Forgotten, Regained\: Label-Free Temporal Structure Recovery in MLLMs](<https://arxiv.org/abs/2612.03034>) | Preprint | OpenAlex |
+| 2026‑12‑02 | NVIDIA | [Scaling Gain Estimator\: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models](<https://arxiv.org/abs/2612.02941>) | Preprint | OpenAlex |
+| 2026‑12‑02 | Microsoft | [Rewind-HNSW\: Memory-Efficient Rewindable HNSW](<https://arxiv.org/abs/2612.03064>) | Preprint | OpenAlex |
+| 2026‑12‑02 | Baidu | [MSPGL\: multi-stage pyramid graph learning for point-level browsing target identification in virtual trajectories](<https://doi.org/10.1080/10095020.2026.2758470>) | Article | OpenAlex |
+| 2026‑12‑02 | Alibaba/Qwen | [LAM-Talker\: Large Avatar Model for One-shot Interactive 3D Talking Avatar Running on Cross Platforms](<https://doi.org/10.1145/3872757>) | Article | OpenAlex |
+| 2026‑12‑02 | Microsoft | [Defect Severity Prediction Across Heterogeneous Projects](<https://doi.org/10.21203/rs.3.rs-11345973/v1>) | Preprint | OpenAlex |
+| 2026‑12‑02 | Huawei/Noah | [DLA\: Decomposed Latent Attention for Looped Language Models](<https://arxiv.org/abs/2612.02990>) | Preprint | OpenAlex |
+| 2026‑12‑02 | Microsoft | [Axolotl\: Generation of Area Forecast Discussions From AI Weather Models](<https://arxiv.org/abs/2612.03043>) | Preprint | OpenAlex |
+| 2026‑12‑02 | Baidu | [AutoModelX\: Long-Horizon AutoResearch for Industrial Machine Learning](<https://arxiv.org/abs/2612.03221>) | Preprint | OpenAlex |
+| 2026‑12‑02 | Microsoft | [Artificial intelligence and the future of public opinion research](<https://doi.org/10.1038/s41586-026-11396-5>) | Article | OpenAlex |
 
 ## Labs
 
@@ -68,13 +68,13 @@ Jump to a lab’s recent work, or open its complete archive.
 
 | Lab | Publications | Latest | Archive |
 |:---|---:|:---|:---|
-| [Amazon](#amazon) | **3,963** | 2026-12-02 | [Full list →](docs/labs/amazon.md) |
-| [Anthropic](#anthropic) | **394** | 2026-11-23 | [Full list →](docs/labs/anthropic.md) |
-| [Apple](#apple) | **1,590** | 2026-12-01 | [Full list →](docs/labs/apple.md) |
-| [Google/DeepMind](#googledeepmind) | **6,015** | 2026-12-02 | [Full list →](docs/labs/google-deepmind.md) |
-| [Meta/FAIR](#metafair) | **1,986** | 2026-12-01 | [Full list →](docs/labs/meta-fair.md) |
-| [Microsoft](#microsoft) | **4,554** | 2026-12-01 | [Full list →](docs/labs/microsoft.md) |
-| [NVIDIA](#nvidia) | **2,341** | 2026-12-01 | [Full list →](docs/labs/nvidia.md) |
+| [Amazon](#amazon) | **3,975** | 2026-12-02 | [Full list →](docs/labs/amazon.md) |
+| [Anthropic](#anthropic) | **395** | 2026-12-01 | [Full list →](docs/labs/anthropic.md) |
+| [Apple](#apple) | **1,596** | 2026-12-03 | [Full list →](docs/labs/apple.md) |
+| [Google/DeepMind](#googledeepmind) | **6,029** | 2026-12-02 | [Full list →](docs/labs/google-deepmind.md) |
+| [Meta/FAIR](#metafair) | **1,988** | 2026-12-01 | [Full list →](docs/labs/meta-fair.md) |
+| [Microsoft](#microsoft) | **4,568** | 2026-12-02 | [Full list →](docs/labs/microsoft.md) |
+| [NVIDIA](#nvidia) | **2,356** | 2026-12-03 | [Full list →](docs/labs/nvidia.md) |
 | [OpenAI](#openai) | **557** | 2026-12-02 | [Full list →](docs/labs/openai.md) |
 | [xAI](#xai) | **19** | 2026-10-27 | [Full list →](docs/labs/xai.md) |
 
@@ -82,15 +82,15 @@ Jump to a lab’s recent work, or open its complete archive.
 
 | Lab | Publications | Latest | Archive |
 |:---|---:|:---|:---|
-| [Alibaba/Qwen](#alibabaqwen) | **4,239** | 2026-11-30 | [Full list →](docs/labs/alibaba-qwen.md) |
-| [Baidu](#baidu) | **1,178** | 2026-12-01 | [Full list →](docs/labs/baidu.md) |
+| [Alibaba/Qwen](#alibabaqwen) | **4,253** | 2026-12-03 | [Full list →](docs/labs/alibaba-qwen.md) |
+| [Baidu](#baidu) | **1,181** | 2026-12-02 | [Full list →](docs/labs/baidu.md) |
 | [ByteDance/Seed](#bytedanceseed) | **1,993** | 2026-11-30 | [Full list →](docs/labs/bytedance-seed.md) |
 | [DeepSeek](#deepseek) | **53** | 2026-11-24 | [Full list →](docs/labs/deepseek.md) |
-| [Huawei/Noah](#huaweinoah) | **4,314** | 2026-11-30 | [Full list →](docs/labs/huawei-noah.md) |
-| [MiniMax](#minimax) | **32** | 2026-11-24 | [Full list →](docs/labs/minimax.md) |
-| [Moonshot/Kimi](#moonshotkimi) | **61** | 2026-11-05 | [Full list →](docs/labs/moonshot-kimi.md) |
+| [Huawei/Noah](#huaweinoah) | **4,329** | 2026-12-02 | [Full list →](docs/labs/huawei-noah.md) |
+| [MiniMax](#minimax) | **33** | 2026-11-24 | [Full list →](docs/labs/minimax.md) |
+| [Moonshot/Kimi](#moonshotkimi) | **63** | 2026-11-05 | [Full list →](docs/labs/moonshot-kimi.md) |
 | [StepFun](#stepfun) | **174** | 2026-11-29 | [Full list →](docs/labs/stepfun.md) |
-| [Tencent/Hunyuan](#tencenthunyuan) | **4,076** | 2026-12-01 | [Full list →](docs/labs/tencent-hunyuan.md) |
+| [Tencent/Hunyuan](#tencenthunyuan) | **4,095** | 2026-12-03 | [Full list →](docs/labs/tencent-hunyuan.md) |
 | [Z\.ai/Zhipu](#zaizhipu) | **157** | 2026-10-31 | [Full list →](docs/labs/zai-zhipu.md) |
 
 ## Papers by Lab
@@ -99,27 +99,28 @@ The latest eight entries for every lab. Full archives are organized by year.
 
 ### Amazon
 
-🇺🇸 **3,963 publications** · Latest `2026-12-02` · [Full archive →](docs/labs/amazon.md)
+🇺🇸 **3,975 publications** · Latest `2026-12-02` · [Full archive →](docs/labs/amazon.md)
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
-| 2026‑12‑02 | [Safety-Conditioned Motion Tracking for Humanoid Robots](<https://arxiv.org/abs/2612.03087v1>) | Paper | Verified affiliation |
+| 2026‑12‑02 | [Safety-Conditioned Motion Tracking for Humanoid Robots](<https://arxiv.org/abs/2612.03087v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑12‑01 | [SparTrack3D\: Spatial Attention Distributions for Robust Tracking in 3D](<https://arxiv.org/abs/2612.01257>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [SealKV\: Accurate Low-Bit KV Compression for Faster LLM Inference](<https://arxiv.org/abs/2612.02036>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [QDMAC\: Query-Distribution Mask-Aligned Context for TabPFN](<https://arxiv.org/abs/2612.00821>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Forecast Information\: A Practitioner's Guide to Incorporating AI Predictions Into Empirical Measurement](<https://arxiv.org/abs/2612.02894v1>) | Paper | Verified affiliation |
 | 2026‑11‑30 | [JARVIS-Bench\: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](<https://www.microsoft.com/en-us/research/publication/jarvis-bench-benchmarking-personal-intelligence-agents-on-long-horizon-real-user-daily-traces/>) | Publication | OpenAlex, Official page |
 | 2026‑11‑30 | [Workforce Training Needs for the Use of AI in Public Health in the United States\: Cross-Sectional Job Analysis](<https://doi.org/10.2196/95568>) | Article | OpenAlex |
 | 2026‑11‑30 | [Prefix-LM\: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference](<https://arxiv.org/abs/2611.41819>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [Holosoma-Tracker\: Open, Reproducible, and Deployable Humanoid Whole-body Tracking](<https://arxiv.org/abs/2611.40248>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?](<https://arxiv.org/abs/2611.40349>) | Preprint | OpenAlex |
-| 2026‑11‑28 | [Bootstrap Once, Then Update Conservatively\: Simplifying State-based Online 3D Reconstruction](<https://arxiv.org/abs/2611.39108>) | Preprint | OpenAlex |
 
-[All 3,963 entries →](docs/labs/amazon.md) · [Back to labs ↑](#labs)
+[All 3,975 entries →](docs/labs/amazon.md) · [Back to labs ↑](#labs)
 
 ### Anthropic
 
-🇺🇸 **394 publications** · Latest `2026-11-23` · [Full archive →](docs/labs/anthropic.md)
+🇺🇸 **395 publications** · Latest `2026-12-01` · [Full archive →](docs/labs/anthropic.md)
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑01 | [Human-like recursion difficulty without human-like memory constraints](<https://arxiv.org/abs/2612.01176>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [Uncovering Hidden Behaviours in Language Models via Limited-Parameter Finetuning](<https://arxiv.org/abs/2611.30672v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑15 | [Reasoning in the loop\: antibody lead optimization by probing mechanism and measurement](<https://doi.org/10.48550/arxiv.2611.19812>) | Preprint | OpenAlex |
 | 2026‑11‑13 | [Aligning AI Teams](<https://arxiv.org/abs/2611.17820v1>) | Paper | Verified affiliation, OpenAlex |
@@ -127,94 +128,93 @@ The latest eight entries for every lab. Full archives are organized by year.
 | 2026‑11‑11 | ["It's Just a Small Weapon"\: What Rewarding Misbehavior During RL Does to Character-Trained Models](<https://arxiv.org/abs/2611.16069v2>) | Paper | Verified affiliation |
 | 2026‑11‑09 | [Exposure is All You Need\: Using LLMs to Identify Critical Endpoints at Internet Scale](<https://doi.org/10.1145/3847352.3848119>) | Conference paper | OpenAlex |
 | 2026‑11‑06 | [Homeopathic Learning\: Diluting poisoned fine-tuning data can strengthen its effect](<https://arxiv.org/abs/2611.10110v1>) | Paper | Verified affiliation, OpenAlex |
-| 2026‑11‑05 | [The Memory Trap\: Language Agents Overgeneralize from Benign Interactions](<https://arxiv.org/abs/2611.07554>) | Preprint | OpenAlex |
 
-[All 394 entries →](docs/labs/anthropic.md) · [Back to labs ↑](#labs)
+[All 395 entries →](docs/labs/anthropic.md) · [Back to labs ↑](#labs)
 
 ### Apple
 
-🇺🇸 **1,590 publications** · Latest `2026-12-01` · [Full archive →](docs/labs/apple.md)
+🇺🇸 **1,596 publications** · Latest `2026-12-03` · [Full archive →](docs/labs/apple.md)
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑03 | [Points That Matter\: Informative Point Selection for Training-Free Referring Segmentation](<https://machinelearning.apple.com/research/informative-point-selection>) | Publication | Official page |
+| 2026‑12‑03 | [HyperTransport\: Amortized Conditioning of T2I Generative Models](<https://machinelearning.apple.com/research/hypertransport-amortized-conditioning>) | Publication | Official page |
+| 2026‑12‑03 | [FastFrames\: Video Generation at Interactive Latency](<https://machinelearning.apple.com/research/fastframes-video-generation>) | Publication | Official page |
+| 2026‑12‑01 | [Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning](<https://arxiv.org/abs/2612.02448>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [TranscribePsy-250M\: Pareto-Optimal Multilingual Speech Recognition for On-Device Use](<https://arxiv.org/abs/2612.01891v1>) | Paper | Verified affiliation |
 | 2026‑11‑30 | [On the Efficiency of Structured Pruning in Small Language Model Pretraining](<https://machinelearning.apple.com/research/efficiency-structured-pruning>) | Publication | Official page |
+| 2026‑11‑30 | [FROST\: A Free-Energy Framework for Reducing Capability Transfer Under Black-Box Querying](<https://arxiv.org/abs/2612.00282>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Do VLMs Answer Without Looking? Quantifying Language Prior Bias via Shapley Attribution](<https://arxiv.org/abs/2611.40609>) | Preprint | OpenAlex |
-| 2026‑11‑27 | [Explanation-Guided Distillation for Human-Aligned LLM-Judges](<https://arxiv.org/abs/2611.37828v1>) | Paper | Verified affiliation |
-| 2026‑11‑25 | [Tune for Retention, Not Just Gain\: SFT Forgets Far Less than You Think](<https://arxiv.org/abs/2611.34579>) | Preprint | OpenAlex |
-| 2026‑11‑25 | [Starlight\: Predicting Design Ranking Reversals in an Autonomous Cars from Measured Steering Gains](<https://doi.org/10.21203/rs.3.rs-11830339/v1>) | Preprint | OpenAlex |
-| 2026‑11‑23 | [BRAG\: Bayesian Retrieval Augmented Generation](<https://arxiv.org/abs/2611.31656v1>) | Paper | Verified affiliation |
-| 2026‑11‑22 | [Who Makes the Decision? Auditing an Agentic LLM Pipeline for Illicit Cryptocurrency Transaction Monitoring](<https://arxiv.org/abs/2611.29829>) | Preprint | OpenAlex |
 
-[All 1,590 entries →](docs/labs/apple.md) · [Back to labs ↑](#labs)
+[All 1,596 entries →](docs/labs/apple.md) · [Back to labs ↑](#labs)
 
 ### Google/DeepMind
 
-🇺🇸 **6,015 publications** · Latest `2026-12-02` · [Full archive →](docs/labs/google-deepmind.md)
+🇺🇸 **6,029 publications** · Latest `2026-12-02` · [Full archive →](docs/labs/google-deepmind.md)
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2026‑12‑02 | [Gemini 4 Audio (Live, Live Translate) Model Card](<https://deepmind.google/models/model-cards/gemini-4-audio/>) | Model card | Official page |
-| 2026‑11‑30 | [JARVIS-Bench\: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](<https://www.microsoft.com/en-us/research/publication/jarvis-bench-benchmarking-personal-intelligence-agents-on-long-horizon-real-user-daily-traces/>) | Publication | OpenAlex, Official page |
-| 2026‑11‑30 | [Remote Sensing Vision-Language Models for Zero-Shot Multi-Retrieval](<https://arxiv.org/abs/2611.41201>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [FlowSplat\: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](<https://arxiv.org/abs/2611.41893>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [Closing the Loop with Fixed-Point Self-Attention](<https://arxiv.org/abs/2611.40535>) | Preprint | OpenAlex |
-| 2026‑11‑29 | [Video models are in-context learners](<https://deepmind.google/research/publications/285811/>) | Publication | Official page |
-| 2026‑11‑29 | [Ultra-DPO\: Reimagining LLM Alignment as a Semi-Supervised Task](<https://arxiv.org/abs/2611.39347>) | Preprint | OpenAlex |
-| 2026‑11‑29 | [Online Geometric Optimization via Projection, Hierarchical Discretization, and Convex Relaxation](<https://arxiv.org/abs/2611.39216>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [Seen, Forgotten, Regained\: Label-Free Temporal Structure Recovery in MLLMs](<https://arxiv.org/abs/2612.03034>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Tracing Decisions to Value\: Measuring What People Contribute When Agents Build Software](<https://arxiv.org/abs/2612.01940>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Supervised Learning with Hidden Correspondences](<https://arxiv.org/abs/2612.02241>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [SMART-Sharding\: Scaling Per-tensor Sharding Search in LLM Training with Symbolic Dynamic Programming](<https://arxiv.org/abs/2612.02689>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Robust LLM-based User Simulation With Trained Latent-State Dynamics](<https://arxiv.org/abs/2612.02238>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Honey, I Shrunk the Video Model\: Ultra-Low-Memory Perception with Tapped Feature Delays](<https://arxiv.org/abs/2612.00818>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [ColPiPNN\: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval](<https://arxiv.org/abs/2612.02602>) | Preprint | OpenAlex |
 
-[All 6,015 entries →](docs/labs/google-deepmind.md) · [Back to labs ↑](#labs)
+[All 6,029 entries →](docs/labs/google-deepmind.md) · [Back to labs ↑](#labs)
 
 ### Meta/FAIR
 
-🇺🇸 **1,986 publications** · Latest `2026-12-01` · [Full archive →](docs/labs/meta-fair.md)
+🇺🇸 **1,988 publications** · Latest `2026-12-01` · [Full archive →](docs/labs/meta-fair.md)
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2026‑12‑01 | [Remote Haptic Localization Through Wrist‐Based Actuation\: Experimental Characterization and Biomechanical Modeling](<https://doi.org/10.1002/aisy.70667>) | Article | OpenAlex |
+| 2026‑12‑01 | [Recovering Humans in Context\: Joint 4D Scene and Human Body Reconstruction from Monocular Video](<https://arxiv.org/abs/2612.02040>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics](<https://arxiv.org/abs/2611.37579>) | Preprint | OpenAlex |
+| 2026‑11‑25 | [RBioBench\: an execution-based benchmark for biomedical R code generation](<https://arxiv.org/abs/2612.02482>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Online Prediction System for Proactive Autoscaling](<https://arxiv.org/abs/2611.33332>) | Preprint | OpenAlex |
 | 2026‑11‑22 | [Who Makes the Decision? Auditing an Agentic LLM Pipeline for Illicit Cryptocurrency Transaction Monitoring](<https://arxiv.org/abs/2611.29829>) | Preprint | OpenAlex |
 | 2026‑11‑22 | [When Does Decomposition Help? Empirical Study on Workload-Architecture Affinity in LLM Inference Serving](<https://arxiv.org/abs/2611.29104>) | Preprint | OpenAlex |
 | 2026‑11‑22 | [S1Arena-MM\: Which Multimodal Decisions Can Be Left to System 1?](<https://arxiv.org/abs/2611.29773>) | Preprint | OpenAlex |
-| 2026‑11‑21 | [Benchmarking Non-Invasive Speech BCIs\: Lessons Learned from the 2025 PNPL Competition](<https://proceedings.mlr.press/v276/elvers26a.html>) | Conference paper | OpenAlex |
-| 2026‑11‑21 | [Quality Controls Can Improve the Replicability of Survey Experiments Using Online Nonprobability Panels](<https://doi.org/10.1093/poq/nfag073>) | Article | OpenAlex |
 
-[All 1,986 entries →](docs/labs/meta-fair.md) · [Back to labs ↑](#labs)
+[All 1,988 entries →](docs/labs/meta-fair.md) · [Back to labs ↑](#labs)
 
 ### Microsoft
 
-🇺🇸 **4,554 publications** · Latest `2026-12-01` · [Full archive →](docs/labs/microsoft.md)
+🇺🇸 **4,568 publications** · Latest `2026-12-02` · [Full archive →](docs/labs/microsoft.md)
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
-| 2026‑12‑01 | [Freehand\: The Bitter Lesson Comes to Agent Harnesses](<https://huggingface.co/papers/2612.02442>) | Paper | Hugging Face |
-| 2026‑12‑01 | [Beyond Bits\: Analog Computing for Real-Time Control](<https://doi.org/10.1145/3820506>) | Article | OpenAlex |
-| 2026‑12‑01 | [Evaluating and Improving Concept Prediction Models for Histopathological Discovery](<https://arxiv.org/abs/2612.02224v1>) | Paper | Verified affiliation |
-| 2026‑11‑30 | [JARVIS-Bench\: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](<https://www.microsoft.com/en-us/research/publication/jarvis-bench-benchmarking-personal-intelligence-agents-on-long-horizon-real-user-daily-traces/>) | Publication | OpenAlex, Official page |
-| 2026‑11‑30 | [Generative pseudo-force fields for molecular generation](<https://arxiv.org/abs/2605.19050>) | Article | OpenAlex |
-| 2026‑11‑30 | [TwinScaler\: Scaling Up Real-world Robot Demonstrations via Automated Digital Twin Reconstruction, Identification, and Simulation](<https://arxiv.org/abs/2611.41005>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [Scaffold3D\: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction](<https://arxiv.org/abs/2611.41905>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [Reciprocal World Models\: Mutual Refinement of Planning and Imagination](<https://arxiv.org/abs/2611.41827>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [Rewind-HNSW\: Memory-Efficient Rewindable HNSW](<https://arxiv.org/abs/2612.03064>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [Defect Severity Prediction Across Heterogeneous Projects](<https://doi.org/10.21203/rs.3.rs-11345973/v1>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [Axolotl\: Generation of Area Forecast Discussions From AI Weather Models](<https://arxiv.org/abs/2612.03043>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [Artificial intelligence and the future of public opinion research](<https://doi.org/10.1038/s41586-026-11396-5>) | Article | OpenAlex |
+| 2026‑12‑01 | [Freehand\: The Bitter Lesson Comes to Agent Harnesses](<https://huggingface.co/papers/2612.02442>) | Paper | Hugging Face, OpenAlex |
+| 2026‑12‑01 | [Use What Helps, Ignore What Doesn't\: Utility-Aware One-Step Diffusion for Reference-Based Super-Resolution](<https://arxiv.org/abs/2612.01952>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [SpecRouter\: Reusable Payoff Prediction for Cost-Aware Speculative Decoding](<https://arxiv.org/abs/2612.00644>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Proact-VL2\: Reinforcement Learning for Open-Ended Proactive Real-Time Streaming Interaction](<https://arxiv.org/abs/2612.01017>) | Preprint | OpenAlex |
 
-[All 4,554 entries →](docs/labs/microsoft.md) · [Back to labs ↑](#labs)
+[All 4,568 entries →](docs/labs/microsoft.md) · [Back to labs ↑](#labs)
 
 ### NVIDIA
 
-🇺🇸 **2,341 publications** · Latest `2026-12-01` · [Full archive →](docs/labs/nvidia.md)
+🇺🇸 **2,356 publications** · Latest `2026-12-03` · [Full archive →](docs/labs/nvidia.md)
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
-| 2026‑12‑01 | [Bidirectional human-AI collaboration in brain tumour assessment improves both expert human and AI agent performance](<https://discovery.ucl.ac.uk/id/eprint/10233254/>) | Article | OpenAlex |
-| 2026‑12 | [Test-time scaling of diffusions with flow maps](<https://research.nvidia.com/publication/2026-12_test-time-scaling-diffusions-flow-maps>) | Publication | Official page |
-| 2026‑12 | [SpatialClaw\: Rethinking Action Interface for Agentic Spatial Reasoning](<https://research.nvidia.com/publication/2026-12_spatialclaw-rethinking-action-interface-agentic-spatial-reasoning>) | Publication | Official page |
-| 2026‑12 | [Hide to See\: Reasoning-prefix Masking for Visual-anchored Thinking in VLM Distillation](<https://research.nvidia.com/publication/2026-12_hide-see-reasoning-prefix-masking-visual-anchored-thinking-vlm-distillation>) | Publication | Official page |
-| 2026‑12 | [DiLaDiff\: Distilled Latent-Augmented Diffusion for Language Modeling](<https://research.nvidia.com/publication/2026-12_diladiff-distilled-latent-augmented-diffusion-language-modeling>) | Publication | Official page |
-| 2026‑12 | [Agent Explorative Policy Optimization for Multimodal Agentic Reasoning](<https://research.nvidia.com/publication/2026-12_agent-explorative-policy-optimization-multimodal-agentic-reasoning>) | Publication | Official page |
-| 2026‑12 | [Imitation Learning of Avoidance Modes for Efficient Multimodal Model Predictive Control](<https://research.nvidia.com/publication/2026-12_imitation-learning-avoidance-modes-efficient-multimodal-model-predictive>) | Publication | Official page |
-| 2026‑11‑30 | [JARVIS-Bench\: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](<https://www.microsoft.com/en-us/research/publication/jarvis-bench-benchmarking-personal-intelligence-agents-on-long-horizon-real-user-daily-traces/>) | Publication | OpenAlex, Official page |
+| 2026‑12‑03 | [Celeritas\: Architecture-Aware FHE Kernel Generation Across Diverse GPUs](<https://arxiv.org/abs/2612.06132v1>) | Paper | Verified affiliation |
+| 2026‑12‑03 | [ArticuLatent\: Grounding Articulation in Generative Latent Space](<https://arxiv.org/abs/2612.04937v1>) | Paper | Verified affiliation |
+| 2026‑12‑02 | [Safety-Conditioned Motion Tracking for Humanoid Robots](<https://arxiv.org/abs/2612.03087v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑12‑02 | [Scaling Gain Estimator\: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models](<https://arxiv.org/abs/2612.02941>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [Rover\: Interaction-Preserving Video Reshooting](<https://arxiv.org/abs/2612.04354v1>) | Paper | Verified affiliation |
+| 2026‑12‑02 | [Architecture-Agnostic Exascale Star-by-Star Simulation of Our Galaxy](<https://arxiv.org/abs/2612.04351v1>) | Paper | Verified affiliation |
+| 2026‑12‑01 | [Learning Quantum Circuit Structure for Born Machines with a Generative Transformer](<https://arxiv.org/abs/2612.01136>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Exploring Text-to-Speech as a Data Source for Speaker Diarization](<https://arxiv.org/abs/2612.01804>) | Preprint | OpenAlex |
 
-[All 2,341 entries →](docs/labs/nvidia.md) · [Back to labs ↑](#labs)
+[All 2,356 entries →](docs/labs/nvidia.md) · [Back to labs ↑](#labs)
 
 ### OpenAI
 
@@ -252,37 +252,37 @@ The latest eight entries for every lab. Full archives are organized by year.
 
 ### Alibaba/Qwen
 
-🇨🇳 **4,239 publications** · Latest `2026-11-30` · [Full archive →](docs/labs/alibaba-qwen.md)
+🇨🇳 **4,253 publications** · Latest `2026-12-03` · [Full archive →](docs/labs/alibaba-qwen.md)
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑03 | [CurveK\: Throughput-Curve Estimation for Batched Speculative Decoding](<https://arxiv.org/abs/2612.05252v1>) | Paper | Verified affiliation |
+| 2026‑12‑02 | [LAM-Talker\: Large Avatar Model for One-shot Interactive 3D Talking Avatar Running on Cross Platforms](<https://doi.org/10.1145/3872757>) | Article | OpenAlex |
+| 2026‑12‑01 | [VideoCoEvo\: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](<https://arxiv.org/abs/2612.01732>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Speculative Loop\: An Empirical Analysis of Draft Depth for Loop Transformers](<https://arxiv.org/abs/2612.00989>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [ScamWeb\: A Multimodal Benchmark for Grounded Understanding of Cyber-enabled Fraud Webpages](<https://arxiv.org/abs/2612.01254>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [PrevisWorld\: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization](<https://arxiv.org/abs/2612.02018>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [From Dilution to Alignment\: Understanding and Mitigating Long-Context Safety Degradation](<https://arxiv.org/abs/2612.01078>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [World As a Program\: Programmable Spatial Reasoning for Multimodal LLMs](<https://arxiv.org/abs/2611.40532>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [Where You Put It Matters\: Characterizing Positional Sensitivity in Large Audio Language Models](<https://arxiv.org/abs/2611.41267>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [TutorialGUI\: Towards Generalizable GUI Agents via Tutorial-Driven Skill Learning](<https://arxiv.org/abs/2611.41263>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [Progress-Aware On-Policy Distillation for Multimodal Agents](<https://arxiv.org/abs/2611.40952>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [OmniPreRank\: Progressive Computation Reuse for Pre-Ranking as a Step towards Unified Ranking](<https://arxiv.org/abs/2611.40289>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [OmniMemBench\: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory](<https://arxiv.org/abs/2611.41580>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [GroupRef\: Benchmarking and Improving Identity-Faithful Video Generation with Multi-Person References](<https://arxiv.org/abs/2611.41197>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [DriveStreamBench\: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video](<https://arxiv.org/abs/2611.40972>) | Preprint | OpenAlex |
 
-[All 4,239 entries →](docs/labs/alibaba-qwen.md) · [Back to labs ↑](#labs)
+[All 4,253 entries →](docs/labs/alibaba-qwen.md) · [Back to labs ↑](#labs)
 
 ### Baidu
 
-🇨🇳 **1,178 publications** · Latest `2026-12-01` · [Full archive →](docs/labs/baidu.md)
+🇨🇳 **1,181 publications** · Latest `2026-12-02` · [Full archive →](docs/labs/baidu.md)
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑02 | [MSPGL\: multi-stage pyramid graph learning for point-level browsing target identification in virtual trajectories](<https://doi.org/10.1080/10095020.2026.2758470>) | Article | OpenAlex |
+| 2026‑12‑02 | [AutoModelX\: Long-Horizon AutoResearch for Industrial Machine Learning](<https://arxiv.org/abs/2612.03221>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Towards trustworthy person re-identification\: A frequency-domain approach for backdoor vulnerability analysis](<https://doi.org/10.1016/j.neucom.2026.135844>) | Article | OpenAlex |
 | 2026‑11‑30 | [AeroSkill\: From Composable Skills to Long-Horizon Aerial Autonomy](<https://arxiv.org/abs/2611.40566>) | Preprint | OpenAlex |
-| 2026‑11‑29 | [DramaFlow\: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production](<https://huggingface.co/papers/2612.00084>) | Preprint | Official page |
+| 2026‑11‑29 | [DramaFlow\: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production](<https://huggingface.co/papers/2612.00084>) | Preprint | Official page, OpenAlex |
 | 2026‑11‑29 | [PACT\: Paper Implementation with Artifact Consistency and Traceability](<https://arxiv.org/abs/2611.39686>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [DFM-WAM\: Discrete Flow Matching World-Action Models from Pretraining to Post-Training](<https://arxiv.org/abs/2611.39651>) | Preprint | OpenAlex |
 | 2026‑11‑28 | [Agentic Social Strategy Discovery\: Learning What Matters from Branched Futures](<https://arxiv.org/abs/2611.39019>) | Preprint | OpenAlex |
-| 2026‑11‑27 | [InstructMontage\: Beat-Aware Learning for Instruction-Guided Multi-Track Video Editing](<https://arxiv.org/abs/2611.36998>) | Preprint | OpenAlex |
-| 2026‑11‑26 | [Remembering with Foresight\: Pseudo-Query Guided Memory for Streaming Video Understanding](<https://arxiv.org/abs/2611.36475>) | Preprint | OpenAlex |
 
-[All 1,178 entries →](docs/labs/baidu.md) · [Back to labs ↑](#labs)
+[All 1,181 entries →](docs/labs/baidu.md) · [Back to labs ↑](#labs)
 
 ### ByteDance/Seed
 
@@ -320,24 +320,24 @@ The latest eight entries for every lab. Full archives are organized by year.
 
 ### Huawei/Noah
 
-🇨🇳 **4,314 publications** · Latest `2026-11-30` · [Full archive →](docs/labs/huawei-noah.md)
+🇨🇳 **4,329 publications** · Latest `2026-12-02` · [Full archive →](docs/labs/huawei-noah.md)
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
-| 2026‑11‑30 | [Trust Matters\: Unbiased Interleaving for Ranker Selection Under User Trust Bias](<https://arxiv.org/abs/2611.41307>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management\. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026](<https://arxiv.org/abs/2611.41223>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [Need-Aware Multi-Objective Reinforcement Learning for Emotionally Intelligent LLM Agents](<https://arxiv.org/abs/2611.40462>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [Beyond Scores and Rankings\: Diagnostic Fidelity for Efficient Multilingual Evaluation](<https://arxiv.org/abs/2611.40346>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [Adapting Graph Construction with Learned Matrices for Cross-Modal Vector Search](<https://arxiv.org/abs/2611.40712>) | Preprint | OpenAlex |
-| 2026‑11‑29 | [Learning While Searching\: Inverse Design through Online Refinement and Offline Reuse](<https://arxiv.org/abs/2611.40053>) | Preprint | OpenAlex |
-| 2026‑11‑28 | [VeriSegue\: Local RL and Cloud LLM Collaborative Verification Across RISC-V Processors and AI Accelerators](<https://arxiv.org/abs/2611.38811v1>) | Paper | Verified affiliation |
-| 2026‑11‑27 | [Parvulus\: A 10M-Scale World Action Model for Robot Manipulation](<https://arxiv.org/abs/2611.37870>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [DLA\: Decomposed Latent Attention for Looped Language Models](<https://arxiv.org/abs/2612.02990>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [VeriPower\: A Spiral Approach to Agentic Chip Design and Verification](<https://arxiv.org/abs/2612.01084>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Re-enact, Don't Reconstruct\: Compiling Human Videos into Physically Grounded Humanoid Data](<https://arxiv.org/abs/2612.01632>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [LegoReview\: Scaling Code Review Data with Verification from Pull Request Histories](<https://arxiv.org/abs/2612.00862>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Duet-PRM\: Factorizing Plan Reliability and Step Correctness in Process Reward Models](<https://arxiv.org/abs/2612.02167>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [CoMeT-VLA\: Towards Compact Driving Decisions through Trajectory Feedback](<https://arxiv.org/abs/2612.01352>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [CP-MOPD\: Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation](<https://arxiv.org/abs/2612.01698>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [4K4World\: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution](<https://arxiv.org/abs/2612.01299>) | Preprint | OpenAlex |
 
-[All 4,314 entries →](docs/labs/huawei-noah.md) · [Back to labs ↑](#labs)
+[All 4,329 entries →](docs/labs/huawei-noah.md) · [Back to labs ↑](#labs)
 
 ### MiniMax
 
-🇨🇳 **32 publications** · Latest `2026-11-24` · [Full archive →](docs/labs/minimax.md)
+🇨🇳 **33 publications** · Latest `2026-11-24` · [Full archive →](docs/labs/minimax.md)
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
@@ -350,11 +350,11 @@ The latest eight entries for every lab. Full archives are organized by year.
 | 2026‑06‑10 | [MiniMax Sparse Attention](<https://huggingface.co/papers/2606.13392>) | Technical report | Official page, Verified affiliation, Hugging Face |
 | 2026‑06‑10 | [MaxProof\: Scaling Mathematical Proof with Generative-Verifier RL and Population-Level Test-Time Scaling](<https://huggingface.co/papers/2606.13473>) | Technical report | Official page, Hugging Face |
 
-[All 32 entries →](docs/labs/minimax.md) · [Back to labs ↑](#labs)
+[All 33 entries →](docs/labs/minimax.md) · [Back to labs ↑](#labs)
 
 ### Moonshot/Kimi
 
-🇨🇳 **61 publications** · Latest `2026-11-05` · [Full archive →](docs/labs/moonshot-kimi.md)
+🇨🇳 **63 publications** · Latest `2026-11-05` · [Full archive →](docs/labs/moonshot-kimi.md)
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
@@ -367,7 +367,7 @@ The latest eight entries for every lab. Full archives are organized by year.
 | 2026‑04‑01 | [TENT\: A Declarative Slice Spraying Engine for Performant and Resilient Data Movement in Disaggregated LLM Serving](<https://arxiv.org/abs/2604.00368>) | Preprint | OpenAlex |
 | 2026‑03‑16 | [Attention Residuals](<https://huggingface.co/papers/2603.15031>) | Technical report | Official page, Hugging Face |
 
-[All 61 entries →](docs/labs/moonshot-kimi.md) · [Back to labs ↑](#labs)
+[All 63 entries →](docs/labs/moonshot-kimi.md) · [Back to labs ↑](#labs)
 
 ### StepFun
 
@@ -388,20 +388,20 @@ The latest eight entries for every lab. Full archives are organized by year.
 
 ### Tencent/Hunyuan
 
-🇨🇳 **4,076 publications** · Latest `2026-12-01` · [Full archive →](docs/labs/tencent-hunyuan.md)
+🇨🇳 **4,095 publications** · Latest `2026-12-03` · [Full archive →](docs/labs/tencent-hunyuan.md)
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑03 | [TraceMetis\: Towards Agent Comprehensibility](<https://arxiv.org/abs/2612.05953v1>) | Paper | Verified affiliation |
+| 2026‑12‑02 | [SKILLTIDE\: Managing the Tencent Machine Learning Platform Agent with Evolving Skills](<https://arxiv.org/abs/2612.04441v1>) | Paper | Verified affiliation |
+| 2026‑12‑01 | [UnboundRun\: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory](<https://huggingface.co/papers/2612.02942>) | Preprint | Official page |
+| 2026‑12‑01 | [Crab$^{+}$\: A Scalable and Unified Audio-Visual Scene Understanding Model with Explicit Cooperation](<http://arxiv.org/abs/2603.04128>) | Article | OpenAlex |
 | 2026‑12‑01 | [VulnBridge\: Program Semantics Guided Agents for Vulnerability Discovery](<https://doi.org/10.1145/3860539>) | Article | OpenAlex |
-| 2026‑11‑30 | [TAR\: Tool-Attributed Regularization for Search-Efficient Multimodal Agents](<https://arxiv.org/abs/2611.40947>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [Palimpsest\: Spatial Belief Improvement through Self-Evolving Agents](<https://arxiv.org/abs/2611.40627>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [Explaining Length Extrapolation Across Attention Architectures](<https://arxiv.org/abs/2611.40623>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [EpiStream\: Utility-Aware Temporal Abstraction for Dense-Action Streams](<https://arxiv.org/abs/2611.40515>) | Preprint | OpenAlex |
-| 2026‑11‑29 | [Youtu-VL 2\.0\: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory](<https://huggingface.co/papers/2611.40926>) | Preprint | Official page |
-| 2026‑11‑29 | [LiT\: Towards Efficient Training for Continual Learning Intelligence](<https://huggingface.co/papers/2611.41224>) | Preprint | Official page |
-| 2026‑11‑27 | [Mining and Simulating Engineer Workflows for Agentic CAD Modeling](<https://huggingface.co/papers/2611.38444>) | Preprint | Official page |
+| 2026‑12‑01 | [VisionCreator-S1\: Evolving Visual-Generation Agents via Skill-GRPO Optimization](<https://arxiv.org/abs/2612.01112>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Speeding Up Temporal Interaction Graph Representation Learning through Graph Partitioning](<https://doi.org/10.1007/s41019-026-00375-5>) | Article | OpenAlex |
+| 2026‑12‑01 | [RISE-DMD\: Reward-Improved Self-Evolving Distribution Matching Distillation for Black-Box Reward Optimization](<https://arxiv.org/abs/2612.01483>) | Preprint | OpenAlex |
 
-[All 4,076 entries →](docs/labs/tencent-hunyuan.md) · [Back to labs ↑](#labs)
+[All 4,095 entries →](docs/labs/tencent-hunyuan.md) · [Back to labs ↑](#labs)
 
 ### Z\.ai/Zhipu
 
