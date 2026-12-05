@@ -1,16 +1,20 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1181`
-- Latest: `2026-12-02`
+- Papers: `1185`
+- Latest: `2026-12-03`
 - [Back to README](../../README.md#baidu)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑03 | [CARE-VLA\: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning](<https://arxiv.org/abs/2612.05148>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [PaddleOCR-VL-1\.8\: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing](<https://arxiv.org/abs/2612.04209>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [MSPGL\: multi-stage pyramid graph learning for point-level browsing target identification in virtual trajectories](<https://doi.org/10.1080/10095020.2026.2758470>) | Article | OpenAlex |
+| 2026‑12‑02 | [D$^2$RO\: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis](<https://arxiv.org/abs/2612.03383>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [AutoModelX\: Long-Horizon AutoResearch for Industrial Machine Learning](<https://arxiv.org/abs/2612.03221>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [Beers\: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](<https://arxiv.org/abs/2612.03216v1>) | Paper | OpenAlex, Verified affiliation |
 | 2026‑12‑01 | [Towards trustworthy person re-identification\: A frequency-domain approach for backdoor vulnerability analysis](<https://doi.org/10.1016/j.neucom.2026.135844>) | Article | OpenAlex |
 | 2026‑11‑30 | [AeroSkill\: From Composable Skills to Long-Horizon Aerial Autonomy](<https://arxiv.org/abs/2611.40566>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [DramaFlow\: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production](<https://huggingface.co/papers/2612.00084>) | Preprint | Official page, OpenAlex |
@@ -513,8 +517,8 @@
 | 2025‑11‑07 | [ClariLM\: Enhancing Open-domain Clarification Ability for Large Language Models](<https://doi.org/10.1145/3746252.3761068>) | Article | OpenAlex |
 | 2025‑11‑07 | [Advancing Temporal Sensitive Question Answering through Progressive Multi-Step Reflection](<https://doi.org/10.1145/3746252.3761292>) | Article | OpenAlex |
 | 2025‑11‑04 | [Multi-Sensor Fusion for Indoor Smartphone Localization with Attention Mechanism](<https://doi.org/10.1145/3737903.3768568>) | Conference paper | OpenAlex |
-| 2025‑11‑03 | [A Fully Data-Driven Approach for Realistic Traffic Signal Control Using Offline Reinforcement Learning](<https://doi.org/10.1007/s42421-025-00139-z>) | Article | OpenAlex |
 | 2025‑11‑03 | [UniLION\: Towards Unified Autonomous Driving Model with Linear Group RNNs](<http://arxiv.org/abs/2511.01768>) | Preprint | OpenAlex |
+| 2025‑11‑03 | [A Fully Data-Driven Approach for Realistic Traffic Signal Control Using Offline Reinforcement Learning](<https://doi.org/10.1007/s42421-025-00139-z>) | Article | OpenAlex |
 | 2025‑10‑31 | [Retrieval-Augmented Sign Language Translation](<https://doi.org/10.1145/3771277>) | Article | OpenAlex |
 | 2025‑10‑31 | [Detecting credit card fraud from transaction data streams with incremental time-aware liquid recurrent network](<https://doi.org/10.1016/j.knosys.2025.114729>) | Article | OpenAlex |
 | 2025‑10‑28 | [Open Spatio-Temporal Foundation Models for Traffic Prediction](<https://doi.org/10.1145/3773912>) | Article | OpenAlex |

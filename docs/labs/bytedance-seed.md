@@ -1,8 +1,8 @@
 # ByteDance/Seed Papers
 
 - Region: `China`
-- Papers: `1993`
-- Latest: `2026-11-30`
+- Papers: `1995`
+- Latest: `2026-12-02`
 - [Back to README](../../README.md#bytedanceseed)
 
 ## No date
@@ -17,6 +17,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑02 | [NativeFOA\: Representation, Editing, and Benchmarking for Spatial Audio](<https://arxiv.org/abs/2612.03408>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Acting on Recorded Events\: Agentic Viewpoint Authoring via Dynamic Target Grounding and Correction](<https://arxiv.org/abs/2611.40544>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [CSBench\: Evaluating Project-Level System Construction in Computer Science](<https://arxiv.org/abs/2611.39717>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [Not All Tokens Should Be Treated Equally\: Context Credits Reassignment](<https://arxiv.org/abs/2611.37368>) | Preprint | OpenAlex |
@@ -26,6 +27,7 @@
 | 2026‑11‑24 | [RWKV-MIL\: Efficient Weakly Supervised Histopathology Image Segmentation via Hilbert Curve-Based Linear Attention](<https://doi.org/10.3390/diagnostics16233950>) | Article | OpenAlex |
 | 2026‑11‑24 | [VividAudio\: Multi-Event Reference-Conditioned Video-to-Audio Generation](<https://arxiv.org/abs/2611.32458>) | Preprint | OpenAlex |
 | 2026‑11‑22 | [BenchMint\: From Real-World Tasks to Executable Benchmarks](<https://arxiv.org/abs/2611.29367>) | Preprint | OpenAlex |
+| 2026‑11‑22 | [Agentic Discovery of Simple Symbolic Inventory Policies](<https://arxiv.org/abs/2611.29440>) | Preprint | OpenAlex |
 | 2026‑11‑21 | [Open Vision Banana\: An Open Framework for Unified Visual Perception through Generation in RGB Space](<https://arxiv.org/abs/2611.28489>) | Preprint | OpenAlex |
 | 2026‑11‑21 | [AlignHand\: Multi-View Hand Reconstruction from a Frozen Monocular Prior](<https://arxiv.org/abs/2611.28979>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [Alignment under Hard Negative Re-Pairing\: Cross-Modal Similarity, Scale and Retrieval](<https://arxiv.org/abs/2611.28336>) | Preprint | OpenAlex |

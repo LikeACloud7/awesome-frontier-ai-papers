@@ -1,7 +1,7 @@
 # Apple Papers
 
 - Region: `US`
-- Papers: `1596`
+- Papers: `1597`
 - Latest: `2026-12-03`
 - [Back to README](../../README.md#apple)
 
@@ -12,6 +12,7 @@
 | 2026‑12‑03 | [Points That Matter\: Informative Point Selection for Training-Free Referring Segmentation](<https://machinelearning.apple.com/research/informative-point-selection>) | Publication | Official page |
 | 2026‑12‑03 | [HyperTransport\: Amortized Conditioning of T2I Generative Models](<https://machinelearning.apple.com/research/hypertransport-amortized-conditioning>) | Publication | Official page |
 | 2026‑12‑03 | [FastFrames\: Video Generation at Interactive Latency](<https://machinelearning.apple.com/research/fastframes-video-generation>) | Publication | Official page |
+| 2026‑12‑03 | [DStreamer\: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR](<https://arxiv.org/abs/2612.04814>) | Paper | Verified affiliation |
 | 2026‑12‑01 | [Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning](<https://arxiv.org/abs/2612.02448>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [TranscribePsy-250M\: Pareto-Optimal Multilingual Speech Recognition for On-Device Use](<https://arxiv.org/abs/2612.01891v1>) | Paper | Verified affiliation |
 | 2026‑11‑30 | [On the Efficiency of Structured Pruning in Small Language Model Pretraining](<https://machinelearning.apple.com/research/efficiency-structured-pruning>) | Publication | Official page |

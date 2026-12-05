@@ -1,7 +1,7 @@
 # NVIDIA Papers
 
 - Region: `US`
-- Papers: `2356`
+- Papers: `2365`
 - Latest: `2026-12-03`
 - [Back to README](../../README.md#nvidia)
 
@@ -17,12 +17,16 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑03 | [Not Every Token Deserves Softmax](<https://arxiv.org/abs/2612.06276v1>) | Paper | Verified affiliation |
 | 2026‑12‑03 | [Celeritas\: Architecture-Aware FHE Kernel Generation Across Diverse GPUs](<https://arxiv.org/abs/2612.06132v1>) | Paper | Verified affiliation |
 | 2026‑12‑03 | [ArticuLatent\: Grounding Articulation in Generative Latent Space](<https://arxiv.org/abs/2612.04937v1>) | Paper | Verified affiliation |
+| 2026‑12‑03 | [Agentic Geometric Perception](<https://arxiv.org/abs/2612.06322v1>) | Paper | Verified affiliation |
 | 2026‑12‑02 | [Safety-Conditioned Motion Tracking for Humanoid Robots](<https://arxiv.org/abs/2612.03087v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑12‑02 | [SnapAct\: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models](<https://arxiv.org/abs/2612.03522>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Scaling Gain Estimator\: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models](<https://arxiv.org/abs/2612.02941>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [Cadence\: Regulating the Speculation Externality in LLM Serving](<https://arxiv.org/abs/2612.04294>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Rover\: Interaction-Preserving Video Reshooting](<https://arxiv.org/abs/2612.04354v1>) | Paper | Verified affiliation |
-| 2026‑12‑02 | [Architecture-Agnostic Exascale Star-by-Star Simulation of Our Galaxy](<https://arxiv.org/abs/2612.04351v1>) | Paper | Verified affiliation |
+| 2026‑12‑02 | [Architecture-Agnostic Exascale Star-by-Star Simulation of Our Galaxy](<https://arxiv.org/abs/2612.04351v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑01 | [Learning Quantum Circuit Structure for Born Machines with a Generative Transformer](<https://arxiv.org/abs/2612.01136>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Exploring Text-to-Speech as a Data Source for Speaker Diarization](<https://arxiv.org/abs/2612.01804>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Bidirectional human-AI collaboration in brain tumour assessment improves both expert human and AI agent performance](<https://discovery.ucl.ac.uk/id/eprint/10233254/>) | Article | OpenAlex |
@@ -46,6 +50,8 @@
 | 2026‑11‑28 | [Training-free hydrostatic adjustment and limiters allow stable multi-year rollouts of AI weather models](<https://arxiv.org/abs/2611.38793>) | Preprint | OpenAlex |
 | 2026‑11‑28 | [MultiControl\: A Geometry-Aware Multi-Agent Egocentric Video World Model with 3D Full-Body Pose Control](<https://arxiv.org/abs/2611.38893>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [Scaling Laws for LLM Memory Sparsity](<https://arxiv.org/abs/2611.37471>) | Preprint | OpenAlex |
+| 2026‑11‑27 | [Accelerating Token-and-Duration Transducer ASR Inference\: A Production Case Study of Parakeet TDT 0\.6B](<https://arxiv.org/abs/2611.36848v1>) | Paper | Verified affiliation |
+| 2026‑11‑26 | [cuDNN Linear Attention\: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs](<https://arxiv.org/abs/2611.36424v2>) | Paper | Verified affiliation |
 | 2026‑11‑25 | [Letting Models Manage Their Own Context\: Where We Stand](<https://huggingface.co/papers/2611.34147>) | Paper | Hugging Face |
 | 2026‑11‑25 | [Split-RL\: Local Conflict Resolution in Reinforcement Learning](<https://arxiv.org/abs/2611.34799>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [Navigating the Optimization Gap\: Challenges and Improvements in Deep Learning Model Deployment](<https://doi.org/10.1613/jair.1.22113>) | Article | OpenAlex |
@@ -111,6 +117,8 @@
 | 2026‑11‑16 | [Nemotron 3\.5 Bolt E4B 4GB\: An Open and Efficient Small Language Model for Fast Conversational Agents](<https://arxiv.org/abs/2611.20771v1>) | Paper | Verified affiliation |
 | 2026‑11‑16 | [Can LLMs Give Good Product Advice? A Framework for Diagnosing Failures](<https://arxiv.org/abs/2611.20734v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑15 | [Biomolecular design through latent reasoning with RFD4-Proteina](<https://doi.org/10.64898/2026.11.12.766037>) | Preprint | OpenAlex |
+| 2026‑11‑15 | [TALOS\: Torch Acceleration through a Loop-Driven Optimization Skill for Recommendation Systems](<https://doi.org/10.1145/3860904.3860907>) | Conference paper | OpenAlex |
+| 2026‑11‑15 | [RIG\: GPU Inference Framework for Long-Context, Short-Decode, Large-Beam Generative Recommendation](<https://doi.org/10.1145/3860904.3860906>) | Conference paper | OpenAlex |
 | 2026‑11‑14 | [FLASH\: Fault-Led, Attested, Secure Hybrid-Key Checkpoint for Confidential GPU](<https://doi.org/10.1145/3828523.3857076>) | Conference paper | OpenAlex |
 | 2026‑11‑14 | [Nahual\: A Sequence Model for Language and Atoms](<https://arxiv.org/abs/2611.19072>) | Preprint | OpenAlex |
 | 2026‑11‑14 | [Beyond Controllability\: Speaker Diversity in Instruction-Guided Text-to-Speech](<https://arxiv.org/abs/2611.19030>) | Preprint | OpenAlex |
@@ -119,6 +127,7 @@
 | 2026‑11‑13 | [NVFP4-MLA\: Unified FP4 KV-Cache Storage and Attention Computation for Multi-Head Latent Attention](<https://arxiv.org/abs/2611.18972v1>) | Paper | Verified affiliation |
 | 2026‑11‑12 | [How to grade the accuracy of the BLAS](<https://arxiv.org/abs/2609.12307>) | Article | OpenAlex |
 | 2026‑11‑12 | [MuSeToM\: Multi-Sensory Evaluation of Belief Revision with Textual Cues Across Six Senses](<https://arxiv.org/abs/2611.16662v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑11‑12 | [Physics of Language Models\: Part 4\.2, Canon Layers at Scale where Synthetic Pretraining Resonates in Reality](<https://arxiv.org/abs/2611.24963>) | Preprint | OpenAlex |
 | 2026‑11‑12 | [ISLA\: A Coordinate-Free, Measure-Weighted Transformer for Boundary-Driven PDEs](<https://arxiv.org/abs/2611.17141>) | Preprint | OpenAlex |
 | 2026‑11‑12 | [AeroZoo\: A Benchmark of Well-Posed Flow Problems for Foundation Models of Aerodynamics](<https://arxiv.org/abs/2611.17152>) | Preprint | OpenAlex |
 | 2026‑11‑12 | [Singularity-Bench\: Can Agents Build Agents?](<https://arxiv.org/abs/2611.16591>) | Preprint | OpenAlex |

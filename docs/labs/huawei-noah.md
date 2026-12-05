@@ -1,8 +1,8 @@
 # Huawei/Noah Papers
 
 - Region: `China`
-- Papers: `4329`
-- Latest: `2026-12-02`
+- Papers: `4336`
+- Latest: `2026-12-03`
 - [Back to README](../../README.md#huaweinoah)
 
 ## No date
@@ -15,6 +15,12 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑03 | [Test-Centric Code Generation\: Enhancing Test Diversity, Reliability, and Utilization](<https://arxiv.org/abs/2612.05192>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [When Text Lies, Patches Don't\: Jacobian Lenses for Object Hallucination Detection in Multimodal LLMs](<https://arxiv.org/abs/2612.04517>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [VP-OBS\: Visual Token Pruning with Multi-Objective Optimal Brain Surgeon](<https://arxiv.org/abs/2612.03959>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [ReMAS\: Cross-Scenario Reusable Workflow Design for Multi-Agent Systems](<https://arxiv.org/abs/2612.03298>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [Preserving Regularity in Finite-Precision Transformer Approximation](<https://arxiv.org/abs/2612.04218>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [On Multi-Band Fusion Strategies for Extended Target Sensing in ISAC](<https://arxiv.org/abs/2612.04038>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [DLA\: Decomposed Latent Attention for Looped Language Models](<https://arxiv.org/abs/2612.02990>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [VeriPower\: A Spiral Approach to Agentic Chip Design and Verification](<https://arxiv.org/abs/2612.01084>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Re-enact, Don't Reconstruct\: Compiling Human Videos into Physically Grounded Humanoid Data](<https://arxiv.org/abs/2612.01632>) | Preprint | OpenAlex |
@@ -67,6 +73,7 @@
 | 2026‑11‑19 | [Towards Scale-Up Networking\: Challenges and Open Questions](<https://arxiv.org/abs/2611.26156>) | Preprint | OpenAlex |
 | 2026‑11‑19 | [Stop Going in Circles\:Loop-Triggered Routing for System 1 Decision Agents](<https://arxiv.org/abs/2611.25363>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [NOVA\: Normalization-Aware Output-Guided Attention Acceleration for Video Diffusion Transformers](<https://arxiv.org/abs/2611.28115>) | Preprint | OpenAlex |
+| 2026‑11‑18 | [Enhanced Signal Processing With Quaternion-Valued MIMO\: Theory, Design, and Applications](<https://doi.org/10.1109/tcomm.2026.3755510>) | Article | OpenAlex |
 | 2026‑11‑18 | [Creative Machines, Creative Sketches\: Generation, Evaluation, and Interaction in the Generative AI Era](<https://doi.org/10.1145/3829341.3850008>) | Conference paper | OpenAlex |
 | 2026‑11‑18 | [Cardiac MRI-informed electrocardiography enables biologically grounded cardiomyopathy detection](<https://arxiv.org/abs/2611.23925>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [IDEA\: Intent-Dominance Evidence Audit for Inference-Time Backdoor Detection in GUI Agents](<https://huggingface.co/papers/2611.24102>) | Preprint | Official page, OpenAlex |

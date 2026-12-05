@@ -1,7 +1,7 @@
 # OpenAI Papers
 
 - Region: `US`
-- Papers: `557`
+- Papers: `558`
 - Latest: `2026-12-02`
 - [Back to README](../../README.md#openai)
 
@@ -20,6 +20,7 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2026‑12‑02 | [The demand for frontier intelligence](<https://openai.com/index/the-demand-for-frontier-intelligence>) | Research post | Official page |
+| 2026‑12‑02 | [Toward a Science of RL Dynamics\: Introducing Trait Selection Decomposition](<https://arxiv.org/abs/2612.04323>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Treatment Allocation Under Uncertain Costs](<https://arxiv.org/abs/2103.11066>) | Article | OpenAlex |
 | 2026‑11‑30 | [Fisheries are smarter — but will they be sustainable?](<https://doi.org/10.1038/d41586-026-03886-3>) | Article | OpenAlex |
 | 2026‑11‑22 | [Perplexity and Intelligence](<https://openai.com/index/perplexity-and-intelligence>) | Research post | Official page |

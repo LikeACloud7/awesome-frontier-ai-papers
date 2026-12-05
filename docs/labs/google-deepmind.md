@@ -1,8 +1,8 @@
 # Google/DeepMind Papers
 
 - Region: `US`
-- Papers: `6029`
-- Latest: `2026-12-02`
+- Papers: `6040`
+- Latest: `2026-12-03`
 - [Back to README](../../README.md#googledeepmind)
 
 ## No date
@@ -15,8 +15,12 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑03 | [Accelerating Metagenomics-Based Pathogen Surveillance with Agentic Algorithm Optimization](<https://doi.org/10.64898/2026.12.02.770816>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [A Geometric Analysis of Density and Amplitude Coupling in Classifier-Free Guidance](<https://arxiv.org/abs/2612.05170>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Gemini 4 Audio (Live, Live Translate) Model Card](<https://deepmind.google/models/model-cards/gemini-4-audio/>) | Model card | Official page |
+| 2026‑12‑02 | [Supporting Time Series and Tabular Foundation Models in BigQuery](<https://arxiv.org/abs/2612.03125>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Seen, Forgotten, Regained\: Label-Free Temporal Structure Recovery in MLLMs](<https://arxiv.org/abs/2612.03034>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [Multi-Conditional Diffusion Model for Generating Diverse Synthetic Chest X-rays](<https://doi.org/10.1109/jbhi.2026.3759807>) | Article | OpenAlex |
 | 2026‑12‑01 | [Tracing Decisions to Value\: Measuring What People Contribute When Agents Build Software](<https://arxiv.org/abs/2612.01940>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Supervised Learning with Hidden Correspondences](<https://arxiv.org/abs/2612.02241>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [SMART-Sharding\: Scaling Per-tensor Sharding Search in LLM Training with Symbolic Dynamic Programming](<https://arxiv.org/abs/2612.02689>) | Preprint | OpenAlex |
@@ -24,6 +28,7 @@
 | 2026‑12‑01 | [Honey, I Shrunk the Video Model\: Ultra-Low-Memory Perception with Tapped Feature Delays](<https://arxiv.org/abs/2612.00818>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [ColPiPNN\: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval](<https://arxiv.org/abs/2612.02602>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [A Cross-Cultural Perspective on Human-AI Interaction for Women's Reproductive Well-Being](<https://arxiv.org/abs/2612.00736>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [How Not to Anonymize Search Logs](<https://arxiv.org/abs/2612.02344v1>) | Paper | Verified affiliation |
 | 2026‑11‑30 | [JARVIS-Bench\: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](<https://www.microsoft.com/en-us/research/publication/jarvis-bench-benchmarking-personal-intelligence-agents-on-long-horizon-real-user-daily-traces/>) | Publication | OpenAlex, Official page |
 | 2026‑11‑30 | [Source Exclusion and Datamarking in Scientific Claim Verification under Prompt Injection](<https://arxiv.org/abs/2612.00409>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Remote Sensing Vision-Language Models for Zero-Shot Multi-Retrieval](<https://arxiv.org/abs/2611.41201>) | Preprint | OpenAlex |
@@ -31,11 +36,11 @@
 | 2026‑11‑30 | [Closing the Loop with Fixed-Point Self-Attention](<https://arxiv.org/abs/2611.40535>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Approximate Reverse Indexing for Ephemeral Content Retrieval](<https://arxiv.org/abs/2612.00284>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [Video models are in-context learners](<https://deepmind.google/research/publications/285811/>) | Publication | Official page |
+| 2026‑11‑29 | [Adversarial Contextual Bandits via Private Online Confidence Oracles](<https://arxiv.org/abs/2611.40126>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [Ultra-DPO\: Reimagining LLM Alignment as a Semi-Supervised Task](<https://arxiv.org/abs/2611.39347>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [Online Geometric Optimization via Projection, Hierarchical Discretization, and Convex Relaxation](<https://arxiv.org/abs/2611.39216>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [Humanity's First Exam\: Measuring the Reliability Floor of LLMs](<https://arxiv.org/abs/2611.39374>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [CFA\: Mitigating Forgetting in RL Post-Training with Content-Free Anchors](<https://arxiv.org/abs/2611.39202>) | Preprint | OpenAlex |
-| 2026‑11‑29 | [Adversarial Contextual Bandits via Private Online Confidence Oracles](<https://arxiv.org/abs/2611.40126>) | Preprint | OpenAlex |
 | 2026‑11‑28 | [Rewriting Without a Rewriter\: Distilling Prompt Enhancement into the Text Encoder](<https://arxiv.org/abs/2611.38550>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [Defining and Generating Compositional Structure](<https://arxiv.org/abs/2610.20922>) | Article | OpenAlex |
 | 2026‑11‑27 | [Semantic Sound Separation with Latent Mixture Invariant Training](<https://arxiv.org/abs/2611.37874>) | Preprint | OpenAlex |
@@ -104,6 +109,7 @@
 | 2026‑11‑17 | [Bits, Not Boxes\: Label-Free Layer Selection for Visual Localization in VLMs](<https://arxiv.org/abs/2611.23432>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [HardwareDx\: A Foundational Graph Model System for Datacenter Machine Repairs](<https://arxiv.org/abs/2611.23398v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑16 | [A Taxonomy and Taxonomy-Guided Benchmark Reduction for Spreadsheet Tasks](<https://arxiv.org/abs/2611.21452v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑11‑15 | [AutoHoney\: Automating, Deploying and Evaluating Scheming Honeypots Across Production Codebases](<https://deepmind.google/research/publications/249748/>) | Publication | Official page |
 | 2026‑11‑15 | [The Flip Test\: Video World Models Fail to Learn the World State](<https://arxiv.org/abs/2611.19822>) | Preprint | OpenAlex |
 | 2026‑11‑15 | [EvoMem3D\: Adaptive-Depth Temporal Representation Memory for Multi-Camera 3D Detection](<https://arxiv.org/abs/2611.20241>) | Preprint | OpenAlex |
 | 2026‑11‑14 | [Tuned Fitness Landscapes for Benchmarking Model-Guided Protein Design](<https://doi.org/10.1093/genetics/iyag313>) | Article | OpenAlex |
@@ -1732,6 +1738,7 @@
 | 2026 | [Structural and Programmatic Prompting in Financial Artificial Intelligence](<https://research.google/pubs/structural-and-programmatic-prompting-in-financial-artificial-intelligence/>) | Publication | Official page |
 | 2026 | [Stochastic Linear Bandits with Parameter Noise](<https://research.google/pubs/stochastic-linear-bandits-with-parameter-noise/>) | Publication | Official page |
 | 2026 | [Steering Reasoning and Tool-Use in Black-box LLMs with Learned Prompting Policies](<https://research.google/pubs/steering-reasoning-and-tool-use-in-black-box-llms-with-learned-prompting-policies/>) | Publication | Official page |
+| 2026 | [StageGate-RSI\: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery](<https://research.google/pubs/stagegate-rsi-stage-decoupled-attribution-and-statistically-gated-recursive-self-improvement-for-agentic-vulnerability-discovery/>) | Publication | Official page |
 | 2026 | [Spectrally-Guided Diffusion Noise Schedules](<https://research.google/pubs/spectrally-guided-diffusion-noise-schedules/>) | Publication | Official page |
 | 2026 | [SpatialStack\: Layered Geometry-Language Fusion for 3D VLM Spatial Reasoning](<https://research.google/pubs/spatialstack-layered-geometry-language-fusion-for-3d-vlm-spatial-reasoning/>) | Publication | Official page, OpenAlex |
 | 2026 | [Spatial Multiverse Analysis\: GenAI as an Automated Critic for Robustness in Spatial Analysis](<https://research.google/pubs/spatial-multiverse-analysis-genai-as-an-automated-critic-for-robustness-in-spatial-analysis/>) | Publication | Official page |
@@ -1804,6 +1811,7 @@
 | 2026 | [Opinion\: Finding the Real Bottleneck in Large-Scale ML Training](<https://research.google/pubs/opinion-finding-the-real-bottleneck-in-large-scale-ml-training/>) | Publication | Official page |
 | 2026 | [OpenClaw in Practice\: Building Laptop-Less Engineering Workflows with an Agent Harness](<https://research.google/pubs/openclaw-in-practice-building-laptop-less-engineering-workflows-with-an-agent-harness/>) | Publication | Official page |
 | 2026 | [Open and Emergent Problems in Agentic Privacy and Security\: A Contextual Angle](<https://research.google/pubs/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle/>) | Publication | Official page |
+| 2026 | [Online Learning MDPs with Adversarial Transitions and Losses](<https://research.google/pubs/online-learning-mdps-with-adversarial-transitions-and-losses/>) | Publication | Official page |
 | 2026 | [On-the-Fly OVD Adaptation with FLAME\: Few-shot Localization via Active Marginal-Samples Exploration](<https://research.google/pubs/on-the-fly-ovd-adaptation-with-flame-few-shot-localization-via-active-marginal-samples-exploration/>) | Publication | Official page, OpenAlex |
 | 2026 | [On Surprising Effectiveness of Masking Updates in Adaptive Optimizers](<https://research.google/pubs/on-surprising-effectiveness-of-masking-updates-in-adaptive-optimizers/>) | Publication | OpenAlex, Official page |
 | 2026 | [OFC Panel 2026 \| DCI and Scale-Across](<https://research.google/pubs/ofc-panel-2026-dci-and-scale-across/>) | Publication | Official page |
@@ -1820,6 +1828,7 @@
 | 2026 | [Multi-Modal Multi-Agent Robotic Cognitive Alignment enabled by Non-invasive Consumer Brain Computer Interfaces\: A Proof of Concept Exploration](<https://research.google/pubs/multi-modal-multi-agent-robotic-cognitive-alignment-enabled-by-non-invasive-consumer-brain-computer-interfaces-a-proof-of-concept-exploration/>) | Publication | Official page, OpenAlex |
 | 2026 | [Multi-Agent Design\: Optimizing Agents with Better Prompts and Topologies](<https://research.google/pubs/multi-agent-design-optimizing-agents-with-better-prompts-and-topologies/>) | Publication | Official page |
 | 2026 | [Mull-Tokens\: Modality-Agnostic Latent Thinking](<https://research.google/pubs/mull-tokens-modality-agnostic-latent-thinking/>) | Publication | Official page |
+| 2026 | [Monotonicity of Expected Face Numbers of Random Polytopes in R³](<https://research.google/pubs/monotonicity-of-expected-face-numbers-of-random-polytopes-in-r3/>) | Publication | Official page |
 | 2026 | [Modeling multi-chiplet architectures for TPU co-design](<https://research.google/pubs/modeling-multi-chiplet-architectures-for-tpu-co-design/>) | Publication | Official page |
 | 2026 | [Mobility-Embedded POIs\: Learning What a Place Is and How It’s Used from Human Movement](<https://research.google/pubs/mobility-embedded-pois-learning-what-a-place-is-and-how-its-used-from-human-movement/>) | Publication | Official page |
 | 2026 | [MoGen\: Detailed Neuronal Morphology Generation via Point Cloud Flow Matching](<https://research.google/pubs/mogen-detailed-neuronal-morphology-generation-via-point-cloud-flow-matching/>) | Publication | Official page |
@@ -1869,6 +1878,7 @@
 | 2026 | [Human-AI Interaction for Time-Critical Sensemaking in Missing Persons Investigations](<https://research.google/pubs/human-ai-interaction-for-time-critical-sensemaking-in-missing-persons-investigations/>) | Publication | Official page |
 | 2026 | [Human Oversight, Trust, and Accountability in AI-Assisted Decision Making\: A Systematic Literature Review](<https://research.google/pubs/human-oversight-trust-and-accountability-in-ai-assisted-decision-making-a-systematic-literature-review/>) | Publication | Official page |
 | 2026 | [How Google SREs Use Gemini CLI to Solve Real-World Outages](<https://research.google/pubs/how-google-sres-use-gemini-cli-to-solve-real-world-outages/>) | Publication | Official page |
+| 2026 | [How Confidential Agents can help you achieve continuous compliance](<https://research.google/pubs/how-confidential-agents-can-help-you-achieve-continuous-compliance-2/>) | Publication | Official page |
 | 2026 | [Hot PATE\: Private Aggregation of Distributions for Diverse Tasks](<https://research.google/pubs/hot-pate-private-aggregation-of-distributions-for-diverse-tasks/>) | Publication | Official page |
 | 2026 | [Holistic Latent Diffusion Acceleration\: Unifying Spatial, Temporal, and Architectural Efficiency](<https://research.google/pubs/holistic-latent-diffusion-acceleration-unifying-spatial-temporal-and-architectural-efficiency/>) | Publication | Official page |
 | 2026 | [High-Fidelity And Complex Test Data Generation For Real-World SQL Code Generation Services](<https://research.google/pubs/high-fidelity-and-complex-test-data-generation-for-real-world-sql-code-generation-services/>) | Publication | Official page |
@@ -1925,6 +1935,7 @@
 | 2026 | [ECO\: Accurate Quantization-Aware Training Without Master Weights](<https://research.google/pubs/eco-accurate-quantization-aware-training-without-master-weights/>) | Publication | Official page |
 | 2026 | [Dynamic Learning and Optimal Advertising Mechanism for LLM Platforms](<https://research.google/pubs/dynamic-learning-and-optimal-advertising-mechanism-for-llm-platforms/>) | Publication | OpenAlex, Official page |
 | 2026 | [Dynamic Case Precedent\: An Architecture for Accelerating Agent Proficiency and Resolution Consistency in Large-Scale People Operations](<https://research.google/pubs/dynamic-case-precedent-an-architecture-for-accelerating-agent-proficiency-and-resolution-consistency-in-large-scale-people-operations/>) | Publication | Official page |
+| 2026 | [Dream-Folding-Bench\: Can Coding Agents Fold Proteins on Their Own?](<https://research.google/pubs/dream-folding-bench-can-coding-agents-fold-proteins-on-their-own/>) | Publication | Official page, Verified affiliation |
 | 2026 | [Don't Pause! Every Predictions Matter in a Streaming Video](<https://research.google/pubs/dont-pause-every-predictions-matter-in-a-streaming-video/>) | Publication | Official page |
 | 2026 | [Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting](<https://research.google/pubs/does-ai-assistance-enhance-or-erode-expertise-evidence-from-a-three-month-field-experiment-in-patent-drafting/>) | Publication | Official page |
 | 2026 | [DocLens\: A Tool-Augmented Multi-Agent Framework for Long Visual Document Understanding](<https://research.google/pubs/doclens-a-tool-augmented-multi-agent-framework-for-long-visual-document-understanding/>) | Publication | Official page, OpenAlex |

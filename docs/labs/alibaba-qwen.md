@@ -1,7 +1,7 @@
 # Alibaba/Qwen Papers
 
 - Region: `China`
-- Papers: `4253`
+- Papers: `4258`
 - Latest: `2026-12-03`
 - [Back to README](../../README.md#alibabaqwen)
 
@@ -20,8 +20,13 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
-| 2026‑12‑03 | [CurveK\: Throughput-Curve Estimation for Batched Speculative Decoding](<https://arxiv.org/abs/2612.05252v1>) | Paper | Verified affiliation |
+| 2026‑12‑03 | [TraceScope\: Tracing Failures from Evidence to Decision in Upper-GI Endoscopy](<https://arxiv.org/abs/2612.05242>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [From Nodes to Edges\: A Mixture-of-Edge-Experts Framework for Graphs](<https://doi.org/10.1145/3871838>) | Article | OpenAlex |
+| 2026‑12‑03 | [Acoustic distances of 300 core words imply Indo-European phylogeny and chronology](<https://doi.org/10.1371/journal.pone.0364132>) | Article | OpenAlex |
+| 2026‑12‑03 | [CurveK\: Throughput-Curve Estimation for Batched Speculative Decoding](<https://arxiv.org/abs/2612.05252v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑12‑02 | [SparkStreamer\: A unified acceleration framework for streaming audio-visual generation](<https://arxiv.org/abs/2612.04263>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [LAM-Talker\: Large Avatar Model for One-shot Interactive 3D Talking Avatar Running on Cross Platforms](<https://doi.org/10.1145/3872757>) | Article | OpenAlex |
+| 2026‑12‑02 | [DiRev\: Learning Diagnosis for Iterative Prompt Refinement in Video Generation](<https://arxiv.org/abs/2612.03782>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [VideoCoEvo\: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](<https://arxiv.org/abs/2612.01732>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Speculative Loop\: An Empirical Analysis of Draft Depth for Loop Transformers](<https://arxiv.org/abs/2612.00989>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [ScamWeb\: A Multimodal Benchmark for Grounded Understanding of Cyber-enabled Fraud Webpages](<https://arxiv.org/abs/2612.01254>) | Preprint | OpenAlex |

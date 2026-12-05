@@ -1,8 +1,8 @@
 # Microsoft Papers
 
 - Region: `US`
-- Papers: `4568`
-- Latest: `2026-12-02`
+- Papers: `4577`
+- Latest: `2026-12-03`
 - [Back to README](../../README.md#microsoft)
 
 ## No date
@@ -312,11 +312,19 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑03 | [TMin\: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute](<https://arxiv.org/abs/2612.04874>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [Extending GPU Databases with Semantic Queries over Multimodal Data](<https://arxiv.org/abs/2612.05153>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [Compose\: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations](<https://arxiv.org/abs/2612.06202v1>) | Paper | Verified affiliation |
+| 2026‑12‑02 | [dfArena\: An Empirical Study of Coding Agent Behavior in DataFrame Programming](<https://arxiv.org/abs/2612.04701>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Rewind-HNSW\: Memory-Efficient Rewindable HNSW](<https://arxiv.org/abs/2612.03064>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [Hyenas\: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents](<https://arxiv.org/abs/2612.04546>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [Good Papers\: Telling Which Research Papers Are Worth Reading](<https://arxiv.org/abs/2612.04552>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Defect Severity Prediction Across Heterogeneous Projects](<https://doi.org/10.21203/rs.3.rs-11345973/v1>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Axolotl\: Generation of Area Forecast Discussions From AI Weather Models](<https://arxiv.org/abs/2612.03043>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Artificial intelligence and the future of public opinion research](<https://doi.org/10.1038/s41586-026-11396-5>) | Article | OpenAlex |
+| 2026‑12‑01 | [Using LLMs for market research](<https://doi.org/10.1007/s11129-026-09317-x>) | Article | OpenAlex |
 | 2026‑12‑01 | [Freehand\: The Bitter Lesson Comes to Agent Harnesses](<https://huggingface.co/papers/2612.02442>) | Paper | Hugging Face, OpenAlex |
+| 2026‑12‑01 | [ReasonGen-R1\: CoT for Autoregressive Image generation models through SFT and RL](<http://arxiv.org/abs/2505.24875>) | Article | OpenAlex |
 | 2026‑12‑01 | [Use What Helps, Ignore What Doesn't\: Utility-Aware One-Step Diffusion for Reference-Based Super-Resolution](<https://arxiv.org/abs/2612.01952>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [SpecRouter\: Reusable Payoff Prediction for Cost-Aware Speculative Decoding](<https://arxiv.org/abs/2612.00644>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Proact-VL2\: Reinforcement Learning for Open-Ended Proactive Real-Time Streaming Interaction](<https://arxiv.org/abs/2612.01017>) | Preprint | OpenAlex |
@@ -363,6 +371,7 @@
 | 2026‑11‑23 | [CaLA\: Causal Latent Adjustment for World Models under Adaptive Policies](<https://arxiv.org/abs/2611.31431>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [COGENT\: A Modular Cognitive Architecture for Agentic User Simulation](<https://arxiv.org/abs/2611.31559>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [Airlock\: Robust Sandboxing and Governance of Rogue Agents](<https://arxiv.org/abs/2611.31010>) | Preprint | OpenAlex |
+| 2026‑11‑23 | [AI-Assisted Programming and Labor Demand Lindsey](<https://arxiv.org/abs/2611.31083>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [A Mixed-Methods Study of Personal Software Creation](<https://arxiv.org/abs/2611.31217>) | Preprint | OpenAlex |
 | 2026‑11‑22 | [A Large-Scale In Vivo Ultrasound Localization Microscopy Dataset of the Mouse Brain for Microvascular Imaging](<https://arxiv.org/abs/2606.07851>) | Data paper | OpenAlex |
 | 2026‑11‑22 | [Into My Arms\: Structured reinforcement learning for autonomous transport of objects and humans](<https://arxiv.org/abs/2611.29771>) | Preprint | OpenAlex |

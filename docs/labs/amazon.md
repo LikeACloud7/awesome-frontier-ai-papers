@@ -1,7 +1,7 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `3975`
+- Papers: `3981`
 - Latest: `2026-12-02`
 - [Back to README](../../README.md#amazon)
 
@@ -17,8 +17,11 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2026‑12‑02 | [Safety-Conditioned Motion Tracking for Humanoid Robots](<https://arxiv.org/abs/2612.03087v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑12‑02 | [WikiVideoQA\: Linking Videos to Encyclopedic Knowledge](<https://arxiv.org/abs/2612.04507>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Using LLMs for market research](<https://doi.org/10.1007/s11129-026-09317-x>) | Article | OpenAlex |
 | 2026‑12‑01 | [SparTrack3D\: Spatial Attention Distributions for Robust Tracking in 3D](<https://arxiv.org/abs/2612.01257>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [SealKV\: Accurate Low-Bit KV Compression for Faster LLM Inference](<https://arxiv.org/abs/2612.02036>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Queueing-Aware Learning for Multi-Price Dynamic Pricing](<https://arxiv.org/abs/2612.02534>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [QDMAC\: Query-Distribution Mask-Aligned Context for TabPFN](<https://arxiv.org/abs/2612.00821>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Forecast Information\: A Practitioner's Guide to Incorporating AI Predictions Into Empirical Measurement](<https://arxiv.org/abs/2612.02894v1>) | Paper | Verified affiliation |
 | 2026‑11‑30 | [JARVIS-Bench\: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](<https://www.microsoft.com/en-us/research/publication/jarvis-bench-benchmarking-personal-intelligence-agents-on-long-horizon-real-user-daily-traces/>) | Publication | OpenAlex, Official page |
@@ -550,6 +553,7 @@
 | 2026‑06‑18 | [Multi-dimensional Summarization Agents with Context-Aware Reasoning over Enterprise Tables](<http://arxiv.org/abs/2508.07186>) | Conference paper | OpenAlex |
 | 2026‑06‑17 | [Reasoning Segmentation for Images and Videos\: A Survey](<https://doi.org/10.1007/s11263-026-02903-2>) | Article | OpenAlex |
 | 2026‑06‑17 | [Experiment-free learning of exoskeleton assistance is not an unsolved problem](<https://doi.org/10.64898/2026.06.16.731058>) | Preprint | OpenAlex |
+| 2026‑06‑17 | [StaminaBench\: Stress-Testing Coding Agents over 100 Interaction Turns](<https://arxiv.org/abs/2606.19613>) | Paper | Verified affiliation |
 | 2026‑06‑16 | [TypiCD\: Cognitive Diagnosis via Problem-Type-Guided Bias Correction](<https://doi.org/10.1109/tkde.2026.3704627>) | Article | OpenAlex |
 | 2026‑06‑16 | [Extracting Product Carbon Footprint in PDF Documents using Question Answering Framework](<https://doi.org/10.1145/3744255.3798128>) | Conference paper | OpenAlex |
 | 2026‑06‑16 | [CarbonX\: An Open-Source Tool for Computational Decarbonization Using Time Series Foundation Models](<http://arxiv.org/abs/2510.01521>) | Article | OpenAlex |
@@ -1280,7 +1284,7 @@
 | 2026 | [Learning multi-step manipulation using symmetry-aware reinforcement learning](<https://www.amazon.science/publications/learning-multi-step-manipulation-using-symmetry-aware-reinforcement-learning>) | Publication | Official page |
 | 2026 | [Large lemma miners\: Can LLMs do induction proofs for hardware?](<https://www.amazon.science/publications/large-lemma-miners-can-llms-do-induction-proofs-for-hardware>) | Publication | OpenAlex, Official page |
 | 2026 | [LRBENCH and Judge-R1\: Principled evaluation and training of LLM-based judges for long-context reasoning](<https://www.amazon.science/publications/lrbench-and-judge-r1-principled-evaluation-and-training-of-llm-based-judges-for-long-context-reasoning>) | Publication | Official page, OpenAlex |
-| 2026 | [LLMDP-U\: Compiling LLM reasoning into persistent time-series anomaly detectors](<https://www.amazon.science/publications/llmdp-u-compiling-llm-reasoning-into-persistent-time-series-anomaly-detectors>) | Publication | Official page |
+| 2026 | [LLMDP-U\: Compiling LLM reasoning into persistent time-series anomaly detectors](<https://www.amazon.science/publications/llmdp-u-compiling-llm-reasoning-into-persistent-time-series-anomaly-detectors>) | Publication | Official page, OpenAlex |
 | 2026 | [LLM-based playlist curation\: A music reasoning approach at scale](<https://www.amazon.science/publications/llm-based-playlist-curation-a-music-reasoning-approach-at-scale>) | Publication | Official page |
 | 2026 | [LLM-assisted diagnostics for simulation–reality discrepancies in manufacturing systems](<https://www.amazon.science/publications/llm-assisted-diagnostics-for-simulation-reality-discrepancies-in-manufacturing-systems>) | Publication | Official page |
 | 2026 | [LFPformer\: Geometry-aware self-supervised electrophysiology representation learning](<https://www.amazon.science/publications/lfpformer-geometry-aware-self-supervised-electrophysiology-representation-learning>) | Publication | Official page |
@@ -1425,6 +1429,8 @@
 | 2026 | [Comparative evaluation of agent assessment frameworks\: Stability, detection, and discovery in enterprise analytics agents](<https://www.amazon.science/publications/comparative-evaluation-of-agent-assessment-frameworks-stability-detection-and-discovery-in-enterprise-analytics-agents>) | Publication | Official page, OpenAlex |
 | 2026 | [CommunityKV\: Efficient long-context decoding via graph partitioning](<https://www.amazon.science/publications/communitykv-efficient-long-context-decoding-via-graph-partitioning>) | Publication | Verified affiliation, Official page |
 | 2026 | [ColdNet\: Treatment effect estimation with cold-start, imbalance, and zero-inflated outcomes](<https://www.amazon.science/publications/coldnet-treatment-effect-estimation-with-cold-start-imbalance-and-zero-inflated-outcomes>) | Publication | Official page |
+| 2026 | [ColdCast\: A benchmark and evaluation of foundation models for cold-start forecasting](<https://www.amazon.science/publications/coldcast-a-benchmark-and-evaluation-of-foundation-models-for-cold-start-forecasting>) | Publication | Official page |
+| 2026 | [Cold-start demand forecasting via text embeddings and cross-product demand transfer](<https://www.amazon.science/publications/cold-start-demand-forecasting-via-text-embeddings-and-cross-product-demand-transfer>) | Publication | Official page |
 | 2026 | [CodeV\: Code with images for faithful visual reasoning via tool-aware policy optimization](<https://www.amazon.science/publications/codev-code-with-images-for-faithful-visual-reasoning-via-tool-aware-policy-optimization>) | Publication | Official page |
 | 2026 | [CodeScout\: Contextual problem statement enhancement for software agents](<https://www.amazon.science/publications/codescout-contextual-problem-statement-enhancement-for-software-agents>) | Publication | Official page, OpenAlex |
 | 2026 | [CoCo\: Conformal confidence suppression to optimize search results](<https://www.amazon.science/publications/coco-conformal-confidence-suppression-to-optimize-search-results>) | Publication | Official page, OpenAlex |
@@ -2402,7 +2408,7 @@
 | 2025‑01‑01 | [Optimizing Crop Yield Prediction and Disease Detection in Precision Agriculture Using Machine Learning Techniques](<https://doi.org/10.1007/978-981-96-3337-1_7>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [Open Domain Question Answering with Conflicting Contexts](<https://doi.org/10.18653/v1/2025.findings-naacl.99>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [One-Step Offline Distillation of Diffusion-based Models via Koopman Modeling](<http://arxiv.org/abs/2505.13358>) | Conference paper | OpenAlex |
-| 2025‑01‑01 | [One Token per Highly Selective Frame\: Towards Extreme Compression for Long Video Understanding](<https://doi.org/10.52202/085713-1922>) | Conference paper | OpenAlex |
+| 2025‑01‑01 | [One Token per Highly Selective Frame\: Towards Extreme Compression for Long Video Understanding](<https://arxiv.org/abs/2604.14149>) | Paper | OpenAlex, Verified affiliation |
 | 2025‑01‑01 | [On the Surprising Effectiveness of Large Learning Rates under Standard Width Scaling](<http://arxiv.org/abs/2505.22491>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [On the Convergence of Moral Self-Correction in Large Language Models](<https://doi.org/10.18653/v1/2025.ijcnlp-long.63>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [Omni-Mol\: Multitask Molecular Model for Any-to-any Modalities](<https://doi.org/10.52202/085713-2244>) | Conference paper | OpenAlex |

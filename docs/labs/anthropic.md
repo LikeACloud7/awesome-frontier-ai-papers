@@ -1,8 +1,8 @@
 # Anthropic Papers
 
 - Region: `US`
-- Papers: `395`
-- Latest: `2026-12-01`
+- Papers: `398`
+- Latest: `2026-12-02`
 - [Back to README](../../README.md#anthropic)
 
 ## No date
@@ -23,7 +23,9 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑02 | [Toward a Science of RL Dynamics\: Introducing Trait Selection Decomposition](<https://arxiv.org/abs/2612.04323>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Human-like recursion difficulty without human-like memory constraints](<https://arxiv.org/abs/2612.01176>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Accelerating open-source biomolecular models with Claude](<https://doi.org/10.64898/2026.11.29.770035>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [Uncovering Hidden Behaviours in Language Models via Limited-Parameter Finetuning](<https://arxiv.org/abs/2611.30672v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑15 | [Reasoning in the loop\: antibody lead optimization by probing mechanism and measurement](<https://doi.org/10.48550/arxiv.2611.19812>) | Preprint | OpenAlex |
 | 2026‑11‑13 | [Aligning AI Teams](<https://arxiv.org/abs/2611.17820v1>) | Paper | Verified affiliation, OpenAlex |
@@ -214,6 +216,7 @@
 | 2026 | [Measuring and improving coding audit realism with deployment resources](<https://alignment.anthropic.com/2026/coding-audit-realism/>) | Research post | Official page |
 | 2026 | [Introspection Adapters\: Training LLMs to Report Their Learned Behaviors](<https://alignment.anthropic.com/2026/introspection-adapters/>) | Research post | Official page, Verified affiliation |
 | 2026 | [Introducing the Conceptual Reasoning Index](<https://alignment.anthropic.com/2026/conceptual-reasoning-index/>) | Research post | Official page |
+| 2026 | [Helpful, Honest, and Harmless Robots](<https://alignment.anthropic.com/2026/hhh-robots/>) | Research post | Official page |
 | 2026 | [Fine-Tuned Lie Detectors Failed to Generalize](<https://alignment.anthropic.com/2026/lie-detectors/>) | Research post | Official page |
 | 2026 | [Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect](<https://alignment.anthropic.com/2026/homeopathic-learning/>) | Research post | Official page |
 | 2026 | [Diffuse AI Control on Fuzzy Tasks](<https://alignment.anthropic.com/2026/diffuse-ai-control/>) | Research post | Official page, OpenAlex |
