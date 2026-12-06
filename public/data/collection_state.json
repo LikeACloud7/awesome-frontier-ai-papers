@@ -1,5 +1,5 @@
 {
-  "next_lab": 12,
+  "next_lab": 13,
   "labs": {
     "OpenAI": {
       "last_attempt": "2026-11-23",
@@ -62,7 +62,7 @@
       "since": "2024-01-01"
     },
     "Z.ai/Zhipu": {
-      "last_attempt": "2026-11-16",
+      "last_attempt": "2026-12-06",
       "status": "partial",
       "since": "2024-01-01"
     },

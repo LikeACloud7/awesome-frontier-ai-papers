@@ -1,8 +1,8 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `3981`
-- Latest: `2026-12-02`
+- Papers: `3989`
+- Latest: `2026-12-04`
 - [Back to README](../../README.md#amazon)
 
 ## No date
@@ -16,6 +16,11 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑04 | [Auditable AI for Cross-Border Suspicious Transaction Detection\:An Explainable and Traceable Framework for Anti-Money Laundering Monitoring](<https://doi.org/10.21203/rs.3.rs-11969058/v1>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [Objects Have Consequences\: Effect-Aware Image Layered Decomposition for Object Removal and Insertion](<https://arxiv.org/abs/2612.05042>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs](<https://arxiv.org/abs/2612.06029>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [Generalizing Multi-Modal Learning with Causal Complete Cause Discovery](<https://doi.org/10.1109/tpami.2026.3760005>) | Article | OpenAlex |
+| 2026‑12‑03 | [Claim-Level Evaluation and Discriminative Verification for Chest X-Ray Report Generation](<https://doi.org/10.3390/diagnostics16234106>) | Article | OpenAlex |
 | 2026‑12‑02 | [Safety-Conditioned Motion Tracking for Humanoid Robots](<https://arxiv.org/abs/2612.03087v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑02 | [WikiVideoQA\: Linking Videos to Encyclopedic Knowledge](<https://arxiv.org/abs/2612.04507>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Using LLMs for market research](<https://doi.org/10.1007/s11129-026-09317-x>) | Article | OpenAlex |
@@ -29,6 +34,7 @@
 | 2026‑11‑30 | [Prefix-LM\: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference](<https://arxiv.org/abs/2611.41819>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Holosoma-Tracker\: Open, Reproducible, and Deployable Humanoid Whole-body Tracking](<https://arxiv.org/abs/2611.40248>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?](<https://arxiv.org/abs/2611.40349>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [A high-dimensional chaotic circuit with conditional symmetry and offset boosting based on generalized memristor–meminductor coupling](<https://doi.org/10.1016/j.matcom.2026.11.037>) | Article | OpenAlex |
 | 2026‑11‑28 | [CAPTURE\: Minimizing Watch Time for Reliable Temporal Video Grounding](<https://arxiv.org/abs/2611.38466>) | Preprint | OpenAlex |
 | 2026‑11‑28 | [Bootstrap Once, Then Update Conservatively\: Simplifying State-based Online 3D Reconstruction](<https://arxiv.org/abs/2611.39108>) | Preprint | OpenAlex |
 | 2026‑11‑28 | [Beyond Copy-Paste\: How Well Do Subject-Driven Video Models Understand Their Subjects?](<https://arxiv.org/abs/2611.38456>) | Preprint | OpenAlex |
@@ -83,6 +89,7 @@
 | 2026‑11‑12 | [From More to Better\: Causal Inference and Digital Experimentation in the Age of AI](<https://arxiv.org/abs/2611.16335>) | Preprint | OpenAlex |
 | 2026‑11‑12 | [Reinforcement Learning to Rank Using Coarse-grained Rewards](<http://arxiv.org/abs/2208.07563>) | Article | OpenAlex |
 | 2026‑11‑12 | [Compiling Known Rules into Compact Neural Agents\: Weight-Space Programming on Unseen Games](<https://arxiv.org/abs/2611.16981>) | Preprint | OpenAlex |
+| 2026‑11‑12 | [Singularity-Bench\: Can Agents Build Agents?](<https://arxiv.org/abs/2611.16591v2>) | Paper | OpenAlex, Verified affiliation |
 | 2026‑11‑12 | [MuSeToM\: Multi-Sensory Evaluation of Belief Revision with Textual Cues Across Six Senses](<https://arxiv.org/abs/2611.16662v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑12 | [When Scammers Talk Back\: Understanding Potentially Unwanted Calls via LLM-Based Interaction](<https://doi.org/10.1145/3830454.3846770>) | Conference paper | OpenAlex |
 | 2026‑11‑12 | [Feature Engineering Is the Bottleneck\: An Explainability Study of ML-Based Security-Relevant Method Detection](<https://doi.org/10.21203/rs.3.rs-10897881/v1>) | Preprint | OpenAlex |
@@ -90,6 +97,7 @@
 | 2026‑11‑11 | [Vocabulary-Free Next-Event Prediction on Temporal Graphs](<https://arxiv.org/abs/2611.16063>) | Preprint | OpenAlex |
 | 2026‑11‑11 | [Mutual Colormap Dependence\: How Recoloring Biomedical Images Changes Vision-Language Model Answers](<https://arxiv.org/abs/2611.18765>) | Preprint | OpenAlex |
 | 2026‑11‑11 | [DecArena\: Evaluating Large-Scale Decentralized Multi-Agent Collaboration](<https://arxiv.org/abs/2611.15521>) | Preprint | OpenAlex |
+| 2026‑11‑11 | [Agentic Computational Algebra](<https://arxiv.org/abs/2611.16073v1>) | Paper | Verified affiliation |
 | 2026‑11‑10 | [An Integrated AI-Driven Methodology for Synthesizing a Digital Similar of Residential PV Adoption](<http://arxiv.org/abs/2410.08098>) | Article | OpenAlex |
 | 2026‑11‑10 | [ReTrace\: Distilling Tool-Using Agents into Planner-Free Workflows](<https://arxiv.org/abs/2611.14492>) | Preprint | OpenAlex |
 | 2026‑11‑10 | [Guessing Without Momentum](<https://doi.org/10.34740/kaggle/w/123952>) | Article | OpenAlex |
@@ -1071,6 +1079,7 @@
 | 2026 | [Temporal-consistent video restoration with pre-trained diffusion models](<https://www.amazon.science/publications/temporal-consistent-video-restoration-with-pre-trained-diffusion-models>) | Publication | Official page, OpenAlex |
 | 2026 | [Symbolic planning and multi-agent path finding in extremely dense environments with unassigned agents](<https://www.amazon.science/publications/symbolic-planning-and-multi-agent-path-finding-in-extremely-dense-environments-with-unassigned-agents>) | Publication | Official page, OpenAlex |
 | 2026 | [SLATE\: A large-scale benchmark for long-horizon API selection in e-commerce tool use](<https://www.amazon.science/publications/slate-a-large-scale-benchmark-for-long-horizon-api-selection-in-e-commerce-tool-use>) | Publication | Official page, OpenAlex |
+| 2026 | [Comparative evaluation of agent assessment frameworks\: Stability, detection, and discovery in enterprise analytics agents](<https://www.amazon.science/publications/comparative-evaluation-of-agent-assessment-frameworks-stability-detection-and-discovery-in-enterprise-analytics-agents>) | Publication | Official page, OpenAlex |
 | 2026 | [Aligning recommendations with user popularity preferences](<https://www.amazon.science/publications/aligning-recommendations-with-user-popularity-preferences>) | Publication | Official page, OpenAlex |
 | 2026 | [Align to structure\: Aligning large language models with structural information](<https://www.amazon.science/publications/align-to-structure-aligning-large-language-models-with-structural-information>) | Publication | Official page, OpenAlex |
 | 2026 | [A neurosymbolic approach to natural language formalization and verification](<https://www.amazon.science/publications/a-neurosymbolic-approach-to-natural-language-formalization-and-verification>) | Publication | Official page, OpenAlex |
@@ -1426,7 +1435,6 @@
 | 2026 | [Confidence-aware multi-agent orchestration for evaluating multimodal rule compliance](<https://www.amazon.science/publications/confidence-aware-multi-agent-orchestration-for-evaluating-multimodal-rule-compliance>) | Publication | Official page |
 | 2026 | [Concentration beats coverage\: Impact-aware expert review for AI-assisted carbon footprint estimation](<https://www.amazon.science/publications/concentration-beats-coverage-impact-aware-expert-review-for-ai-assisted-carbon-footprint-estimation>) | Publication | Official page |
 | 2026 | [Composite-attribute person re-identification via pose-guided disentanglement](<https://www.amazon.science/publications/composite-attribute-person-re-identification-via-pose-guided-disentanglement>) | Publication | Official page |
-| 2026 | [Comparative evaluation of agent assessment frameworks\: Stability, detection, and discovery in enterprise analytics agents](<https://www.amazon.science/publications/comparative-evaluation-of-agent-assessment-frameworks-stability-detection-and-discovery-in-enterprise-analytics-agents>) | Publication | Official page, OpenAlex |
 | 2026 | [CommunityKV\: Efficient long-context decoding via graph partitioning](<https://www.amazon.science/publications/communitykv-efficient-long-context-decoding-via-graph-partitioning>) | Publication | Verified affiliation, Official page |
 | 2026 | [ColdNet\: Treatment effect estimation with cold-start, imbalance, and zero-inflated outcomes](<https://www.amazon.science/publications/coldnet-treatment-effect-estimation-with-cold-start-imbalance-and-zero-inflated-outcomes>) | Publication | Official page |
 | 2026 | [ColdCast\: A benchmark and evaluation of foundation models for cold-start forecasting](<https://www.amazon.science/publications/coldcast-a-benchmark-and-evaluation-of-foundation-models-for-cold-start-forecasting>) | Publication | Official page |

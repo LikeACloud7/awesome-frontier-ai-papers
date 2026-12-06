@@ -1,7 +1,7 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1185`
+- Papers: `1187`
 - Latest: `2026-12-03`
 - [Back to README](../../README.md#baidu)
 
@@ -10,10 +10,12 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2026‑12‑03 | [CARE-VLA\: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning](<https://arxiv.org/abs/2612.05148>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [Bit-Aware Scaling Laws for Memory-Bounded Dense Retrieval](<https://arxiv.org/abs/2612.05551>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [PaddleOCR-VL-1\.8\: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing](<https://arxiv.org/abs/2612.04209>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [MSPGL\: multi-stage pyramid graph learning for point-level browsing target identification in virtual trajectories](<https://doi.org/10.1080/10095020.2026.2758470>) | Article | OpenAlex |
 | 2026‑12‑02 | [D$^2$RO\: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis](<https://arxiv.org/abs/2612.03383>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [AutoModelX\: Long-Horizon AutoResearch for Industrial Machine Learning](<https://arxiv.org/abs/2612.03221>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [AeroChrono\: A Geometry-Guided Temporal Vision-Language-Action Model for Fine-Grained UAV Flight](<https://arxiv.org/abs/2612.03337>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Beers\: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](<https://arxiv.org/abs/2612.03216v1>) | Paper | OpenAlex, Verified affiliation |
 | 2026‑12‑01 | [Towards trustworthy person re-identification\: A frequency-domain approach for backdoor vulnerability analysis](<https://doi.org/10.1016/j.neucom.2026.135844>) | Article | OpenAlex |
 | 2026‑11‑30 | [AeroSkill\: From Composable Skills to Long-Horizon Aerial Autonomy](<https://arxiv.org/abs/2611.40566>) | Preprint | OpenAlex |

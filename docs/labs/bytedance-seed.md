@@ -1,8 +1,8 @@
 # ByteDance/Seed Papers
 
 - Region: `China`
-- Papers: `1995`
-- Latest: `2026-12-02`
+- Papers: `1997`
+- Latest: `2026-12-03`
 - [Back to README](../../README.md#bytedanceseed)
 
 ## No date
@@ -17,6 +17,8 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑03 | [Thermal-aware floorplanning\: A graph convolutional network and dueling deep Q-network-based approach](<https://doi.org/10.1016/j.mejo.2026.107632>) | Article | OpenAlex |
+| 2026‑12‑03 | [KACoBench\: Kernel-Algorithm Co-Optimization for Neural Network Inference](<https://arxiv.org/abs/2612.05286>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [NativeFOA\: Representation, Editing, and Benchmarking for Spatial Audio](<https://arxiv.org/abs/2612.03408>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Acting on Recorded Events\: Agentic Viewpoint Authoring via Dynamic Target Grounding and Correction](<https://arxiv.org/abs/2611.40544>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [CSBench\: Evaluating Project-Level System Construction in Computer Science](<https://arxiv.org/abs/2611.39717>) | Preprint | OpenAlex |

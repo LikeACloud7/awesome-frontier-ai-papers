@@ -1,7 +1,7 @@
 # Microsoft Papers
 
 - Region: `US`
-- Papers: `4577`
+- Papers: `4584`
 - Latest: `2026-12-03`
 - [Back to README](../../README.md#microsoft)
 
@@ -140,6 +140,7 @@
 | n\.d\. | [Neural Network Potential with Multiresolution Approach Enables Accurate Prediction of Reaction Free Energies in Solution](<https://www.microsoft.com/en-us/research/publication/neural-network-potential-with-multiresolution-approach-enables-accurate-prediction-of-reaction-free-energies-in-solution/>) | Publication | Official page |
 | n\.d\. | [Navigation-Informed Embeddings\: Dense-Retriever Adaptation from Agent Search Traces](<https://www.microsoft.com/en-us/research/publication/navigation-informed-embeddings-dense-retriever-adaptation-from-agent-search-traces/>) | Publication | Official page |
 | n\.d\. | [NL2Lean\: Translating Natural Language into Lean 4 through Multi-Aspect Reinforcement Learning](<https://www.microsoft.com/en-us/research/publication/nl2lean-translating-natural-language-into-lean-4-through-multi-aspect-reinforcement-learning/>) | Publication | Official page |
+| n\.d\. | [NI Sampling++\: Optimizing Token Order for Fast Discrete Diffusion Sampling with Reinforcement Learning](<https://www.microsoft.com/en-us/research/publication/ni-sampling-optimizing-token-order-for-fast-discrete-diffusion-sampling-with-reinforcement-learning/>) | Publication | Official page |
 | n\.d\. | [NERVE Attacks\: Breaking AI-Powered Brain-Computer Interfaces](<https://www.microsoft.com/en-us/research/publication/nerve-attacks-breaking-ai-powered-brain-computer-interfaces/>) | Publication | Official page |
 | n\.d\. | [Multi-Turn RL Makes Small Language Model Competitive for Optimization Modeling](<https://www.microsoft.com/en-us/research/publication/multi-turn-rl-makes-small-language-model-competitive-for-optimization-modeling/>) | Publication | Official page |
 | n\.d\. | [Monet\: Measuring the Ecosystem of Open-Source Text-to-Image Models Tailored for Harmful Services](<https://www.microsoft.com/en-us/research/publication/monet-measuring-the-ecosystem-of-open-source-text-to-image-models-tailored-for-harmful-services/>) | Publication | Official page |
@@ -302,6 +303,7 @@
 | n\.d\. | [A2Eval\: Agentic and Automated Evaluation for Embodied Brain](<https://www.microsoft.com/en-us/research/publication/a2eval-agentic-and-automated-evaluation-for-embodied-brain/>) | Publication | Official page |
 | n\.d\. | [A Unifying View of Coverage in Linear Off-Policy Evaluation](<https://www.microsoft.com/en-us/research/publication/a-unifying-view-of-coverage-in-linear-off-policy-evaluation/>) | Publication | Official page |
 | n\.d\. | [A Systematic Investigation of Bias in Large Language Models for Advertising Relevance](<https://www.microsoft.com/en-us/research/publication/a-systematic-investigation-of-bias-in-large-language-models-for-advertising-relevance/>) | Publication | Official page |
+| n\.d\. | [A Process-Level Evaluation of LLM Discovery Agents](<https://www.microsoft.com/en-us/research/publication/a-process-level-evaluation-of-llm-discovery-agents/>) | Publication | Official page |
 | n\.d\. | [A Few Pages of Markdown\: Committed AI Configuration and Lower Quality Cost after Coding-Agent Adoption](<https://www.microsoft.com/en-us/research/publication/a-few-pages-of-markdown-committed-ai-configuration-and-lower-quality-cost-after-coding-agent-adoption/>) | Publication | Official page |
 | n\.d\. | [A Demo of GeoQA^3\: Towards An Accessible AI-based Question-Answering System for Geoanalytics](<https://www.microsoft.com/en-us/research/publication/a-demo-of-geoqa-3-towards-an-accessible-ai-based-question-answering-system-for-geoanalytics/>) | Publication | Official page |
 | n\.d\. | [A Benchmark to Assess Common Ground in Human-AI Collaboration](<https://www.microsoft.com/en-us/research/publication/a-benchmark-to-assess-common-ground-in-human-ai-collaboration/>) | Publication | Official page |
@@ -313,7 +315,11 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2026‑12‑03 | [TMin\: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute](<https://arxiv.org/abs/2612.04874>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [Lens-MoRE\: Unified Image Generation and Editing with Sparse-to-Dense Post-Training](<https://arxiv.org/abs/2612.05807>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [LeanHardware\: Bringing Formal Assurance to Vibe Hardware Development from Intent to RTL via Lean 4](<https://arxiv.org/abs/2612.05355>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Extending GPU Databases with Semantic Queries over Multimodal Data](<https://arxiv.org/abs/2612.05153>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [ESTA-Mem\: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning](<https://arxiv.org/abs/2612.05939>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [Copanion\: Towards a Trustworthy Autonomous Research Agent](<https://arxiv.org/abs/2612.04936>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Compose\: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations](<https://arxiv.org/abs/2612.06202v1>) | Paper | Verified affiliation |
 | 2026‑12‑02 | [dfArena\: An Empirical Study of Coding Agent Behavior in DataFrame Programming](<https://arxiv.org/abs/2612.04701>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Rewind-HNSW\: Memory-Efficient Rewindable HNSW](<https://arxiv.org/abs/2612.03064>) | Preprint | OpenAlex |
@@ -387,6 +393,7 @@
 | 2026‑11‑20 | [LesionAgent\: Training-Free Agentic Tumor Tracking and Response Assessment in Longitudinal CT](<https://arxiv.org/abs/2611.27876>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [Decision Columns as an Index\: Interpretable Embeddings for Explainable Entity Matching and Search](<https://arxiv.org/abs/2611.27910>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [Contexture\: Runtime Context Eviction for High-Throughput Agent Serving](<https://arxiv.org/abs/2611.26980>) | Preprint | OpenAlex |
+| 2026‑11‑20 | [BioEmu2\: Scalable Emulation of Biomolecular Dynamics](<https://arxiv.org/abs/2611.27924v1>) | Paper | Verified affiliation |
 | 2026‑11‑19 | [Harnessing Medical Visual-Language Models with Agentic Evidence Management](<https://www.microsoft.com/en-us/research/publication/harnessing-medical-visual-language-models-with-agentic-evidence-management/>) | Publication | Official page, OpenAlex |
 | 2026‑11‑19 | [Photonic Ising machines towards and beyond a million spins](<https://arxiv.org/abs/2607.13446>) | Review | OpenAlex |
 | 2026‑11‑19 | [When Agents Play Differently\: Localizing Human--Agent Behavioral Divergence with Conditional Distributional Testing](<https://arxiv.org/abs/2611.26012>) | Preprint | OpenAlex |

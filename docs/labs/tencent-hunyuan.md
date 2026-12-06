@@ -1,7 +1,7 @@
 # Tencent/Hunyuan Papers
 
 - Region: `China`
-- Papers: `4102`
+- Papers: `4106`
 - Latest: `2026-12-03`
 - [Back to README](../../README.md#tencenthunyuan)
 
@@ -26,9 +26,13 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑03 | [Fast Training, Faster Inference\: Mask-Driven Multi-Token Prediction for Speech LLMs](<https://arxiv.org/abs/2612.06192>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [XPool\: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving](<https://arxiv.org/abs/2612.05921>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [WorldPrism\: 3D Consistency for Video World Models via Bidirectional Cross-Space Verification](<https://arxiv.org/abs/2612.04777>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [The True Teacher Is Data\: Matching Diffusion Rollouts to Data Distributions](<https://arxiv.org/abs/2612.05783>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [RoBlock\: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation](<https://arxiv.org/abs/2612.04890>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [MuddleBench\: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness](<https://arxiv.org/abs/2612.05041>) | Preprint | OpenAlex |
-| 2026‑12‑03 | [TraceMetis\: Towards Agent Comprehensibility](<https://arxiv.org/abs/2612.05953v1>) | Paper | Verified affiliation |
+| 2026‑12‑03 | [TraceMetis\: Towards Agent Comprehensibility](<https://arxiv.org/abs/2612.05953v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑02 | [Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition](<https://arxiv.org/abs/2612.03742>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [DiffusionPOND\: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](<https://arxiv.org/abs/2612.03900>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [CrossIRT\: From Fragmented Agent Leaderboards to Transferable Process Signals](<https://arxiv.org/abs/2612.04148>) | Preprint | OpenAlex |
@@ -3208,8 +3212,8 @@
 | 2024‑08‑04 | [Self-Introspective Decoding\: Alleviating Hallucinations for Large Vision-Language Models](<http://arxiv.org/abs/2408.02032>) | Preprint | OpenAlex |
 | 2024‑08‑03 | [Deep learning-based diagnosis and survival prediction of patients with renal cell carcinoma from primary whole slide images](<https://doi.org/10.1016/j.pathol.2024.05.012>) | Article | OpenAlex |
 | 2024‑08‑03 | [Invariant graph learning meets information bottleneck for out-of-distribution generalization](<https://doi.org/10.1007/s11704-025-40798-3>) | Article | OpenAlex |
-| 2024‑08‑02 | [HRFT\: Mining High-Frequency Risk Factor Collections End-to-End via Transformer](<https://doi.org/10.1145/3701716.3715235>) | Conference paper | OpenAlex |
 | 2024‑08‑02 | [A Survey on Self-play Methods in Reinforcement Learning](<http://arxiv.org/abs/2408.01072>) | Preprint | OpenAlex |
+| 2024‑08‑02 | [HRFT\: Mining High-Frequency Risk Factor Collections End-to-End via Transformer](<https://doi.org/10.1145/3701716.3715235>) | Conference paper | OpenAlex |
 | 2024‑08‑01 | [Coarse Correspondences Boost Spatial-Temporal Reasoning in Multimodal Language Model](<https://doi.org/10.1109/cvpr52734.2025.00358>) | Article | OpenAlex |
 | 2024‑08‑01 | [IsoVista\: Black-Box Checking Database Isolation Guarantees](<https://doi.org/10.14778/3685800.3685866>) | Article | OpenAlex |
 | 2024‑08‑01 | [UniMoT\: Unified Molecule-Text Language Model with Discrete Token Representation](<http://arxiv.org/abs/2408.00863>) | Preprint | OpenAlex |
