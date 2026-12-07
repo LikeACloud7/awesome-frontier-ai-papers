@@ -1,8 +1,8 @@
 # Microsoft Papers
 
 - Region: `US`
-- Papers: `4584`
-- Latest: `2026-12-03`
+- Papers: `4588`
+- Latest: `2026-12-04`
 - [Back to README](../../README.md#microsoft)
 
 ## No date
@@ -290,6 +290,7 @@
 | n\.d\. | [An Advanced Reinforcement Learning Framework for Online Scheduling of Deferrable Workloads in Cloud Computing](<https://www.microsoft.com/en-us/research/publication/an-advanced-reinforcement-learning-framework-for-online-scheduling-of-deferrable-workloads-in-cloud-computing/>) | Publication | Official page |
 | n\.d\. | [AlignDiff\: Exploiting Model-Intrinsic Information for Better Preference Data Selection](<https://www.microsoft.com/en-us/research/publication/aligndiff-exploiting-model-intrinsic-information-for-better-preference-data-selection/>) | Publication | Official page |
 | n\.d\. | [Algorithmic Grammar of Flexible Cognition\: A Walk through Latent Operations](<https://www.microsoft.com/en-us/research/publication/algorithmic-grammar-of-flexible-cognition-a-walk-through-latent-operations/>) | Publication | Official page |
+| n\.d\. | [Agent-as-a-Verifier\: From Scores to Evidence for General Verification](<https://www.microsoft.com/en-us/research/publication/agent-as-a-verifier-from-scores-to-evidence-for-general-verification/>) | Publication | Official page |
 | n\.d\. | [After Organizational AI Acceptance, AI Bias Fades but a Junior Penalty Persists in Code Review](<https://www.microsoft.com/en-us/research/publication/after-organizational-ai-acceptance-ai-bias-fades-but-a-junior-penalty-persists-in-code-review/>) | Publication | Official page |
 | n\.d\. | [Advancing NLP Data Equity\: Practitioner Responsibility and Accountability in NLP Data Practices](<https://www.microsoft.com/en-us/research/publication/advancing-nlp-data-equity-practitioner-responsibility-and-accountability-in-nlp-data-practices/>) | Publication | Official page |
 | n\.d\. | [Adaptive-GEPA\: Make Your Harness Fit Heterogeneous Requests](<https://www.microsoft.com/en-us/research/publication/adaptive-gepa-make-your-harness-fit-heterogeneous-requests/>) | Publication | Official page |
@@ -314,7 +315,10 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑04 | [ReviewBench-M\: Evaluating Repository-Level Maintainability Agents from Real Code Reviews](<https://arxiv.org/abs/2612.07307>) | Preprint | OpenAlex |
+| 2026‑12‑04 | [ReGMI\: Refreshable Gradient-Matched Distilled Images for Class-Incremental Learning](<https://arxiv.org/abs/2612.06853>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [TMin\: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute](<https://arxiv.org/abs/2612.04874>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [Nacra\: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments](<https://arxiv.org/abs/2612.06559>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Lens-MoRE\: Unified Image Generation and Editing with Sparse-to-Dense Post-Training](<https://arxiv.org/abs/2612.05807>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [LeanHardware\: Bringing Formal Assurance to Vibe Hardware Development from Intent to RTL via Lean 4](<https://arxiv.org/abs/2612.05355>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Extending GPU Databases with Semantic Queries over Multimodal Data](<https://arxiv.org/abs/2612.05153>) | Preprint | OpenAlex |
@@ -331,10 +335,10 @@
 | 2026‑12‑01 | [Using LLMs for market research](<https://doi.org/10.1007/s11129-026-09317-x>) | Article | OpenAlex |
 | 2026‑12‑01 | [Freehand\: The Bitter Lesson Comes to Agent Harnesses](<https://huggingface.co/papers/2612.02442>) | Paper | Hugging Face, OpenAlex |
 | 2026‑12‑01 | [ReasonGen-R1\: CoT for Autoregressive Image generation models through SFT and RL](<http://arxiv.org/abs/2505.24875>) | Article | OpenAlex |
+| 2026‑12‑01 | [From Enterprise Pipelines to Agent Context\: Distilling Compact Models for Schema Lineage](<https://arxiv.org/abs/2612.00941>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Use What Helps, Ignore What Doesn't\: Utility-Aware One-Step Diffusion for Reference-Based Super-Resolution](<https://arxiv.org/abs/2612.01952>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [SpecRouter\: Reusable Payoff Prediction for Cost-Aware Speculative Decoding](<https://arxiv.org/abs/2612.00644>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Proact-VL2\: Reinforcement Learning for Open-Ended Proactive Real-Time Streaming Interaction](<https://arxiv.org/abs/2612.01017>) | Preprint | OpenAlex |
-| 2026‑12‑01 | [From Enterprise Pipelines to Agent Context\: Distilling Compact Models for Schema Lineage](<https://arxiv.org/abs/2612.00941>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Beyond Bits\: Analog Computing for Real-Time Control](<https://doi.org/10.1145/3820506>) | Article | OpenAlex |
 | 2026‑12‑01 | [Evaluating and Improving Concept Prediction Models for Histopathological Discovery](<https://arxiv.org/abs/2612.02224v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑30 | [JARVIS-Bench\: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](<https://www.microsoft.com/en-us/research/publication/jarvis-bench-benchmarking-personal-intelligence-agents-on-long-horizon-real-user-daily-traces/>) | Publication | OpenAlex, Official page |
@@ -362,12 +366,12 @@
 | 2026‑11‑24 | [MoGe-4D\: Efficient, Flexible, and Unified Dense 4D Reconstruction and Tracking](<https://www.microsoft.com/en-us/research/publication/moge-4d-efficient-flexible-and-unified-dense-4d-reconstruction-and-tracking/>) | Publication | OpenAlex, Official page |
 | 2026‑11‑24 | [Learning from Recurrence\: Internalizing Depth-Induced Preferences in Looped Language Models](<https://www.microsoft.com/en-us/research/publication/learning-from-recurrence-internalizing-depth-induced-preferences-in-looped-language-models/>) | Publication | OpenAlex, Official page |
 | 2026‑11‑24 | [Building a Unified Inline Code Editing Model for GitHub Copilot](<https://www.microsoft.com/en-us/research/publication/building-a-unified-inline-code-editing-model-for-github-copilot/>) | Publication | Verified affiliation, Official page |
+| 2026‑11‑24 | [AGL-SKILL\: Coding Harnesses as Agentic Optimizers](<https://www.microsoft.com/en-us/research/publication/agl-skill-coding-harnesses-as-agentic-optimizers/>) | Publication | OpenAlex, Official page |
 | 2026‑11‑24 | [VoxelSlicer\: Adaptive Voxel-wise Slicer for Deformable Image Registration](<https://doi.org/10.1109/tmi.2026.3757072>) | Article | OpenAlex |
 | 2026‑11‑24 | [Sample-Efficient In-Context Adaptation via Sleep](<https://arxiv.org/abs/2611.32802>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Draft Calibration for Speculative Decoding\: Accelerating LLM Serving by Matching Draft and Target Distributions](<https://arxiv.org/abs/2611.33111>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Collaborative Language Models for Semantic IoT Data Processing\: Validation through Zero-Shot Human Activity Recognition](<https://arxiv.org/abs/2611.33411>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Auditing the Judge\: Human-Derived Bias Discovery, Quantification, and Mitigation in LLM Judges](<https://arxiv.org/abs/2611.33065>) | Preprint | OpenAlex |
-| 2026‑11‑24 | [AGL-SKILL\: Coding Harnesses as Agentic Optimizers](<https://arxiv.org/abs/2611.31794>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [Scalable and Accurate Generative Sampling of Molecular Equilibrium Ensembles](<https://www.microsoft.com/en-us/research/publication/scalable-and-accurate-generative-sampling-of-molecular-equilibrium-ensembles/>) | Publication | OpenAlex, Official page |
 | 2026‑11‑23 | [PazaBench\: Large-Scale ASR Benchmark for Low-Resource Languages in Africa](<https://www.microsoft.com/en-us/research/publication/pazabench-large-scale-asr-benchmark-for-low-resource-languages-in-africa/>) | Publication | Official page, OpenAlex |
 | 2026‑11‑23 | [Look Before You Leap\: Re-Architecting Disk-Resident Vector Search with TriVS](<https://arxiv.org/abs/2611.29948>) | Preprint | OpenAlex |
@@ -429,9 +433,9 @@
 | 2026‑11‑11 | [WordInferBench\: Can Agents Infer How to Edit from Word Document Context?](<https://www.microsoft.com/en-us/research/publication/wordinferbench-can-agents-infer-how-to-edit-from-word-document-context/>) | Publication | OpenAlex, Official page |
 | 2026‑11‑11 | [SAME\: Semantic Watermark Embedding for Open-Source Large Pretrained Models](<https://www.microsoft.com/en-us/research/publication/same-semantic-watermark-embedding-for-open-source-large-pretrained-models/>) | Publication | OpenAlex, Official page |
 | 2026‑11‑11 | [Measuring Preferred Representation in AI-generated Images with Community Scorers](<https://www.microsoft.com/en-us/research/publication/measuring-preferred-representation-in-ai-generated-images-with-community-scorers/>) | Publication | OpenAlex, Official page |
+| 2026‑11‑11 | [From Forecasting to World Modeling\: Can Temporal Foundation Models Recover Causal Response?](<https://arxiv.org/abs/2611.15009>) | Preprint | OpenAlex |
 | 2026‑11‑11 | [Terms of Care\: Designing for Participation in Data Governance by Disability Communities](<https://arxiv.org/abs/2611.15720>) | Preprint | OpenAlex |
 | 2026‑11‑11 | [Right Advice, Wrong Reasons\: How Decision and Reasoning Alignment Shape Reliance on AI Advisors](<https://arxiv.org/abs/2611.15732>) | Preprint | OpenAlex |
-| 2026‑11‑11 | [From Forecasting to World Modeling\: Can Temporal Foundation Models Recover Causal Response?](<https://arxiv.org/abs/2611.15009>) | Preprint | OpenAlex |
 | 2026‑11‑11 | [Composing Lightweight Methods on Deep Neural Network\: A Survey](<https://doi.org/10.21203/rs.3.rs-11232383/v1>) | Preprint | OpenAlex |
 | 2026‑11‑10 | [On Evaluating Performance of LLM Inference Systems](<http://arxiv.org/abs/2507.09019>) | Conference paper | OpenAlex |
 | 2026‑11‑10 | [TERM\: Target-Free Jailbreak Defense via Entropy-Guided Residual Modulation](<https://www.microsoft.com/en-us/research/publication/term-target-free-jailbreak-defense-via-entropy-guided-residual-modulation/>) | Publication | OpenAlex, Official page |

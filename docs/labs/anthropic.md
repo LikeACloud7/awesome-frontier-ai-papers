@@ -1,7 +1,7 @@
 # Anthropic Papers
 
 - Region: `US`
-- Papers: `398`
+- Papers: `401`
 - Latest: `2026-12-02`
 - [Back to README](../../README.md#anthropic)
 
@@ -26,7 +26,9 @@
 | 2026‑12‑02 | [Toward a Science of RL Dynamics\: Introducing Trait Selection Decomposition](<https://arxiv.org/abs/2612.04323>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Human-like recursion difficulty without human-like memory constraints](<https://arxiv.org/abs/2612.01176>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Accelerating open-source biomolecular models with Claude](<https://doi.org/10.64898/2026.11.29.770035>) | Preprint | OpenAlex |
+| 2026‑11‑25 | [Benign Reinforcement Learning Can Amplify Latent Backdoors](<https://arxiv.org/abs/2611.35190v1>) | Paper | Verified affiliation |
 | 2026‑11‑23 | [Uncovering Hidden Behaviours in Language Models via Limited-Parameter Finetuning](<https://arxiv.org/abs/2611.30672v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑11‑18 | [Can you make models believe false facts in the prompt?](<https://arxiv.org/abs/2611.23938v1>) | Paper | Verified affiliation |
 | 2026‑11‑15 | [Reasoning in the loop\: antibody lead optimization by probing mechanism and measurement](<https://doi.org/10.48550/arxiv.2611.19812>) | Preprint | OpenAlex |
 | 2026‑11‑13 | [Aligning AI Teams](<https://arxiv.org/abs/2611.17820v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑12 | [From More to Better\: Causal Inference and Digital Experimentation in the Age of AI](<https://arxiv.org/abs/2611.16335>) | Preprint | OpenAlex |
@@ -150,6 +152,7 @@
 | 2026‑04 | [Mythos Preview System Card](<https://www.anthropic.com/claude-mythos-preview-system-card>) | Model card | Official page |
 | 2026‑04 | [Claude Opus 4\.7 System Card](<https://anthropic.com/claude-opus-4-7-system-card>) | Model card | Official page |
 | 2026‑03‑31 | [How Australia Uses Claude\: Findings from the Anthropic Economic Index](<https://www.anthropic.com/research/how-australia-uses-claude>) | Publication | Official page |
+| 2026‑03‑31 | [Advances in Coastal Hydrodynamic and Morphodynamic Processes Under a Changing Climate](<https://doi.org/10.3390/jmse14070641>) | Article | OpenAlex |
 | 2026‑03‑24 | [Anthropic Economic Index report\: Learning curves](<https://www.anthropic.com/research/economic-index-march-2026-report>) | Research post | Official page |
 | 2026‑03‑23 | [Vibe physics\: The AI grad student](<https://www.anthropic.com/research/vibe-physics>) | Research post | Official page |
 | 2026‑03‑23 | [Long-running Claude for scientific computing](<https://www.anthropic.com/research/long-running-Claude>) | Research post | Official page |

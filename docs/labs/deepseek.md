@@ -1,8 +1,8 @@
 # DeepSeek Papers
 
 - Region: `China`
-- Papers: `58`
-- Latest: `2026-11-24`
+- Papers: `59`
+- Latest: `2026-12-03`
 - [Back to README](../../README.md#deepseek)
 
 ## No date
@@ -18,6 +18,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑03 | [Lower Cost, Better Actions\: ManipISA for Open-Weight Robot Agents](<https://arxiv.org/abs/2612.05002v1>) | Paper | Verified affiliation |
 | 2026‑11‑24 | [RubikSQL-HB\: Agentic Text-to-SQL with Knowledge in the Loop](<https://arxiv.org/abs/2611.32772>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [Openhagen Worlds\: Calibrated Environments for Measuring and Training Scientific Discovery Agents](<https://arxiv.org/abs/2611.24711v1>) | Paper | Verified affiliation |
 | 2026‑10‑07 | [StoreBench\: A Live-Commerce Environment for Evaluating and Training Autonomous Operator Agents](<https://arxiv.org/abs/2610.10942v1>) | Paper | Verified affiliation |

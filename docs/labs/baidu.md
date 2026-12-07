@@ -1,14 +1,15 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1187`
-- Latest: `2026-12-03`
+- Papers: `1188`
+- Latest: `2026-12-04`
 - [Back to README](../../README.md#baidu)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑04 | [Equal Predictive Information, Unequal Context Utilization\: Evidence Structure in Long-Context Language Models](<https://arxiv.org/abs/2612.07339>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [CARE-VLA\: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning](<https://arxiv.org/abs/2612.05148>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Bit-Aware Scaling Laws for Memory-Bounded Dense Retrieval](<https://arxiv.org/abs/2612.05551>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [PaddleOCR-VL-1\.8\: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing](<https://arxiv.org/abs/2612.04209>) | Preprint | OpenAlex |

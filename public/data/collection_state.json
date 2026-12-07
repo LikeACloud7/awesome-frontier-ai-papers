@@ -1,5 +1,5 @@
 {
-  "next_lab": 13,
+  "next_lab": 14,
   "labs": {
     "OpenAI": {
       "last_attempt": "2026-11-23",
@@ -67,7 +67,7 @@
       "since": "2024-01-01"
     },
     "ByteDance/Seed": {
-      "last_attempt": "2026-11-17",
+      "last_attempt": "2026-12-07",
       "status": "partial",
       "since": "2024-01-01"
     },

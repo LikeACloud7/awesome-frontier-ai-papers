@@ -1,8 +1,8 @@
 # MiniMax Papers
 
 - Region: `China`
-- Papers: `33`
-- Latest: `2026-11-24`
+- Papers: `35`
+- Latest: `2026-12-03`
 - [Back to README](../../README.md#minimax)
 
 ## No date
@@ -12,11 +12,13 @@
 | n\.d\. | [paper PDF](<https://github.com/MoonshotAI/TCSExam/blob/master/paper.pdf>) | Technical report | Official repo |
 | n\.d\. | [MiniMax GitHub Page](<https://github.com/MiniMax-AI/MiniMax-AI.github.io/blob/main/tts_tech_report/MiniMax_Speech.pdf>) | Technical report | Official repo |
 | n\.d\. | [MiniMax-M4 Technical Report (PDF)](<https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf>) | Technical report | Official repo |
+| n\.d\. | [Finance-Last-Exam](<https://github.com/MiniMax-AI/Finance-Last-Exam/blob/main/Finance-Last-Exam-Technical-Report.pdf>) | Technical report | Official repo |
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑03 | [MiniMax Sparse Attention 2\: Hardware-Efficient Long-Context Modeling at Frontier Scale](<https://huggingface.co/papers/2612.07395>) | Preprint | Official page, Hugging Face |
 | 2026‑11‑24 | [COHERE4D\: Training-Free Dense Surface Alignment for Coherent Metric 4D Human-Scene Reconstruction](<https://arxiv.org/abs/2611.32482>) | Preprint | OpenAlex |
 | 2026‑11‑21 | [Omni-H3-Image\: Constrained Foundation Priors Usher in a New Era of All-in-One Blind Image Restoration](<https://arxiv.org/abs/2611.28836v1>) | Paper | Verified affiliation |
 | 2026‑11‑18 | [ReMiC\: Representation-Driven Token Pruning for 3D VLMs via Minimax Hierarchical Clustering](<https://arxiv.org/abs/2611.28124v1>) | Paper | Verified affiliation |

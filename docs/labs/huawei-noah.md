@@ -1,7 +1,7 @@
 # Huawei/Noah Papers
 
 - Region: `China`
-- Papers: `4341`
+- Papers: `4345`
 - Latest: `2026-12-04`
 - [Back to README](../../README.md#huaweinoah)
 
@@ -16,10 +16,14 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2026‑12‑04 | [VecTrans\: enhancing compiler auto-vectorization through LLM-assisted code transformations](<http://arxiv.org/abs/2503.19449>) | Article | OpenAlex |
+| 2026‑12‑04 | [LIMBO\: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization](<https://arxiv.org/abs/2612.06880>) | Preprint | OpenAlex |
+| 2026‑12‑04 | [Directed Multi-Relational GCNs for Premise Selection in Lean](<https://arxiv.org/abs/2612.07376>) | Preprint | OpenAlex |
+| 2026‑12‑04 | [A Reinforcement Learning Scheduling Switching Algorithm for Joint Communication and Control of Teleoperated Industrial Robots](<https://arxiv.org/abs/2612.07211>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Fast Training, Faster Inference\: Mask-Driven Multi-Token Prediction for Speech LLMs](<https://arxiv.org/abs/2612.06192>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Test-Centric Code Generation\: Enhancing Test Diversity, Reliability, and Utilization](<https://arxiv.org/abs/2612.05192>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [FastLVU\: Fast Long-Video Understanding via Parametric Memory Retrieval](<https://arxiv.org/abs/2612.06169>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement](<https://arxiv.org/abs/2612.05648>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [Efficient Generative Video Compression with Causal Latent Modeling](<https://arxiv.org/abs/2612.05520>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [When Text Lies, Patches Don't\: Jacobian Lenses for Object Hallucination Detection in Multimodal LLMs](<https://arxiv.org/abs/2612.04517>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [VP-OBS\: Visual Token Pruning with Multi-Objective Optimal Brain Surgeon](<https://arxiv.org/abs/2612.03959>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [ReMAS\: Cross-Scenario Reusable Workflow Design for Multi-Agent Systems](<https://arxiv.org/abs/2612.03298>) | Preprint | OpenAlex |

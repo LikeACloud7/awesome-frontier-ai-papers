@@ -1,8 +1,8 @@
 # Tencent/Hunyuan Papers
 
 - Region: `China`
-- Papers: `4106`
-- Latest: `2026-12-03`
+- Papers: `4115`
+- Latest: `2026-12-04`
 - [Back to README](../../README.md#tencenthunyuan)
 
 ## No date
@@ -26,13 +26,22 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑04 | [Causal Information Minimization for Robust Multi-View Clustering](<https://doi.org/10.1109/tpami.2026.3760628>) | Article | OpenAlex |
+| 2026‑12‑04 | [Unifying Expert Distillation for Multimodal Understanding and Generation](<https://arxiv.org/abs/2612.06875>) | Preprint | OpenAlex |
+| 2026‑12‑04 | [Seeing is Not Necessary\: Rethinking the Limitation of Visual Grounding in Multimodal Reinforcement Learning with Verifiable Rewards](<https://arxiv.org/abs/2612.06700>) | Preprint | OpenAlex |
+| 2026‑12‑04 | [Post-hoc FX Registration and Rendered Verification for Audio Effect Transfer](<https://arxiv.org/abs/2612.07092>) | Preprint | OpenAlex |
+| 2026‑12‑04 | [LAMP\: Learning Agentic Multidimensional Planning for Image Editing](<https://arxiv.org/abs/2612.07127>) | Preprint | OpenAlex |
+| 2026‑12‑04 | [Fused Multi-Latent Reasoning\: Unified Multimodal Reasoning in Latent Space](<https://arxiv.org/abs/2612.07173>) | Preprint | OpenAlex |
+| 2026‑12‑04 | [HyFF\: Atomic Foundation Models on the Speed-Accuracy Frontier](<https://arxiv.org/abs/2612.07616v1>) | Paper | Verified affiliation |
+| 2026‑12‑03 | [CodeV\: Taming Video Generation via Agentic Coding](<https://huggingface.co/papers/2612.07890>) | Preprint | Official page |
 | 2026‑12‑03 | [Fast Training, Faster Inference\: Mask-Driven Multi-Token Prediction for Speech LLMs](<https://arxiv.org/abs/2612.06192>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [XPool\: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving](<https://arxiv.org/abs/2612.05921>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [WorldPrism\: 3D Consistency for Video World Models via Bidirectional Cross-Space Verification](<https://arxiv.org/abs/2612.04777>) | Preprint | OpenAlex |
-| 2026‑12‑03 | [The True Teacher Is Data\: Matching Diffusion Rollouts to Data Distributions](<https://arxiv.org/abs/2612.05783>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [VideoPkg\: Bringing Code-as-Action to Small Video Agents](<https://arxiv.org/abs/2612.06392>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [RoBlock\: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation](<https://arxiv.org/abs/2612.04890>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [MuddleBench\: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness](<https://arxiv.org/abs/2612.05041>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [TraceMetis\: Towards Agent Comprehensibility](<https://arxiv.org/abs/2612.05953v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑12‑02 | [The True Teacher Is Data\: Matching Diffusion Rollouts to Data Distributions](<https://huggingface.co/papers/2612.05783>) | Preprint | OpenAlex, Official page |
 | 2026‑12‑02 | [Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition](<https://arxiv.org/abs/2612.03742>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [DiffusionPOND\: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](<https://arxiv.org/abs/2612.03900>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [CrossIRT\: From Fragmented Agent Leaderboards to Transferable Process Signals](<https://arxiv.org/abs/2612.04148>) | Preprint | OpenAlex |
@@ -119,12 +128,12 @@
 | 2026‑11‑20 | [Hy-MT3\: More Accurate, Robust and Practical Multilingual Translation Models in the Wild](<https://arxiv.org/abs/2611.27673>) | Paper | Verified affiliation |
 | 2026‑11‑19 | [Towards Scale-Up Networking\: Challenges and Open Questions](<https://arxiv.org/abs/2611.26156>) | Preprint | OpenAlex |
 | 2026‑11‑19 | [SpecWM\: Turning Verification into Refinement for Streaming World Models](<https://arxiv.org/abs/2611.26211>) | Preprint | OpenAlex |
+| 2026‑11‑19 | [CompAct-Bench\: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks](<https://arxiv.org/abs/2611.25673>) | Preprint | OpenAlex |
 | 2026‑11‑19 | [Visualization Research on Disease Distribution of Medium-Small Span Concrete Girder Bridges during Maintenance and Operation Period Based on Traffic Digital Base Map](<https://doi.org/10.1061/9780784486948.401>) | Conference paper | OpenAlex |
 | 2026‑11‑19 | [SpatialMem\: Building Quantitative Spatial Reasoning Agents with Hierarchical Memory](<https://arxiv.org/abs/2611.25925>) | Preprint | OpenAlex |
 | 2026‑11‑19 | [PhysVAM\: Physics-oriented Future Value Action Model for Dynamic Object Manipulation](<https://arxiv.org/abs/2611.26105>) | Preprint | OpenAlex |
 | 2026‑11‑19 | [ForeSeek\: Foresight-Driven Reasoning for Long-Form Video Understanding](<https://arxiv.org/abs/2611.26024>) | Preprint | OpenAlex |
 | 2026‑11‑19 | [Duopra\: From Full-Duplex Conversation to Full-Duplex Agency](<https://arxiv.org/abs/2611.25773>) | Preprint | OpenAlex |
-| 2026‑11‑19 | [CompAct-Bench\: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks](<https://arxiv.org/abs/2611.25673>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [WeMM-Video\: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding](<https://huggingface.co/papers/2611.26409>) | Preprint | Official page, Verified affiliation, OpenAlex |
 | 2026‑11‑18 | [Accelerating Mixture of Block Attention via Dynamic Routing, KV-Centric Execution and Runtime Pipelining](<https://huggingface.co/papers/2611.26268>) | Preprint | Official page |
 | 2026‑11‑18 | [GENECraft\: A Function- and Prior-Constrained Discrete Dynamical System for Controllable Regulatory DNA Design](<https://doi.org/10.64898/2026.11.16.767190>) | Preprint | OpenAlex |

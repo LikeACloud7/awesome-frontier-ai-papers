@@ -1,8 +1,8 @@
 # Google/DeepMind Papers
 
 - Region: `US`
-- Papers: `6041`
-- Latest: `2026-12-03`
+- Papers: `6045`
+- Latest: `2026-12-04`
 - [Back to README](../../README.md#googledeepmind)
 
 ## No date
@@ -15,7 +15,10 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑04 | [Frugal-GS\: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam](<https://arxiv.org/abs/2612.06914>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [Flux Learns to Write](<https://arxiv.org/abs/2612.06439>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Perceptually-Driven Tuning of the Open Binaural Renderer](<https://arxiv.org/abs/2612.06005>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [NatureSwarm\: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems](<https://arxiv.org/abs/2612.06455>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Accelerating Metagenomics-Based Pathogen Surveillance with Agentic Algorithm Optimization](<https://doi.org/10.64898/2026.12.02.770816>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [A Geometric Analysis of Density and Amplitude Coupling in Classifier-Free Guidance](<https://arxiv.org/abs/2612.05170>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Gemini 4 Audio (Live, Live Translate) Model Card](<https://deepmind.google/models/model-cards/gemini-4-audio/>) | Model card | Official page |
@@ -96,15 +99,15 @@
 | 2026‑11‑18 | [EverydayBench\: Evaluating Satisfactory Completion of Live User-Facing Digital Work](<https://arxiv.org/abs/2611.25146>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [BuggyMLE\: Scaling Machine Learning Engineering Difficulty with Bug Injection](<https://arxiv.org/abs/2611.25088>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [Grasp in Gaussians\: Fast Monocular Reconstruction of Dynamic Hand–Object Interactions](<https://arxiv.org/abs/2604.12929>) | Conference paper | OpenAlex |
-| 2026‑11‑17 | [DCGrasp\: Distance-aware Controllable Grasp Generation](<https://arxiv.org/abs/2606.29924>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [AlphaGenome 2 predicts regulatory activity and variant effects across cell states](<https://doi.org/10.64898/2026.11.11.765857>) | Preprint | OpenAlex |
+| 2026‑11‑17 | [Harnesses That Improve Themselves\: A Unifying Framework for Self-Improving Agent Harnesses](<https://arxiv.org/abs/2611.22299>) | Preprint | OpenAlex |
+| 2026‑11‑17 | [DCGrasp\: Distance-aware Controllable Grasp Generation](<https://arxiv.org/abs/2606.29924>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [Towards Data-Efficient, Real-Time World Models](<https://arxiv.org/abs/2611.22497>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [OmniFabric\: Coherent UV Space Texture Synthesis for 3D Garment Reconstruction](<https://arxiv.org/abs/2609.30234>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [A Personalized Exercise Assistant Using Reinforcement Learning\: Results From a Large-Scale Mobile Health Randomized-Controlled Trial](<https://doi.org/10.2196/91156>) | Article | OpenAlex |
 | 2026‑11‑17 | [Worldviews in Large Language Models](<https://arxiv.org/abs/2611.22670>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [Volumetric Imaging of Advanced Modular Incoherent Scatter Radars (AMISR) Data Using Neural Network](<https://doi.org/10.1088/3049-4753/aec2ed>) | Article | OpenAlex |
 | 2026‑11‑17 | [LIC-Audit\: How Comparable Are Reported Gains in Learned Image Compression?](<https://arxiv.org/abs/2611.23419>) | Preprint | OpenAlex |
-| 2026‑11‑17 | [Harnesses That Improve Themselves\: A Unifying Framework for Self-Improving Agent Harnesses](<https://arxiv.org/abs/2611.22299>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [FVScore\: Specification-Driven Neuro-Symbolic Video Evaluation](<https://arxiv.org/abs/2611.22673>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [Efficient Nano-Optical Eye Tracking for Smart Glasses](<https://doi.org/10.1145/3829340.3842311>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [Bits, Not Boxes\: Label-Free Layer Selection for Visual Localization in VLMs](<https://arxiv.org/abs/2611.23432>) | Preprint | OpenAlex |
@@ -923,7 +926,7 @@
 | 2026‑05‑24 | [Coadaptive Value Alignment](<https://doi.org/10.65109/naik4475>) | Conference paper | OpenAlex |
 | 2026‑05‑24 | [Adaptive AV2 In-loop Filtering via Guided Neural Model with Vectorized Quantization](<https://doi.org/10.1109/iscas66217.2026.11562614>) | Conference paper | OpenAlex |
 | 2026‑05‑24 | [Active Evaluation of General Agents\: Problem Definition and Comparison of Baseline Algorithms](<https://doi.org/10.65109/pubn4692>) | Conference paper | OpenAlex |
-| 2026‑05‑23 | [Improved Bi-point Rounding Algorithms and a Golden Barrier for \\(k\\) -Median](<http://arxiv.org/abs/2210.13395>) | Article | OpenAlex |
+| 2026‑05‑23 | [Improved Bi-point Rounding Algorithms and a Golden Barrier for \\( \\boldsymbol{k} \\) -Median](<http://arxiv.org/abs/2210.13395>) | Article | OpenAlex |
 | 2026‑05‑23 | [Assessing the Operational Viability of Foundation Models for Time Series Forecasting](<https://arxiv.org/abs/2605.24381v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑05‑22 | [On the Limits of End-to-End Foundation Models\: Coordination as a Missing Primitive for Artificial General Intelligence](<https://doi.org/10.21203/rs.3.rs-9784163/v1>) | Preprint | OpenAlex |
 | 2026‑05‑22 | [How Well Do Models Follow Their Constitutions?](<https://arxiv.org/abs/2605.24229>) | Article | OpenAlex |
@@ -1898,6 +1901,7 @@
 | 2026 | [Generative AI Synthesis of Automated Interactions into a Structured Agent Briefing](<https://research.google/pubs/generative-ai-synthesis-of-automated-interactions-into-a-structured-agent-briefing/>) | Publication | Official page |
 | 2026 | [Generational differences in anthropomorphism and trust calibration for large language models](<https://research.google/pubs/generational-differences-in-anthropomorphism-and-trust-calibration-for-large-language-models/>) | Publication | Official page |
 | 2026 | [GenAI on Google Cloud\: Enterprise Generative AI Systems and AI Agents](<https://research.google/pubs/genai-on-google-cloud-enterprise-generative-ai-systems-and-ai-agents/>) | Publication | Official page |
+| 2026 | [Gemini Robotics 2\: Safety Evaluations](<https://research.google/pubs/gemini-robotics-2-safety-evaluations/>) | Publication | Official page |
 | 2026 | [GeBDA\: Building Damage Assessment as Text-Based Sequence Prediction](<https://research.google/pubs/gebda-building-damage-assessment-as-text-based-sequence-prediction/>) | Publication | Verified affiliation, Official page |
 | 2026 | [Gaze Target Estimation Anywhere with Concepts](<https://research.google/pubs/gaze-target-estimation-anywhere-with-concepts/>) | Publication | Official page, OpenAlex |
 | 2026 | [GUIDE\: A Benchmark for User Context Understanding and Assistance in GUI Workflow Videos](<https://research.google/pubs/guide-a-benchmark-for-user-context-understanding-and-assistance-in-gui-workflow-videos/>) | Publication | Official page |

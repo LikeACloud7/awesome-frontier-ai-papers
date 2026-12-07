@@ -1,8 +1,8 @@
 # Alibaba/Qwen Papers
 
 - Region: `China`
-- Papers: `4262`
-- Latest: `2026-12-03`
+- Papers: `4268`
+- Latest: `2026-12-04`
 - [Back to README](../../README.md#alibabaqwen)
 
 ## No date
@@ -20,6 +20,12 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑04 | [ReMind\: Selective Memory Access for Streaming Video Understanding](<https://arxiv.org/abs/2612.07124>) | Preprint | OpenAlex |
+| 2026‑12‑04 | [Minding in 360$^\\circ$\: Perceiving and Predicting Beyond the 2D Plane for Omni-Scene Understanding](<https://arxiv.org/abs/2612.06828>) | Preprint | OpenAlex |
+| 2026‑12‑04 | [DUAL-Med\: Dynamic Unified Aggregation of Layerwise Representations for Global-Local Medical Vision-Language Pre-training](<https://arxiv.org/abs/2612.06730>) | Preprint | OpenAlex |
+| 2026‑12‑04 | [Criterion-guided Evidence Chain Composition and Symbolic Reasoning for Parent-Child Interaction Video Assessment](<https://arxiv.org/abs/2612.06956>) | Preprint | OpenAlex |
+| 2026‑12‑04 | [CompactSkills\: From Textual Skills to Latent Steering for LLM Agents](<https://arxiv.org/abs/2612.07134>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [MobileWorld-Safety\: Benchmarking Safe and Compliant Mobile-Use Agents](<https://huggingface.co/papers/2612.07271>) | Preprint | Official page, OpenAlex |
 | 2026‑12‑03 | [TraceScope\: Tracing Failures from Evidence to Decision in Upper-GI Endoscopy](<https://arxiv.org/abs/2612.05242>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [RSInfer\: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement](<https://arxiv.org/abs/2612.05815>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [MedDM-Bench\: Multimodal Evaluation of Decision Models in Medicine](<https://arxiv.org/abs/2612.05872>) | Preprint | OpenAlex |
