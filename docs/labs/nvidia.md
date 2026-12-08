@@ -1,8 +1,8 @@
 # NVIDIA Papers
 
 - Region: `US`
-- Papers: `2383`
-- Latest: `2026-12-06`
+- Papers: `2389`
+- Latest: `2026-12-07`
 - [Back to README](../../README.md#nvidia)
 
 ## No date
@@ -17,8 +17,12 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑07 | [Predicting Adverse Outcomes in ICU Patients Following Emergency Orthopedic Surgery\: A Machine Learning Approach Using MIMIC-IV Data](<https://doi.org/10.55157/jamsa.v1i1.5>) | Article | OpenAlex |
 | 2026‑12‑06 | [A Fast Summation Method for the DFT-D3 Dispersion Correction](<https://arxiv.org/abs/2607.15103>) | Article | OpenAlex |
 | 2026‑12‑05 | [Generalized recognition of basic surgical actions enables skill assessment and vision-language-model-based surgical planning](<http://arxiv.org/abs/2603.12787>) | Article | OpenAlex |
+| 2026‑12‑05 | [LoopTransX\: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs](<https://arxiv.org/abs/2612.08874>) | Preprint | OpenAlex |
+| 2026‑12‑05 | [A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis\: Evidence From an Out-of-Distribution Aquaplanet Test](<https://arxiv.org/abs/2612.08463>) | Preprint | OpenAlex |
+| 2026‑12‑04 | [Physics-Informed Neural Operator Surrogate for FeNAND Retention Prediction](<https://arxiv.org/abs/2612.07765>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [DepthPivot\: Moving the Prefill-Decode Boundary in LLM Serving](<https://arxiv.org/abs/2612.07221>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Your 3D Tracker Can Do Better Without Retraining](<https://arxiv.org/abs/2612.04828>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [RoboLINE\: Learning Interaction-Aware Navigation from Egocentric Human Videos](<https://arxiv.org/abs/2612.06297>) | Preprint | OpenAlex |
@@ -102,6 +106,7 @@
 | 2026‑11‑21 | [Analytical Modeling and Optimal GPU Provisioning for Disaggregated LLM Inference](<https://arxiv.org/abs/2611.28760>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [Composable Soft-Prompt Distillation of RL Experts\: Toward Continual Post-Training](<https://arxiv.org/abs/2611.27376>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [Beyond outcome rewards\: Post-rationale distribution optimization for selective prediction in reasoning models](<https://arxiv.org/abs/2609.38850>) | Preprint | OpenAlex |
+| 2026‑11‑20 | [Demystifying the Autoresearch Harness\: How Context and Skills Shape Self-Evolving Agents](<https://arxiv.org/abs/2611.28244>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [Granary-v2\: Scalable Multilingual Speech Data Curation for Predictable and Controllable Model Outputs](<https://arxiv.org/abs/2611.28248v1>) | Paper | Verified affiliation |
 | 2026‑11‑19 | [SiliconGym\: A Versatile Reinforcement Learning Environment for Agentic EDA](<https://arxiv.org/abs/2611.25658>) | Preprint | OpenAlex |
 | 2026‑11‑19 | [Posterior Matching Distillation](<https://arxiv.org/abs/2611.26629>) | Preprint | OpenAlex |
@@ -115,7 +120,9 @@
 | 2026‑11‑18 | [Learning spatial cellular state through 3D reconstruction of the cell](<https://doi.org/10.64898/2026.11.09.765489>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [Beyond Rigid Bodies × Newton for Robotics\: Open GPU Physics, Differentiable Simulation, and Multi-Solver Ecosystems for Physical AI and Embodied Robotics](<https://doi.org/10.1145/3829341.3850007>) | Conference paper | OpenAlex |
 | 2026‑11‑18 | [NarrowSpec\: Draft Hidden Width Need Not Match the Target in Speculative Decoding](<https://arxiv.org/abs/2611.23835v1>) | Paper | Verified affiliation |
+| 2026‑11‑17 | [QDA\: Closed-Loop LLM Quantization Design with Agents](<https://arxiv.org/abs/2611.23388>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [PureLight\: Learning Complex Luminaires with Light Tracing](<https://arxiv.org/abs/2606.04319>) | Conference paper | OpenAlex |
+| 2026‑11‑17 | [NVIDIA Kumo Tabular\: Pushing the Accuracy-Efficiency Frontier for Tabular Prediction](<https://arxiv.org/abs/2611.23001v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑17 | [VITAL\: A Framework for Validating Agentic AI in Pharmaceutical Drug Development and Clinical Trial Operations](<https://arxiv.org/abs/2611.22973>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [Procedural Neural Shading of Mesoscale Detail](<https://doi.org/10.1145/3829340.3842341>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [Physics-guided deep learning for high resolution X-ray free-electron laser imaging](<https://arxiv.org/abs/2605.01543>) | Article | OpenAlex |
@@ -124,7 +131,6 @@
 | 2026‑11‑17 | [GLOSS\: Geometric Local Self-Similarity Learning for Faithful Reference-Guided Texture Fill](<https://arxiv.org/abs/2608.25461>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [FlowLoops\: Robustly Extracting Descriptive Curve Networks from Standard Triangle Meshes](<https://doi.org/10.1145/3829340.3842235>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [A Compilation Model for Divergent Parallel Workloads](<https://arxiv.org/abs/2611.22183>) | Preprint | OpenAlex |
-| 2026‑11‑17 | [NVIDIA Kumo Tabular\: Pushing the Accuracy-Efficiency Frontier for Tabular Prediction](<https://arxiv.org/abs/2611.23001v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑17 | [Where the Tokens Go\: Heat, Entropy and Error in Agentic Coding](<https://arxiv.org/abs/2611.23375v1>) | Paper | Verified affiliation |
 | 2026‑11‑17 | [FailureGen\: Scalable Robot Failure Data Generation with World Models](<https://arxiv.org/abs/2611.22367v1>) | Paper | Verified affiliation |
 | 2026‑11‑16 | [ViRA\: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization](<https://arxiv.org/abs/2611.21605v1>) | Paper | Verified affiliation, OpenAlex |

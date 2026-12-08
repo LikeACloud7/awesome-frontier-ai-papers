@@ -1,8 +1,8 @@
 # ByteDance/Seed Papers
 
 - Region: `China`
-- Papers: `2026`
-- Latest: `2026-12-03`
+- Papers: `2028`
+- Latest: `2026-12-07`
 - [Back to README](../../README.md#bytedanceseed)
 
 ## No date
@@ -17,6 +17,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑07 | [Building a Contract-Guided Agent for Big Data at ByteDance\: Evidence, Plans, and Verified Outcomes](<https://arxiv.org/abs/2612.10222v1>) | Paper | Verified affiliation |
 | 2026‑12‑03 | [Flux Learns to Write](<https://arxiv.org/abs/2612.06439>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Thermal-aware floorplanning\: A graph convolutional network and dueling deep Q-network-based approach](<https://doi.org/10.1016/j.mejo.2026.107632>) | Article | OpenAlex |
 | 2026‑12‑03 | [KACoBench\: Kernel-Algorithm Co-Optimization for Neural Network Inference](<https://arxiv.org/abs/2612.05286>) | Preprint | OpenAlex |
@@ -72,6 +73,7 @@
 | 2026‑11‑06 | [DAC-MACE\: Context-Conditioned Expert Routing for Compact Scene Coordinate Regression in Camera Relocalization](<https://arxiv.org/abs/2611.10263>) | Preprint | OpenAlex |
 | 2026‑11‑06 | [Cross-Layer TopK\: Dynamically Allocating Sparsity Across Layers in Transcoders](<https://arxiv.org/abs/2611.09233v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑05 | [Training-Free Predictive Spatio-Temporal Token Pruning for Few-Step Autoregressive Video Diffusion](<https://seed.bytedance.com/en/research/training-free-predictive-spatio-temporal-token-pruning-for-few-step-autoregressive-video-diffusion>) | Publication | OpenAlex, Official page |
+| 2026‑11‑05 | [SMP Challenge - Social Media Popularity Prediction for Images and Videos](<https://doi.org/10.1145/3767308.3838606>) | Conference paper | OpenAlex |
 | 2026‑11‑05 | [Semantic-Embedded Bitstream\: An INR-based Image Compression Framework Supporting Instant Editing](<https://doi.org/10.1145/3767308.3835875>) | Conference paper | OpenAlex |
 | 2026‑11‑05 | [Render Structure Uncertainty for HTML Repair in MLLM-based UI-to-Code Generation](<https://dash.harvard.edu/handle/1/42763438>) | Conference paper | OpenAlex |
 | 2026‑11‑05 | [DiagDBench\: Evaluating Agentic LLMs on Interactive Database Diagnosis and Anomaly Remediation](<https://arxiv.org/abs/2611.07339>) | Preprint | OpenAlex |

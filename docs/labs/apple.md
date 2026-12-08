@@ -1,15 +1,17 @@
 # Apple Papers
 
 - Region: `US`
-- Papers: `1598`
-- Latest: `2026-12-05`
+- Papers: `1600`
+- Latest: `2026-12-07`
 - [Back to README](../../README.md#apple)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑07 | [Rubrics as Privileged Information for Open-Ended Generation](<https://machinelearning.apple.com/research/rubrics-privileged-information>) | Publication | Official page |
 | 2026‑12‑05 | [CoRe\: Jointly Learning Contextual Representations for Understanding and Generation](<https://machinelearning.apple.com/research/core-contextual-representations>) | Publication | Official page |
+| 2026‑12‑04 | [PIVOT\: A Unified Agentic Framework for Streaming Long-Video Understanding](<https://arxiv.org/abs/2612.07981>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Points That Matter\: Informative Point Selection for Training-Free Referring Segmentation](<https://machinelearning.apple.com/research/informative-point-selection>) | Publication | Official page |
 | 2026‑12‑03 | [HyperTransport\: Amortized Conditioning of T2I Generative Models](<https://machinelearning.apple.com/research/hypertransport-amortized-conditioning>) | Publication | Official page |
 | 2026‑12‑03 | [FastFrames\: Video Generation at Interactive Latency](<https://machinelearning.apple.com/research/fastframes-video-generation>) | Publication | Official page |

@@ -1,8 +1,8 @@
 # Google/DeepMind Papers
 
 - Region: `US`
-- Papers: `6045`
-- Latest: `2026-12-04`
+- Papers: `6053`
+- Latest: `2026-12-07`
 - [Back to README](../../README.md#googledeepmind)
 
 ## No date
@@ -15,10 +15,15 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑07 | [Predicting Transcriptional Responses to Diverse Perturbations with CellGemma](<https://doi.org/10.64898/2026.12.02.770332>) | Preprint | OpenAlex |
+| 2026‑12‑04 | [prompt2adapter\: From a Task Description to a System 1\.5 Adapter](<https://arxiv.org/abs/2612.08325>) | Preprint | OpenAlex |
+| 2026‑12‑04 | [Learning Individualized Dose Rules from Delayed Outcomes with Auxiliary Guidance](<https://arxiv.org/abs/2612.07443>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [Frugal-GS\: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam](<https://arxiv.org/abs/2612.06914>) | Preprint | OpenAlex |
+| 2026‑12‑04 | [CreativeTrace\: Benchmarking the Provenance of Ideas in Long Multi-Party Deliberation](<https://arxiv.org/abs/2612.08376>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Flux Learns to Write](<https://arxiv.org/abs/2612.06439>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Perceptually-Driven Tuning of the Open Binaural Renderer](<https://arxiv.org/abs/2612.06005>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [NatureSwarm\: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems](<https://arxiv.org/abs/2612.06455>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [Building New York City with Agents](<https://arxiv.org/abs/2612.07444>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Accelerating Metagenomics-Based Pathogen Surveillance with Agentic Algorithm Optimization](<https://doi.org/10.64898/2026.12.02.770816>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [A Geometric Analysis of Density and Amplitude Coupling in Classifier-Free Guidance](<https://arxiv.org/abs/2612.05170>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Gemini 4 Audio (Live, Live Translate) Model Card](<https://deepmind.google/models/model-cards/gemini-4-audio/>) | Model card | Official page |
@@ -98,11 +103,11 @@
 | 2026‑11‑18 | [Infer3D\: Inverse Generative Modeling Enables Robust 3D Reconstruction](<https://arxiv.org/abs/2611.25061>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [EverydayBench\: Evaluating Satisfactory Completion of Live User-Facing Digital Work](<https://arxiv.org/abs/2611.25146>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [BuggyMLE\: Scaling Machine Learning Engineering Difficulty with Bug Injection](<https://arxiv.org/abs/2611.25088>) | Preprint | OpenAlex |
+| 2026‑11‑17 | [Towards Data-Efficient, Real-Time World Models](<https://arxiv.org/abs/2611.22497>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [Grasp in Gaussians\: Fast Monocular Reconstruction of Dynamic Hand–Object Interactions](<https://arxiv.org/abs/2604.12929>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [AlphaGenome 2 predicts regulatory activity and variant effects across cell states](<https://doi.org/10.64898/2026.11.11.765857>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [Harnesses That Improve Themselves\: A Unifying Framework for Self-Improving Agent Harnesses](<https://arxiv.org/abs/2611.22299>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [DCGrasp\: Distance-aware Controllable Grasp Generation](<https://arxiv.org/abs/2606.29924>) | Conference paper | OpenAlex |
-| 2026‑11‑17 | [Towards Data-Efficient, Real-Time World Models](<https://arxiv.org/abs/2611.22497>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [OmniFabric\: Coherent UV Space Texture Synthesis for 3D Garment Reconstruction](<https://arxiv.org/abs/2609.30234>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [A Personalized Exercise Assistant Using Reinforcement Learning\: Results From a Large-Scale Mobile Health Randomized-Controlled Trial](<https://doi.org/10.2196/91156>) | Article | OpenAlex |
 | 2026‑11‑17 | [Worldviews in Large Language Models](<https://arxiv.org/abs/2611.22670>) | Preprint | OpenAlex |
@@ -116,6 +121,7 @@
 | 2026‑11‑15 | [AutoHoney\: Automating, Deploying and Evaluating Scheming Honeypots Across Production Codebases](<https://deepmind.google/research/publications/249748/>) | Publication | Official page |
 | 2026‑11‑15 | [The Flip Test\: Video World Models Fail to Learn the World State](<https://arxiv.org/abs/2611.19822>) | Preprint | OpenAlex |
 | 2026‑11‑15 | [EvoMem3D\: Adaptive-Depth Temporal Representation Memory for Multi-Camera 3D Detection](<https://arxiv.org/abs/2611.20241>) | Preprint | OpenAlex |
+| 2026‑11‑15 | [EfficientSkill\: Learning Skills for Token-Efficient Multi-Turn Agents](<https://arxiv.org/abs/2611.19823>) | Preprint | OpenAlex |
 | 2026‑11‑14 | [Tuned Fitness Landscapes for Benchmarking Model-Guided Protein Design](<https://doi.org/10.1093/genetics/iyag313>) | Article | OpenAlex |
 | 2026‑11‑14 | [Survival modeling on synthetic post-HCT data\: validation and equity-aware evaluation from a CIBMTR–Kaggle data science competition](<https://doi.org/10.1186/s12911-026-03925-z>) | Article | OpenAlex |
 | 2026‑11‑14 | [Break the Window\: Decomposing Webpages into Spatial Workspaces in XR](<https://doi.org/10.1145/3822517.3848666>) | Conference paper | OpenAlex |
@@ -1902,6 +1908,7 @@
 | 2026 | [Generational differences in anthropomorphism and trust calibration for large language models](<https://research.google/pubs/generational-differences-in-anthropomorphism-and-trust-calibration-for-large-language-models/>) | Publication | Official page |
 | 2026 | [GenAI on Google Cloud\: Enterprise Generative AI Systems and AI Agents](<https://research.google/pubs/genai-on-google-cloud-enterprise-generative-ai-systems-and-ai-agents/>) | Publication | Official page |
 | 2026 | [Gemini Robotics 2\: Safety Evaluations](<https://research.google/pubs/gemini-robotics-2-safety-evaluations/>) | Publication | Official page |
+| 2026 | [Gemini Robotics 2 brings whole body intelligence to robots](<https://research.google/pubs/gemini-robotics-2-brings-whole-body-intelligence-to-robots/>) | Publication | Official page |
 | 2026 | [GeBDA\: Building Damage Assessment as Text-Based Sequence Prediction](<https://research.google/pubs/gebda-building-damage-assessment-as-text-based-sequence-prediction/>) | Publication | Verified affiliation, Official page |
 | 2026 | [Gaze Target Estimation Anywhere with Concepts](<https://research.google/pubs/gaze-target-estimation-anywhere-with-concepts/>) | Publication | Official page, OpenAlex |
 | 2026 | [GUIDE\: A Benchmark for User Context Understanding and Assistance in GUI Workflow Videos](<https://research.google/pubs/guide-a-benchmark-for-user-context-understanding-and-assistance-in-gui-workflow-videos/>) | Publication | Official page |
@@ -1980,6 +1987,7 @@
 | 2026 | [CATWILD\: Compiler Autotuning For TPU workloads in the Wild](<https://research.google/pubs/catwild-compiler-autotuning-for-tpu-workloads-in-the-wild/>) | Publication | Official page |
 | 2026 | [CAFE(S)\: Your Agent Is Only as Good as Its Context](<https://research.google/pubs/cafes-your-agent-is-only-as-good-as-its-context/>) | Publication | OpenAlex, Official page |
 | 2026 | [Building the Global Backbone of the Agentic Web](<https://research.google/pubs/building-the-global-backbone-of-the-agentic-web/>) | Publication | Official page |
+| 2026 | [Building Resilient Machine Learning-Based Systems Through Uncertainty Quantification](<https://research.google/pubs/building-resilient-machine-learning-based-systems-through-uncertainty-quantification/>) | Publication | Official page |
 | 2026 | [Bug Hunting on Gemini Spark](<https://research.google/pubs/bug-hunting-on-gemini-spark/>) | Publication | Official page |
 | 2026 | [Bridging the Dimensionality Gap\: A Taxonomy and Survey of 2D Vision Model Adaptation for 3D Analysis](<https://research.google/pubs/bridging-the-dimensionality-gap-a-taxonomy-and-survey-of-2d-vision-model-adaptation-for-3d-analysis-2/>) | Publication | Official page |
 | 2026 | [Breaking the O(N^2) Barrier\: AI-Assisted Linear-Time Formal Verification of Deep Pipeline Buffers](<https://research.google/pubs/breaking-the-on2-barrier-ai-assisted-linear-time-formal-verification-of-deep-pipeline-buffers/>) | Publication | Official page |

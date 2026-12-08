@@ -81,7 +81,6 @@
 | 2025‑12‑05 | [SCAIL\: Towards Studio-Grade Character Animation via In-Context Learning of 3D-Consistent Pose Representations](<https://huggingface.co/papers/2512.05905>) | Technical report | Official page |
 | 2025‑12‑05 | [Delving into Latent Spectral Biasing of Video VAEs for Superior Diffusability](<https://arxiv.org/abs/2512.05394>) | Paper | Verified affiliation, OpenAlex |
 | 2025‑12‑03 | [Evaluating Hydro-Science and Engineering Knowledge of Large Language Models](<http://arxiv.org/abs/2512.03672>) | Preprint | OpenAlex |
-| 2025‑11‑13 | [Generalizing Graph Transformers Across Diverse Graphs and Tasks via Pre-Training](<https://doi.org/10.1109/tkde.2025.3632394>) | Article | OpenAlex |
 | 2025‑11‑13 | [Debiased Dual-Invariant Defense for Adversarially Robust Person Re-Identification](<https://arxiv.org/abs/2511.09933v1>) | Paper | Verified affiliation |
 | 2025‑11‑11 | [UI2Code^N\: UI-to-Code Generation as Interactive Visual Optimization](<https://arxiv.org/abs/2511.08195>) | Paper | Verified affiliation, OpenAlex |
 | 2025‑11‑09 | [WebVIA\: A Web-based Vision-Language Agentic Framework for Interactive and Verifiable UI-to-Code Generation](<https://arxiv.org/abs/2511.06251>) | Paper | Verified affiliation, OpenAlex |
@@ -160,6 +159,7 @@
 | 2024‑08‑12 | [CogVideoX\: Text-to-Video Diffusion Models with An Expert Transformer](<https://arxiv.org/abs/2408.06072>) | Paper | Verified affiliation |
 | 2024‑08‑02 | [A Survey on Self-play Methods in Reinforcement Learning](<http://arxiv.org/abs/2408.01072>) | Preprint | OpenAlex |
 | 2024‑07‑08 | [Precise measurement of chiral spectrum in the ultraviolet band using weak measurement and a deep neural network model](<https://doi.org/10.1364/ol.527631>) | Article | OpenAlex |
+| 2024‑07‑04 | [Generalizing Graph Transformers Across Diverse Graphs and Tasks via Pre-training](<https://arxiv.org/abs/2407.03953v4>) | Paper | OpenAlex, Verified affiliation |
 | 2024‑07‑04 | [Benchmarking Complex Instruction-Following with Multiple Constraints Composition](<http://arxiv.org/abs/2407.03978>) | Preprint | OpenAlex |
 | 2024‑06‑26 | [Data imbalance in cardiac health diagnostics using CECG-GAN](<https://doi.org/10.1038/s41598-024-65619-8>) | Article | OpenAlex |
 | 2024‑06‑24 | [AutoDetect\: Towards a Unified Framework for Automated Weakness Detection in Large Language Models](<http://arxiv.org/abs/2406.16714>) | Preprint | OpenAlex |

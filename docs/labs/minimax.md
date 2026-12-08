@@ -1,7 +1,7 @@
 # MiniMax Papers
 
 - Region: `China`
-- Papers: `35`
+- Papers: `36`
 - Latest: `2026-12-03`
 - [Back to README](../../README.md#minimax)
 
@@ -10,9 +10,10 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | n\.d\. | [paper PDF](<https://github.com/MoonshotAI/TCSExam/blob/master/paper.pdf>) | Technical report | Official repo |
+| n\.d\. | [MiniMax Code Technical Report (PDF)](<https://github.com/MiniMax-AI/minimax-code/blob/main/docs/MiniMax_Code_Technical_Report.pdf>) | Technical report | Official repo |
 | n\.d\. | [MiniMax GitHub Page](<https://github.com/MiniMax-AI/MiniMax-AI.github.io/blob/main/tts_tech_report/MiniMax_Speech.pdf>) | Technical report | Official repo |
+| n\.d\. | [Requires harbor = 0\.25\.0 (Linux Docker or macOS OrbStack for dynamic egress control)](<https://github.com/MiniMax-AI/Finance-Last-Exam/blob/main/Finance-Last-Exam-Technical-Report.pdf>) | Technical report | Official repo |
 | n\.d\. | [MiniMax-M4 Technical Report (PDF)](<https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf>) | Technical report | Official repo |
-| n\.d\. | [Finance-Last-Exam](<https://github.com/MiniMax-AI/Finance-Last-Exam/blob/main/Finance-Last-Exam-Technical-Report.pdf>) | Technical report | Official repo |
 
 ## 2026
 
