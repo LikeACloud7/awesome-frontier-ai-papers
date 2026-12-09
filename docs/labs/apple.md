@@ -1,7 +1,7 @@
 # Apple Papers
 
 - Region: `US`
-- Papers: `1600`
+- Papers: `1601`
 - Latest: `2026-12-07`
 - [Back to README](../../README.md#apple)
 
@@ -10,11 +10,10 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2026‑12‑07 | [Rubrics as Privileged Information for Open-Ended Generation](<https://machinelearning.apple.com/research/rubrics-privileged-information>) | Publication | Official page |
-| 2026‑12‑05 | [CoRe\: Jointly Learning Contextual Representations for Understanding and Generation](<https://machinelearning.apple.com/research/core-contextual-representations>) | Publication | Official page |
+| 2026‑12‑07 | [PhotoPeel\: Decomposing Photos into Multiple Layers](<https://arxiv.org/abs/2612.11925>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [PIVOT\: A Unified Agentic Framework for Streaming Long-Video Understanding](<https://arxiv.org/abs/2612.07981>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Points That Matter\: Informative Point Selection for Training-Free Referring Segmentation](<https://machinelearning.apple.com/research/informative-point-selection>) | Publication | Official page |
 | 2026‑12‑03 | [HyperTransport\: Amortized Conditioning of T2I Generative Models](<https://machinelearning.apple.com/research/hypertransport-amortized-conditioning>) | Publication | Official page |
-| 2026‑12‑03 | [FastFrames\: Video Generation at Interactive Latency](<https://machinelearning.apple.com/research/fastframes-video-generation>) | Publication | Official page |
 | 2026‑12‑03 | [DStreamer\: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR](<https://arxiv.org/abs/2612.04814>) | Paper | Verified affiliation |
 | 2026‑12‑01 | [Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning](<https://arxiv.org/abs/2612.02448>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [TranscribePsy-250M\: Pareto-Optimal Multilingual Speech Recognition for On-Device Use](<https://arxiv.org/abs/2612.01891v1>) | Paper | Verified affiliation |
@@ -25,6 +24,7 @@
 | 2026‑11‑25 | [Tune for Retention, Not Just Gain\: SFT Forgets Far Less than You Think](<https://arxiv.org/abs/2611.34579>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [Starlight\: Predicting Design Ranking Reversals in an Autonomous Cars from Measured Steering Gains](<https://doi.org/10.21203/rs.3.rs-11830339/v1>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [Statistically Optimal and Near Linear Time Hypothesis Selection](<https://machinelearning.apple.com/research/optimal-hypothesis-selection>) | Publication | Official page, OpenAlex |
+| 2026‑11‑23 | [CoRe\: Jointly Learning Contextual Representations for Understanding and Generation](<https://machinelearning.apple.com/research/core-contextual-representations>) | Publication | Official page, OpenAlex |
 | 2026‑11‑23 | [BRAG\: Bayesian Retrieval Augmented Generation](<https://arxiv.org/abs/2611.31656v1>) | Paper | Verified affiliation |
 | 2026‑11‑22 | [Who Makes the Decision? Auditing an Agentic LLM Pipeline for Illicit Cryptocurrency Transaction Monitoring](<https://arxiv.org/abs/2611.29829>) | Preprint | OpenAlex |
 | 2026‑11‑21 | [Population-Based Post-Training for Large Language Models](<https://arxiv.org/abs/2611.29014>) | Preprint | OpenAlex |
@@ -33,8 +33,9 @@
 | 2026‑11‑18 | [Bridging vision-language reasoning and learned control for legged navigation in the wild](<https://doi.org/10.1126/scirobotics.aee1549>) | Article | OpenAlex |
 | 2026‑11‑18 | [Fill-Distance-Guided Active Learning for Causal Function Recovery under Network Interference](<https://arxiv.org/abs/2611.24143>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [Exemplarism for the AI age](<https://doi.org/10.1007/s43681-026-01456-x>) | Article | OpenAlex |
+| 2026‑11‑17 | [FastFrames\: Video Generation at Interactive Latency](<https://machinelearning.apple.com/research/fastframes-video-generation>) | Publication | Official page, OpenAlex |
 | 2026‑11‑15 | [Where Should LLM Agents Adapt at Test Time? In Context, in Weights, or Both](<https://arxiv.org/abs/2611.19700>) | Preprint | OpenAlex |
-| 2026‑11‑14 | [HospitalBench\: Diagnosing Where and Why Embodied Agents Fail on Long Hospital Task Chains](<https://arxiv.org/abs/2611.19274v1>) | Paper | Verified affiliation |
+| 2026‑11‑14 | [HospitalBench\: Diagnosing Where and Why Embodied Agents Fail on Long Hospital Task Chains](<https://arxiv.org/abs/2611.19274v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑13 | [SpecRelay\: Amortize or Avoid the Round Trip in Edge-Cloud Speculative Decoding](<https://arxiv.org/abs/2611.18963>) | Preprint | OpenAlex |
 | 2026‑11‑12 | [Theoretical Limits of Language Model Alignment](<https://machinelearning.apple.com/research/theoretical-limits-alignment>) | Publication | Official page |
 | 2026‑11‑12 | [Split-and-Scale Latent 3D Representations](<https://machinelearning.apple.com/research/split-scale-latent-3d>) | Publication | Verified affiliation, Official page |
@@ -45,7 +46,7 @@
 | 2026‑11‑10 | [Weighted State Souping for Efficient Long-Context Retrieval](<https://machinelearning.apple.com/research/weighted-state-souping>) | Publication | Official page |
 | 2026‑11‑10 | [Toward a Theory of Evaluability](<https://machinelearning.apple.com/research/theory-evaluability>) | Publication | Official page |
 | 2026‑11‑10 | [On the Importance of Gating\: Memorization vs\. In-Context Learning in State Space Models](<https://machinelearning.apple.com/research/gating-memorization-in-context>) | Publication | Official page |
-| 2026‑11‑10 | [OmniDiMM\: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling](<https://machinelearning.apple.com/research/omnidimm-multimodal-modeling>) | Publication | Official page |
+| 2026‑11‑10 | [OmniDiMM\: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling](<https://machinelearning.apple.com/research/omnidimm-multimodal-modeling>) | Publication | Official page, OpenAlex |
 | 2026‑11‑10 | [Evaluating the Evaluators\: Investigating LLM Judges for Personalized Writing Style Assessment](<https://machinelearning.apple.com/research/evaluating-evaluators-llm-judges>) | Publication | Official page |
 | 2026‑11‑10 | [Complexity of Differentially Private Selection via Federated APIs](<https://machinelearning.apple.com/research/differentially-private-selection>) | Publication | Official page |
 | 2026‑11‑10 | [EngineAgent\: Agentizing On-Device LLM Inference Engines with Inference Stack Hierarchy Awareness and Hardware Abilities](<https://arxiv.org/abs/2611.14356>) | Preprint | OpenAlex |

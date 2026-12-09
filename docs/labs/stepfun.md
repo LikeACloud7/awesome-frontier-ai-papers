@@ -19,7 +19,7 @@
 |---|---|---|---|
 | 2026‑12‑03 | [PRProducer\: Automated Video Creation with a Human-Like Creative Workflow](<https://arxiv.org/abs/2612.05608>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [Sleep-Time Training\: From Deployment Experience to Persistent Agent Improvement](<https://arxiv.org/abs/2611.39784>) | Preprint | OpenAlex |
-| 2026‑11‑27 | [AutoAlphaBench\: Can an Agent Find Alpha that Survives the Future?](<https://arxiv.org/abs/2611.37610v1>) | Paper | Verified affiliation |
+| 2026‑11‑27 | [AutoAlphaBench\: Can an Agent Find Alpha that Survives the Future?](<https://arxiv.org/abs/2611.37610v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑25 | [Routing and Cache Retention for Multi-Turn LLM Inference\: Theory and Implementation](<https://arxiv.org/abs/2611.34584>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [GHC\:Expanding Residual Interfaces in Hyper-Connections](<https://arxiv.org/abs/2611.31350>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [ArcTrace\: Black-Box Ownership Verification of LLM-Based Forecasting Models via Learned Numeric Preferences](<https://doi.org/10.21203/rs.3.rs-11528359/v1>) | Preprint | OpenAlex |

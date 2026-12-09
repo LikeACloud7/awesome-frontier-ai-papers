@@ -1,8 +1,8 @@
 # OpenAI Papers
 
 - Region: `US`
-- Papers: `558`
-- Latest: `2026-12-02`
+- Papers: `560`
+- Latest: `2026-12-05`
 - [Back to README](../../README.md#openai)
 
 ## No date
@@ -19,6 +19,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑05 | [Characterizing and Detecting Harassment in Social Virtual Reality](<https://arxiv.org/abs/2612.09253>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [The demand for frontier intelligence](<https://openai.com/index/the-demand-for-frontier-intelligence>) | Research post | Official page |
 | 2026‑12‑02 | [Toward a Science of RL Dynamics\: Introducing Trait Selection Decomposition](<https://arxiv.org/abs/2612.04323>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Treatment Allocation Under Uncertain Costs](<https://arxiv.org/abs/2103.11066>) | Article | OpenAlex |
@@ -36,6 +37,7 @@
 | 2026‑11‑12 | [From More to Better\: Causal Inference and Digital Experimentation in the Age of AI](<https://arxiv.org/abs/2611.16335>) | Preprint | OpenAlex |
 | 2026‑11‑12 | [Gradient-Guided Hardware-Native MIXFP4](<https://arxiv.org/abs/2611.18769>) | Preprint | OpenAlex |
 | 2026‑11‑10 | [Deep Personalization\: Continuous Context Observation for Local Proactive Agents](<https://arxiv.org/abs/2611.13457>) | Preprint | OpenAlex |
+| 2026‑11‑10 | [The Rebundling of Freelance Work in the AI Age](<https://arxiv.org/abs/2611.14708>) | Preprint | OpenAlex |
 | 2026‑11‑10 | [Brains Get a Causal Boost, Bots on Call Any Creative Ideas?](<https://doi.org/10.1257/rct.20213>) | Study registration | OpenAlex |
 | 2026‑11‑10 | [AI-assisted search for self-compressing gigawatt subcycle field waveforms](<https://arxiv.org/abs/2611.14672>) | Preprint | OpenAlex |
 | 2026‑11‑09 | [Control Room\: A central system to track and stop model workloads across our research infrastructure](<https://openai.com/index/control-room>) | Research post | Official page |

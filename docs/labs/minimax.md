@@ -1,8 +1,8 @@
 # MiniMax Papers
 
 - Region: `China`
-- Papers: `36`
-- Latest: `2026-12-03`
+- Papers: `40`
+- Latest: `2026-12-06`
 - [Back to README](../../README.md#minimax)
 
 ## No date
@@ -10,6 +10,7 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | n\.d\. | [paper PDF](<https://github.com/MoonshotAI/TCSExam/blob/master/paper.pdf>) | Technical report | Official repo |
+| n\.d\. | [Resume the same workspace session later by thread\.id](<https://github.com/MiniMax-AI/minimax-code/blob/main/docs/MiniMax_Code_Technical_Report_ZH.pdf>) | Technical report | Official repo |
 | n\.d\. | [MiniMax Code Technical Report (PDF)](<https://github.com/MiniMax-AI/minimax-code/blob/main/docs/MiniMax_Code_Technical_Report.pdf>) | Technical report | Official repo |
 | n\.d\. | [MiniMax GitHub Page](<https://github.com/MiniMax-AI/MiniMax-AI.github.io/blob/main/tts_tech_report/MiniMax_Speech.pdf>) | Technical report | Official repo |
 | n\.d\. | [Requires harbor = 0\.25\.0 (Linux Docker or macOS OrbStack for dynamic egress control)](<https://github.com/MiniMax-AI/Finance-Last-Exam/blob/main/Finance-Last-Exam-Technical-Report.pdf>) | Technical report | Official repo |
@@ -19,7 +20,10 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
-| 2026‑12‑03 | [MiniMax Sparse Attention 2\: Hardware-Efficient Long-Context Modeling at Frontier Scale](<https://huggingface.co/papers/2612.07395>) | Preprint | Official page, Hugging Face |
+| 2026‑12‑06 | [MiniMax-M4\: Scaling Model Intelligence Under Compute Constraints](<https://huggingface.co/papers/2612.11484>) | Preprint | Official page, Hugging Face |
+| 2026‑12‑06 | [MGraph\: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training](<https://huggingface.co/papers/2612.11421>) | Preprint | Official page |
+| 2026‑12‑06 | [Finance Last Exam\: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?](<https://huggingface.co/papers/2612.10511>) | Preprint | Official page |
+| 2026‑12‑03 | [MiniMax Sparse Attention 2\: Hardware-Efficient Long-Context Modeling at Frontier Scale](<https://huggingface.co/papers/2612.07395>) | Preprint | Official page, Hugging Face, OpenAlex |
 | 2026‑11‑24 | [COHERE4D\: Training-Free Dense Surface Alignment for Coherent Metric 4D Human-Scene Reconstruction](<https://arxiv.org/abs/2611.32482>) | Preprint | OpenAlex |
 | 2026‑11‑21 | [Omni-H3-Image\: Constrained Foundation Priors Usher in a New Era of All-in-One Blind Image Restoration](<https://arxiv.org/abs/2611.28836v1>) | Paper | Verified affiliation |
 | 2026‑11‑18 | [ReMiC\: Representation-Driven Token Pruning for 3D VLMs via Minimax Hierarchical Clustering](<https://arxiv.org/abs/2611.28124v1>) | Paper | Verified affiliation |

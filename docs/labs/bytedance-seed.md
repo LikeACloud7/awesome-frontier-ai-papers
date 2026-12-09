@@ -1,7 +1,7 @@
 # ByteDance/Seed Papers
 
 - Region: `China`
-- Papers: `2028`
+- Papers: `2034`
 - Latest: `2026-12-07`
 - [Back to README](../../README.md#bytedanceseed)
 
@@ -17,28 +17,34 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
-| 2026‑12‑07 | [Building a Contract-Guided Agent for Big Data at ByteDance\: Evidence, Plans, and Verified Outcomes](<https://arxiv.org/abs/2612.10222v1>) | Paper | Verified affiliation |
+| 2026‑12‑07 | [Building a Contract-Guided Agent for Big Data at ByteDance\: Evidence, Plans, and Verified Outcomes](<https://arxiv.org/abs/2612.10222v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑12‑04 | [When to Write, Revise, and Retire\: Asset Lifecycle Management for LLM Agents](<https://arxiv.org/abs/2612.08291>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Flux Learns to Write](<https://arxiv.org/abs/2612.06439>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Thermal-aware floorplanning\: A graph convolutional network and dueling deep Q-network-based approach](<https://doi.org/10.1016/j.mejo.2026.107632>) | Article | OpenAlex |
 | 2026‑12‑03 | [KACoBench\: Kernel-Algorithm Co-Optimization for Neural Network Inference](<https://arxiv.org/abs/2612.05286>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [NativeFOA\: Representation, Editing, and Benchmarking for Spatial Audio](<https://arxiv.org/abs/2612.03408>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Understanding and Harnessing Sparsity in Unified Multimodal Models](<http://arxiv.org/abs/2512.02351>) | Article | OpenAlex |
+| 2026‑11‑30 | [Omni-SID\: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation](<https://arxiv.org/abs/2611.40810>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Acting on Recorded Events\: Agentic Viewpoint Authoring via Dynamic Target Grounding and Correction](<https://arxiv.org/abs/2611.40544>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [CSBench\: Evaluating Project-Level System Construction in Computer Science](<https://arxiv.org/abs/2611.39717>) | Preprint | OpenAlex |
+| 2026‑11‑28 | [GUIOpsBench\: Evaluating Multimodal Agents on GUI-Centric Cloud Operations](<https://arxiv.org/abs/2611.38462>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [Not All Tokens Should Be Treated Equally\: Context Credits Reassignment](<https://arxiv.org/abs/2611.37368>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [Conformal Cache\: Reliable Proxy-Discrepancy Caching for Fast Generative Inference](<https://arxiv.org/abs/2611.37574>) | Preprint | OpenAlex |
 | 2026‑11‑26 | [When Does a Memory Descendant Need Repair? Structural Lineage vs\. Stale State in Persistent Agent Memory](<https://arxiv.org/abs/2611.35443>) | Preprint | OpenAlex |
+| 2026‑11‑26 | [A-Train\: Agentic End-to-End Optimization for Efficient ML Training](<https://arxiv.org/abs/2611.35680>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [Mixture-of-Loops Transformer](<https://arxiv.org/abs/2611.34923>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [RWKV-MIL\: Efficient Weakly Supervised Histopathology Image Segmentation via Hilbert Curve-Based Linear Attention](<https://doi.org/10.3390/diagnostics16233950>) | Article | OpenAlex |
 | 2026‑11‑24 | [VividAudio\: Multi-Event Reference-Conditioned Video-to-Audio Generation](<https://arxiv.org/abs/2611.32458>) | Preprint | OpenAlex |
+| 2026‑11‑22 | [Human-AI Collaboration in Accounting Judgment\: A Proposed Cognitive Coding Scheme and a Rule-Based Adaptive Collaboration Protocol](<https://arxiv.org/abs/2611.29442>) | Preprint | OpenAlex |
 | 2026‑11‑22 | [BenchMint\: From Real-World Tasks to Executable Benchmarks](<https://arxiv.org/abs/2611.29367>) | Preprint | OpenAlex |
 | 2026‑11‑22 | [Agentic Discovery of Simple Symbolic Inventory Policies](<https://arxiv.org/abs/2611.29440>) | Preprint | OpenAlex |
 | 2026‑11‑21 | [Open Vision Banana\: An Open Framework for Unified Visual Perception through Generation in RGB Space](<https://arxiv.org/abs/2611.28489>) | Preprint | OpenAlex |
 | 2026‑11‑21 | [AlignHand\: Multi-View Hand Reconstruction from a Frozen Monocular Prior](<https://arxiv.org/abs/2611.28979>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [Alignment under Hard Negative Re-Pairing\: Cross-Modal Similarity, Scale and Retrieval](<https://arxiv.org/abs/2611.28336>) | Preprint | OpenAlex |
-| 2026‑11‑18 | [Twindex\: Index Cache Offloading with Coarse-to-Fine Selection for Long-Context Sparse-Attention Serving](<https://arxiv.org/abs/2611.25078>) | Preprint | OpenAlex |
-| 2026‑11‑18 | [RoughCut-Bench\: A Benchmark for Automatic Video Rough-Cut with Large Vision-Language Models](<https://arxiv.org/abs/2611.24098>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [RSIBench-Infra\: Can Agents Optimize Their Own Training and Inference Infrastructure at Production Scale?](<https://arxiv.org/abs/2611.24395>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [On-Policy Morphing into Hybrid Attention Models](<https://arxiv.org/abs/2611.24809>) | Preprint | OpenAlex |
+| 2026‑11‑18 | [Twindex\: Index Cache Offloading with Coarse-to-Fine Selection for Long-Context Sparse-Attention Serving](<https://arxiv.org/abs/2611.25078>) | Preprint | OpenAlex |
+| 2026‑11‑18 | [RoughCut-Bench\: A Benchmark for Automatic Video Rough-Cut with Large Vision-Language Models](<https://arxiv.org/abs/2611.24098>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [Homeward\: No Place Like the Training View](<https://doi.org/10.48550/arxiv.2611.24455>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [SCRIPT\: Scalable Diffusion Policy with Multi-stage Training for Language-driven Physics-Based Humanoid Control](<https://arxiv.org/abs/2605.22894>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [SEAM\: Computer-Use Agents Know the Harm Between Screens, and Commit It Anyway](<https://arxiv.org/abs/2611.22971>) | Preprint | OpenAlex |

@@ -1,14 +1,15 @@
 # Meta/FAIR Papers
 
 - Region: `US`
-- Papers: `2000`
-- Latest: `2026-12-05`
+- Papers: `2012`
+- Latest: `2026-12-08`
 - [Back to README](../../README.md#metafair)
 
 ## No date
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| n\.d\. | [paper PDF](<https://github.com/MoonshotAI/TCSExam/blob/master/paper.pdf>) | Technical report | Official repo |
 | n\.d\. | [here](<https://github.com/QwenLM/Qwen/blob/main/QWEN_TECHNICAL_REPORT.pdf>) | Technical report | Official repo |
 | n\.d\. | [proxymate](<https://github.com/facebookresearch/proxymate/blob/main/paper_supplementary_material/proxymate_supplementary_simulation.pdf>) | Technical report | Official repo |
 | n\.d\. | [metapaired](<https://github.com/facebookresearch/metapaired/blob/main/tex/paper.pdf>) | Technical report | Official repo |
@@ -44,16 +45,25 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑08 | [LoopDistill\: Student-Aware Knowledge Distillation for Looped Language Models](<https://arxiv.org/abs/2612.12385>) | Preprint | OpenAlex |
+| 2026‑12‑07 | [RoboCodeVerse\: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation](<https://arxiv.org/abs/2612.10470>) | Preprint | OpenAlex |
+| 2026‑12‑07 | [Learning Semantic and Co-engagement Aware Embedding for Item-to-Item Recommendation](<https://arxiv.org/abs/2612.10396>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [Causally De-duplicated On-Policy Distillation](<https://arxiv.org/abs/2612.08461>) | Preprint | OpenAlex |
+| 2026‑12‑04 | [Neural Microphone-Beamforming Fusion for Array-Agnostic Speech Enhancement with Smart Glasses](<https://arxiv.org/abs/2612.07338>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [RLEF\: Reinforcement Learning from Ecosystem Feedback for LLM-Powered Industrial Retrieval](<https://arxiv.org/abs/2612.03359>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [LongSTVG\: A Large-Scale Benchmark for Long-Form Spatio-Temporal Video Grounding](<https://arxiv.org/abs/2612.03197>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [LinearSpec\: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models](<https://arxiv.org/abs/2612.02985>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [Directed Upstream Learning\: Steering Auxiliary Models for Frozen Recommenders](<https://arxiv.org/abs/2612.04678>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Sentient Design\: Crafting Intelligent Interfaces With AI\: Josh Clark and Veronika Kindred\: \[Book Review\]](<https://doi.org/10.1109/tpc.2026.3737367>) | Book review | OpenAlex |
 | 2026‑12‑01 | [Remote Haptic Localization Through Wrist‐Based Actuation\: Experimental Characterization and Biomechanical Modeling](<https://doi.org/10.1002/aisy.70667>) | Article | OpenAlex |
 | 2026‑12‑01 | [Recovering Humans in Context\: Joint 4D Scene and Human Body Reconstruction from Monocular Video](<https://arxiv.org/abs/2612.02040>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [DominoPlanner\: Making Physical Dynamics Programmable in Video Generation](<https://arxiv.org/abs/2612.02403>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [DepthTCM\: Efficient depth compression via a physics-aware transformer–CNN mixed architecture](<http://arxiv.org/abs/2603.21233>) | Article | OpenAlex |
+| 2026‑11‑30 | [When Context Changes the Reading\: Causal Audits of Document Transcription](<https://arxiv.org/abs/2612.00531>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Tabula Rasa\: Monte Carlo estimation of unit-variance noise with controlled spatio-temporal correlation](<https://arxiv.org/abs/2610.11653>) | Conference paper | OpenAlex |
 | 2026‑11‑30 | [No Reset\: Evaluating and Training Persistent Agents on Task Sequences](<https://arxiv.org/abs/2611.41417>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics](<https://arxiv.org/abs/2611.37579>) | Preprint | OpenAlex |
+| 2026‑11‑26 | [MemRSI\: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](<https://arxiv.org/abs/2611.36706>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [RBioBench\: an execution-based benchmark for biomedical R code generation](<https://arxiv.org/abs/2612.02482>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Online Prediction System for Proactive Autoscaling](<https://arxiv.org/abs/2611.33332>) | Preprint | OpenAlex |
 | 2026‑11‑22 | [Who Makes the Decision? Auditing an Agentic LLM Pipeline for Illicit Cryptocurrency Transaction Monitoring](<https://arxiv.org/abs/2611.29829>) | Preprint | OpenAlex |
@@ -62,13 +72,15 @@
 | 2026‑11‑21 | [Benchmarking Non-Invasive Speech BCIs\: Lessons Learned from the 2025 PNPL Competition](<https://proceedings.mlr.press/v276/elvers26a.html>) | Conference paper | OpenAlex |
 | 2026‑11‑21 | [Quality Controls Can Improve the Replicability of Survey Experiments Using Online Nonprobability Panels](<https://doi.org/10.1093/poq/nfag073>) | Article | OpenAlex |
 | 2026‑11‑20 | [Two Actions from One State\: Fork Futures Teach JEPA World Models to Compare](<https://arxiv.org/abs/2611.28350>) | Preprint | OpenAlex |
+| 2026‑11‑20 | [ViewDreamer\: A Robot World Model beyond Fixed Camera Setups](<https://arxiv.org/abs/2611.26981>) | Preprint | OpenAlex |
 | 2026‑11‑19 | [TouchBench\: Can Vision-Language Models Feel Invisible Physical Properties?](<https://arxiv.org/abs/2611.26883>) | Preprint | OpenAlex |
 | 2026‑11‑19 | [Learning Generative Ranking Policies for Whole-Page Optimization](<https://arxiv.org/abs/2611.25527>) | Preprint | OpenAlex |
 | 2026‑11‑19 | [Cost-Aware Agentic Feature Optimization System for Fleet-Scale Ranking Models](<https://arxiv.org/abs/2611.26531>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [Ground, Iterate, Trace\: Decomposing AI Research Ideation](<https://arxiv.org/abs/2611.24887>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [EyeDiT\: Anatomy-Grounded Multi-Modal Eye Generation and Simulation](<https://arxiv.org/abs/2611.23670>) | Preprint | OpenAlex |
-| 2026‑11‑17 | [Unified Simulation of Lagrangian Particle Dynamics via Transformer](<https://arxiv.org/abs/2605.15305>) | Conference paper | OpenAlex |
+| 2026‑11‑18 | [AVTR\: Adaptive Multimodal Reasoning with Visual Imagination](<https://arxiv.org/abs/2611.24161>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [SARAH\: Spatially Aware Real-time Agentic Humans](<http://arxiv.org/abs/2602.18432>) | Conference paper | OpenAlex |
+| 2026‑11‑17 | [Unified Simulation of Lagrangian Particle Dynamics via Transformer](<https://arxiv.org/abs/2605.15305>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [Personalizing Causal Audio-Driven Facial Motion via Dynamic Multi-modal Retrieval](<https://arxiv.org/abs/2604.23692>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [ControlGS\: Conditioning Neural Gaussians for Downstream-Processing–Aware XR Rendering](<https://arxiv.org/abs/2609.32038>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [Ray-based phase error correction for miniaturized DOE projector-based FPP under single-directional hyperbolic projection](<https://arxiv.org/abs/2607.15139>) | Article | OpenAlex |
