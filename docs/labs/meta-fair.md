@@ -1,7 +1,7 @@
 # Meta/FAIR Papers
 
 - Region: `US`
-- Papers: `2012`
+- Papers: `2014`
 - Latest: `2026-12-08`
 - [Back to README](../../README.md#metafair)
 
@@ -40,6 +40,7 @@
 | n\.d\. | [FaceMap](<https://github.com/facebookresearch/FaceMap/blob/main/paper/FaceMap__Distortion_Driven_Perceptual_Facial_Saliency_Maps.pdf>) | Technical report | Official repo |
 | n\.d\. | [Explaining Mispredictions of Machine Learning Models using Rule Induction](<https://github.com/facebookresearch/mmd/blob/main/paper/FSE21-ML-Misprediction-Preprint.pdf>) | Technical report | Official repo |
 | n\.d\. | [Env variables](<https://github.com/facebookresearch/MLGym/blob/main/assets/mlgym_paper_diagram.pdf>) | Technical report | Official repo |
+| n\.d\. | [Brain Perception Decoder\: Reconstructing Long-Form Videos, Sounds and Language from fMRI](<https://github.com/facebookresearch/brain-perception-decoder/blob/main/paper/brain_perception_decoder.pdf>) | Technical report | Official repo |
 
 ## 2026
 
@@ -48,6 +49,7 @@
 | 2026‑12‑08 | [LoopDistill\: Student-Aware Knowledge Distillation for Looped Language Models](<https://arxiv.org/abs/2612.12385>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [RoboCodeVerse\: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation](<https://arxiv.org/abs/2612.10470>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Learning Semantic and Co-engagement Aware Embedding for Item-to-Item Recommendation](<https://arxiv.org/abs/2612.10396>) | Preprint | OpenAlex |
+| 2026‑12‑07 | [AI Construct Lexis\: A Network of Constructs and Measurement Instruments Used in AI Evaluation](<https://arxiv.org/abs/2612.11986>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [Causally De-duplicated On-Policy Distillation](<https://arxiv.org/abs/2612.08461>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [Neural Microphone-Beamforming Fusion for Array-Agnostic Speech Enhancement with Smart Glasses](<https://arxiv.org/abs/2612.07338>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [RLEF\: Reinforcement Learning from Ecosystem Feedback for LLM-Powered Industrial Retrieval](<https://arxiv.org/abs/2612.03359>) | Preprint | OpenAlex |

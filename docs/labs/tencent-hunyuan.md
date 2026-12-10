@@ -1,8 +1,8 @@
 # Tencent/Hunyuan Papers
 
 - Region: `China`
-- Papers: `4146`
-- Latest: `2026-12-08`
+- Papers: `4154`
+- Latest: `2026-12-09`
 - [Back to README](../../README.md#tencenthunyuan)
 
 ## No date
@@ -26,8 +26,16 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑09 | [Task-Interleaved Test-Time Adaptation of Universal Segmentation Models via Image-specific Joint Adaptation](<https://arxiv.org/abs/2612.14448>) | Preprint | OpenAlex |
+| 2026‑12‑09 | [Decoupling Preconditioning from Prioritization\: Covariance-Aligned Flow Matching for Representation Autoencoders](<https://arxiv.org/abs/2612.14441>) | Preprint | OpenAlex |
+| 2026‑12‑09 | [SafeGuide\: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment](<https://arxiv.org/abs/2612.15066v1>) | Paper | Verified affiliation |
+| 2026‑12‑08 | [WeMM-Embedding-Omni\: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](<https://huggingface.co/papers/2612.15097>) | Preprint | Official page |
 | 2026‑12‑08 | [Which Mandarin Speakers Should Validate a Dialect Detector? Estimating Local False Alarms at a Fixed Recall](<https://arxiv.org/abs/2612.12657>) | Preprint | OpenAlex |
+| 2026‑12‑08 | [OASIS\: Multi-Modal Oblique-to-Aerial Synthesis via Latent Spatial Priors in VLMs](<https://arxiv.org/abs/2612.13200>) | Preprint | OpenAlex |
+| 2026‑12‑08 | [CAMEL\: Capability-Aware Motif Self-Evolution for Video LLMs](<https://arxiv.org/abs/2612.12962>) | Preprint | OpenAlex |
+| 2026‑12‑08 | [BiTonic\: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores](<https://arxiv.org/abs/2612.13790>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [ARMem\: Autoregressive Latent Memory for Streaming Video Generation](<https://arxiv.org/abs/2612.12341>) | Preprint | OpenAlex |
+| 2026‑12‑07 | [Hy-Embodied-Apexio-1\.0\: Always-On Perceptual Embodied X-agent for Interactive Operations](<https://huggingface.co/papers/2612.13810>) | Preprint | Official page |
 | 2026‑12‑07 | [WorldRender\: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](<https://arxiv.org/abs/2612.11702>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Which Sounds Should Be Seen? Class-Conditional Audio-Visual Pre-Screening for Speech and Music Models](<https://arxiv.org/abs/2612.10622>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Successful Trajectories Are Not Enough\: Understanding Model-Dependent RL in Compositional Reasoning](<https://arxiv.org/abs/2612.11363>) | Preprint | OpenAlex |
@@ -83,11 +91,11 @@
 | 2026‑12‑01 | [Aligning Where It Matters\: Critical-Branch Preference Optimization for LLM-based Generative Recommendation](<https://arxiv.org/abs/2612.01649>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [WeGen2\: Native Pixel-Space Modeling for Unified Multimodal Creation](<https://huggingface.co/papers/2612.01618>) | Preprint | Official page, OpenAlex |
 | 2026‑11‑30 | [Omni-SID\: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation](<https://arxiv.org/abs/2611.40810>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [Explaining Length Extrapolation Across Attention Architectures](<https://arxiv.org/abs/2611.40623>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [UltraSim\: Simulating Large-Scale AI Clusters at Packet Level on GPUs](<https://arxiv.org/abs/2612.00096>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [TAR\: Tool-Attributed Regularization for Search-Efficient Multimodal Agents](<https://arxiv.org/abs/2611.40947>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Palimpsest\: Spatial Belief Improvement through Self-Evolving Agents](<https://arxiv.org/abs/2611.40627>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Findings of the Association for Computational Linguistics \: EMNLP 2026](<https://www.utupub.fi/handle/11111/65295>) | Article | OpenAlex |
-| 2026‑11‑30 | [Explaining Length Extrapolation Across Attention Architectures](<https://arxiv.org/abs/2611.40623>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [EpiStream\: Utility-Aware Temporal Abstraction for Dense-Action Streams](<https://arxiv.org/abs/2611.40515>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [AcePlayer\: A Generalist 3D Game Player via Action-Conditioned Embedding Prediction of Scene Dynamics](<https://arxiv.org/abs/2612.11122>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [Youtu-VL 2\.0\: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory](<https://huggingface.co/papers/2611.40926>) | Preprint | Official page |

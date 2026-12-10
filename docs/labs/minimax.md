@@ -1,8 +1,8 @@
 # MiniMax Papers
 
 - Region: `China`
-- Papers: `40`
-- Latest: `2026-12-06`
+- Papers: `42`
+- Latest: `2026-12-07`
 - [Back to README](../../README.md#minimax)
 
 ## No date
@@ -20,9 +20,11 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑07 | [MiniMax Code\: Harness Engineering for Agent Efficiency](<https://huggingface.co/papers/2612.13801>) | Preprint | Official page, Hugging Face, Verified affiliation |
 | 2026‑12‑06 | [MiniMax-M4\: Scaling Model Intelligence Under Compute Constraints](<https://huggingface.co/papers/2612.11484>) | Preprint | Official page, Hugging Face |
 | 2026‑12‑06 | [MGraph\: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training](<https://huggingface.co/papers/2612.11421>) | Preprint | Official page |
 | 2026‑12‑06 | [Finance Last Exam\: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?](<https://huggingface.co/papers/2612.10511>) | Preprint | Official page |
+| 2026‑12‑05 | [MFlashKV\: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving](<https://huggingface.co/papers/2612.09588>) | Preprint | Official page, Hugging Face, Verified affiliation |
 | 2026‑12‑03 | [MiniMax Sparse Attention 2\: Hardware-Efficient Long-Context Modeling at Frontier Scale](<https://huggingface.co/papers/2612.07395>) | Preprint | Official page, Hugging Face, OpenAlex |
 | 2026‑11‑24 | [COHERE4D\: Training-Free Dense Surface Alignment for Coherent Metric 4D Human-Scene Reconstruction](<https://arxiv.org/abs/2611.32482>) | Preprint | OpenAlex |
 | 2026‑11‑21 | [Omni-H3-Image\: Constrained Foundation Priors Usher in a New Era of All-in-One Blind Image Restoration](<https://arxiv.org/abs/2611.28836v1>) | Paper | Verified affiliation |

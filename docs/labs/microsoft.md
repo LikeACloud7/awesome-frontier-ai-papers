@@ -1,8 +1,8 @@
 # Microsoft Papers
 
 - Region: `US`
-- Papers: `4625`
-- Latest: `2026-12-08`
+- Papers: `4633`
+- Latest: `2026-12-09`
 - [Back to README](../../README.md#microsoft)
 
 ## No date
@@ -193,6 +193,7 @@
 | n\.d\. | [HiTVideo\: Hierarchical Tokenizers for Enhancing Text-to-Video Generation with Autoregressive Large Language Models](<https://www.microsoft.com/en-us/research/publication/hitvideo-hierarchical-tokenizers-for-enhancing-text-to-video-generation-with-autoregressive-large-language-models/>) | Publication | Official page |
 | n\.d\. | [Hegelian Self-Reflection for Improved Mathematical and Symbolic Reasoning, and Scientific Discovery in Large Language Models](<https://www.microsoft.com/en-us/research/publication/hegelian-self-reflection-for-improved-mathematical-and-symbolic-reasoning-and-scientific-discovery-in-large-language-models/>) | Publication | Official page |
 | n\.d\. | [Harbor Adapters and Harbor-Mix\: Infrastructure and a Curated Meta-Dataset for Large-Scale Agentic Evaluation](<https://www.microsoft.com/en-us/research/publication/harbor-adapters-and-harbor-mix-infrastructure-and-a-curated-meta-dataset-for-large-scale-agentic-evaluation/>) | Publication | Official page |
+| n\.d\. | [Goals as a Representational Layer for Human-AI Collaboration](<https://www.microsoft.com/en-us/research/publication/goals-as-a-representational-layer-for-human-ai-collaboration/>) | Publication | Official page |
 | n\.d\. | [GlyphBench\: A Playground for Language-Model Reinforcement Learning](<https://www.microsoft.com/en-us/research/publication/glyphbench-a-playground-for-language-model-reinforcement-learning/>) | Publication | Official page |
 | n\.d\. | [GeoVisA11y\: An AI-based Geovisualization Question-Answering System for Screen-Reader Users](<https://www.microsoft.com/en-us/research/publication/geovisa11y-an-ai-based-geovisualization-question-answering-system-for-screen-reader-users/>) | Publication | Official page |
 | n\.d\. | [Generative Modeling of Individual Behavior at Scale](<https://www.microsoft.com/en-us/research/publication/generative-modeling-of-individual-behavior-at-scale/>) | Publication | Official page |
@@ -289,7 +290,6 @@
 | n\.d\. | [An Advanced Reinforcement Learning Framework for Online Scheduling of Deferrable Workloads in Cloud Computing](<https://www.microsoft.com/en-us/research/publication/an-advanced-reinforcement-learning-framework-for-online-scheduling-of-deferrable-workloads-in-cloud-computing/>) | Publication | Official page |
 | n\.d\. | [AlignDiff\: Exploiting Model-Intrinsic Information for Better Preference Data Selection](<https://www.microsoft.com/en-us/research/publication/aligndiff-exploiting-model-intrinsic-information-for-better-preference-data-selection/>) | Publication | Official page |
 | n\.d\. | [Algorithmic Grammar of Flexible Cognition\: A Walk through Latent Operations](<https://www.microsoft.com/en-us/research/publication/algorithmic-grammar-of-flexible-cognition-a-walk-through-latent-operations/>) | Publication | Official page |
-| n\.d\. | [Agent-as-a-Verifier\: From Scores to Evidence for General Verification](<https://www.microsoft.com/en-us/research/publication/agent-as-a-verifier-from-scores-to-evidence-for-general-verification/>) | Publication | Official page |
 | n\.d\. | [After Organizational AI Acceptance, AI Bias Fades but a Junior Penalty Persists in Code Review](<https://www.microsoft.com/en-us/research/publication/after-organizational-ai-acceptance-ai-bias-fades-but-a-junior-penalty-persists-in-code-review/>) | Publication | Official page |
 | n\.d\. | [Advancing NLP Data Equity\: Practitioner Responsibility and Accountability in NLP Data Practices](<https://www.microsoft.com/en-us/research/publication/advancing-nlp-data-equity-practitioner-responsibility-and-accountability-in-nlp-data-practices/>) | Publication | Official page |
 | n\.d\. | [Adaptive-GEPA\: Make Your Harness Fit Heterogeneous Requests](<https://www.microsoft.com/en-us/research/publication/adaptive-gepa-make-your-harness-fit-heterogeneous-requests/>) | Publication | Official page |
@@ -314,9 +314,16 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑09 | [A Survey on Personalized Large Language Models](<http://arxiv.org/abs/2502.11528>) | Article | OpenAlex |
+| 2026‑12‑09 | [Tandem\: Keeping Every Agent Program Fast with Program-Aware KV Reuse](<https://arxiv.org/abs/2612.14344>) | Preprint | OpenAlex |
+| 2026‑12‑09 | [Scenario-based framework for clinician-led AI integration\: the ‘Machine-Brain-Heart’ model](<https://doi.org/10.1136/bmjinnov-2026-001670>) | Article | OpenAlex |
+| 2026‑12‑09 | [PUG\: Prior-Guided Anisotropy for Expressive 3D Gaussian Human Avatars](<https://arxiv.org/abs/2612.14184>) | Preprint | OpenAlex |
+| 2026‑12‑09 | [MatNova\: Asymptotically Efficient Matrix Triple PCGs with GPU Acceleration](<https://arxiv.org/abs/2612.14478>) | Preprint | OpenAlex |
+| 2026‑12‑09 | [From Coupling to Adaptation\: Proxy Guided Test-Time Decoding for Masked Diffusion Language Models](<https://arxiv.org/abs/2612.14222>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [A universal log for medical AI](<https://arxiv.org/abs/2510.04033>) | Article | OpenAlex |
 | 2026‑12‑08 | [Vista\: A Detect-then-Verify Framework for Zero-Shot Multivariate Time Series Anomaly Detection](<https://arxiv.org/abs/2612.12423>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [Match While Alive\: A Survival View of On-Policy Trajectory Distillation](<https://arxiv.org/abs/2612.12553>) | Preprint | OpenAlex |
+| 2026‑12‑08 | [Ambient Scribing as a Contrast Agent for Clinical Documentation](<https://arxiv.org/abs/2612.13360>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [GraphInstruct\: empowering large language models with graph understanding and reasoning capability](<http://arxiv.org/abs/2403.04483>) | Article | OpenAlex |
 | 2026‑12‑07 | [HoloCode\: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation](<https://www.microsoft.com/en-us/research/publication/holocode-a-code-centric-multi-agent-framework-for-image-to-3d-scene-generation/>) | Publication | Official page, OpenAlex |
 | 2026‑12‑07 | [Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music](<https://arxiv.org/abs/2612.10455>) | Preprint | OpenAlex |
@@ -393,6 +400,7 @@
 | 2026‑11‑26 | [The Cost of Conversation\: How Self-Generated History Impairs Video Understanding](<https://arxiv.org/abs/2611.36473>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [SEEK\: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation](<https://www.microsoft.com/en-us/research/publication/seek-self-evolution-through-execution-knowledge-for-agentic-robot-manipulation/>) | Publication | OpenAlex, Official page |
 | 2026‑11‑25 | [Failure Broadens, Success Sharpens\: Continual Adaptation of Tool-Use Agents Across Diverse Tasks with Dual-Polarity Memory](<https://www.microsoft.com/en-us/research/publication/failure-broadens-success-sharpens-continual-adaptation-of-tool-use-agents-across-diverse-tasks-with-dual-polarity-memory/>) | Publication | OpenAlex, Official page |
+| 2026‑11‑25 | [Agent-as-a-Verifier\: From Scores to Evidence for General Verification](<https://www.microsoft.com/en-us/research/publication/agent-as-a-verifier-from-scores-to-evidence-for-general-verification/>) | Publication | Official page, Verified affiliation |
 | 2026‑11‑25 | [Concept Generalization in Visual Brain Decoding via Encoder-Generated fMRI](<https://arxiv.org/abs/2611.33870>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [RoboARC\: Physical Puzzles for Robotic Manipulation under Spatial Constraints](<https://www.microsoft.com/en-us/research/publication/roboarc-physical-puzzles-for-robotic-manipulation-under-spatial-constraints/>) | Publication | Official page, OpenAlex |
 | 2026‑11‑24 | [MoGe-4D\: Efficient, Flexible, and Unified Dense 4D Reconstruction and Tracking](<https://www.microsoft.com/en-us/research/publication/moge-4d-efficient-flexible-and-unified-dense-4d-reconstruction-and-tracking/>) | Publication | OpenAlex, Official page |
@@ -425,8 +433,8 @@
 | 2026‑11‑21 | [SafeJIT\: A Speculating JIT Engine Verified Down to the Machine Code](<https://arxiv.org/abs/2611.28436>) | Preprint | OpenAlex |
 | 2026‑11‑21 | [HyperHarness\: Learning to Generate Personalized Agent Harnesses from User Histories](<https://arxiv.org/abs/2611.29062>) | Preprint | OpenAlex |
 | 2026‑11‑21 | [Grounding Collaborative Agents in Group Cognition](<https://arxiv.org/abs/2611.29036>) | Preprint | OpenAlex |
+| 2026‑11‑20 | [Shared Understanding in Human-AI Teams\: Coordination Continuity in Evolving Work](<https://www.microsoft.com/en-us/research/publication/shared-understanding-in-human-ai-teams-coordination-continuity-in-evolving-work/>) | Publication | OpenAlex, Official page |
 | 2026‑11‑20 | [Incompressible quantum information](<https://arxiv.org/abs/2611.28361>) | Preprint | OpenAlex |
-| 2026‑11‑20 | [Shared Understanding in Human-AI Teams\: Coordination Continuity in Evolving Work](<https://arxiv.org/abs/2611.27746>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [Phenome-wide associations of CT-derived adipose area and density in 22,710 patients\: uncovering unexpected disease connections](<https://doi.org/10.21203/rs.3.rs-11406927/v1>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [LesionAgent\: Training-Free Agentic Tumor Tracking and Response Assessment in Longitudinal CT](<https://arxiv.org/abs/2611.27876>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [Decision Columns as an Index\: Interpretable Embeddings for Explainable Entity Matching and Search](<https://arxiv.org/abs/2611.27910>) | Preprint | OpenAlex |

@@ -1,8 +1,8 @@
 # Anthropic Papers
 
 - Region: `US`
-- Papers: `402`
-- Latest: `2026-12-02`
+- Papers: `405`
+- Latest: `2026-12-08`
 - [Back to README](../../README.md#anthropic)
 
 ## No date
@@ -23,9 +23,11 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑08 | [De novo design of protein binders against scorpion toxins with Claude](<https://doi.org/10.64898/2026.11.29.770019>) | Preprint | OpenAlex |
+| 2026‑12‑08 | [Autonomous de novo protein binder design with Claude](<https://doi.org/10.64898/2026.11.29.770055>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Toward a Science of RL Dynamics\: Introducing Trait Selection Decomposition](<https://arxiv.org/abs/2612.04323>) | Preprint | OpenAlex |
-| 2026‑12‑01 | [Human-like recursion difficulty without human-like memory constraints](<https://arxiv.org/abs/2612.01176>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Accelerating open-source biomolecular models with Claude](<https://doi.org/10.64898/2026.11.29.770035>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Human-like recursion difficulty without human-like memory constraints](<https://arxiv.org/abs/2612.01176>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [FlashProve-Next\: Verifiable Inference for Production LLM APIs](<https://arxiv.org/abs/2611.33741v2>) | Paper | Verified affiliation |
 | 2026‑11‑25 | [Benign Reinforcement Learning Can Amplify Latent Backdoors](<https://arxiv.org/abs/2611.35190v1>) | Paper | Verified affiliation |
 | 2026‑11‑23 | [Uncovering Hidden Behaviours in Language Models via Limited-Parameter Finetuning](<https://arxiv.org/abs/2611.30672v1>) | Paper | Verified affiliation, OpenAlex |
@@ -212,6 +214,7 @@
 | 2026 | [Returning to the Neuron Basis for Interpretability, Part 1\: Answering Three Objections](<https://alignment.anthropic.com/2026/neuron-basis-theory/>) | Research post | Official page |
 | 2026 | [Reducing Reward Hacking by Localizing Bad Behavior Instead of Penalizing It](<https://alignment.anthropic.com/2026/graft/>) | Research post | Official page |
 | 2026 | [Red-Teaming Auto Mode\: Improving Blocking Classifiers Against Malign Coding Agents](<https://alignment.anthropic.com/2026/red-teaming-auto-mode/>) | Research post | Verified affiliation, Official page |
+| 2026 | [Pretraining Data Can Play a Large Role in Misalignment](<https://alignment.anthropic.com/2026/pretraining-misalignment/>) | Research post | Official page |
 | 2026 | [Pre-deployment auditing can catch an overt saboteur](<https://alignment.anthropic.com/2026/auditing-overt-saboteur/>) | Research post | Official page |
 | 2026 | [Poisoning Fine-tuning Datasets of Constitutional Classifiers](<https://alignment.anthropic.com/2026/backdooring-classifiers/>) | Research post | Official page |
 | 2026 | [Petri 2\.0\: New Scenarios, New Model Comparisons, and Improved Eval-Awareness Mitigations](<https://alignment.anthropic.com/2026/petri-v2/>) | Research post | Official page |

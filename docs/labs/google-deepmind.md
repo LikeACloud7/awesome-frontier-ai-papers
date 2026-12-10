@@ -1,8 +1,8 @@
 # Google/DeepMind Papers
 
 - Region: `US`
-- Papers: `6092`
-- Latest: `2026-12-08`
+- Papers: `6100`
+- Latest: `2026-12-10`
 - [Back to README](../../README.md#googledeepmind)
 
 ## No date
@@ -15,14 +15,20 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑10 | [Correlated noise mechanisms for differentially private learning\: a tutorial on mathematical foundations and practical aspects](<http://arxiv.org/abs/2506.08201>) | Article | OpenAlex |
+| 2026‑12‑10 | [Gemini Transcribe 1 &amp; Gemini Transcribe Live 1 Model Card](<https://deepmind.google/models/model-cards/gemini-transcribe-1/>) | Model card | Official page |
+| 2026‑12‑09 | [What Does 100% Functional Coverage Guarantee? Measuring and Achieving Closure Soundness in RTL Verification](<https://arxiv.org/abs/2612.14358>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [A universal log for medical AI](<https://arxiv.org/abs/2510.04033>) | Article | OpenAlex |
 | 2026‑12‑08 | [Nano Banana 3 Model Card](<https://deepmind.google/models/model-cards/nano-banana-3/>) | Model card | Official page |
+| 2026‑12‑08 | [SkewGuard\: Lineage-Guided Localization of Silent Feature Inconsistencies in Forecasting Pipelines](<https://arxiv.org/abs/2612.13786>) | Preprint | OpenAlex |
+| 2026‑12‑08 | [Reference-Free Skill-Based Self-Evolution for Professional Work](<https://arxiv.org/abs/2612.13587>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [ProcessLID\: Step-wise Internal Reward in LLM Reasoning via Local Intrinsic Dimension](<https://arxiv.org/abs/2612.12665>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [Measuring What Matters\: Introducing LLM-as-a-Judge Metrics for Ambient Medical AI Scribe](<https://arxiv.org/abs/2612.12392>) | Preprint | OpenAlex |
+| 2026‑12‑08 | [JSIR\: A Reversible Intermediate Representation for JavaScript Analysis and Transformation](<https://arxiv.org/abs/2612.14022>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [RoboCodeVerse\: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation](<https://arxiv.org/abs/2612.10470>) | Preprint | OpenAlex |
+| 2026‑12‑07 | [Predicting Transcriptional Responses to Diverse Perturbations with CellGemma](<https://doi.org/10.64898/2026.12.02.770332>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Towards Scalable Speech Quality Assessment with Natural Language Reasoning and Descriptions](<https://arxiv.org/abs/2612.12166>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Settling Pure Differentially Private Covariance Estimation](<https://arxiv.org/abs/2612.11336>) | Preprint | OpenAlex |
-| 2026‑12‑07 | [Predicting Transcriptional Responses to Diverse Perturbations with CellGemma](<https://doi.org/10.64898/2026.12.02.770332>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [EgoIDK\: Benchmarking Abstention under Missing Visual Evidence in Egocentric Videos](<https://arxiv.org/abs/2612.11598>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Customizing Agents from Past Trajectories\: An Interaction Design Space and Self-Grounded Probe](<https://arxiv.org/abs/2612.11660>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Acting Without Knowing\: Multimodal Models Do Not Yet Understand the Consequences of Their Actions](<https://arxiv.org/abs/2612.10187>) | Preprint | OpenAlex |
@@ -49,10 +55,11 @@
 | 2026‑12‑02 | [Supporting Time Series and Tabular Foundation Models in BigQuery](<https://arxiv.org/abs/2612.03125>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Seen, Forgotten, Regained\: Label-Free Temporal Structure Recovery in MLLMs](<https://arxiv.org/abs/2612.03034>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Multi-Conditional Diffusion Model for Generating Diverse Synthetic Chest X-rays](<https://doi.org/10.1109/jbhi.2026.3759807>) | Article | OpenAlex |
+| 2026‑12‑01 | [Perceived (Mis)alignment in generative Artificial Intelligence Varies Across Countries](<https://doi.org/10.1016/j.chb.2026.109270>) | Article | OpenAlex |
+| 2026‑12‑01 | [Steering Policies with Emergent Registers](<https://arxiv.org/abs/2612.01958>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Tracing Decisions to Value\: Measuring What People Contribute When Agents Build Software](<https://arxiv.org/abs/2612.01940>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [The Tuning Out of the Tail\: What Happens to Jokes and Slang on the Way Into a Language Model](<https://doi.org/10.1109/mc.2026.3738163>) | Article | OpenAlex |
 | 2026‑12‑01 | [Supervised Learning with Hidden Correspondences](<https://arxiv.org/abs/2612.02241>) | Preprint | OpenAlex |
-| 2026‑12‑01 | [Steering Policies with Emergent Registers](<https://arxiv.org/abs/2612.01958>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [SMART-Sharding\: Scaling Per-tensor Sharding Search in LLM Training with Symbolic Dynamic Programming](<https://arxiv.org/abs/2612.02689>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Robust LLM-based User Simulation With Trained Latent-State Dynamics](<https://arxiv.org/abs/2612.02238>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [OmniIR\: A Bio-Inspired Network for Efficient Universal Image Restoration](<https://doi.org/10.1109/tpami.2026.3759049>) | Article | OpenAlex |
@@ -275,7 +282,6 @@
 | 2026‑10‑28 | [Mentorship, Interrupted\: How GenAI Disrupts the GSoC Pipeline and Why Mentors Matter More](<https://arxiv.org/abs/2610.38167v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑10‑27 | [White House Accord on Super Intelligence\: Joint Commitment on Frontier Responsibilities](<https://doi.org/10.70777/si.v3i4.18908>) | Article | OpenAlex |
 | 2026‑10‑27 | [EmbeddingGemma 2\: Unified and Efficient Multimodal Representations](<https://deepmind.google/research/publications/279443/>) | Publication | Verified affiliation, Official page |
-| 2026‑10‑27 | [Efficient Quantization Training with Stochastic Rounding via Structured Subspace Randomness](<https://arxiv.org/abs/2610.36587>) | Preprint | OpenAlex |
 | 2026‑10‑27 | [Multi-State Linear Attention with Generalized Second-Order Routing](<https://arxiv.org/abs/2610.37645>) | Preprint | OpenAlex |
 | 2026‑10‑26 | [Smartphone-based Non-Invasive Classification of Anemia Severity using Deep Learning\: A Cross-Sectional Study in Rural India](<https://doi.org/10.64898/2026.10.22.26366247>) | Preprint | OpenAlex |
 | 2026‑10‑26 | [FL4N\: Feed-forward Latent Model for 4D Novel View Synthesis](<https://arxiv.org/abs/2610.35854>) | Preprint | OpenAlex |
@@ -1728,6 +1734,7 @@
 | 2026 | [XMob\: Accelerated Differentiable Mesoscopic Traffic Simulation in JAX](<https://research.google/pubs/xmob-accelerated-differentiable-mesoscopic-traffic-simulation-in-jax/>) | Publication | Official page |
 | 2026 | [Words Speak Louder Than Order\: A Behavioral Evaluation of Gemma 4](<https://research.google/pubs/words-speak-louder-than-order-a-behavioral-evaluation-of-gemma-4/>) | Publication | Verified affiliation, Official page |
 | 2026 | [Window Size Versus Accuracy Experiments in Voice Activity Detectors](<https://research.google/pubs/window-size-versus-accuracy-experiments-in-voice-activity-detectors/>) | Publication | Official page |
+| 2026 | [Why Agentic Coding Feels More Draining Than Manual Coding](<https://research.google/pubs/why-agentic-coding-feels-more-draining-than-manual-coding/>) | Publication | Official page |
 | 2026 | [Who Controls the Curriculum for AI? The Limits of Participatory Design for Educational AI](<https://research.google/pubs/who-controls-the-curriculum-for-ai-the-limits-of-participatory-design-for-educational-ai/>) | Publication | Official page |
 | 2026 | [When “Correct” Is Not Safe\: Can We Trust Functionally Correct Patches Generated by Code Agents?](<https://research.google/pubs/when-correct-is-not-safe-can-we-trust-functionally-correct-patches-generated-by-code-agents-2/>) | Publication | Official page, OpenAlex |
 | 2026 | [When Backdoors Go Beyond Triggers\: Semantic Drift in Diffusion Models Under Encoder Attacks](<https://research.google/pubs/when-backdoors-go-beyond-triggers-semantic-drift-in-diffusion-models-under-encoder-attacks/>) | Publication | Official page |
@@ -1901,7 +1908,7 @@
 | 2026 | [Leveraging LLMs to Understand Public Perception of Earthquake Early Warnings\: A Case Study of the 2025 M6\.2 Türkiye Earthquake](<https://research.google/pubs/leveraging-llms-to-understand-public-perception-of-earthquake-early-warnings-a-case-study-of-the-2025-m62-t%C3%BCrkiye-earthquake/>) | Publication | Official page |
 | 2026 | [Lessons learned from building an agent to convert the R Forecast Package into a JAX api](<https://research.google/pubs/lessons-learned-from-building-an-agent-to-convert-the-r-forecast-package-into-a-jax-api/>) | Publication | Official page |
 | 2026 | [Learning from Equivalence Queries, Revisited](<https://research.google/pubs/learning-from-equivalence-queries-revisited/>) | Publication | Official page, OpenAlex |
-| 2026 | [LePallas\: Lean-Assisted Formal Verification of TPU Pallas Kernels](<https://research.google/pubs/lepallas-lean-assisted-formal-verification-of-tpu-pallas-kernels/>) | Publication | Official page |
+| 2026 | [LePallas\: Lean-Assisted Formal Verification of TPU Pallas Kernels](<https://research.google/pubs/lepallas-lean-assisted-formal-verification-of-tpu-pallas-kernels/>) | Publication | Official page, OpenAlex |
 | 2026 | [Latent Reasoning with Supervised Thinking States](<https://research.google/pubs/latent-reasoning-with-supervised-thinking-states/>) | Publication | Official page |
 | 2026 | [LLM-Powered Analysis of IoT User Reviews\: Tracking and Ranking Security and Privacy Concerns](<https://research.google/pubs/llm-powered-analysis-of-iot-user-reviews-tracking-and-ranking-security-and-privacy-concerns/>) | Publication | Official page, OpenAlex |
 | 2026 | [KVCIS\: Activation-Based Token Importance Prediction for Intelligent KV-Cache Compression](<https://research.google/pubs/kvcis-activation-based-token-importance-prediction-for-intelligent-kv-cache-compression-2/>) | Publication | Official page, OpenAlex |
@@ -1981,6 +1988,7 @@
 | 2026 | [Elastic Threshold Attention\: Learned Contextual Sparsity for Long-Context Decoding](<https://research.google/pubs/elastic-threshold-attention-learned-contextual-sparsity-for-long-context-decoding-2/>) | Publication | Official page |
 | 2026 | [EgoDG-Bench\: Egocentric Video Domain Generalization in the Era of VLMs](<https://research.google/pubs/egodg-bench-egocentric-video-domain-generalization-in-the-era-of-vlms/>) | Publication | OpenAlex, Official page |
 | 2026 | [Efficient, Property-Aligned Fan-Out Retrieval via RL-Compiled Diffusion](<https://research.google/pubs/efficient-property-aligned-fan-out-retrieval-via-rl-compiled-diffusion-2/>) | Publication | Official page, OpenAlex |
+| 2026 | [Efficient Quantization Training with Stochastic Rounding via Structured Subspace Randomness](<https://research.google/pubs/efficient-quantization-training-with-stochastic-rounding-via-structured-subspace-randomness/>) | Publication | OpenAlex, Official page |
 | 2026 | [Editing Everything Everywhere All at Once](<https://research.google/pubs/editing-everything-everywhere-all-at-once/>) | Publication | Official page, Verified affiliation, OpenAlex |
 | 2026 | [ECO\: Accurate Quantization-Aware Training Without Master Weights](<https://research.google/pubs/eco-accurate-quantization-aware-training-without-master-weights/>) | Publication | Official page |
 | 2026 | [Dynamic Learning and Optimal Advertising Mechanism for LLM Platforms](<https://research.google/pubs/dynamic-learning-and-optimal-advertising-mechanism-for-llm-platforms/>) | Publication | OpenAlex, Official page |

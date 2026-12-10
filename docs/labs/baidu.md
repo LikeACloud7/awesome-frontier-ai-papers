@@ -1,19 +1,22 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1200`
-- Latest: `2026-12-08`
+- Papers: `1204`
+- Latest: `2026-12-09`
 - [Back to README](../../README.md#baidu)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑09 | [EvoMAN\: An Evolution-Driven Memory-Augmented Network for Infrared and Visible Video Fusion](<https://arxiv.org/abs/2612.14183>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [Guarding Memory Validity\: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents](<https://arxiv.org/abs/2612.12580>) | Preprint | OpenAlex |
-| 2026‑12‑08 | [OfficeRL\: Training Office-Editing Agents via Verified Task Synthesis](<https://arxiv.org/abs/2612.13448v1>) | Paper | Verified affiliation |
+| 2026‑12‑08 | [OfficeRL\: Training Office-Editing Agents via Verified Task Synthesis](<https://arxiv.org/abs/2612.13448v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑12‑07 | [WaDi\: Weight Direction-aware Distillation for Few-step Visual Generation](<https://huggingface.co/papers/2612.12549>) | Preprint | Official page |
 | 2026‑12‑07 | [Full Visibility Makes Agent Swarms Converge Prematurely](<https://arxiv.org/abs/2612.10221>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning](<https://arxiv.org/abs/2612.11154v1>) | Paper | Verified affiliation |
 | 2026‑12‑06 | [Janus-Talker\: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis](<https://arxiv.org/abs/2612.09697>) | Preprint | OpenAlex |
+| 2026‑12‑06 | [CatchAnything\: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking](<https://arxiv.org/abs/2612.09833>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [Equal Predictive Information, Unequal Context Utilization\: Evidence Structure in Long-Context Language Models](<https://arxiv.org/abs/2612.07339>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [CARE-VLA\: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning](<https://arxiv.org/abs/2612.05148>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Bit-Aware Scaling Laws for Memory-Bounded Dense Retrieval](<https://arxiv.org/abs/2612.05551>) | Preprint | OpenAlex |
@@ -24,6 +27,7 @@
 | 2026‑12‑02 | [AeroChrono\: A Geometry-Guided Temporal Vision-Language-Action Model for Fine-Grained UAV Flight](<https://arxiv.org/abs/2612.03337>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Beers\: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](<https://arxiv.org/abs/2612.03216v1>) | Paper | OpenAlex, Verified affiliation |
 | 2026‑12‑01 | [Towards trustworthy person re-identification\: A frequency-domain approach for backdoor vulnerability analysis](<https://doi.org/10.1016/j.neucom.2026.135844>) | Article | OpenAlex |
+| 2026‑12‑01 | [Towards efficient depth supervision for monocular 3D object detection](<https://doi.org/10.1016/j.jvcir.2026.105044>) | Article | OpenAlex |
 | 2026‑11‑30 | [AeroSkill\: From Composable Skills to Long-Horizon Aerial Autonomy](<https://arxiv.org/abs/2611.40566>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [DramaFlow\: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production](<https://huggingface.co/papers/2612.00084>) | Preprint | Official page, OpenAlex |
 | 2026‑11‑29 | [PACT\: Paper Implementation with Artifact Consistency and Traceability](<https://arxiv.org/abs/2611.39686>) | Preprint | OpenAlex |

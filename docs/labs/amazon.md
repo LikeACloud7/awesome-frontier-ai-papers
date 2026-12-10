@@ -1,8 +1,8 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `4036`
-- Latest: `2026-12-08`
+- Papers: `4044`
+- Latest: `2026-12-09`
 - [Back to README](../../README.md#amazon)
 
 ## No date
@@ -16,8 +16,13 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑09 | [FreeGround\: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models](<https://arxiv.org/abs/2612.14271>) | Preprint | OpenAlex |
+| 2026‑12‑09 | [A Stratified Shrinkage Estimation Method for Demand Forecasting in Small and Medium-Sized Enterprises Under Small-Sample Conditions](<https://doi.org/10.21203/rs.3.rs-12043263/v1>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [UpBeat\: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation](<https://arxiv.org/abs/2612.12298>) | Preprint | OpenAlex |
+| 2026‑12‑08 | [Training Language Models to Orchestrate Their Own Exploration](<https://arxiv.org/abs/2612.13552>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [SELAS\: Self-Evolving Legal Agent System](<https://arxiv.org/abs/2612.12551>) | Preprint | OpenAlex |
+| 2026‑12‑08 | [Asking Only When Necessary\: Selective Human Intervention for Lab-Protocol-Aware VLA Adaptation](<https://arxiv.org/abs/2612.14004>) | Preprint | OpenAlex |
+| 2026‑12‑08 | [Agentic Parsing\: Reading CSV Files the Way Humans Do](<https://arxiv.org/abs/2612.13274>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [People integrate physical simulation in social perception\: A computational model](<http://arxiv.org/abs/2603.27410>) | Article | OpenAlex |
 | 2026‑12‑07 | [Manifold-Based Alignment and Integration of Multi-Batch High-Dimensional Noisy Data\: A Diffusion Perspective](<https://arxiv.org/abs/2612.12142>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Label-Free Crosslingual Alignment for Visual Question Answering](<https://arxiv.org/abs/2612.12195>) | Preprint | OpenAlex |
@@ -53,6 +58,7 @@
 | 2026‑12‑01 | [QDMAC\: Query-Distribution Mask-Aligned Context for TabPFN](<https://arxiv.org/abs/2612.00821>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Design and Deployment of the Neuro Adaptive‐Driven Federated Hybrid Cryptographic Model in Python Open Source Cloud Privacy Framework](<https://doi.org/10.1002/cpe.70996>) | Article | OpenAlex |
 | 2026‑12‑01 | [Anchor\: Amortized KV-Cache Compaction for Procedural Skills](<https://arxiv.org/abs/2612.02283>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [AUT-SLR\: Articulatory unit tokenization for isolated sign language recognition using duration-aware transformers](<https://doi.org/10.1016/j.jcmds.2026.100146>) | Article | OpenAlex |
 | 2026‑12‑01 | [Forecast Information\: A Practitioner's Guide to Incorporating AI Predictions Into Empirical Measurement](<https://arxiv.org/abs/2612.02894v1>) | Paper | Verified affiliation |
 | 2026‑11‑30 | [JARVIS-Bench\: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](<https://www.microsoft.com/en-us/research/publication/jarvis-bench-benchmarking-personal-intelligence-agents-on-long-horizon-real-user-daily-traces/>) | Publication | OpenAlex, Official page |
 | 2026‑11‑30 | [Holosoma-Tracker\: Open, Reproducible, and Deployable Humanoid Whole-body Tracking](<https://arxiv.org/abs/2611.40248>) | Preprint | OpenAlex |
@@ -1445,6 +1451,7 @@
 | 2026 | [Don't prompt, graph it\: Reliable SOP compliance via workflow graphs](<https://www.amazon.science/publications/dont-prompt-graph-it-reliable-sop-compliance-via-workflow-graphs>) | Publication | Official page |
 | 2026 | [Domain-adaptive contrastive embeddings for frugal skill routing in agentic e-commerce evaluation](<https://www.amazon.science/publications/domain-adaptive-contrastive-embeddings-for-frugal-skill-routing-in-agentic-e-commerce-evaluation>) | Publication | Official page |
 | 2026 | [Does the optimal hallucination detector for agentic tool calls depend on model scale?](<https://www.amazon.science/publications/does-the-optimal-hallucination-detector-for-agentic-tool-calls-depend-on-model-scale>) | Publication | Official page |
+| 2026 | [Does the LLM earn its place? Benchmark validity and a deployable cascade for LLM-based CVE triage](<https://www.amazon.science/publications/does-the-llm-earn-its-place-benchmark-validity-and-a-deployable-cascade-for-llm-based-cve-triage>) | Publication | Official page |
 | 2026 | [Does task decomposition improve automatic NLG evaluation?](<https://www.amazon.science/publications/does-task-decomposition-improve-automatic-nlg-evaluation>) | Publication | OpenAlex, Official page |
 | 2026 | [Does synthetic data generation strategy affect agent memory evaluation?](<https://www.amazon.science/publications/does-synthetic-data-generation-strategy-affect-agent-memory-evaluation>) | Publication | Official page |
 | 2026 | [DocSplit\: A comprehensive benchmark dataset and evaluation approach for document packet recognition and splitting](<https://www.amazon.science/publications/docsplit-a-comprehensive-benchmark-dataset-and-evaluation-approach-for-document-packet-recognition-and-splitting>) | Publication | Official page, OpenAlex |
@@ -1528,6 +1535,7 @@
 | 2026 | [Benchmarking continual learning in orchestration agents](<https://www.amazon.science/publications/benchmarking-continual-learning-in-orchestration-agents>) | Publication | Official page, OpenAlex |
 | 2026 | [Bee private compute\: Privacy-preserving intelligence for Bee](<https://www.amazon.science/publications/bee-private-compute-privacy-preserving-intelligence-for-bee>) | Publication | Official page |
 | 2026 | [BasketFormer\: Contrastive masked language modeling with temporal encoding and repeat-explore gating for next-basket recommendation](<https://www.amazon.science/publications/basketformer-contrastive-masked-language-modeling-with-temporal-encoding-and-repeat-explore-gating-for-next-basket-recommendation>) | Publication | Official page, OpenAlex |
+| 2026 | [Base items overfit, new items underfit\: The hidden cost of joint training in incremental adaptation](<https://www.amazon.science/publications/base-items-overfit-new-items-underfit-the-hidden-cost-of-joint-training-in-incremental-adaptation>) | Publication | Official page |
 | 2026 | [Balancing classification and calibration performance in decision-making LLMs via calibration aware reinforcement learning](<https://www.amazon.science/publications/balancing-classification-and-calibration-performance-in-decision-making-llms-via-calibration-aware-reinforcement-learning>) | Publication | Official page, OpenAlex |
 | 2026 | [Bag of dims\: Training-free mechanistic interpretability via dimension-level sign patterns](<https://www.amazon.science/publications/bag-of-dims-training-free-mechanistic-interpretability-via-dimension-level-sign-patterns>) | Publication | Official page |
 | 2026 | [BRIDGE\: Building representations in domain-guided program synthesis](<https://www.amazon.science/publications/bridge-building-representations-in-domain-guided-program-synthesis>) | Publication | Official page |
