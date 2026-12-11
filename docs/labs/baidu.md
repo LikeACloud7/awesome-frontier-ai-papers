@@ -1,14 +1,16 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1204`
-- Latest: `2026-12-09`
+- Papers: `1206`
+- Latest: `2026-12-10`
 - [Back to README](../../README.md#baidu)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑10 | [Alcor\: CPU-Assisted Hot-Expert Load Balancing for Distributed MoE Inference](<https://arxiv.org/abs/2612.16088>) | Preprint | OpenAlex |
+| 2026‑12‑09 | [JevPTS\: Prefill Time Scaling for System-1 Decision Models](<https://arxiv.org/abs/2612.15110>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [EvoMAN\: An Evolution-Driven Memory-Augmented Network for Infrared and Visible Video Fusion](<https://arxiv.org/abs/2612.14183>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [Guarding Memory Validity\: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents](<https://arxiv.org/abs/2612.12580>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [OfficeRL\: Training Office-Editing Agents via Verified Task Synthesis](<https://arxiv.org/abs/2612.13448v1>) | Paper | Verified affiliation, OpenAlex |

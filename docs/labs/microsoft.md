@@ -1,8 +1,8 @@
 # Microsoft Papers
 
 - Region: `US`
-- Papers: `4633`
-- Latest: `2026-12-09`
+- Papers: `4643`
+- Latest: `2026-12-10`
 - [Back to README](../../README.md#microsoft)
 
 ## No date
@@ -56,6 +56,7 @@
 | n\.d\. | [The anatomy of a resilient phishing detector\: an in-depth analysis of a transformer's interpretability, causality, and robustness](<https://www.microsoft.com/en-us/research/publication/the-anatomy-of-a-resilient-phishing-detector-an-in-depth-analysis-of-a-transformers-interpretability-causality-and-robustness/>) | Publication | Official page |
 | n\.d\. | [The Vocabulary Is Already Here\: Adapting Pretrained Interpretable Features for Generative Recommendation](<https://www.microsoft.com/en-us/research/publication/the-vocabulary-is-already-here-adapting-pretrained-interpretable-features-for-generative-recommendation/>) | Publication | Official page |
 | n\.d\. | [The Role of Environment Access in Agnostic Reinforcement Learning](<https://www.microsoft.com/en-us/research/publication/the-role-of-environment-access-in-agnostic-reinforcement-learning/>) | Publication | Official page |
+| n\.d\. | [The Price of Local Stopping in Distributed Mean Estimation](<https://www.microsoft.com/en-us/research/publication/the-price-of-local-stopping-in-distributed-mean-estimation/>) | Publication | Official page |
 | n\.d\. | [The PokeAgent Challenge\: Competitive and Long-Context Learning at Scale](<https://www.microsoft.com/en-us/research/publication/the-pokeagent-challenge-competitive-and-long-context-learning-at-scale/>) | Publication | Official page |
 | n\.d\. | [The Missing Corpus\: Infinite Ground Truth for File-Grounded LLM Evaluation](<https://www.microsoft.com/en-us/research/publication/the-missing-corpus-infinite-ground-truth-for-file-grounded-llm-evaluation-2/>) | Publication | Official page |
 | n\.d\. | [The Hallucination Tax of Reinforcement Finetuning](<https://www.microsoft.com/en-us/research/publication/the-hallucination-tax-of-reinforcement-finetuning/>) | Publication | Official page |
@@ -85,6 +86,7 @@
 | n\.d\. | [Self-Evolving Curriculum for LLM Reasoning](<https://www.microsoft.com/en-us/research/publication/self-evolving-curriculum-for-llm-reasoning/>) | Publication | Official page |
 | n\.d\. | [ScreenSearch\: Uncertainty-Aware OS Exploration](<https://www.microsoft.com/en-us/research/publication/screensearch-uncertainty-aware-os-exploration/>) | Publication | Official page |
 | n\.d\. | [Scaling Reward Modeling without Human Supervision](<https://www.microsoft.com/en-us/research/publication/scaling-reward-modeling-without-human-supervision/>) | Publication | Official page |
+| n\.d\. | [STRATA\: Spatiotemporal Alignment of Agentic Memory for Long-Horizon Preference Tracking](<https://www.microsoft.com/en-us/research/publication/strata-spatiotemporal-alignment-of-agentic-memory-for-long-horizon-preference-tracking/>) | Publication | Official page |
 | n\.d\. | [STEER-BENCH\: A Benchmark for Evaluating the Steerability of Large Language Models](<https://www.microsoft.com/en-us/research/publication/steer-bench-a-benchmark-for-evaluating-the-steerability-of-large-language-models/>) | Publication | Official page |
 | n\.d\. | [STAR-Math\: Multi-Agent Mathematical Reasoning under Persistent Meta-Strategic Supervision](<https://www.microsoft.com/en-us/research/publication/star-math-multi-agent-mathematical-reasoning-under-persistent-meta-strategic-supervision/>) | Publication | Official page |
 | n\.d\. | [SSD\: Shell-Guided Spherical Diffusion for Molecular Geometry Generation](<https://www.microsoft.com/en-us/research/publication/ssd-shell-guided-spherical-diffusion-for-molecular-geometry-generation/>) | Publication | Official page |
@@ -200,7 +202,6 @@
 | n\.d\. | [Generalizing Test-time Compute-optimal Scaling as an Optimizable Graph](<https://www.microsoft.com/en-us/research/publication/generalizing-test-time-compute-optimal-scaling-as-an-optimizable-graph/>) | Publication | Official page |
 | n\.d\. | [GeneZip\: Region-Aware Compression for Long Context DNA Modeling](<https://www.microsoft.com/en-us/research/publication/genezip-region-aware-compression-for-long-context-dna-modeling/>) | Publication | Official page |
 | n\.d\. | [GenZ\: Hybrid statistical-foundational models for knowledge discovery from real-valued multidimensional targets](<https://www.microsoft.com/en-us/research/publication/genz-hybrid-statistical-foundational-models-for-knowledge-discovery-from-real-valued-multidimensional-targets/>) | Publication | Official page |
-| n\.d\. | [GenAI Evaluation Results are Largely Artifacts of Evaluation Design Choices\: Evidence from Audit Studies of Resume Screening](<https://www.microsoft.com/en-us/research/publication/genai-evaluation-results-are-largely-artifacts-of-evaluation-design-choices-evidence-from-audit-studies-of-resume-screening/>) | Publication | Official page |
 | n\.d\. | [GUI-Libra\: Data-Efficient Post-Training for Reliable Reasoning-and-Acting in Native GUI Agents](<https://www.microsoft.com/en-us/research/publication/gui-libra-data-efficient-post-training-for-reliable-reasoning-and-acting-in-native-gui-agents/>) | Publication | Official page |
 | n\.d\. | [GUI-360° \: A Comprehensive Dataset and Benchmark for Desktop Productivity Computer-Using Agents](<https://www.microsoft.com/en-us/research/publication/gui-360-a-comprehensive-dataset-and-benchmark-for-desktop-productivity-computer-using-agents/>) | Publication | Official page |
 | n\.d\. | [GAUSS\: A Workload-Aware Analytical and Monte-Carlo Simulator for LLM Inference Serving](<https://www.microsoft.com/en-us/research/publication/gauss-a-workload-aware-analytical-and-monte-carlo-simulator-for-llm-inference-serving/>) | Publication | Official page |
@@ -260,7 +261,6 @@
 | n\.d\. | [Can Large Language Models Generate Observability-Aware Code?](<https://www.microsoft.com/en-us/research/publication/can-large-language-models-generate-observability-aware-code/>) | Publication | Official page |
 | n\.d\. | [Can LLMs Truly Forget? Revealing Unlearning Gaps Through Adversarial Evaluation](<https://www.microsoft.com/en-us/research/publication/can-llms-truly-forget-revealing-unlearning-gaps-through-adversarial-evaluation/>) | Publication | Official page |
 | n\.d\. | [Can GPT-4 Replicate Empirical Software Engineering Research?](<https://www.microsoft.com/en-us/research/publication/can-gpt-4-replicate-empirical-software-engineering-research/>) | Publication | Official page |
-| n\.d\. | [Can Browser Agents Detect Accessibility Issues? An Interaction-Aware Benchmark for Web Accessibility Testing](<https://www.microsoft.com/en-us/research/publication/can-browser-agents-detect-accessibility-issues-an-interaction-aware-benchmark-for-web-accessibility-testing/>) | Publication | Official page |
 | n\.d\. | [CSBench\: A Comprehensive Benchmark for Evaluating Project-Level System Construction in Computer Science](<https://www.microsoft.com/en-us/research/publication/csbench-a-comprehensive-benchmark-for-evaluating-project-level-system-construction-in-computer-science/>) | Publication | Official page |
 | n\.d\. | [CROSS-Sched\: A Crossover-Aware ML Scheduler and its Benchmarking on Heterogeneous Systems](<https://www.microsoft.com/en-us/research/publication/cross-sched-a-crossover-aware-ml-scheduler-and-its-benchmarking-on-heterogeneous-systems/>) | Publication | Official page |
 | n\.d\. | [CRAFT\: An Agentic Spreadsheet Form Filling System with Template Awareness](<https://www.microsoft.com/en-us/research/publication/craft-an-agentic-spreadsheet-form-filling-system-with-template-awareness/>) | Publication | Official page |
@@ -314,13 +314,21 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑10 | [UNAGI\: An Operational Framework for Measuring Developer Performance in Agentic Coding](<https://arxiv.org/abs/2612.16094>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [Look Ahead, Speak Once\: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles](<https://arxiv.org/abs/2612.15943>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [ExperienceReaderBench\: Diagnosing Whether Language Models Can Apply Supplied Experience](<https://arxiv.org/abs/2612.16090>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [A Survey on Personalized Large Language Models](<http://arxiv.org/abs/2502.11528>) | Article | OpenAlex |
+| 2026‑12‑09 | [Strain-dependent wetting of graphene](<https://arxiv.org/abs/2601.20134>) | Article | OpenAlex |
 | 2026‑12‑09 | [Tandem\: Keeping Every Agent Program Fast with Program-Aware KV Reuse](<https://arxiv.org/abs/2612.14344>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [Scenario-based framework for clinician-led AI integration\: the ‘Machine-Brain-Heart’ model](<https://doi.org/10.1136/bmjinnov-2026-001670>) | Article | OpenAlex |
+| 2026‑12‑09 | [RoboMemo\: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies](<https://arxiv.org/abs/2612.14388>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [PUG\: Prior-Guided Anisotropy for Expressive 3D Gaussian Human Avatars](<https://arxiv.org/abs/2612.14184>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [MatNova\: Asymptotically Efficient Matrix Triple PCGs with GPU Acceleration](<https://arxiv.org/abs/2612.14478>) | Preprint | OpenAlex |
+| 2026‑12‑09 | [HeteroLLM\: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference](<https://arxiv.org/abs/2612.15731>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [From Coupling to Adaptation\: Proxy Guided Test-Time Decoding for Masked Diffusion Language Models](<https://arxiv.org/abs/2612.14222>) | Preprint | OpenAlex |
+| 2026‑12‑09 | [Anomalous API Request Detection using LLM-Assisted Factorized Naive Bayes](<https://arxiv.org/abs/2612.15320>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [A universal log for medical AI](<https://arxiv.org/abs/2510.04033>) | Article | OpenAlex |
+| 2026‑12‑08 | [GenAI Evaluation Results are Largely Artifacts of Evaluation Design Choices\: Evidence from Audit Studies of Resume Screening](<https://www.microsoft.com/en-us/research/publication/genai-evaluation-results-are-largely-artifacts-of-evaluation-design-choices-evidence-from-audit-studies-of-resume-screening/>) | Publication | Official page, OpenAlex |
 | 2026‑12‑08 | [Vista\: A Detect-then-Verify Framework for Zero-Shot Multivariate Time Series Anomaly Detection](<https://arxiv.org/abs/2612.12423>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [Match While Alive\: A Survival View of On-Policy Trajectory Distillation](<https://arxiv.org/abs/2612.12553>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [Ambient Scribing as a Contrast Agent for Clinical Documentation](<https://arxiv.org/abs/2612.13360>) | Preprint | OpenAlex |
@@ -330,6 +338,7 @@
 | 2026‑12‑07 | [When Do Agents Go Wrong\: A Failure-Centric Evaluation of Agentic Systems](<https://arxiv.org/abs/2612.10794>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Syntheto\: Optimizing the Utility of Differentially Private Synthetic Text with Pipeline Search](<https://arxiv.org/abs/2612.11466>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Proximal Actor-Critic](<https://arxiv.org/abs/2612.10857>) | Preprint | OpenAlex |
+| 2026‑12‑07 | [Machine learning-based fast and noise-resilient analysis of optically detected magnetic resonance spectra for nitrogen-vacancy center quantum sensing](<https://doi.org/10.1063/5.0359280>) | Article | OpenAlex |
 | 2026‑12‑07 | [It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication](<https://arxiv.org/abs/2612.11555>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [FedSA\: federated structure aggregation for LLM-augmented multimodal CTR prediction](<https://doi.org/10.1186/s40537-026-01596-1>) | Article | OpenAlex |
 | 2026‑12‑07 | [BioMedEureka\: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine](<https://arxiv.org/abs/2612.10515>) | Preprint | OpenAlex |
@@ -367,8 +376,8 @@
 | 2026‑12‑02 | [Good Papers\: Telling Which Research Papers Are Worth Reading](<https://arxiv.org/abs/2612.04552>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Defect Severity Prediction Across Heterogeneous Projects](<https://doi.org/10.21203/rs.3.rs-11345973/v1>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Artificial intelligence and the future of public opinion research](<https://doi.org/10.1038/s41586-026-11396-5>) | Article | OpenAlex |
-| 2026‑12‑01 | [Using LLMs for market research](<https://doi.org/10.1007/s11129-026-09317-x>) | Article | OpenAlex |
 | 2026‑12‑01 | [Freehand\: The Bitter Lesson Comes to Agent Harnesses](<https://huggingface.co/papers/2612.02442>) | Paper | Hugging Face, OpenAlex |
+| 2026‑12‑01 | [Using LLMs for market research](<https://doi.org/10.1007/s11129-026-09317-x>) | Article | OpenAlex |
 | 2026‑12‑01 | [ReasonGen-R1\: CoT for Autoregressive Image generation models through SFT and RL](<http://arxiv.org/abs/2505.24875>) | Article | OpenAlex |
 | 2026‑12‑01 | [SpecRouter\: Reusable Payoff Prediction for Cost-Aware Speculative Decoding](<https://www.microsoft.com/en-us/research/publication/specrouter-reusable-payoff-prediction-for-cost-aware-speculative-decoding/>) | Publication | OpenAlex, Official page |
 | 2026‑12‑01 | [Proact-VL2\: Reinforcement Learning for Open-Ended Proactive Real-Time Streaming Interaction](<https://www.microsoft.com/en-us/research/publication/proact-vl2-reinforcement-learning-for-open-ended-proactive-real-time-streaming-interaction/>) | Publication | OpenAlex, Official page |
@@ -396,6 +405,7 @@
 | 2026‑11‑26 | [Endogenous Forgetting in RL Post-Training](<https://www.microsoft.com/en-us/research/publication/endogenous-forgetting-in-rl-post-training/>) | Publication | OpenAlex, Official page |
 | 2026‑11‑26 | [Jevidence\: Evidence for System One Model Decisions](<https://www.microsoft.com/en-us/research/publication/jevidence-evidence-for-system-one-model-decisions/>) | Publication | Official page, OpenAlex |
 | 2026‑11‑26 | [CulSTAR\: Mitigating Cultural Drift through Dynamic Cultural Memory and Stage-Aware Reinforcement](<https://www.microsoft.com/en-us/research/publication/culstar-mitigating-cultural-drift-through-dynamic-cultural-memory-and-stage-aware-reinforcement/>) | Publication | OpenAlex, Official page |
+| 2026‑11‑26 | [Can Browser Agents Detect Accessibility Issues? An Interaction-Aware Benchmark for Web Accessibility Testing](<https://www.microsoft.com/en-us/research/publication/can-browser-agents-detect-accessibility-issues-an-interaction-aware-benchmark-for-web-accessibility-testing/>) | Publication | Official page, Verified affiliation |
 | 2026‑11‑26 | [Towards Whole-Wavefield Inversion in Highly Scattering Volcanic Environments using Fourier Neural Operators](<https://eartharxiv.org/repository/object/11151/download/21906/>) | Article | OpenAlex |
 | 2026‑11‑26 | [The Cost of Conversation\: How Self-Generated History Impairs Video Understanding](<https://arxiv.org/abs/2611.36473>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [SEEK\: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation](<https://www.microsoft.com/en-us/research/publication/seek-self-evolution-through-execution-knowledge-for-agentic-robot-manipulation/>) | Publication | OpenAlex, Official page |
@@ -435,10 +445,10 @@
 | 2026‑11‑21 | [Grounding Collaborative Agents in Group Cognition](<https://arxiv.org/abs/2611.29036>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [Shared Understanding in Human-AI Teams\: Coordination Continuity in Evolving Work](<https://www.microsoft.com/en-us/research/publication/shared-understanding-in-human-ai-teams-coordination-continuity-in-evolving-work/>) | Publication | OpenAlex, Official page |
 | 2026‑11‑20 | [Incompressible quantum information](<https://arxiv.org/abs/2611.28361>) | Preprint | OpenAlex |
+| 2026‑11‑20 | [Contexture\: Runtime Context Eviction for High-Throughput Agent Serving](<https://arxiv.org/abs/2611.26980>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [Phenome-wide associations of CT-derived adipose area and density in 22,710 patients\: uncovering unexpected disease connections](<https://doi.org/10.21203/rs.3.rs-11406927/v1>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [LesionAgent\: Training-Free Agentic Tumor Tracking and Response Assessment in Longitudinal CT](<https://arxiv.org/abs/2611.27876>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [Decision Columns as an Index\: Interpretable Embeddings for Explainable Entity Matching and Search](<https://arxiv.org/abs/2611.27910>) | Preprint | OpenAlex |
-| 2026‑11‑20 | [Contexture\: Runtime Context Eviction for High-Throughput Agent Serving](<https://arxiv.org/abs/2611.26980>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [BioEmu2\: Scalable Emulation of Biomolecular Dynamics](<https://arxiv.org/abs/2611.27924v1>) | Paper | Verified affiliation |
 | 2026‑11‑19 | [Harnessing Medical Visual-Language Models with Agentic Evidence Management](<https://www.microsoft.com/en-us/research/publication/harnessing-medical-visual-language-models-with-agentic-evidence-management/>) | Publication | Official page, OpenAlex |
 | 2026‑11‑19 | [Bradley-Terry Training Can Distort Outcome Probabilities of Initially Accurate Language World Models](<https://www.microsoft.com/en-us/research/publication/bradley-terry-training-can-distort-outcome-probabilities-of-initially-accurate-language-world-models/>) | Publication | Official page, OpenAlex |

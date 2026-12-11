@@ -1,8 +1,8 @@
 # Huawei/Noah Papers
 
 - Region: `China`
-- Papers: `4417`
-- Latest: `2026-12-09`
+- Papers: `4424`
+- Latest: `2026-12-10`
 - [Back to README](../../README.md#huaweinoah)
 
 ## No date
@@ -15,7 +15,14 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑10 | [Machine-Generated Text Compression via Adaptive Template Mining](<https://doi.org/10.1145/3856355>) | Article | OpenAlex |
+| 2026‑12‑10 | [M-Claw\: Synthesizing High-Quality Multilingual Instruction Data through Expert-Guided Multi-Agent Collaboration](<https://arxiv.org/abs/2612.16525>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving](<https://arxiv.org/abs/2612.16206>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [OptiLean\: Trusted and Scalable Agentic Hardware Optimization under Formal Specifications](<https://arxiv.org/abs/2612.16515v1>) | Paper | Verified affiliation |
 | 2026‑12‑09 | [A Survey on Personalized Large Language Models](<http://arxiv.org/abs/2502.11528>) | Article | OpenAlex |
+| 2026‑12‑09 | [SeeChem\: A Diagnostic Benchmark for 3D Chemical Reasoning in Vision-Language Models](<https://arxiv.org/abs/2612.14655>) | Preprint | OpenAlex |
+| 2026‑12‑09 | [Poppins\: Why Move So Many Bytes? Accelerating Serverless LLM Cold Starts with Lossless Compressio](<https://arxiv.org/abs/2612.15109>) | Preprint | OpenAlex |
+| 2026‑12‑09 | [CCVABench\: Evaluating Virtual Agents in Telecom Contact Centers under Standard Operating Procedures](<https://arxiv.org/abs/2612.15236>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [EVolSplat4D\: Efficient Volume-Based Gaussian Splatting for 4D Urban Scene Synthesis](<https://arxiv.org/abs/2601.15951>) | Article | OpenAlex |
 | 2026‑12‑08 | [Quantized Models That Think Too Long\: A Think-Budget Remedy for Speedup Dilution](<https://arxiv.org/abs/2612.12635>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [Long-Term Textual-Visual Memory for Streaming Video Understanding](<https://arxiv.org/abs/2612.12581>) | Preprint | OpenAlex |
@@ -68,6 +75,7 @@
 | 2026‑12‑01 | [CP-MOPD\: Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation](<https://arxiv.org/abs/2612.01698>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Analyzing and Clarifying Software Change Intentions via Project Asset Dependency Mining](<https://arxiv.org/abs/2612.02053>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [4K4World\: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution](<https://arxiv.org/abs/2612.01299>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [Beyond Scores and Rankings\: Diagnostic Fidelity for Efficient Multilingual Evaluation](<https://arxiv.org/abs/2611.40346>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [WildAnySplat\: Feed-Forward 3D Gaussian Splatting in the Wild](<https://arxiv.org/abs/2611.31023>) | Conference paper | OpenAlex |
 | 2026‑11‑30 | [Trust Matters\: Unbiased Interleaving for Ranker Selection Under User Trust Bias](<https://arxiv.org/abs/2611.41307>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management\. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026](<https://arxiv.org/abs/2611.41223>) | Preprint | OpenAlex |
@@ -75,7 +83,6 @@
 | 2026‑11‑30 | [OPAL\: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents](<https://arxiv.org/abs/2611.40707>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Need-Aware Multi-Objective Reinforcement Learning for Emotionally Intelligent LLM Agents](<https://arxiv.org/abs/2611.40462>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Direct, confidential, and efficient LLM loading from cloud storage to NPU on CPU-NPU platforms](<https://doi.org/10.1007/s11432-026-5167-8>) | Article | OpenAlex |
-| 2026‑11‑30 | [Beyond Scores and Rankings\: Diagnostic Fidelity for Efficient Multilingual Evaluation](<https://arxiv.org/abs/2611.40346>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Adapting Graph Construction with Learned Matrices for Cross-Modal Vector Search](<https://arxiv.org/abs/2611.40712>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [Steepest Paths First\: The Initial Fisher Geometry of Reasoning RL](<https://arxiv.org/abs/2611.39758>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [Learning While Searching\: Inverse Design through Online Refinement and Offline Reuse](<https://arxiv.org/abs/2611.40053>) | Preprint | OpenAlex |

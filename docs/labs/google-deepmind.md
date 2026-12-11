@@ -1,7 +1,7 @@
 # Google/DeepMind Papers
 
 - Region: `US`
-- Papers: `6100`
+- Papers: `6103`
 - Latest: `2026-12-10`
 - [Back to README](../../README.md#googledeepmind)
 
@@ -17,6 +17,9 @@
 |---|---|---|---|
 | 2026‑12‑10 | [Correlated noise mechanisms for differentially private learning\: a tutorial on mathematical foundations and practical aspects](<http://arxiv.org/abs/2506.08201>) | Article | OpenAlex |
 | 2026‑12‑10 | [Gemini Transcribe 1 &amp; Gemini Transcribe Live 1 Model Card](<https://deepmind.google/models/model-cards/gemini-transcribe-1/>) | Model card | Official page |
+| 2026‑12‑10 | [What Gets Lost in a Handoff? Query Awareness and Information Reuse Across Questions](<https://arxiv.org/abs/2612.16320>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [Film2World\: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning](<https://arxiv.org/abs/2612.16144>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [Edro\: Microsecond-Scale Memory Bandwidth Control on Shared GPUs](<https://arxiv.org/abs/2612.16178>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [What Does 100% Functional Coverage Guarantee? Measuring and Achieving Closure Soundness in RTL Verification](<https://arxiv.org/abs/2612.14358>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [A universal log for medical AI](<https://arxiv.org/abs/2510.04033>) | Article | OpenAlex |
 | 2026‑12‑08 | [Nano Banana 3 Model Card](<https://deepmind.google/models/model-cards/nano-banana-3/>) | Model card | Official page |
@@ -27,12 +30,12 @@
 | 2026‑12‑08 | [JSIR\: A Reversible Intermediate Representation for JavaScript Analysis and Transformation](<https://arxiv.org/abs/2612.14022>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [RoboCodeVerse\: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation](<https://arxiv.org/abs/2612.10470>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Predicting Transcriptional Responses to Diverse Perturbations with CellGemma](<https://doi.org/10.64898/2026.12.02.770332>) | Preprint | OpenAlex |
+| 2026‑12‑07 | [A Constant-Competitive Algorithm for Stochastic Online Metric Matching](<https://arxiv.org/abs/2612.12210>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Towards Scalable Speech Quality Assessment with Natural Language Reasoning and Descriptions](<https://arxiv.org/abs/2612.12166>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Settling Pure Differentially Private Covariance Estimation](<https://arxiv.org/abs/2612.11336>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [EgoIDK\: Benchmarking Abstention under Missing Visual Evidence in Egocentric Videos](<https://arxiv.org/abs/2612.11598>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Customizing Agents from Past Trajectories\: An Interaction Design Space and Self-Grounded Probe](<https://arxiv.org/abs/2612.11660>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Acting Without Knowing\: Multimodal Models Do Not Yet Understand the Consequences of Their Actions](<https://arxiv.org/abs/2612.10187>) | Preprint | OpenAlex |
-| 2026‑12‑07 | [A Constant-Competitive Algorithm for Stochastic Online Metric Matching](<https://arxiv.org/abs/2612.12210>) | Preprint | OpenAlex |
 | 2026‑12‑06 | [Sample-Efficient Self-Training and Self-Play for Large Language Models](<https://arxiv.org/abs/2612.10086>) | Preprint | OpenAlex |
 | 2026‑12‑06 | [More Than Just a Model\: Evaluating the Effect of Agent Harnesses on Safety](<https://arxiv.org/abs/2612.09954>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [Causally De-duplicated On-Policy Distillation](<https://arxiv.org/abs/2612.08461>) | Preprint | OpenAlex |

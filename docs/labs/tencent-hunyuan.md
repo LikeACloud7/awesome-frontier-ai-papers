@@ -1,8 +1,8 @@
 # Tencent/Hunyuan Papers
 
 - Region: `China`
-- Papers: `4154`
-- Latest: `2026-12-09`
+- Papers: `4161`
+- Latest: `2026-12-10`
 - [Back to README](../../README.md#tencenthunyuan)
 
 ## No date
@@ -26,10 +26,15 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑10 | [AgentHOI\: Multi- Agent Reasoning for Human-Object-Interaction Video Generation via Implicit Representation Alignment](<https://arxiv.org/abs/2607.22241>) | Article | OpenAlex |
+| 2026‑12‑10 | [BraidKV\: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving](<https://arxiv.org/abs/2612.16196>) | Preprint | OpenAlex |
+| 2026‑12‑09 | [UnifiedKV\: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving](<https://arxiv.org/abs/2612.15197>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [Task-Interleaved Test-Time Adaptation of Universal Segmentation Models via Image-specific Joint Adaptation](<https://arxiv.org/abs/2612.14448>) | Preprint | OpenAlex |
+| 2026‑12‑09 | [One More Step Makes a Difference\: Trajectory Shaping via In-Context Self-Guidance for LLM Reinforcement Learning](<https://arxiv.org/abs/2612.14890>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [Decoupling Preconditioning from Prioritization\: Covariance-Aligned Flow Matching for Representation Autoencoders](<https://arxiv.org/abs/2612.14441>) | Preprint | OpenAlex |
-| 2026‑12‑09 | [SafeGuide\: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment](<https://arxiv.org/abs/2612.15066v1>) | Paper | Verified affiliation |
-| 2026‑12‑08 | [WeMM-Embedding-Omni\: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](<https://huggingface.co/papers/2612.15097>) | Preprint | Official page |
+| 2026‑12‑09 | [SafeGuide\: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment](<https://arxiv.org/abs/2612.15066v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑12‑08 | [WeMM-Embedding-Omni\: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](<https://huggingface.co/papers/2612.15097>) | Preprint | Official page, OpenAlex |
+| 2026‑12‑08 | [Steer-S1\: Scaling World-Action Models via Steerability Pretraining](<https://huggingface.co/papers/2612.15277>) | Preprint | Official page, OpenAlex |
 | 2026‑12‑08 | [Which Mandarin Speakers Should Validate a Dialect Detector? Estimating Local False Alarms at a Fixed Recall](<https://arxiv.org/abs/2612.12657>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [OASIS\: Multi-Modal Oblique-to-Aerial Synthesis via Latent Spatial Priors in VLMs](<https://arxiv.org/abs/2612.13200>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [CAMEL\: Capability-Aware Motif Self-Evolution for Video LLMs](<https://arxiv.org/abs/2612.12962>) | Preprint | OpenAlex |
@@ -68,6 +73,7 @@
 | 2026‑12‑03 | [MuddleBench\: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness](<https://arxiv.org/abs/2612.05041>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [TraceMetis\: Towards Agent Comprehensibility](<https://arxiv.org/abs/2612.05953v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑02 | [The True Teacher Is Data\: Matching Diffusion Rollouts to Data Distributions](<https://huggingface.co/papers/2612.05783>) | Preprint | OpenAlex, Official page |
+| 2026‑12‑02 | [Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP](<https://doi.org/10.1038/s41588-026-02846-x>) | Article | OpenAlex |
 | 2026‑12‑02 | [Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition](<https://arxiv.org/abs/2612.03742>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [DiffusionPOND\: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](<https://arxiv.org/abs/2612.03900>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [CrossIRT\: From Fragmented Agent Leaderboards to Transferable Process Signals](<https://arxiv.org/abs/2612.04148>) | Preprint | OpenAlex |
@@ -86,13 +92,14 @@
 | 2026‑12‑01 | [PRISM\: Persistent Recursive Implicit Stream Memory for Gaming VLA](<https://arxiv.org/abs/2612.01586>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [MedResearch\: A Screening-Guided Agent for Medical Deep Research](<https://arxiv.org/abs/2612.01212>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Mat-PMG\: Addressing Material Ambiguity in Object-Centric PBR Estimation via Part-aware Multimodal Guidance](<https://arxiv.org/abs/2612.01532>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [K-RARE\: A training-free recommendation framework using rule-prior-constrained LLM re-ranking for OSA](<https://doi.org/10.1016/j.cmpb.2026.109738>) | Article | OpenAlex |
 | 2026‑12‑01 | [Do Large VLMs Understand Spatial Relations? Benchmarking Omni-relation Spatial Understanding](<https://arxiv.org/abs/2612.02015>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Alignment Is Not Usefulness\: Aspect-Centered Evidence Reasoning for Multimodal Aspect-Based Sentiment Analysis](<https://arxiv.org/abs/2612.00684>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Aligning Where It Matters\: Critical-Branch Preference Optimization for LLM-based Generative Recommendation](<https://arxiv.org/abs/2612.01649>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [WeGen2\: Native Pixel-Space Modeling for Unified Multimodal Creation](<https://huggingface.co/papers/2612.01618>) | Preprint | Official page, OpenAlex |
 | 2026‑11‑30 | [Omni-SID\: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation](<https://arxiv.org/abs/2611.40810>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [Explaining Length Extrapolation Across Attention Architectures](<https://arxiv.org/abs/2611.40623>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [UltraSim\: Simulating Large-Scale AI Clusters at Packet Level on GPUs](<https://arxiv.org/abs/2612.00096>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [Explaining Length Extrapolation Across Attention Architectures](<https://arxiv.org/abs/2611.40623>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [TAR\: Tool-Attributed Regularization for Search-Efficient Multimodal Agents](<https://arxiv.org/abs/2611.40947>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Palimpsest\: Spatial Belief Improvement through Self-Evolving Agents](<https://arxiv.org/abs/2611.40627>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Findings of the Association for Computational Linguistics \: EMNLP 2026](<https://www.utupub.fi/handle/11111/65295>) | Article | OpenAlex |

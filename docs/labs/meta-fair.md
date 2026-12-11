@@ -1,8 +1,8 @@
 # Meta/FAIR Papers
 
 - Region: `US`
-- Papers: `2014`
-- Latest: `2026-12-08`
+- Papers: `2018`
+- Latest: `2026-12-10`
 - [Back to README](../../README.md#metafair)
 
 ## No date
@@ -46,6 +46,10 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑10 | [Surrogate Choice Shapes Black-Box Optimization Benchmarking Conclusions\: An Industrial Case Study](<https://arxiv.org/abs/2612.15966>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [From Stable Semantics to Fine-grained Signals\: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation](<https://arxiv.org/abs/2612.15929>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [Edge-Expert VLA\: Efficient Multi-View Integration for Vision-Language-Action Models](<https://arxiv.org/abs/2612.15996>) | Preprint | OpenAlex |
+| 2026‑12‑09 | [On the science of autonomous research and discovery I](<https://arxiv.org/abs/2612.15488>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [LoopDistill\: Student-Aware Knowledge Distillation for Looped Language Models](<https://arxiv.org/abs/2612.12385>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [RoboCodeVerse\: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation](<https://arxiv.org/abs/2612.10470>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Learning Semantic and Co-engagement Aware Embedding for Item-to-Item Recommendation](<https://arxiv.org/abs/2612.10396>) | Preprint | OpenAlex |

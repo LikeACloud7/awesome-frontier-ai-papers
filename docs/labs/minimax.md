@@ -1,7 +1,7 @@
 # MiniMax Papers
 
 - Region: `China`
-- Papers: `42`
+- Papers: `43`
 - Latest: `2026-12-07`
 - [Back to README](../../README.md#minimax)
 
@@ -32,8 +32,8 @@
 | 2026‑11‑02 | [Minimax regret and monotone optimality in multiple testing](<https://arxiv.org/abs/2611.03155v1>) | Paper | Verified affiliation |
 | 2026‑10‑15 | [Dendritic computation bridges neuroscience and foundation models](<https://doi.org/10.1038/s41467-026-77929-8>) | Article | OpenAlex |
 | 2026‑07 | [Mage-VL\: An Efficient Codec-Native Streaming Multimodal Foundation Model](<https://huggingface.co/papers/2607.24904>) | Technical report | Official page |
-| 2026‑06‑10 | [MiniMax Sparse Attention](<https://huggingface.co/papers/2606.13392>) | Technical report | Official page, Verified affiliation, Hugging Face |
-| 2026‑06‑10 | [MaxProof\: Scaling Mathematical Proof with Generative-Verifier RL and Population-Level Test-Time Scaling](<https://huggingface.co/papers/2606.13473>) | Technical report | Official page, Hugging Face |
+| 2026‑06‑10 | [MiniMax Sparse Attention](<https://huggingface.co/papers/2606.13392>) | Technical report | Official page, Verified affiliation, Hugging Face, OpenAlex |
+| 2026‑06‑10 | [MaxProof\: Scaling Mathematical Proof with Generative-Verifier RL and Population-Level Test-Time Scaling](<https://huggingface.co/papers/2606.13473>) | Technical report | Official page, Hugging Face, OpenAlex |
 | 2026‑05‑25 | [The MiniMax-M2 Series\: Mini Activations Unleashing Max Real-World Intelligence](<https://huggingface.co/papers/2605.26494>) | Technical report | Official page, Hugging Face |
 | 2026‑05‑19 | [ClaimDiff-RL\: Fine-Grained Caption Reinforcement Learning through Visual Claim Comparison](<https://arxiv.org/abs/2605.20278>) | Preprint | OpenAlex |
 | 2026‑04‑19 | [SpatialImaginer\: Towards Adaptive Visual Imagination for Spatial Reasoning](<https://arxiv.org/abs/2604.17385>) | Preprint | OpenAlex |
@@ -56,6 +56,7 @@
 | 2025‑07‑11 | [Dynamic Parameter Memory\: Temporary LoRA-Enhanced LLM for Long-Sequence Emotion Recognition in Conversation](<http://arxiv.org/abs/2507.09076>) | Preprint | OpenAlex |
 | 2025‑06‑16 | [MiniMax-M1\: Scaling Test-Time Compute Efficiently with Lightning Attention](<https://huggingface.co/papers/2506.13585>) | Paper | Hugging Face |
 | 2025‑06‑13 | [MiniMax-M1](<https://huggingface.co/MiniMaxAI/MiniMax-M1-80k/blob/main/MiniMax_M1_tech_report.pdf>) | Technical report | Official repo |
+| 2025‑06‑04 | [ControlThinker\: Unveiling Latent Semantics for Controllable Image Generation through Visual Reasoning](<http://arxiv.org/abs/2506.03596>) | Preprint | OpenAlex |
 | 2025‑05‑24 | [OmniGenBench\: A Benchmark for Omnipotent Multimodal Generation across 50+ Tasks](<http://arxiv.org/abs/2505.18775>) | Preprint | OpenAlex |
 | 2025‑05‑12 | [MiniMax-Speech\: Intrinsic Zero-Shot Text-to-Speech with a Learnable Speaker Encoder](<https://huggingface.co/papers/2505.07916>) | Technical report | Official report |
 | 2025‑04‑03 | [Rethinking RL Scaling for Vision Language Models\: A Transparent, From-Scratch Framework and Comprehensive Evaluation Scheme](<http://arxiv.org/abs/2504.02587>) | Preprint | OpenAlex |
