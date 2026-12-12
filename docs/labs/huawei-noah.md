@@ -1,7 +1,7 @@
 # Huawei/Noah Papers
 
 - Region: `China`
-- Papers: `4424`
+- Papers: `4429`
 - Latest: `2026-12-10`
 - [Back to README](../../README.md#huaweinoah)
 
@@ -15,13 +15,18 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑10 | [Warp Your View, Rethink Your Action\: Geometry-Predictive VLA for Fine-Grained UAV Navigation](<https://arxiv.org/abs/2612.17206>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Machine-Generated Text Compression via Adaptive Template Mining](<https://doi.org/10.1145/3856355>) | Article | OpenAlex |
 | 2026‑12‑10 | [M-Claw\: Synthesizing High-Quality Multilingual Instruction Data through Expert-Guided Multi-Agent Collaboration](<https://arxiv.org/abs/2612.16525>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [From Solving Data Tasks to Learning a Data Space\: Benchmarking Learning Capabilities of Data Agents](<https://arxiv.org/abs/2612.16865>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving](<https://arxiv.org/abs/2612.16206>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [C$^{3}$-Edit\: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions](<https://arxiv.org/abs/2612.16893>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [Asynchronous Sim-Real Co-training for On-Policy Robot Learning with Limited Real Hardware](<https://arxiv.org/abs/2612.16584>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [A Ray-Tracing GPU Simulator Calibrated Through LLM Agents](<https://arxiv.org/abs/2612.17039>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [OptiLean\: Trusted and Scalable Agentic Hardware Optimization under Formal Specifications](<https://arxiv.org/abs/2612.16515v1>) | Paper | Verified affiliation |
 | 2026‑12‑09 | [A Survey on Personalized Large Language Models](<http://arxiv.org/abs/2502.11528>) | Article | OpenAlex |
 | 2026‑12‑09 | [SeeChem\: A Diagnostic Benchmark for 3D Chemical Reasoning in Vision-Language Models](<https://arxiv.org/abs/2612.14655>) | Preprint | OpenAlex |
-| 2026‑12‑09 | [Poppins\: Why Move So Many Bytes? Accelerating Serverless LLM Cold Starts with Lossless Compressio](<https://arxiv.org/abs/2612.15109>) | Preprint | OpenAlex |
+| 2026‑12‑09 | [Poppins\: Why Move So Many Bytes? Accelerating Serverless LLM Cold Starts with Lossless Compression](<https://arxiv.org/abs/2612.15109>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [CCVABench\: Evaluating Virtual Agents in Telecom Contact Centers under Standard Operating Procedures](<https://arxiv.org/abs/2612.15236>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [EVolSplat4D\: Efficient Volume-Based Gaussian Splatting for 4D Urban Scene Synthesis](<https://arxiv.org/abs/2601.15951>) | Article | OpenAlex |
 | 2026‑12‑08 | [Quantized Models That Think Too Long\: A Think-Budget Remedy for Speedup Dilution](<https://arxiv.org/abs/2612.12635>) | Preprint | OpenAlex |

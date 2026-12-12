@@ -933,10 +933,10 @@
 | 2025‑10‑19 | [Flash-Vstream\: Efficient Real-Time Understanding for Long Video Streams](<http://arxiv.org/abs/2506.23825>) | Conference paper | OpenAlex |
 | 2025‑10‑19 | [Star\: Spatial-Temporal Augmentation with Text-to-Video Models for Real-World Video Super-Resolution](<http://arxiv.org/abs/2501.02976>) | Conference paper | OpenAlex |
 | 2025‑10‑19 | [OmniHuman-1\: Rethinking the Scaling-Up of One-Stage Conditioned Human Animation Models](<http://arxiv.org/abs/2502.01061>) | Conference paper | OpenAlex |
+| 2025‑10‑19 | [MikuDance\: Animating Character Art With Mixed Motion Dynamics](<http://arxiv.org/abs/2411.08656>) | Conference paper | OpenAlex |
 | 2025‑10‑19 | [Less-to-More Generalization\: Unlocking More Controllability by In-Context Generation](<http://arxiv.org/abs/2504.02160>) | Conference paper | OpenAlex |
 | 2025‑10‑19 | [Hi3dgen\: High-Fidelity 3D Geometry Generation From Images Via Normal Bridging](<http://arxiv.org/abs/2503.22236>) | Conference paper | OpenAlex |
 | 2025‑10‑19 | [Randomized Autoregressive Visual Generation](<http://arxiv.org/abs/2411.00776>) | Conference paper | OpenAlex |
-| 2025‑10‑19 | [MikuDance\: Animating Character Art With Mixed Motion Dynamics](<http://arxiv.org/abs/2411.08656>) | Conference paper | OpenAlex |
 | 2025‑10‑19 | [Phantom\: Subject-Consistent Video Generation via Cross-Modal Alignment](<http://arxiv.org/abs/2502.11079>) | Conference paper | OpenAlex |
 | 2025‑10‑19 | [Democratizing Text-to-Image Masked Generative Models with Compact Text-Aware One-Dimensional Tokens](<http://arxiv.org/abs/2501.07730>) | Conference paper | OpenAlex |
 | 2025‑10‑19 | [Beyond Next-Token\: Next-X Prediction for Autoregressive Visual Generation](<http://arxiv.org/abs/2502.20388>) | Conference paper | OpenAlex |
@@ -1379,6 +1379,7 @@
 | 2025‑01‑01 | [Linear Differential Vision Transformer\: Learning Visual Contrasts via Pairwise Differentials](<https://www.microsoft.com/en-us/research/publication/linear-differential-vision-transformer-learning-visual-contrasts-via-pairwise-differentials/>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [E2Former\: An Efficient and Equivariant Transformer with Linear-Scaling Tensor Products](<https://www.microsoft.com/en-us/research/publication/e2former-a-linear-time-efficient-and-equivariant-transformer-for-scalable-molecular-modeling/>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [PaSa\: An LLM Agent for Comprehensive Academic Paper Search](<https://seed.bytedance.com/en/research/pasa-an-llm-agent-for-comprehensive-academic-paper-search>) | Publication | Official page, OpenAlex |
+| 2025‑01‑01 | [SuperGPQA\: Scaling LLM Evaluation across 285 Graduate Disciplines](<https://seed.bytedance.com/en/research/supergpqa-scaling-llm-evaluation-across-285-graduate-disciplines>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [OmniSVG\: A Unified Scalable Vector Graphics Generation Model](<https://huggingface.co/papers/2504.06263>) | Technical report | Official page, OpenAlex |
 | 2025‑01‑01 | [A survey of multilingual large language models](<https://doi.org/10.1016/j.patter.2024.101118>) | Article | OpenAlex |
 | 2025‑01‑01 | [Multi-SWE-bench\: A Multilingual Benchmark for Issue Resolving](<https://seed.bytedance.com/en/research/multi-swe-bench-a-multilingual-benchmark-for-issue-resolving>) | Publication | Official page, OpenAlex |
@@ -1388,7 +1389,6 @@
 | 2025‑01‑01 | [MOF-BFN\: Metal-Organic Frameworks Structure Prediction via Bayesian Flow Networks](<https://www.microsoft.com/en-us/research/publication/mof-bfn-metal-organic-frameworks-structure-prediction-via-bayesian-flow-networks/>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [Exploring Data Scaling Trends and Effects in Reinforcement Learning from Human Feedback](<https://seed.bytedance.com/en/research/exploring-data-scaling-trends-and-effects-in-reinforcement-learning-from-human-feedback>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [BFS-Prover\: Scalable Best-First Tree Search for LLM-based Automatic Theorem Proving](<https://seed.bytedance.com/en/research/bfs-prover-scalable-best-first-tree-search-for-llm-based-automatic-theorem-proving>) | Publication | Official page, OpenAlex |
-| 2025‑01‑01 | [SuperGPQA\: Scaling LLM Evaluation across 285 Graduate Disciplines](<https://seed.bytedance.com/en/research/supergpqa-scaling-llm-evaluation-across-285-graduate-disciplines>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [OCRBench v2\: An Improved Benchmark for Evaluating Large Multimodal Models on Visual Text Localization and Reasoning](<http://arxiv.org/abs/2501.00321>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [UA-LIO\: An Uncertainty-Aware LiDAR-Inertial Odometry for Autonomous Driving in Urban Environments](<https://doi.org/10.1109/tim.2025.3544286>) | Article | OpenAlex |
 | 2025‑01‑01 | [Safety at Scale\: A Comprehensive Survey of Large Model and Agent Safety](<https://arxiv.org/abs/2502.05206>) | Preprint | OpenAlex |

@@ -1,7 +1,7 @@
 # Alibaba/Qwen Papers
 
 - Region: `China`
-- Papers: `4303`
+- Papers: `4305`
 - Latest: `2026-12-10`
 - [Back to README](../../README.md#alibabaqwen)
 
@@ -21,7 +21,9 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑10 | [RRL-HOI\: Reflective Reinforcement Learning for Open-Vocabulary HOI Detection](<https://arxiv.org/abs/2612.16593>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [GC-ECO\: Breaking the Latency Wall in Large-Scale MoE Decoding](<https://arxiv.org/abs/2612.16465>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [CARTER\: Capability-Aware Reinforcement for Tool-Efficient visual Reasoning](<https://arxiv.org/abs/2612.16930>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [Can Language Models Learn When to Draw Scalar Implicatures?](<https://arxiv.org/abs/2612.14399>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [StreamST\: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models](<https://arxiv.org/abs/2612.14373>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [Recovering Degradations with Generative Models\: A Consistency-Aware Distillation Network for Infrared and Visible Image Fusion](<https://arxiv.org/abs/2612.14148>) | Preprint | OpenAlex |
@@ -2837,6 +2839,7 @@
 | 2025‑01‑01 | [Distilled Decoding 2\: One-step Sampling of Image Auto-regressive Models with Conditional Score Distillation](<https://www.microsoft.com/en-us/research/publication/distilled-decoding-2-one-step-sampling-of-image-auto-regressive-models-with-conditional-score-distillation/>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [R-KV\: Redundancy-aware KV Cache Compression for Reasoning Models](<https://www.microsoft.com/en-us/research/publication/r-kv-redundancy-aware-kv-cache-compression-for-reasoning-models/>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [GPT4RoI\: Instruction Tuning Large Language Model on Region-of-Interest](<https://doi.org/10.1007/978-3-031-91813-1_4>) | Book chapter | OpenAlex |
+| 2025‑01‑01 | [SuperGPQA\: Scaling LLM Evaluation across 285 Graduate Disciplines](<https://seed.bytedance.com/en/research/supergpqa-scaling-llm-evaluation-across-285-graduate-disciplines>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [Sequential construction of stable nitrogen–oxygen compounds using high-throughput quantum mechanical calculations and customized machine learning model](<https://doi.org/10.1039/d5ta00267b>) | Article | OpenAlex |
 | 2025‑01‑01 | [OpenCUA\: Open Foundations for Computer-Use Agents](<https://doi.org/10.52202/085713-4669>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [Knowledge Graph-Guided Retrieval Augmented Generation](<http://arxiv.org/abs/2502.06864>) | Preprint | OpenAlex |
@@ -2845,7 +2848,6 @@
 | 2025‑01‑01 | [UniLumos\: Fast and Unified Image and Video Relighting with Physics-Plausible Feedback](<https://arxiv.org/abs/2511.01678v1>) | Paper | OpenAlex, Verified affiliation, Hugging Face |
 | 2025‑01‑01 | [MOF-BFN\: Metal-Organic Frameworks Structure Prediction via Bayesian Flow Networks](<https://www.microsoft.com/en-us/research/publication/mof-bfn-metal-organic-frameworks-structure-prediction-via-bayesian-flow-networks/>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [Exploring Data Scaling Trends and Effects in Reinforcement Learning from Human Feedback](<https://seed.bytedance.com/en/research/exploring-data-scaling-trends-and-effects-in-reinforcement-learning-from-human-feedback>) | Publication | Official page, OpenAlex |
-| 2025‑01‑01 | [SuperGPQA\: Scaling LLM Evaluation across 285 Graduate Disciplines](<https://seed.bytedance.com/en/research/supergpqa-scaling-llm-evaluation-across-285-graduate-disciplines>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [DistilQwen2\.5\: Industrial Practices of Training Distilled Open Lightweight Language Models](<https://doi.org/10.18653/v1/2025.acl-industry.4>) | Article | OpenAlex |
 | 2025‑01‑01 | [UA-LIO\: An Uncertainty-Aware LiDAR-Inertial Odometry for Autonomous Driving in Urban Environments](<https://doi.org/10.1109/tim.2025.3544286>) | Article | OpenAlex |
 | 2025‑01‑01 | [Gated Attention for Large Language Models\: Non-linearity, Sparsity, and Attention-Sink-Free](<http://arxiv.org/abs/2505.06708>) | Conference paper | OpenAlex |

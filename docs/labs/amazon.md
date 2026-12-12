@@ -1,7 +1,7 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `4046`
+- Papers: `4050`
 - Latest: `2026-12-09`
 - [Back to README](../../README.md#amazon)
 
@@ -76,6 +76,7 @@
 | 2026‑11‑28 | [Beyond Copy-Paste\: How Well Do Subject-Driven Video Models Understand Their Subjects?](<https://arxiv.org/abs/2611.38456>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [REE-BoN\: Efficient Best-of-N Scoring via Depth-wise Retrieve-Rerank](<https://arxiv.org/abs/2611.37705>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [MetaFraud-ICL\: Gradient-Free Strategic Fraud Detection via In-Context Meta-Learning](<https://doi.org/10.1007/978-981-92-8110-7_1>) | Conference paper | OpenAlex |
+| 2026‑11‑27 | [L++\: A Language for Programming Life](<https://doi.org/10.64898/2026.11.25.769129>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [Gated Recursive Self-Improvement for Robot Policies\: From Self-Practice to Program Adaptation](<https://arxiv.org/abs/2611.36868>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [Cost-Effective Quality Evaluation Challenges for Evolving Knowledge Graphs](<https://doi.org/10.1145/3836769>) | Article | OpenAlex |
 | 2026‑11‑26 | [VideoDispatch\: Global Planning and Local Searching for Long Video Understanding](<https://arxiv.org/abs/2611.35368>) | Preprint | OpenAlex |
@@ -1289,6 +1290,7 @@
 | 2026 | [Physics-informed neural controlled differential equations for scalable long horizon multi-agent motion forecasting](<https://www.amazon.science/publications/physics-informed-neural-controlled-differential-equations-for-scalable-long-horizon-multi-agent-motion-forecasting>) | Publication | Official page |
 | 2026 | [Physics-guided policy optimization with self-distillation](<https://www.amazon.science/publications/physics-guided-policy-optimization-with-self-distillation>) | Publication | Official page |
 | 2026 | [Persistent structure meets dynamic attention\: Cross-variable priors for multivariate time series forecasting](<https://www.amazon.science/publications/persistent-structure-meets-dynamic-attention-cross-variable-priors-for-multivariate-time-series-forecasting>) | Publication | Official page |
+| 2026 | [PerfDecode\: Accelerating LLM decoding on systolic arrays via performance modeling](<https://www.amazon.science/publications/perfdecode-accelerating-llm-decoding-on-systolic-arrays-via-performance-modeling>) | Publication | Official page |
 | 2026 | [Pattern discovery with wide-lens analysis and sharp-focus validation](<https://www.amazon.science/publications/pattern-discovery-with-wide-lens-analysis-and-sharp-focus-validation>) | Publication | Official page, OpenAlex |
 | 2026 | [PatientAgentBench\: A benchmark framework for evaluating patient-facing health AI agents](<https://www.amazon.science/publications/patientagentbench-a-benchmark-framework-for-evaluating-patient-facing-health-ai-agents>) | Publication | Official page, Verified affiliation |
 | 2026 | [Parameter-efficient multi-task learning via progressive task-specific adaptation](<https://www.amazon.science/publications/parameter-efficient-multi-task-learning-via-progressive-task-specific-adaptation>) | Publication | Official page |
@@ -1305,6 +1307,7 @@
 | 2026 | [Online data selection for instruction tuning via Gaussian processes](<https://www.amazon.science/publications/online-data-selection-for-instruction-tuning-via-gaussian-processes>) | Publication | Official page |
 | 2026 | [Online boundary-aware memory for case-based reasoning agents](<https://www.amazon.science/publications/online-boundary-aware-memory-for-case-based-reasoning-agents>) | Publication | Official page |
 | 2026 | [On recursive resolution\: Scalable ground truth for self-improving AI systems](<https://www.amazon.science/publications/on-recursive-resolution-scalable-ground-truth-for-self-improving-ai-systems>) | Publication | Official page |
+| 2026 | [Offline reinforcement learning for warehouse SLAM throughput control](<https://www.amazon.science/publications/offline-reinforcement-learning-for-warehouse-slam-throughput-control>) | Publication | Official page |
 | 2026 | [OPTIMUS\: Optimal offline bidding strategy for manual targeting advertising campaigns](<https://www.amazon.science/publications/optimus-optimal-offline-bidding-strategy-for-manual-targeting-advertising-campaigns>) | Publication | Official page, OpenAlex |
 | 2026 | [Not-a-bandit\: Provably no-regret drafter selection in speculative decoding for LLMs](<https://www.amazon.science/publications/not-a-bandit-provably-no-regret-drafter-selection-in-speculative-decoding-for-llms>) | Publication | Official page |
 | 2026 | [Not all tokens earn the reward\: Contrastive credit assignment for production detection](<https://www.amazon.science/publications/not-all-tokens-earn-the-reward-contrastive-credit-assignment-for-production-detection>) | Publication | Official page |
@@ -1473,6 +1476,7 @@
 | 2026 | [DeepResearch retail\: Benchmarking tool-augmented deep research in the e-commerce domain](<https://www.amazon.science/publications/deepresearch-retail-benchmarking-tool-augmented-deep-research-in-the-e-commerce-domain>) | Publication | Official page, OpenAlex |
 | 2026 | [Decoding defensive coverage responsibilities in American football using factorized attention based transformer models](<https://www.amazon.science/publications/decoding-defensive-coverage-responsibilities-in-american-football-using-factorized-attention-based-transformer-models>) | Publication | Official page, OpenAlex |
 | 2026 | [Data-driven persona-conditioned agents for A/B test simulation](<https://www.amazon.science/publications/data-driven-persona-conditioned-agents-for-a-b-test-simulation>) | Publication | Verified affiliation, OpenAlex, Official page |
+| 2026 | [DREAM\: Deep research evaluation with agentic metrics](<https://www.amazon.science/publications/dream-deep-research-evaluation-with-agentic-metrics>) | Publication | Official page |
 | 2026 | [DOT-MoE\: Differentiable optimal transport for MoEfication](<https://www.amazon.science/publications/dot-moe-differentiable-optimal-transport-for-moefication>) | Publication | Official page |
 | 2026 | [DODO\: Discrete OCR diffusion models](<https://www.amazon.science/publications/dodo-discrete-ocr-diffusion-models>) | Publication | Official page |
 | 2026 | [DIRECT\: Directional relevance in conversational trajectories](<https://www.amazon.science/publications/direct-directional-relevance-in-conversational-trajectories>) | Publication | Official page, OpenAlex |

@@ -1,8 +1,8 @@
 # Tencent/Hunyuan Papers
 
 - Region: `China`
-- Papers: `4161`
-- Latest: `2026-12-10`
+- Papers: `4165`
+- Latest: `2026-12-11`
 - [Back to README](../../README.md#tencenthunyuan)
 
 ## No date
@@ -26,8 +26,12 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑11 | [WCB-Net\: an asymmetric network for cross-dataset polyp segmentation](<https://doi.org/10.3389/frai.2026.2023707>) | Article | OpenAlex |
 | 2026‑12‑10 | [AgentHOI\: Multi- Agent Reasoning for Human-Object-Interaction Video Generation via Implicit Representation Alignment](<https://arxiv.org/abs/2607.22241>) | Article | OpenAlex |
+| 2026‑12‑10 | [Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models](<https://arxiv.org/abs/2612.17189>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [CF-MoE\: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents](<https://arxiv.org/abs/2612.16587>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [BraidKV\: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving](<https://arxiv.org/abs/2612.16196>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books](<https://arxiv.org/abs/2612.16674>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [UnifiedKV\: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving](<https://arxiv.org/abs/2612.15197>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [Task-Interleaved Test-Time Adaptation of Universal Segmentation Models via Image-specific Joint Adaptation](<https://arxiv.org/abs/2612.14448>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [One More Step Makes a Difference\: Trajectory Shaping via In-Context Self-Guidance for LLM Reinforcement Learning](<https://arxiv.org/abs/2612.14890>) | Preprint | OpenAlex |
@@ -79,10 +83,10 @@
 | 2026‑12‑02 | [CrossIRT\: From Fragmented Agent Leaderboards to Transferable Process Signals](<https://arxiv.org/abs/2612.04148>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [SKILLTIDE\: Managing the Tencent Machine Learning Platform Agent with Evolving Skills](<https://arxiv.org/abs/2612.04441v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑01 | [UnboundRun\: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory](<https://huggingface.co/papers/2612.02942>) | Preprint | Official page, OpenAlex |
+| 2026‑12‑01 | [3AGameFactory-GameBench\: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](<https://arxiv.org/abs/2612.01413>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [How Do Recurrent and Attention Layers Divide Labor in Hybrid Language Models?](<https://arxiv.org/abs/2612.01267>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Crab$^{+}$\: A Scalable and Unified Audio-Visual Scene Understanding Model with Explicit Cooperation](<http://arxiv.org/abs/2603.04128>) | Article | OpenAlex |
 | 2026‑12‑01 | [Benchmarking the Residual\: What Long-Horizon Evaluations Add Beyond Matched Short-Task Performance](<https://arxiv.org/abs/2607.27283>) | Article | OpenAlex |
-| 2026‑12‑01 | [3AGameFactory-GameBench\: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](<https://arxiv.org/abs/2612.01413>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Yuanbao-Reranker v1\.5\: Joint Pruning of FFN Width, Attention Heads, and Layer](<https://arxiv.org/abs/2612.01429>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [VulnBridge\: Program Semantics Guided Agents for Vulnerability Discovery](<https://doi.org/10.1145/3860539>) | Article | OpenAlex |
 | 2026‑12‑01 | [VisionCreator-S1\: Evolving Visual-Generation Agents via Skill-GRPO Optimization](<https://arxiv.org/abs/2612.01112>) | Preprint | OpenAlex |
@@ -149,8 +153,8 @@
 | 2026‑11‑24 | [Coding4Games\: Can Modern Coding Agents Play Modern Video Games?](<https://arxiv.org/abs/2611.31974>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [OmniEVIE\: Evidence-Vector-Informed Embedding for Multi-modal Retrieval](<https://arxiv.org/abs/2611.32203v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑23 | [VenusOCR2\.0\: Towards Efficient and Effective Document Parsing](<https://huggingface.co/papers/2611.32617>) | Preprint | Official page, OpenAlex |
-| 2026‑11‑23 | [CineAct\: Interaction-State Agents for Playable, Branching Film Generation](<https://arxiv.org/abs/2611.30613>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [3AGameFactory-Motion\: Agentic Rigging and Reliable Complex Motion Generation for Diverse 3D Assets](<https://arxiv.org/abs/2611.30013>) | Preprint | OpenAlex |
+| 2026‑11‑23 | [CineAct\: Interaction-State Agents for Playable, Branching Film Generation](<https://arxiv.org/abs/2611.30613>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [LeadVLA\: Learning Follower-Aware Route Execution for Robot Leading](<https://arxiv.org/abs/2611.30149>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [Evaluating Persona Consistency in LLM User Simulators Without External Reference Annotations](<https://arxiv.org/abs/2611.30280>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [EmboEagle\: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation](<https://arxiv.org/abs/2611.31173>) | Preprint | OpenAlex |
@@ -192,8 +196,8 @@
 | 2026‑11‑16 | [MovieRoll\: A Systematic Framework for Rolling Out Long-Form Videos](<https://arxiv.org/abs/2611.21339>) | Preprint | OpenAlex |
 | 2026‑11‑16 | [DuoFlow\: Towards Synchronized Speech and Motion Generation with Fine-Grained Control](<https://arxiv.org/abs/2611.21530>) | Preprint | OpenAlex |
 | 2026‑11‑16 | [CARE\: Contrastive-Anchored Residual Encoding with Listwise Reconstruction for Retrieval-Oriented Semantic IDs](<https://doi.org/10.48550/arxiv.2611.20721>) | Preprint | OpenAlex |
-| 2026‑11‑15 | [WeVisForensics\: Self-Evolving Agent for Omni AI-Generated Video Detection](<https://huggingface.co/papers/2611.21373>) | Preprint | Official page, OpenAlex |
 | 2026‑11‑15 | [Accelerate Bench\: Evaluating Agents for Application-Level Program Optimization](<https://huggingface.co/papers/2611.20882>) | Preprint | Official page, OpenAlex |
+| 2026‑11‑15 | [WeVisForensics\: Self-Evolving Agent for Omni AI-Generated Video Detection](<https://huggingface.co/papers/2611.21373>) | Preprint | Official page, OpenAlex |
 | 2026‑11‑14 | [GPipeANN\: Taming Throughput-Latency Tradeoff in GPU-SSD ANNS](<https://doi.org/10.1145/3828523.3857011>) | Conference paper | OpenAlex |
 | 2026‑11‑13 | [GameWM\: Toward Next-Generation Video Games with Interaction-Centric World Models](<https://huggingface.co/papers/2611.19247>) | Preprint | OpenAlex, Official page |
 | 2026‑11‑13 | [SceneAgent\: A Multi-Agent Framework for Portable Game Scene Generation](<https://arxiv.org/abs/2611.17821>) | Preprint | OpenAlex |
@@ -2546,6 +2550,7 @@
 | 2025‑01‑01 | [Incentivizing Reasoning for Advanced Instruction-Following of Large Language Models](<https://huggingface.co/papers/2506.01413>) | Technical report | Official page, OpenAlex |
 | 2025‑01‑01 | [XMusic\: Towards a Generalized and Controllable Symbolic Music Generation Framework](<https://doi.org/10.1109/tmm.2025.3590912>) | Article | OpenAlex |
 | 2025‑01‑01 | [Memory OS of AI Agent](<https://doi.org/10.18653/v1/2025.emnlp-main.1318>) | Conference paper | OpenAlex |
+| 2025‑01‑01 | [MVU-Eval\: Towards Multi-Video Understanding Evaluation for Multimodal LLMs](<https://doi.org/10.52202/085713-1800>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [LoRA-Composer\: Leveraging Low-Rank Adaptation for Multi-Concept Customization in Training-Free Diffusion Models](<https://arxiv.org/abs/2403.11627>) | Article | OpenAlex |
 | 2025‑01‑01 | [OCRBench v2\: An Improved Benchmark for Evaluating Large Multimodal Models on Visual Text Localization and Reasoning](<http://arxiv.org/abs/2501.00321>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [ED4\: Explicit Data-Level Debiasing for Deepfake Detection](<https://doi.org/10.1109/tip.2025.3588323>) | Article | OpenAlex |
@@ -2568,7 +2573,6 @@
 | 2025‑01‑01 | [A Layered Debating Multi-Agent System for Similar Disease Diagnosis](<https://doi.org/10.18653/v1/2025.naacl-short.46>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [TAPIP3D\: Tracking Any Point in Persistent 3D Geometry](<https://doi.org/10.52202/085713-4514>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [Multi-Agent Collaboration via Evolving Orchestration](<http://arxiv.org/abs/2505.19591>) | Conference paper | OpenAlex |
-| 2025‑01‑01 | [MVU-Eval\: Towards Multi-Video Understanding Evaluation for Multimodal LLMs](<https://doi.org/10.52202/085713-1800>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [HTML\: Hierarchical Topology Multi-task Learning for Semantic Parsing in Knowledge Base Question Answering](<https://doi.org/10.18653/v1/2025.findings-acl.485>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [Bio-Inspired Fast-Moving and Steerable Insect-Scale Soft Aquatic Surface Robot](<https://doi.org/10.1109/tro.2025.3543273>) | Article | OpenAlex |
 | 2025‑01‑01 | [Unified Multimodal Chain-of-Thought Reward Model through Reinforcement Fine-Tuning](<http://arxiv.org/abs/2505.03318>) | Conference paper | OpenAlex |
