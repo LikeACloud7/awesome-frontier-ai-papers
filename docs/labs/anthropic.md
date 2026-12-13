@@ -71,7 +71,6 @@
 | 2026‑09‑30 | [Conversational AI increases political knowledge as effectively as self-directed internet search](<https://arxiv.org/abs/2509.05219>) | Article | OpenAlex |
 | 2026‑09‑29 | [GLM-5\.3 and the spread of advanced cyber capabilities](<https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities>) | Research post | Official page |
 | 2026‑09‑29 | [What do you want from AI?](<https://www.anthropic.com/research/your-thoughts-on-ai>) | Research post | Official page |
-| 2026‑09‑29 | [Extracting alignment data in open models](<http://arxiv.org/abs/2510.18554>) | Conference paper | OpenAlex |
 | 2026‑09‑29 | [Bits That Count\: Quantifying and Predicting Capabilities of Language Models](<https://proceedings.mlr.press/v306/donoway26a.html>) | Conference paper | OpenAlex |
 | 2026‑09‑29 | [Constitutional adapters\: Inference-time interventions for misalignment and misuse](<https://arxiv.org/abs/2609.36657>) | Paper | Verified affiliation |
 | 2026‑09‑28 | [What if automating AI R&amp;D triggers an intelligence explosion?](<https://www.microsoft.com/en-us/research/publication/what-if-automating-ai-rd-triggers-an-intelligence-explosion/>) | Publication | Verified affiliation, OpenAlex, Official page |
@@ -260,6 +259,7 @@
 | 2025‑11 | [Claude Opus 4\.5 System Card](<https://www-cdn.anthropic.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf>) | Model card | Official page |
 | 2025‑10‑29 | [Signs of introspection in large language models](<https://www.anthropic.com/research/introspection>) | Research post | Official page |
 | 2025‑10‑23 | [ImpossibleBench\: Measuring LLMs' Propensity of Exploiting Test Cases](<https://arxiv.org/abs/2510.20270>) | Paper | Verified affiliation |
+| 2025‑10‑21 | [Extracting alignment data in open models](<https://arxiv.org/abs/2510.18554v2>) | Paper | OpenAlex, Verified affiliation |
 | 2025‑10‑17 | [Detecting Adversarial Fine-tuning with Auditing Agents](<https://arxiv.org/abs/2510.16255>) | Paper | Verified affiliation |
 | 2025‑10‑14 | [Preparing for AI’s economic impact\: exploring policy responses](<https://www.anthropic.com/research/economic-policy-responses>) | Research post | Official page |
 | 2025‑10‑14 | [MAPS\: Masked Attribution-based Probing of Strategies- A computational framework to align human and model explanations](<http://arxiv.org/abs/2510.12141>) | Preprint | OpenAlex |

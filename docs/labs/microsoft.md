@@ -1,8 +1,8 @@
 # Microsoft Papers
 
 - Region: `US`
-- Papers: `4648`
-- Latest: `2026-12-11`
+- Papers: `4655`
+- Latest: `2026-12-13`
 - [Back to README](../../README.md#microsoft)
 
 ## No date
@@ -315,15 +315,23 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑13 | [PaceServe\: Priority-Adaptive Coordinated Execution for LLM Inference Tasks](<https://doi.org/10.1145/3801927.3858634>) | Conference paper | OpenAlex |
+| 2026‑12‑12 | [Deep convolution-generative adversarial network for securing IoT healthcare network](<https://doi.org/10.1016/j.eij.2026.101087>) | Article | OpenAlex |
+| 2026‑12‑11 | [Synthesizing Evidence Regarding AI-Generated Radiological Reports Based on Medical Images\: Scoping Review](<https://doi.org/10.2196/104774>) | Review | OpenAlex |
 | 2026‑12‑11 | [Promptism as the new wisdom\: an inquiry-first approach to AI shaped by cross-cultural epistemic traditions](<https://doi.org/10.1057/s41599-026-09876-0>) | Article | OpenAlex |
 | 2026‑12‑11 | [Pretraining context length yields task- and architecture-dependent effects in genomic foundation models](<https://doi.org/10.1101/gr.281731.125>) | Article | OpenAlex |
 | 2026‑12‑11 | [How far do DNA barcode embeddings go as phylogenetic distances? Taxonomy-guided tree building from millions of insect COI barcodes](<https://doi.org/10.64898/2026.12.10.772833>) | Preprint | OpenAlex |
+| 2026‑12‑11 | [GeoAI for Africa\: A Systematic Survey of Data Gaps, Methods, and the Path Toward Inclusive Geospatial Intelligence](<https://eartharxiv.org/repository/object/16563/download/28611/>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [Emotion-linked threshold geometry reveals a process-level misalignment between humans and large language models](<https://doi.org/10.21203/rs.3.rs-11812030/v1>) | Preprint | OpenAlex |
+| 2026‑12‑11 | [Clinical text anonymization with large language models\: A multilingual benchmark in Spanish and Catalan using CARMINA](<https://doi.org/10.1016/j.compbiomed.2026.112143>) | Article | OpenAlex |
+| 2026‑12‑10 | [Unmasking AI\: Where nurses stand today and the road ahead](<https://doi.org/10.1097/nmg.0000000000000431>) | Article | OpenAlex |
 | 2026‑12‑10 | [UNAGI\: An Operational Framework for Measuring Developer Performance in Agentic Coding](<https://arxiv.org/abs/2612.16094>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [MatterGen2\: Inverse design of inorganic materials with up to 100 atoms](<https://arxiv.org/abs/2612.17224>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Look Ahead, Speak Once\: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles](<https://arxiv.org/abs/2612.15943>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [ExperienceReaderBench\: Diagnosing Whether Language Models Can Apply Supplied Experience](<https://arxiv.org/abs/2612.16090>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [A Survey on Personalized Large Language Models](<http://arxiv.org/abs/2502.11528>) | Article | OpenAlex |
 | 2026‑12‑09 | [Strain-dependent wetting of graphene](<https://arxiv.org/abs/2601.20134>) | Article | OpenAlex |
+| 2026‑12‑09 | [Anomalous API Request Detection using LLM-Assisted Factorized Naive Bayes](<https://arxiv.org/abs/2612.15320>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [Tandem\: Keeping Every Agent Program Fast with Program-Aware KV Reuse](<https://arxiv.org/abs/2612.14344>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [Scenario-based framework for clinician-led AI integration\: the ‘Machine-Brain-Heart’ model](<https://doi.org/10.1136/bmjinnov-2026-001670>) | Article | OpenAlex |
 | 2026‑12‑09 | [RoboMemo\: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies](<https://arxiv.org/abs/2612.14388>) | Preprint | OpenAlex |
@@ -331,7 +339,6 @@
 | 2026‑12‑09 | [MatNova\: Asymptotically Efficient Matrix Triple PCGs with GPU Acceleration](<https://arxiv.org/abs/2612.14478>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [HeteroLLM\: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference](<https://arxiv.org/abs/2612.15731>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [From Coupling to Adaptation\: Proxy Guided Test-Time Decoding for Masked Diffusion Language Models](<https://arxiv.org/abs/2612.14222>) | Preprint | OpenAlex |
-| 2026‑12‑09 | [Anomalous API Request Detection using LLM-Assisted Factorized Naive Bayes](<https://arxiv.org/abs/2612.15320>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [A universal log for medical AI](<https://arxiv.org/abs/2510.04033>) | Article | OpenAlex |
 | 2026‑12‑08 | [GenAI Evaluation Results are Largely Artifacts of Evaluation Design Choices\: Evidence from Audit Studies of Resume Screening](<https://www.microsoft.com/en-us/research/publication/genai-evaluation-results-are-largely-artifacts-of-evaluation-design-choices-evidence-from-audit-studies-of-resume-screening/>) | Publication | Official page, OpenAlex |
 | 2026‑12‑08 | [Vista\: A Detect-then-Verify Framework for Zero-Shot Multivariate Time Series Anomaly Detection](<https://arxiv.org/abs/2612.12423>) | Preprint | OpenAlex |
@@ -1693,7 +1700,7 @@
 | 2026‑05‑05 | [Carbon-Aware Compute--Power Scheduling for AI Data Centers with Microgrid Prosumer Operations](<https://www.microsoft.com/en-us/research/publication/carbon-aware-compute-power-scheduling-for-ai-data-centers-with-microgrid-prosumer-operations/>) | Publication | Official page |
 | 2026‑05‑05 | [Audio-Visual Intelligence in Large Foundation Models](<https://www.microsoft.com/en-us/research/publication/audio-visual-intelligence-in-large-foundation-models/>) | Publication | Official page |
 | 2026‑05‑05 | [Agentic-imodels\: Evolving agentic interpretability tools via autoresearch](<https://www.microsoft.com/en-us/research/publication/agentic-imodels-evolving-agentic-interpretability-tools-via-autoresearch/>) | Publication | Official page |
-| 2026‑05‑05 | [Resilient AI Supercomputer Networking using MRC and SRv6](<https://arxiv.org/abs/2605.04333v1>) | Paper | Verified affiliation |
+| 2026‑05‑05 | [Resilient AI Supercomputer Networking using MRC and SRv6](<https://arxiv.org/abs/2605.04333v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑05‑04 | [Mitigating algorithmic unfairness arising from forgetfulness of medical records in clinical artificial intelligence](<https://www.microsoft.com/en-us/research/publication/mitigating-algorithmic-unfairness-arising-from-forgetfulness-of-medical-records-in-clinical-artificial-intelligence/>) | Publication | Official page, OpenAlex |
 | 2026‑05‑04 | [WATCH\: Wide-Area Archaeological Site Tracking for Change Detection](<https://www.microsoft.com/en-us/research/publication/watch-wide-area-archaeological-site-tracking-for-change-detection/>) | Publication | Official page, Verified affiliation |
 | 2026‑05‑04 | [Terminus-4B\: Can a Smaller Model Replace Frontier LLMs at Agentic Execution Tasks?](<https://www.microsoft.com/en-us/research/publication/terminus-4b-can-a-smaller-model-replace-frontier-llms-at-agentic-execution-tasks/>) | Publication | Official page |
@@ -1821,8 +1828,8 @@
 | 2026‑04‑20 | [Transcription Factors\: Disorderly Conduct](<https://www.microsoft.com/en-us/research/publication/transcription-factors-disorderly-conduct/>) | Publication | Official page |
 | 2026‑04‑20 | [ENCO\: Deploying Production-Scale Engineering Copilots](<https://www.microsoft.com/en-us/research/publication/enco-deploying-production-scale-engineering-copilots/>) | Publication | Official page, OpenAlex |
 | 2026‑04‑20 | [Contrastive Attribution in the Wild\: An Interpretability Analysis of LLM Failures on Realistic Benchmarks](<https://www.microsoft.com/en-us/research/publication/contrastive-attribution-in-the-wild-an-interpretability-analysis-of-llm-failures-on-realistic-benchmarks/>) | Publication | Official page |
-| 2026‑04‑20 | [Roadmap on Advancements of the FHI-aims Software Package](<https://www.microsoft.com/en-us/research/publication/roadmap-on-advancements-of-the-fhi-aims-software-package/>) | Publication | Official page, OpenAlex |
 | 2026‑04‑20 | [Let's (not) just put things in Context\: Test-Time Training for Long-Context LLMs](<https://www.microsoft.com/en-us/research/publication/lets-not-just-put-things-in-context-test-time-training-for-long-context-llms/>) | Publication | Official page, OpenAlex |
+| 2026‑04‑20 | [Roadmap on Advancements of the FHI-aims Software Package](<https://www.microsoft.com/en-us/research/publication/roadmap-on-advancements-of-the-fhi-aims-software-package/>) | Publication | Official page, OpenAlex |
 | 2026‑04‑20 | [In Vivo Imaging With a Low‐Cost MRI Scanner and Cloud Data Processing in Low‐Resource Settings](<https://doi.org/10.1002/nbm.70293>) | Article | OpenAlex |
 | 2026‑04‑20 | [Compression Space Search\: RL-Based Combinational Compression for Neural Networks](<https://doi.org/10.23919/date69613.2026.11539065>) | Conference paper | OpenAlex |
 | 2026‑04‑20 | [ACT\: An Adaptive Combinatorial Testing Framework at Scale](<https://doi.org/10.1145/3770854.3783948>) | Conference paper | OpenAlex |

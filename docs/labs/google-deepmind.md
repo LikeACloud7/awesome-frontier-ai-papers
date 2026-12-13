@@ -1,7 +1,7 @@
 # Google/DeepMind Papers
 
 - Region: `US`
-- Papers: `6111`
+- Papers: `6112`
 - Latest: `2026-12-11`
 - [Back to README](../../README.md#googledeepmind)
 
@@ -19,6 +19,7 @@
 | 2026‑12‑10 | [Correlated noise mechanisms for differentially private learning\: a tutorial on mathematical foundations and practical aspects](<http://arxiv.org/abs/2506.08201>) | Article | OpenAlex |
 | 2026‑12‑10 | [Gemini Transcribe 1 &amp; Gemini Transcribe Live 1 Model Card](<https://deepmind.google/models/model-cards/gemini-transcribe-1/>) | Model card | Official page |
 | 2026‑12‑10 | [What Gets Lost in a Handoff? Query Awareness and Information Reuse Across Questions](<https://arxiv.org/abs/2612.16320>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [TesserOn\: Synchronized Multi-View Video Virtual Try-On from a Single Video](<https://arxiv.org/abs/2612.16588>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Film2World\: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning](<https://arxiv.org/abs/2612.16144>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Edro\: Microsecond-Scale Memory Bandwidth Control on Shared GPUs](<https://arxiv.org/abs/2612.16178>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Concordia Island\: A Sandbox World for Evaluating Psychology with Generative Agents](<https://arxiv.org/abs/2612.16981v1>) | Paper | Verified affiliation |
@@ -646,11 +647,11 @@
 | 2026‑08‑12 | [Agentic profiles for effective AI governance](<https://doi.org/10.1038/s41586-026-10805-z>) | Article | OpenAlex |
 | 2026‑08‑12 | [Test-Time Optimization of Query Embeddings with Ranking Aware Reward Maximization](<https://arxiv.org/abs/2608.12569>) | Preprint | OpenAlex |
 | 2026‑08‑12 | [Sci-Surf\: Navigating Scientific Literature Discovery through Human Feedback and Intelligent Summarization](<https://arxiv.org/abs/2608.11973>) | Preprint | OpenAlex |
+| 2026‑08‑11 | [Critical Path Guided Decision Making with CALLIGATOR](<https://doi.org/10.1145/3789240.3829103>) | Conference paper | OpenAlex |
 | 2026‑08‑11 | [VoxSumm\: A Multilingual Corpus of Long-Form Spoken News for Joint Summarization and Translation](<https://arxiv.org/abs/2608.10359>) | Preprint | OpenAlex |
 | 2026‑08‑11 | [Toward WAN-Aware LLM Training Across Heterogeneous, Geo-Distributed Sites](<https://doi.org/10.1145/3789240.3828748>) | Conference paper | OpenAlex |
 | 2026‑08‑11 | [GGN\: Experiences in Designing and Deploying the Next-Generation Google Global Network](<https://doi.org/10.1145/3789240.3829114>) | Conference paper | OpenAlex |
 | 2026‑08‑11 | [GESTO\: Human-Centric Spatio-Temporal Memory for Reasoning in Dynamic Scenes](<https://arxiv.org/abs/2608.10886>) | Preprint | OpenAlex |
-| 2026‑08‑11 | [Critical Path Guided Decision Making with CALLIGATOR](<https://doi.org/10.1145/3789240.3829103>) | Conference paper | OpenAlex |
 | 2026‑08‑10 | [Visual Storytelling\: An Embodied Companion \[Arts and Robotics\]](<https://doi.org/10.1109/mra.2026.3714296>) | Article | OpenAlex |
 | 2026‑08‑10 | [Beyond Binary\: Continuous State Optimization with Graph-Structured Objectives](<https://arxiv.org/abs/2608.09366>) | Preprint | OpenAlex |
 | 2026‑08‑10 | [ArchAgent v2\: A Case Study with the Data Prefetching Championship](<https://arxiv.org/abs/2608.09874>) | Preprint | OpenAlex |
@@ -1045,6 +1046,7 @@
 | 2026‑05‑12 | [Formalize, Don't Optimize\: The Heuristic Trap in LLM-Generated Combinatorial Solvers](<https://arxiv.org/abs/2605.12421>) | Preprint | OpenAlex |
 | 2026‑05‑12 | [Analytical Modeling of Set-Associative Caches for Optimizing Tensor Operations](<https://doi.org/10.1145/3815112>) | Article | OpenAlex |
 | 2026‑05‑11 | [ExploitGym\: Can AI Agents Turn Security Vulnerabilities into Real Attacks?](<https://arxiv.org/abs/2605.11086v1>) | Paper | OpenAlex, Verified affiliation |
+| 2026‑05‑11 | [Positive Alignment\: Artificial Intelligence for Human Flourishing](<https://arxiv.org/abs/2605.10310v3>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑05‑11 | [Tensor Product Representation Probes Reveal Shared Structure Across Linear Directions](<https://arxiv.org/abs/2605.09967>) | Preprint | OpenAlex |
 | 2026‑05‑11 | [SleepWalk\: A Three-Tier Benchmark for Stress-Testing Instruction-Guided Vision-Language Navigation](<https://arxiv.org/abs/2605.10376>) | Preprint | OpenAlex |
 | 2026‑05‑11 | [RelFlexformer\: Efficient Attention 3D-Transformers for Integrable Relative Positional Encodings](<https://arxiv.org/abs/2605.10706>) | Preprint | OpenAlex |
@@ -1053,7 +1055,6 @@
 | 2026‑05‑11 | [Curriculum Learning-Guided Progressive Distillation in Large Language Models](<https://arxiv.org/abs/2605.11260>) | Preprint | OpenAlex |
 | 2026‑05‑11 | [The Cartesian Shortcut\: Re-evaluate Vision Reasoning in Polar Coordinate Space](<https://arxiv.org/abs/2605.09883>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑05‑11 | [RubricEM\: Meta-RL with Rubric-guided Policy Decomposition beyond Verifiable Rewards](<https://arxiv.org/abs/2605.10899v1>) | Paper | Verified affiliation, OpenAlex |
-| 2026‑05‑11 | [Positive Alignment\: Artificial Intelligence for Human Flourishing](<https://arxiv.org/abs/2605.10310v3>) | Paper | Verified affiliation |
 | 2026‑05‑11 | [MaD Physics\: Evaluating information seeking under constraints in physical environments](<https://arxiv.org/abs/2605.10820v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑05‑10 | [Online Set Learning from Precision and Recall Feedback](<https://arxiv.org/abs/2605.09565>) | Preprint | OpenAlex |
 | 2026‑05‑10 | [ML-CLIPSim\: Multi-Layer CLIP Similarity for Machine-Oriented Image Quality](<https://arxiv.org/abs/2605.09479>) | Preprint | OpenAlex |
