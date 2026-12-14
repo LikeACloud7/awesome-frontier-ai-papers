@@ -1,7 +1,7 @@
 # Huawei/Noah Papers
 
 - Region: `China`
-- Papers: `4431`
+- Papers: `4432`
 - Latest: `2026-12-12`
 - [Back to README](../../README.md#huaweinoah)
 
@@ -17,6 +17,7 @@
 |---|---|---|---|
 | 2026‑12‑12 | [A tactile-informed bi-level framework with complementary motion-contact planning and tracking for robust model-based in-hand manipulation](<https://arxiv.org/abs/2505.04978>) | Article | OpenAlex |
 | 2026‑12‑11 | [Small-Data-Driven Design of Compositionally Complex Low-Melting-Point Alloys](<https://doi.org/10.1088/3050-287x/aecd9e>) | Article | OpenAlex |
+| 2026‑12‑11 | [Low-Complexity Multi-Channel Target Speaker Extraction on Hearables with Seamless Speaker Enrollment](<https://arxiv.org/abs/2612.18019>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Warp Your View, Rethink Your Action\: Geometry-Predictive VLA for Fine-Grained UAV Navigation](<https://arxiv.org/abs/2612.17206>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Machine-Generated Text Compression via Adaptive Template Mining](<https://doi.org/10.1145/3856355>) | Article | OpenAlex |
 | 2026‑12‑10 | [M-Claw\: Synthesizing High-Quality Multilingual Instruction Data through Expert-Guided Multi-Agent Collaboration](<https://arxiv.org/abs/2612.16525>) | Preprint | OpenAlex |
@@ -82,10 +83,10 @@
 | 2026‑12‑01 | [CP-MOPD\: Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation](<https://arxiv.org/abs/2612.01698>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Analyzing and Clarifying Software Change Intentions via Project Asset Dependency Mining](<https://arxiv.org/abs/2612.02053>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [4K4World\: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution](<https://arxiv.org/abs/2612.01299>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management\. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026](<https://arxiv.org/abs/2611.41223>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Beyond Scores and Rankings\: Diagnostic Fidelity for Efficient Multilingual Evaluation](<https://arxiv.org/abs/2611.40346>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [WildAnySplat\: Feed-Forward 3D Gaussian Splatting in the Wild](<https://arxiv.org/abs/2611.31023>) | Conference paper | OpenAlex |
 | 2026‑11‑30 | [Trust Matters\: Unbiased Interleaving for Ranker Selection Under User Trust Bias](<https://arxiv.org/abs/2611.41307>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management\. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026](<https://arxiv.org/abs/2611.41223>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [StreamDR\: Benchmarking Deep Research on Streaming Video](<https://arxiv.org/abs/2611.41405>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [OPAL\: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents](<https://arxiv.org/abs/2611.40707>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Need-Aware Multi-Objective Reinforcement Learning for Emotionally Intelligent LLM Agents](<https://arxiv.org/abs/2611.40462>) | Preprint | OpenAlex |
@@ -161,8 +162,8 @@
 | 2026‑11‑16 | [Lost in a Few Heads\: Diagnosing and Repairing Block Selection in Sparse Attention](<https://arxiv.org/abs/2611.21917>) | Preprint | OpenAlex |
 | 2026‑11‑15 | [Mitigating Physical Threats to AI Supernodes with Dynamic Trust Domains](<https://doi.org/10.1145/3847193.3847998>) | Conference paper | OpenAlex |
 | 2026‑11‑15 | [GeoCANO\: A Geometry-Conditioned Adaptive Neural Operator for Physical-Field Prediction on Varying Domains](<https://arxiv.org/abs/2611.31274v1>) | Paper | Verified affiliation |
-| 2026‑11‑14 | [FlexMARL\: Graph-Driven Rollout-Training Co-Design for LLM-Based Multi-Agent Reinforcement Learning](<https://arxiv.org/abs/2602.09578>) | Conference paper | OpenAlex |
 | 2026‑11‑14 | [DeltaBox\: Millisecond-Scale Sandbox Checkpoint and Rollback for Stateful AI Agents](<https://doi.org/10.1145/3828523.3857015>) | Conference paper | OpenAlex |
+| 2026‑11‑14 | [FlexMARL\: Graph-Driven Rollout-Training Co-Design for LLM-Based Multi-Agent Reinforcement Learning](<https://arxiv.org/abs/2602.09578>) | Conference paper | OpenAlex |
 | 2026‑11‑14 | [AgentMesh\: Toward Redundancy- and Barrier-Free Dataflow in Multi-Agent Systems](<https://doi.org/10.1145/3828523.3857023>) | Conference paper | OpenAlex |
 | 2026‑11‑14 | [RoboCoEvo\: Expanding Robot Capabilities through Agent-Policy Co-Evolution](<https://arxiv.org/abs/2611.19081>) | Preprint | OpenAlex |
 | 2026‑11‑14 | [EMDedup\: Accelerating DLRM via In-Network EMbedding Layer Deduplication](<https://doi.org/10.1145/3828523.3857124>) | Conference paper | OpenAlex |

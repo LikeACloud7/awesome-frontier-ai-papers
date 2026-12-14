@@ -1,7 +1,7 @@
 # Alibaba/Qwen Papers
 
 - Region: `China`
-- Papers: `4307`
+- Papers: `4311`
 - Latest: `2026-12-13`
 - [Back to README](../../README.md#alibabaqwen)
 
@@ -23,6 +23,10 @@
 |---|---|---|---|
 | 2026‑12‑13 | [Why Better Rewards May Not Mean Better Edits\: A Study of Long-Horizon Video Editing Agents](<https://doi.org/10.1145/3862739.3863381>) | Conference paper | OpenAlex |
 | 2026‑12‑13 | [QWUF\: Query-Aware Multimodal Fusion for Video Retrieval](<https://doi.org/10.1145/3862739.3863254>) | Conference paper | OpenAlex |
+| 2026‑12‑11 | [WaveRL\: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models](<https://arxiv.org/abs/2612.18324>) | Preprint | OpenAlex |
+| 2026‑12‑11 | [Cross-modal Heterogeneous Privileged Policy Optimization for Medical Image Understanding](<https://arxiv.org/abs/2612.18150>) | Preprint | OpenAlex |
+| 2026‑12‑11 | [CEMA\: Cross-Entity Multimodal Alignment for Local-Life Note Retrieval at AMAP](<https://arxiv.org/abs/2612.18101>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [Qwen-Image-2\.1\: A General, Fast, and Strong Open Image Generation Foundation Model](<https://huggingface.co/papers/2612.18943>) | Preprint | Official page, Hugging Face |
 | 2026‑12‑10 | [RRL-HOI\: Reflective Reinforcement Learning for Open-Vocabulary HOI Detection](<https://arxiv.org/abs/2612.16593>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [GC-ECO\: Breaking the Latency Wall in Large-Scale MoE Decoding](<https://arxiv.org/abs/2612.16465>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [CARTER\: Capability-Aware Reinforcement for Tool-Efficient visual Reasoning](<https://arxiv.org/abs/2612.16930>) | Preprint | OpenAlex |

@@ -1,7 +1,7 @@
 # Microsoft Papers
 
 - Region: `US`
-- Papers: `4655`
+- Papers: `4660`
 - Latest: `2026-12-13`
 - [Back to README](../../README.md#microsoft)
 
@@ -242,6 +242,7 @@
 | n\.d\. | [Deploying a Robotic ride-on Car in the Hospital to Reduce the Stress of Pediatric Patients before Surgery](<https://www.microsoft.com/en-us/research/publication/deploying-a-robotic-ride-on-car-in-the-hospital-to-reduce-the-stress-of-pediatric-patients-before-surgery/>) | Publication | Official page |
 | n\.d\. | [Decoupling of Usefulness and Novelty\: Evaluating the Impact of Generative AI on Design Outputs and Novice Designers' Creative Thinking](<https://www.microsoft.com/en-us/research/publication/decoupling-of-usefulness-and-novelty-evaluating-the-impact-of-generative-ai-on-design-outputs-and-novice-designers-creative-thinking/>) | Publication | Official page |
 | n\.d\. | [Data Debugging with Shapley Importance over Machine Learning Pipelines](<https://www.microsoft.com/en-us/research/publication/data-debugging-with-shapley-importance-over-machine-learning-pipelines/>) | Publication | Official page |
+| n\.d\. | [DIRA\: An Agentic Feedback Loop for Earth Mapping](<https://www.microsoft.com/en-us/research/publication/dira-an-agentic-feedback-loop-for-earth-mapping/>) | Publication | Official page |
 | n\.d\. | [DA-RAC\: Distance-Aware Calibration of LLM Judges for Trustworthy AI Auditing](<https://www.microsoft.com/en-us/research/publication/da-rac-distance-aware-calibration-of-llm-judges-for-trustworthy-ai-auditing/>) | Publication | Official page |
 | n\.d\. | [Correcting the Mythos of KL-Regularization\: Direct Alignment without Overoptimization via Chi-Squared Preference Optimization](<https://www.microsoft.com/en-us/research/publication/correcting-the-mythos-of-kl-regularization-direct-alignment-without-overoptimization-via-chi-squared-preference-optimization/>) | Publication | Official page |
 | n\.d\. | [Consumer Search and Social Learning in Agentic Markets](<https://www.microsoft.com/en-us/research/publication/consumer-search-and-social-learning-in-agentic-markets/>) | Publication | Official page |
@@ -318,17 +319,21 @@
 | 2026‑12‑13 | [PaceServe\: Priority-Adaptive Coordinated Execution for LLM Inference Tasks](<https://doi.org/10.1145/3801927.3858634>) | Conference paper | OpenAlex |
 | 2026‑12‑12 | [Deep convolution-generative adversarial network for securing IoT healthcare network](<https://doi.org/10.1016/j.eij.2026.101087>) | Article | OpenAlex |
 | 2026‑12‑11 | [Synthesizing Evidence Regarding AI-Generated Radiological Reports Based on Medical Images\: Scoping Review](<https://doi.org/10.2196/104774>) | Review | OpenAlex |
+| 2026‑12‑11 | [StrataMem\: Heterogeneous Memory Abstractions for Efficient Streaming Video Reasoning](<https://arxiv.org/abs/2612.18304>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [Promptism as the new wisdom\: an inquiry-first approach to AI shaped by cross-cultural epistemic traditions](<https://doi.org/10.1057/s41599-026-09876-0>) | Article | OpenAlex |
 | 2026‑12‑11 | [Pretraining context length yields task- and architecture-dependent effects in genomic foundation models](<https://doi.org/10.1101/gr.281731.125>) | Article | OpenAlex |
 | 2026‑12‑11 | [How far do DNA barcode embeddings go as phylogenetic distances? Taxonomy-guided tree building from millions of insect COI barcodes](<https://doi.org/10.64898/2026.12.10.772833>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [GeoAI for Africa\: A Systematic Survey of Data Gaps, Methods, and the Path Toward Inclusive Geospatial Intelligence](<https://eartharxiv.org/repository/object/16563/download/28611/>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [Emotion-linked threshold geometry reveals a process-level misalignment between humans and large language models](<https://doi.org/10.21203/rs.3.rs-11812030/v1>) | Preprint | OpenAlex |
+| 2026‑12‑11 | [Edge-based Pose Optimization for 3D Foundation Models Revisited](<https://arxiv.org/abs/2612.18375>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [Clinical text anonymization with large language models\: A multilingual benchmark in Spanish and Catalan using CARMINA](<https://doi.org/10.1016/j.compbiomed.2026.112143>) | Article | OpenAlex |
+| 2026‑12‑11 | [CleanBench\: A Real-World Benchmark for Unsupervised Data Cleaning](<https://arxiv.org/abs/2612.17791>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Unmasking AI\: Where nurses stand today and the road ahead](<https://doi.org/10.1097/nmg.0000000000000431>) | Article | OpenAlex |
 | 2026‑12‑10 | [UNAGI\: An Operational Framework for Measuring Developer Performance in Agentic Coding](<https://arxiv.org/abs/2612.16094>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [MatterGen2\: Inverse design of inorganic materials with up to 100 atoms](<https://arxiv.org/abs/2612.17224>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Look Ahead, Speak Once\: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles](<https://arxiv.org/abs/2612.15943>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [ExperienceReaderBench\: Diagnosing Whether Language Models Can Apply Supplied Experience](<https://arxiv.org/abs/2612.16090>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [ToolVisor\: Interface Virtualization for Speculative Tool Execution by AI Agents](<https://arxiv.org/abs/2612.17637v1>) | Paper | Verified affiliation |
 | 2026‑12‑09 | [A Survey on Personalized Large Language Models](<http://arxiv.org/abs/2502.11528>) | Article | OpenAlex |
 | 2026‑12‑09 | [Strain-dependent wetting of graphene](<https://arxiv.org/abs/2601.20134>) | Article | OpenAlex |
 | 2026‑12‑09 | [Anomalous API Request Detection using LLM-Assisted Factorized Naive Bayes](<https://arxiv.org/abs/2612.15320>) | Preprint | OpenAlex |

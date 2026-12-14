@@ -52,7 +52,6 @@
 | 2026‑11‑10 | [On the Importance of Gating\: Memorization vs\. In-Context Learning in State Space Models](<https://machinelearning.apple.com/research/gating-memorization-in-context>) | Publication | Official page |
 | 2026‑11‑10 | [OmniDiMM\: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling](<https://machinelearning.apple.com/research/omnidimm-multimodal-modeling>) | Publication | Official page, OpenAlex |
 | 2026‑11‑10 | [Evaluating the Evaluators\: Investigating LLM Judges for Personalized Writing Style Assessment](<https://machinelearning.apple.com/research/evaluating-evaluators-llm-judges>) | Publication | Official page |
-| 2026‑11‑10 | [Complexity of Differentially Private Selection via Federated APIs](<https://machinelearning.apple.com/research/differentially-private-selection>) | Publication | Official page |
 | 2026‑11‑10 | [EngineAgent\: Agentizing On-Device LLM Inference Engines with Inference Stack Hierarchy Awareness and Hardware Abilities](<https://arxiv.org/abs/2611.14356>) | Preprint | OpenAlex |
 | 2026‑11‑09 | [Generalized Adaptive Boosting and the Geometry of Mistakes](<https://arxiv.org/abs/2611.12696>) | Preprint | OpenAlex |
 | 2026‑11‑09 | [reComposer\: Editable Planning for Controllable Image Generation](<https://arxiv.org/abs/2611.12687v1>) | Paper | Verified affiliation, OpenAlex |
@@ -70,6 +69,7 @@
 | 2026‑11‑02 | [Revibing HCI\: Agentic Reimplementation as Community Practice](<https://doi.org/10.1145/3830397.3842697>) | Conference paper | OpenAlex |
 | 2026‑10‑29 | [Understanding and Mitigating Role Spoofing in LLMs](<https://arxiv.org/abs/2610.40396>) | Preprint | OpenAlex |
 | 2026‑10‑29 | [Online Dense Reinforcement Learning with Planning-Grounding Agent for UI Navigation on Live IOS Apps](<https://arxiv.org/abs/2610.39264>) | Preprint | OpenAlex |
+| 2026‑10‑28 | [Complexity of Differentially Private Selection via Federated APIs](<https://machinelearning.apple.com/research/differentially-private-selection>) | Publication | Official page, OpenAlex |
 | 2026‑10‑27 | [Beyond the Readout\: A Latent Numerical Frame Shared Across Modality and Operation](<https://arxiv.org/abs/2610.37422>) | Preprint | OpenAlex |
 | 2026‑10‑27 | [Scaling Laws for Tool-Use Agents via Controllable Environment Synthesis](<https://arxiv.org/abs/2610.37648v1>) | Paper | Verified affiliation |
 | 2026‑10‑26 | [Compression of Genetic Variation Data in VCF Files](<https://doi.org/10.1142/9789819833696_0007>) | Book chapter | OpenAlex |

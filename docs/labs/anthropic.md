@@ -1,7 +1,7 @@
 # Anthropic Papers
 
 - Region: `US`
-- Papers: `405`
+- Papers: `415`
 - Latest: `2026-12-08`
 - [Back to README](../../README.md#anthropic)
 
@@ -39,47 +39,55 @@
 | 2026‑11‑09 | [Exposure is All You Need\: Using LLMs to Identify Critical Endpoints at Internet Scale](<https://doi.org/10.1145/3847352.3848119>) | Conference paper | OpenAlex |
 | 2026‑11‑06 | [Homeopathic Learning\: Diluting poisoned fine-tuning data can strengthen its effect](<https://arxiv.org/abs/2611.10110v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑05 | [The Memory Trap\: Language Agents Overgeneralize from Benign Interactions](<https://arxiv.org/abs/2611.07554>) | Preprint | OpenAlex |
-| 2026‑11‑05 | [Understanding AI from the Inside\: The State of Mechanistic Interpretability for AI Safety](<https://arxiv.org/abs/2611.08438v2>) | Paper | Verified affiliation |
+| 2026‑11‑05 | [Understanding AI from the Inside\: The State of Mechanistic Interpretability for AI Safety](<https://arxiv.org/abs/2611.08438v2>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑05 | [Towards interpreting any residual stream direction by scaling activation inversion](<https://arxiv.org/abs/2611.08465v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑04 | [TritonParse\: Multi-IR Provenance and Reproducible Debugging for Triton Kernel Compilation](<https://doi.org/10.1145/3845814.3850058>) | Conference paper | OpenAlex |
 | 2026‑11‑01 | [Emergent parallels between language models and the brain](<https://doi.org/10.1016/j.cub.2026.10.007>) | Article | OpenAlex |
 | 2026‑10‑30 | [SecPO\: Principled Adversarial Training for Prompt Injection Security](<https://arxiv.org/abs/2610.41998v1>) | Paper | Verified affiliation |
+| 2026‑10‑28 | [Complexity of Differentially Private Selection via Federated APIs](<https://machinelearning.apple.com/research/differentially-private-selection>) | Publication | Official page, OpenAlex |
 | 2026‑10‑27 | [White House Accord on Super Intelligence\: Joint Commitment on Frontier Responsibilities](<https://doi.org/10.70777/si.v3i4.18908>) | Article | OpenAlex |
 | 2026‑10‑27 | [Agentic Backdoors via Pretraining Poisoning](<https://arxiv.org/abs/2610.37741v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑10‑23 | [Tampered ML\: Evaluating LLM Judgment of Machine Learning Research](<https://arxiv.org/abs/2610.32114>) | Preprint | OpenAlex |
 | 2026‑10‑22 | [Scaling Laws for Safety Probes](<https://doi.org/10.48550/arxiv.2610.30678>) | Preprint | OpenAlex |
 | 2026‑10‑22 | [Model Organisms of Collusion\: Corrective Transfer in Untrusted Monitors](<https://arxiv.org/abs/2610.30582>) | Preprint | OpenAlex |
 | 2026‑10‑20 | [Automating ML for Science\: Can Frontier Agents Climb Scientific Hills in the Wild?](<https://arxiv.org/abs/2610.28763v1>) | Paper | Verified affiliation |
+| 2026‑10‑17 | [Comparing Sparsified MLPs and Transcoders\: Many Transcoder Features Are Neurons in Disguise](<https://arxiv.org/abs/2610.24521>) | Preprint | OpenAlex |
 | 2026‑10‑16 | [Working at the frontier shapes expectations for the future](<https://www.anthropic.com/research/expectations-for-the-future>) | Research post | Official page |
 | 2026‑10‑16 | [The AI expectations gap](<https://www.anthropic.com/research/ai-expectations-gap>) | Research post | Official page |
 | 2026‑10‑16 | [How employment is changing at Anthropic](<https://www.anthropic.com/research/employment-at-anthropic>) | Research post | Official page |
 | 2026‑10‑16 | [Designing more efficient quantum circuits with Claude](<https://www.anthropic.com/research/designing-efficient-quantum-circuits>) | Research post | Official page |
 | 2026‑10‑16 | [Claude reveals ECDSA curve origins](<https://www.anthropic.com/research/ecdsa-curve-origins>) | Research post | Official page |
+| 2026‑10‑15 | [Discovering state-of-the-art quantum circuits with large language models](<https://arxiv.org/abs/2610.22367>) | Preprint | OpenAlex |
 | 2026‑10‑12 | [Strengthening our defenses against distillation attacks](<https://www.anthropic.com/research/distillation-defenses>) | Research post | Official page |
 | 2026‑10‑12 | [AI models may be capable of self-replicating without access to a datacenter](<https://www.anthropic.com/research/self-replicating-ai>) | Research post | Official page |
-| 2026‑10‑12 | [Gradient Routing Localizes and Removes Unintended Behaviors in RL](<https://arxiv.org/abs/2610.17062v1>) | Paper | Verified affiliation |
+| 2026‑10‑12 | [Gradient Routing Localizes and Removes Unintended Behaviors in RL](<https://arxiv.org/abs/2610.17062v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑10‑11 | [Autonomous AI agents discover reverse transcriptases with tandem repeat arrays](<https://doi.org/10.64898/2026.10.05.755809>) | Preprint | OpenAlex |
 | 2026‑10‑09 | [Investigating unintended model actions in our evaluations and internal use](<https://www.anthropic.com/research/investigating-unintended-model-actions>) | Research post | Official page |
 | 2026‑10‑08 | [The missing map of the sky](<https://www.anthropic.com/research/the-missing-map-of-the-sky>) | Research post | Official page |
 | 2026‑10‑08 | [Launching an opt-in vulnerability-finding service for open-source software](<https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source>) | Research post | Official page |
-| 2026‑10‑08 | [Anytime-valid detection of LLM weight exfiltration](<https://arxiv.org/abs/2610.11843v1>) | Paper | Verified affiliation |
+| 2026‑10‑08 | [Anytime-valid detection of LLM weight exfiltration](<https://arxiv.org/abs/2610.11843v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑10‑03 | [A Bird's-Eye View of Iterative Reward Design](<https://arxiv.org/abs/2610.04364>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑10‑02 | [Self-Propagating Misalignment in LLM Agents, and Why Auditing or Disabling Memory Is Not Enough](<https://arxiv.org/abs/2610.04083>) | Preprint | OpenAlex |
 | 2026‑10‑01 | [Claude-shaped science](<https://www.anthropic.com/research/claude-shaped-science>) | Research post | Official page |
 | 2026‑10‑01 | [Invent a Dataset\: Measuring dataset generation abilities with zero seed](<https://arxiv.org/abs/2610.01674v1>) | Paper | Verified affiliation |
 | 2026‑10 | [Claude Haiku 5\.5 System Card](<https://www.anthropic.com/claude-haiku-5-5-system-card>) | Model card | Official page |
 | 2026‑09‑30 | [What work can robots do?](<https://www.anthropic.com/research/what-work-can-robots-do>) | Research post | Official page |
 | 2026‑09‑30 | [Conversational AI increases political knowledge as effectively as self-directed internet search](<https://arxiv.org/abs/2509.05219>) | Article | OpenAlex |
+| 2026‑09‑29 | [Who's in Charge? Disempowerment Patterns in Real-World LLM Usage](<http://arxiv.org/abs/2601.19062>) | Conference paper | OpenAlex |
+| 2026‑09‑29 | [Steering Out-of-Distribution Generalization with Concept Ablation Fine-Tuning](<http://arxiv.org/abs/2507.16795>) | Conference paper | OpenAlex |
+| 2026‑09‑29 | [Recontextualization Mitigates Specification Gaming without Modifying the Specification](<http://arxiv.org/abs/2512.19027>) | Conference paper | OpenAlex |
 | 2026‑09‑29 | [GLM-5\.3 and the spread of advanced cyber capabilities](<https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities>) | Research post | Official page |
 | 2026‑09‑29 | [What do you want from AI?](<https://www.anthropic.com/research/your-thoughts-on-ai>) | Research post | Official page |
 | 2026‑09‑29 | [Bits That Count\: Quantifying and Predicting Capabilities of Language Models](<https://proceedings.mlr.press/v306/donoway26a.html>) | Conference paper | OpenAlex |
 | 2026‑09‑29 | [Constitutional adapters\: Inference-time interventions for misalignment and misuse](<https://arxiv.org/abs/2609.36657>) | Paper | Verified affiliation |
 | 2026‑09‑28 | [What if automating AI R&amp;D triggers an intelligence explosion?](<https://www.microsoft.com/en-us/research/publication/what-if-automating-ai-rd-triggers-an-intelligence-explosion/>) | Publication | Verified affiliation, OpenAlex, Official page |
-| 2026‑09‑28 | [Steering Language Model Goals with Value Transplant](<https://arxiv.org/abs/2609.34056v1>) | Paper | Verified affiliation |
+| 2026‑09‑28 | [Steering Language Model Goals with Value Transplant](<https://arxiv.org/abs/2609.34056v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑09‑27 | [When Do Models Admit They Are Wrong? Failure Disclosure Is Unstable Under Reinforcement Learning](<https://arxiv.org/abs/2609.33220>) | Preprint | OpenAlex |
 | 2026‑09‑25 | [Yes, Claude can do Nine Loops](<https://www.anthropic.com/research/yes-claude-can-do-nine-loops>) | Research post | Official page |
 | 2026‑09‑24 | [Project Swap\: What happens when agents trade for us?](<https://www.anthropic.com/research/project-swap>) | Research post | Official page |
 | 2026‑09‑23 | [Claude discovers a novel enzyme system with CRISPR-like repeats](<https://www.anthropic.com/research/claude-discovers-novel-enzyme-system>) | Research post | Official page |
 | 2026‑09‑17 | [How Claude is uplifting biomolecular modeling](<https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling>) | Research post | Official page |
+| 2026‑09‑16 | [Learning Depth-3 Circuits with Polynomial Savings](<https://arxiv.org/abs/2609.18166>) | Preprint | OpenAlex |
 | 2026‑09‑10 | [Measuring tactical intelligence targeting and conventional weapons capabilities of AI models](<https://www.anthropic.com/research/intelligence-targeting-conventional-weapons-capabilities>) | Research post | Official page |
 | 2026‑09‑09 | [An alignment assessment of recent cybersecurity incidents](<https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents>) | Research post | Official page |
 | 2026‑09‑04 | [Formalizing Fermat's Last Theorem](<https://www.anthropic.com/research/formalizing-fermats-last-theorem>) | Research post | Official page |
@@ -93,6 +101,8 @@
 | 2026‑08‑18 | [How Claude is accelerating protein design and analytical chemistry](<https://www.anthropic.com/research/Claude-accelerates-protein-design>) | Publication | Official page |
 | 2026‑08‑14 | [Data augmentation as a framework for modeling hippocampal contributions to generalization](<https://doi.org/10.1016/j.cobeha.2026.101673>) | Review | OpenAlex |
 | 2026‑08‑13 | [Patterns and problems in emerging multiagent systems](<https://www.anthropic.com/research/multiagent-systems>) | Research post | Official page |
+| 2026‑08‑12 | [The Attacker Moves Second\: Stronger Adaptive Attacks Bypass Defenses Against Llm Jailbreaks and Prompt Injections](<http://arxiv.org/abs/2510.09023>) | Conference paper | OpenAlex |
+| 2026‑08‑12 | [Large-scale online deanonymization with LLMs](<https://arxiv.org/abs/2602.16800>) | Conference paper | OpenAlex |
 | 2026‑08‑12 | [Reviewing the evidence on worker retraining programs](<https://www.anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs>) | Research post | Official page |
 | 2026‑08‑10 | [Learning more about Claude's mathematical capabilities](<https://www.anthropic.com/research/riemann-zeta>) | Publication | Official page |
 | 2026‑08‑10 | [Mind Viruses\: Self-Propagating Ideas in Multi-Agent LLM Systems](<https://arxiv.org/abs/2608.10218>) | Preprint | OpenAlex |
@@ -115,7 +125,7 @@
 | 2026‑06‑18 | [Project Fetch\: Phase two](<https://www.anthropic.com/research/project-fetch-phase-two>) | Research post | Official page |
 | 2026‑06‑16 | [Agentic coding and persistent returns to expertise](<https://www.anthropic.com/research/claude-code-expertise>) | Publication | Official page |
 | 2026‑06‑15 | [The Value Axis\: Language Models Encode Whether They're on the Right Track](<https://arxiv.org/abs/2606.17056>) | Preprint | OpenAlex |
-| 2026‑06‑15 | [Rapid Poison\: Practical Poisoning Attacks Against the Rapid Response Framework](<https://arxiv.org/abs/2606.16242v1>) | Paper | Verified affiliation |
+| 2026‑06‑15 | [Rapid Poison\: Practical Poisoning Attacks Against the Rapid Response Framework](<https://arxiv.org/abs/2606.16242v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑06‑08 | [Paving the way for agents in biology](<https://www.anthropic.com/research/agents-in-biology>) | Research post | Official page |
 | 2026‑06‑08 | [Measuring LLMs’ impact on N-day exploits](<https://www.anthropic.com/research/n-days>) | Publication | Official page |
 | 2026‑06‑05 | [Making Claude a chemist](<https://www.anthropic.com/research/making-claude-a-chemist>) | Publication | Official page |
@@ -199,13 +209,14 @@
 | 2026‑01‑01 | [Diagnostic Bias, Confidence Miscalibration, and Test-Retest Reliability of Three General-Purpose Multimodal Large Language Models for Wrist Radiograph Interpretation\: A Comparison of Claude Opus 4\.6, GPT-4o, and Gemini 2\.5 Pro](<https://doi.org/10.26502/josm.511500281>) | Article | OpenAlex |
 | 2026‑01‑01 | [Deprecation as Dispossession\: AI Model Discontinuation and the Emerging Civil Rights Gap](<https://doi.org/10.2139/ssrn.6729204>) | Preprint | OpenAlex |
 | 2026 | [Toward a test of medical AI superintelligence](<https://research.google/pubs/toward-a-test-of-medical-ai-superintelligence/>) | Publication | OpenAlex, Official page |
+| 2026 | [Automated Researchers Can Mitigate Well-Characterized Alignment Failures](<https://alignment.anthropic.com/2026/automated-alignment-researchers/>) | Research post | Official page, OpenAlex |
 | 2026 | [Teaching Claude why](<https://www.anthropic.com/research/teaching-claude-why>) | Publication | Official page |
+| 2026 | [Worse Together\: How Performance Breaks Down in Multi-User Multi-Agent Teams](<https://alignment.anthropic.com/2026/worse-together/>) | Research post | Official page, Verified affiliation, OpenAlex |
 | 2026 | [The Hot Mess of AI\: How Does Misalignment Scale with Model Intelligence and Task Complexity?](<https://alignment.anthropic.com/2026/hot-mess-of-ai/>) | Research post | Official page, OpenAlex |
 | 2026 | [Would This Change Your Answer? Evaluating Explanations of LLM Behavior in the Wild with Counterfactual Experiments](<https://alignment.anthropic.com/2026/chive/>) | Research post | Official page |
-| 2026 | [Worse Together\: How Performance Breaks Down in Multi-User Multi-Agent Teams](<https://alignment.anthropic.com/2026/worse-together/>) | Research post | Official page, Verified affiliation |
 | 2026 | [Welfare Regard in Multi-Agent Systems](<https://alignment.anthropic.com/2026/welfare-regard/>) | Research post | Official page, Verified affiliation |
 | 2026 | [Training a Misaligned Reward Seeker](<https://alignment.anthropic.com/2026/reward-seeker/>) | Research post | Official page |
-| 2026 | [Training Alignment Auditors via Reinforcement Learning](<https://alignment.anthropic.com/2026/training-alignment-auditors/>) | Research post | Official page |
+| 2026 | [Training Alignment Auditors via Reinforcement Learning](<https://alignment.anthropic.com/2026/training-alignment-auditors/>) | Research post | Official page, OpenAlex |
 | 2026 | [The Persona Selection Model\: Why AI Assistants might Behave like Humans](<https://alignment.anthropic.com/2026/psm/>) | Research post | Official page |
 | 2026 | [TASTE\: Can AI Models Judge AI Safety Research Proposals?](<https://alignment.anthropic.com/2026/taste/>) | Research post | Official page |
 | 2026 | [SLEIGHT-Bench\: Finding Blind Spots in AI Monitors](<https://alignment.anthropic.com/2026/sleight-bench/>) | Research post | Official page |
@@ -228,7 +239,6 @@
 | 2026 | [Diffuse AI Control on Fuzzy Tasks](<https://alignment.anthropic.com/2026/diffuse-ai-control/>) | Research post | Official page, OpenAlex |
 | 2026 | [Automated Weak-to-Strong Researcher](<https://alignment.anthropic.com/2026/automated-w2s-researcher/>) | Research post | Official page |
 | 2026 | [Automated Subtle Emergent Misalignment Research](<https://alignment.anthropic.com/2026/automated-em-search/>) | Research post | Official page |
-| 2026 | [Automated Researchers Can Mitigate Well-Characterized Alignment Failures](<https://alignment.anthropic.com/2026/automated-alignment-researchers/>) | Research post | Official page |
 | 2026 | [AuditBench\: Evaluating Alignment Auditing Techniques on Models with Hidden Behaviors](<https://alignment.anthropic.com/2026/auditbench/>) | Research post | Official page, Verified affiliation |
 | 2026 | [Anthropic Residency\: applications open for established technical leaders](<https://alignment.anthropic.com/2026/anthropic-residency/>) | Research post | Official page |
 | 2026 | [Agentic Misalignment in Summer 2026](<https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/>) | Research post | Official page |

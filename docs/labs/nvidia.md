@@ -1,8 +1,8 @@
 # NVIDIA Papers
 
 - Region: `US`
-- Papers: `2455`
-- Latest: `2026-12-10`
+- Papers: `2457`
+- Latest: `2026-12-11`
 - [Back to README](../../README.md#nvidia)
 
 ## No date
@@ -17,8 +17,10 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑11 | [FORM-HOI\: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions](<https://huggingface.co/papers/2612.15683>) | Paper | Hugging Face |
 | 2026‑12‑10 | [Verifying Feedback Before Scheduling\: Zero-Trust Link Adaptation under Adversarial CSI](<https://arxiv.org/abs/2612.17018>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Frame Attention\: Frame-Aware Sparse Attention for Efficient Video Diffusion](<https://arxiv.org/abs/2612.16349>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [EgoREACH\: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work](<https://arxiv.org/abs/2612.17667>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [DriveVerse\: Agentic Driving World Modeling for Generation, Simulation and Evaluation](<https://arxiv.org/abs/2612.17071>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Comparing approaches to deep learning in Fortran](<https://arxiv.org/abs/2612.16490>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [PyRUA-Coder 1\.0\: Towards a Real-Time Open-World Robot-Use Agent](<https://arxiv.org/abs/2612.17172v1>) | Paper | Verified affiliation |
@@ -55,7 +57,6 @@
 | 2026‑12‑04 | [Clutch\: Reasoning by Consequence with Selective Chain-of-Thought for Driving VLAs](<https://arxiv.org/abs/2612.06901>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [Anatomical Support in Sparse-View X-ray-to-CT Reconstruction\: A Controlled Gaussian Splatting Study](<https://arxiv.org/abs/2612.08175>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Your 3D Tracker Can Do Better Without Retraining](<https://arxiv.org/abs/2612.04828>) | Preprint | OpenAlex |
-| 2026‑12‑03 | [RoboLINE\: Learning Interaction-Aware Navigation from Egocentric Human Videos](<https://arxiv.org/abs/2612.06297>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [RadGB\: Joint Radar-RGB Driving Video Generation, Rain or Shine](<https://arxiv.org/abs/2612.05501>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Generate, Track, Match (GTM)\: Zero-Shot 3D Shape Correspondence via Video Generation](<https://arxiv.org/abs/2612.05610>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Efficient Latent Planning with Pretrained Encoders](<https://arxiv.org/abs/2612.06637>) | Preprint | OpenAlex |
@@ -105,11 +106,12 @@
 | 2026‑12 | [DiLaDiff\: Distilled Latent-Augmented Diffusion for Language Modeling](<https://research.nvidia.com/publication/2026-12_diladiff-distilled-latent-augmented-diffusion-language-modeling>) | Publication | Official page |
 | 2026‑12 | [Agent Explorative Policy Optimization for Multimodal Agentic Reasoning](<https://research.nvidia.com/publication/2026-12_agent-explorative-policy-optimization-multimodal-agentic-reasoning>) | Publication | Official page |
 | 2026‑12 | [Zone of Proximal Policy Optimization\: Teacher in Prompts, Not Gradients](<https://research.nvidia.com/publication/2026-12_zone-proximal-policy-optimization-teacher-prompts-not-gradients>) | Publication | Official page |
+| 2026‑12 | [RoboLINE\: Learning Interaction-Aware Navigation from Egocentric Human Videos](<https://research.nvidia.com/publication/2026-12_roboline-learning-interaction-aware-navigation-egocentric-human-videos>) | Publication | OpenAlex, Official page |
 | 2026‑12 | [Imitation Learning of Avoidance Modes for Efficient Multimodal Model Predictive Control](<https://research.nvidia.com/publication/2026-12_imitation-learning-avoidance-modes-efficient-multimodal-model-predictive>) | Publication | Official page |
 | 2026‑12 | [EdgeWise\: Bringing Long-Horizon Agents to the Edge via Selective Cloud Delegation](<https://research.nvidia.com/publication/2026-12_edgewise-bringing-long-horizon-agents-edge-selective-cloud-delegation>) | Publication | Official page |
 | 2026‑11‑30 | [JARVIS-Bench\: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](<https://www.microsoft.com/en-us/research/publication/jarvis-bench-benchmarking-personal-intelligence-agents-on-long-horizon-real-user-daily-traces/>) | Publication | OpenAlex, Official page |
-| 2026‑11‑30 | [TracksTo4DGS\: Feed-Forward 4D Gaussian Splatting from Dense Tracks](<https://arxiv.org/abs/2612.00210>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [RoboVerify\: A Self-Verification Framework for Agentic Robotics](<https://arxiv.org/abs/2611.40769>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [TracksTo4DGS\: Feed-Forward 4D Gaussian Splatting from Dense Tracks](<https://arxiv.org/abs/2612.00210>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Retrieval-Augmented Generation for Radiation Oncology Patient Education\: Comparative Evaluation of Large and Small Language Models](<https://doi.org/10.2196/89792>) | Article | OpenAlex |
 | 2026‑11‑30 | [ReSQue\: Representative Surrogate Query for Streaming Video KV Cache Compression](<https://arxiv.org/abs/2611.41446>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [GameRecreationBench\: Can Multimodal Coding Agents Recreate Games through Interactive Play?](<https://arxiv.org/abs/2611.41733>) | Preprint | OpenAlex |
@@ -176,7 +178,6 @@
 | 2026‑11‑19 | [VideoRNG\: Relightable Neural Gaussians from Generative Video Models](<https://arxiv.org/abs/2611.25338v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑19 | [SceneAnything\: Agentic Reconstruction of Large-Scale Mesh Scenes from a Single Video](<https://arxiv.org/abs/2611.25340v1>) | Paper | Verified affiliation |
 | 2026‑11‑19 | [PRIO\: Pre-trained Representation for Interactive Objects in 4D Worlds](<https://arxiv.org/abs/2611.25500v1>) | Paper | Verified affiliation, OpenAlex |
-| 2026‑11‑19 | [Coherent Moment Propagation\: Epistemic Uncertainty for Pre-trained Robot Policies](<https://arxiv.org/abs/2611.26855v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑18 | [AI Film Frontiers\: Towards New Paradigms of Filmmaking](<https://doi.org/10.1145/3829341.3849998>) | Conference paper | OpenAlex |
 | 2026‑11‑18 | [WM^MLLM\: Turning MLLMs into World Models](<https://arxiv.org/abs/2611.24193>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [The Future of AI &amp; XR\: How Will AI Reshape the Spatial Computing Pipeline?](<https://doi.org/10.1145/3829341.3850002>) | Conference paper | OpenAlex |
@@ -283,6 +284,7 @@
 | 2026‑11 | [FOVI-Dex\: Foveation enables efficient perceptive learning of dexterous manipulation in simulation](<https://research.nvidia.com/publication/2026-11_fovi-dex-foveation-enables-efficient-perceptive-learning-dexterous-manipulation>) | Publication | Official page |
 | 2026‑11 | [DemoStream\: Batched Task-and-Motion-Plan Optimization for Automated Learning from Demonstration](<https://research.nvidia.com/publication/2026-11_demostream-batched-task-and-motion-plan-optimization-automated-learning>) | Publication | Official page |
 | 2026‑11 | [ScheduleGen\: Demonstration Generation via Skill Scheduling for Multi-Arm Imitation Learning](<https://research.nvidia.com/publication/2026-11_schedulegen-demonstration-generation-skill-scheduling-multi-arm-imitation>) | Publication | Official page |
+| 2026‑11 | [Coherent Moment Propagation\: Epistemic Uncertainty for Pre-trained Robot Policies](<https://research.nvidia.com/publication/2026-11_coherent-moment-propagation-epistemic-uncertainty-pre-trained-robot-policies>) | Publication | Verified affiliation, OpenAlex, Official page |
 | 2026‑10‑31 | [Learning to fuse and reconstruct multi-view graphs for diabetic retinopathy grading](<http://arxiv.org/abs/2602.21944>) | Article | OpenAlex |
 | 2026‑10‑31 | [Bioactivity foundation model for hit identification and hit-to-lead optimization from sequence data](<https://doi.org/10.64898/2026.10.26.762100>) | Preprint | OpenAlex |
 | 2026‑10‑30 | [Decentralized Multi-Agent Coordination and Communication in Shared Codebases](<https://arxiv.org/abs/2611.00314>) | Preprint | OpenAlex |
