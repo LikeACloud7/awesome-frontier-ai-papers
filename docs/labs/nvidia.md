@@ -1,8 +1,8 @@
 # NVIDIA Papers
 
 - Region: `US`
-- Papers: `2457`
-- Latest: `2026-12-11`
+- Papers: `2463`
+- Latest: `2026-12-14`
 - [Back to README](../../README.md#nvidia)
 
 ## No date
@@ -17,6 +17,10 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑14 | [Towards accurate extreme event likelihoods from diffusion model climate emulators](<https://arxiv.org/abs/2605.03802>) | Article | OpenAlex |
+| 2026‑12‑12 | [Toward scalable virtual imaging trials\: Synthesizing virtual patient populations using guided diffusion models informed by body size](<https://arxiv.org/abs/2612.19554>) | Preprint | OpenAlex |
+| 2026‑12‑12 | [Reshaping Action Flow\: Behavior Correction for Flow-Matching Vision-Language-Action Policies](<https://arxiv.org/abs/2612.19798>) | Preprint | OpenAlex |
+| 2026‑12‑12 | [LightWeave\: A Unified Physics-to-Workload Infrastructure for Photonics-Empowered AI Systems at Scale](<https://arxiv.org/abs/2612.19758>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [FORM-HOI\: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions](<https://huggingface.co/papers/2612.15683>) | Paper | Hugging Face |
 | 2026‑12‑10 | [Verifying Feedback Before Scheduling\: Zero-Trust Link Adaptation under Adversarial CSI](<https://arxiv.org/abs/2612.17018>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Frame Attention\: Frame-Aware Sparse Attention for Efficient Video Diffusion](<https://arxiv.org/abs/2612.16349>) | Preprint | OpenAlex |
@@ -145,8 +149,8 @@
 | 2026‑11‑25 | [Improving Tail-Augmented Speculative Drafting with Hidden State Mixing and Gradient Detach](<https://arxiv.org/abs/2611.34092v1>) | Paper | Verified affiliation |
 | 2026‑11‑24 | [PyRUA-Dex\: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents](<https://arxiv.org/abs/2611.33144>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Recursive Collective Intelligence\: Emergence on an Equal-Budget Ladder in Multi-Agent LLM Systems](<https://arxiv.org/abs/2611.32606>) | Preprint | OpenAlex |
-| 2026‑11‑24 | [TimeTravelContainer\: A Live Forking Sandbox for Stateful Agent Exploration](<https://arxiv.org/abs/2611.32255>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Reliable and grounded reporting of any computed tomography scan with FORA](<https://arxiv.org/abs/2611.32823>) | Preprint | OpenAlex |
+| 2026‑11‑24 | [TimeTravelContainer\: A Live Forking Sandbox for Stateful Agent Exploration](<https://arxiv.org/abs/2611.32255>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Reducing T gates in product formulas with agent loops](<https://arxiv.org/abs/2611.33509>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [ShellBench\: What Matters More for AI Agents, Models, or Harness for Everyday Tasks](<https://arxiv.org/abs/2611.32946>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Regularizing elastic full-waveform inversion using a conditional denoising probabilistic model](<https://doi.org/10.36922/jse026230099>) | Article | OpenAlex |
@@ -203,6 +207,7 @@
 | 2026‑11‑16 | [tmol\: a GPU-accelerated implementation of the Rosetta energy function for machine learning](<https://arxiv.org/abs/2611.21857>) | Preprint | OpenAlex |
 | 2026‑11‑16 | [ViRA\: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization](<https://arxiv.org/abs/2611.21605v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑16 | [TCBP-JOBS\: GPU-Accelerated Quantum Error Correction Decoding and Noise Learning with Near-Optimal Accuracy](<https://arxiv.org/abs/2611.21321>) | Preprint | OpenAlex |
+| 2026‑11‑16 | [Surya 2\.0\: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics](<https://arxiv.org/abs/2612.19091>) | Preprint | OpenAlex |
 | 2026‑11‑16 | [PromptPack\: Training-Free Augmentation of Diffusion Editors for Intent-Aligned Spatial and Semantic Control](<https://arxiv.org/abs/2611.21865v1>) | Paper | Verified affiliation |
 | 2026‑11‑16 | [Nemotron 3\.5 Bolt E4B 4GB\: An Open and Efficient Small Language Model for Fast Conversational Agents](<https://arxiv.org/abs/2611.20771v1>) | Paper | Verified affiliation |
 | 2026‑11‑16 | [Can LLMs Give Good Product Advice? A Framework for Diagnosing Failures](<https://arxiv.org/abs/2611.20734v1>) | Paper | Verified affiliation, OpenAlex |
@@ -284,6 +289,7 @@
 | 2026‑11 | [FOVI-Dex\: Foveation enables efficient perceptive learning of dexterous manipulation in simulation](<https://research.nvidia.com/publication/2026-11_fovi-dex-foveation-enables-efficient-perceptive-learning-dexterous-manipulation>) | Publication | Official page |
 | 2026‑11 | [DemoStream\: Batched Task-and-Motion-Plan Optimization for Automated Learning from Demonstration](<https://research.nvidia.com/publication/2026-11_demostream-batched-task-and-motion-plan-optimization-automated-learning>) | Publication | Official page |
 | 2026‑11 | [ScheduleGen\: Demonstration Generation via Skill Scheduling for Multi-Arm Imitation Learning](<https://research.nvidia.com/publication/2026-11_schedulegen-demonstration-generation-skill-scheduling-multi-arm-imitation>) | Publication | Official page |
+| 2026‑11 | [DOPER\: Deep Object Pose Estimation Revisited](<https://research.nvidia.com/publication/2026-11_doper-deep-object-pose-estimation-revisited>) | Publication | Official page, Verified affiliation |
 | 2026‑11 | [Coherent Moment Propagation\: Epistemic Uncertainty for Pre-trained Robot Policies](<https://research.nvidia.com/publication/2026-11_coherent-moment-propagation-epistemic-uncertainty-pre-trained-robot-policies>) | Publication | Verified affiliation, OpenAlex, Official page |
 | 2026‑10‑31 | [Learning to fuse and reconstruct multi-view graphs for diabetic retinopathy grading](<http://arxiv.org/abs/2602.21944>) | Article | OpenAlex |
 | 2026‑10‑31 | [Bioactivity foundation model for hit identification and hit-to-lead optimization from sequence data](<https://doi.org/10.64898/2026.10.26.762100>) | Preprint | OpenAlex |

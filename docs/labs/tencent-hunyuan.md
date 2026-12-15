@@ -1,8 +1,8 @@
 # Tencent/Hunyuan Papers
 
 - Region: `China`
-- Papers: `4165`
-- Latest: `2026-12-11`
+- Papers: `4171`
+- Latest: `2026-12-14`
 - [Back to README](../../README.md#tencenthunyuan)
 
 ## No date
@@ -26,7 +26,13 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑14 | [Subtext\: Condensing and Serving Knowledge for Data Agents at Tencent WeData](<https://arxiv.org/abs/2612.21432v1>) | Paper | Verified affiliation |
+| 2026‑12‑14 | [AS1Bench\: Evaluating System-One Decisions Across the Agent Lifecycle](<https://arxiv.org/abs/2612.22634v1>) | Paper | Verified affiliation |
+| 2026‑12‑12 | [When the Reviewer Goes Silent, Who Answers the Rebuttal?](<https://arxiv.org/abs/2612.19583>) | Preprint | OpenAlex |
+| 2026‑12‑12 | [Visual Reasoning in Foundation Models\: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap](<https://arxiv.org/abs/2612.20089>) | Preprint | OpenAlex |
+| 2026‑12‑12 | [Reading Space, Learning Regions\: Grounding and Policy Optimization for Medical Reasoning Segmentation](<https://arxiv.org/abs/2612.19652>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [WCB-Net\: an asymmetric network for cross-dataset polyp segmentation](<https://doi.org/10.3389/frai.2026.2023707>) | Article | OpenAlex |
+| 2026‑12‑11 | [TokCap\: All-in-Tokens Real-Time World-Grounded Video Motion Capture](<https://arxiv.org/abs/2612.19271>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [AgentHOI\: Multi- Agent Reasoning for Human-Object-Interaction Video Generation via Implicit Representation Alignment](<https://arxiv.org/abs/2607.22241>) | Article | OpenAlex |
 | 2026‑12‑10 | [Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models](<https://arxiv.org/abs/2612.17189>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [CF-MoE\: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents](<https://arxiv.org/abs/2612.16587>) | Preprint | OpenAlex |
@@ -192,9 +198,9 @@
 | 2026‑11‑17 | [MVID\: Feed-Forward Multi-View Intrinsic Image Decomposition](<https://arxiv.org/abs/2512.23667>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [More Than a Score\: Reinforcement Learning with Verbalized Feedback for Generative Recommendation](<https://arxiv.org/abs/2611.22410>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [From Relevance to Utility\: Rubric Alignment in Yuanbao Search](<https://arxiv.org/abs/2611.22503>) | Preprint | OpenAlex |
+| 2026‑11‑16 | [DuoFlow\: Towards Synchronized Speech and Motion Generation with Fine-Grained Control](<https://arxiv.org/abs/2611.21530>) | Preprint | OpenAlex |
 | 2026‑11‑16 | [SURMA\: Efficient Fine-Grained Communication Offload for SuperPOD](<https://arxiv.org/abs/2611.21274>) | Preprint | OpenAlex |
 | 2026‑11‑16 | [MovieRoll\: A Systematic Framework for Rolling Out Long-Form Videos](<https://arxiv.org/abs/2611.21339>) | Preprint | OpenAlex |
-| 2026‑11‑16 | [DuoFlow\: Towards Synchronized Speech and Motion Generation with Fine-Grained Control](<https://arxiv.org/abs/2611.21530>) | Preprint | OpenAlex |
 | 2026‑11‑16 | [CARE\: Contrastive-Anchored Residual Encoding with Listwise Reconstruction for Retrieval-Oriented Semantic IDs](<https://doi.org/10.48550/arxiv.2611.20721>) | Preprint | OpenAlex |
 | 2026‑11‑15 | [Accelerate Bench\: Evaluating Agents for Application-Level Program Optimization](<https://huggingface.co/papers/2611.20882>) | Preprint | Official page, OpenAlex |
 | 2026‑11‑15 | [WeVisForensics\: Self-Evolving Agent for Omni AI-Generated Video Detection](<https://huggingface.co/papers/2611.21373>) | Preprint | Official page, OpenAlex |

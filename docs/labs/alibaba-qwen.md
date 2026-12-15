@@ -1,7 +1,7 @@
 # Alibaba/Qwen Papers
 
 - Region: `China`
-- Papers: `4311`
+- Papers: `4313`
 - Latest: `2026-12-13`
 - [Back to README](../../README.md#alibabaqwen)
 
@@ -23,6 +23,7 @@
 |---|---|---|---|
 | 2026‑12‑13 | [Why Better Rewards May Not Mean Better Edits\: A Study of Long-Horizon Video Editing Agents](<https://doi.org/10.1145/3862739.3863381>) | Conference paper | OpenAlex |
 | 2026‑12‑13 | [QWUF\: Query-Aware Multimodal Fusion for Video Retrieval](<https://doi.org/10.1145/3862739.3863254>) | Conference paper | OpenAlex |
+| 2026‑12‑12 | [EASE\: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity](<https://arxiv.org/abs/2612.19715>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [WaveRL\: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models](<https://arxiv.org/abs/2612.18324>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [Cross-modal Heterogeneous Privileged Policy Optimization for Medical Image Understanding](<https://arxiv.org/abs/2612.18150>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [CEMA\: Cross-Entity Multimodal Alignment for Local-Life Note Retrieval at AMAP](<https://arxiv.org/abs/2612.18101>) | Preprint | OpenAlex |
@@ -37,6 +38,7 @@
 | 2026‑12‑09 | [Cross-Lingual Voice-Preservation Evaluation in Speech-to-Speech Translation](<https://arxiv.org/abs/2612.14337>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [ShadowSched\: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation](<https://arxiv.org/abs/2612.14428v1>) | Paper | OpenAlex, Verified affiliation |
 | 2026‑12‑08 | [Qwen-SVG\: Unified Vision-Language-Audio Generation via Pure Code Representation](<https://huggingface.co/papers/2612.15631>) | Preprint | Official page, Hugging Face |
+| 2026‑12‑08 | [WearAct\: Streaming, High-Quality and Interactive Video Virtual Try-On](<https://huggingface.co/papers/2612.13700>) | Paper | Hugging Face |
 | 2026‑12‑08 | [TWMI-Bench\: Benchmarking Active Visual Agents across Multiple Images](<https://arxiv.org/abs/2612.13699>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [Spec2Repo\: Benchmarking Coding Agents on Software Generation from Behavioral Specifications](<https://arxiv.org/abs/2612.13254>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [SP-OPD\: Safety-Preserving On-Policy Distillation via Gradient-Guided Token Masking](<https://arxiv.org/abs/2612.12969>) | Preprint | OpenAlex |
@@ -74,8 +76,8 @@
 | 2026‑12‑02 | [LAM-Talker\: Large Avatar Model for One-shot Interactive 3D Talking Avatar Running on Cross Platforms](<https://doi.org/10.1145/3872757>) | Article | OpenAlex |
 | 2026‑12‑02 | [DiRev\: Learning Diagnosis for Iterative Prompt Refinement in Video Generation](<https://arxiv.org/abs/2612.03782>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [PrevisWorld\: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization](<https://arxiv.org/abs/2612.02018>) | Preprint | OpenAlex |
-| 2026‑12‑01 | [VideoCoEvo\: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](<https://arxiv.org/abs/2612.01732>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Speculative Loop\: An Empirical Analysis of Draft Depth for Loop Transformers](<https://arxiv.org/abs/2612.00989>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [VideoCoEvo\: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding](<https://arxiv.org/abs/2612.01732>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [ScamWeb\: A Multimodal Benchmark for Grounded Understanding of Cyber-enabled Fraud Webpages](<https://arxiv.org/abs/2612.01254>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Let Diffusion Turn to Fidelity\: A One-Step x-Prediction Diffusion Model for Faithful Real-World Image Super-Resolution](<https://arxiv.org/abs/2612.00983>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [From Dilution to Alignment\: Understanding and Mitigating Long-Context Safety Degradation](<https://arxiv.org/abs/2612.01078>) | Preprint | OpenAlex |

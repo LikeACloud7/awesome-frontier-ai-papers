@@ -1,8 +1,8 @@
 # OpenAI Papers
 
 - Region: `US`
-- Papers: `582`
-- Latest: `2026-12-10`
+- Papers: `584`
+- Latest: `2026-12-15`
 - [Back to README](../../README.md#openai)
 
 ## No date
@@ -19,6 +19,8 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑15 | [Dynamic Weird Machine Programming](<https://openai.com/index/dynamic-weird-machine-programming>) | Research post | Official page |
+| 2026‑12‑14 | [MedChemBench\: Evaluating complex multimodal reasoning in medicinal chemistry](<https://doi.org/10.64898/2026.12.10.773103>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Correlated noise mechanisms for differentially private learning\: a tutorial on mathematical foundations and practical aspects](<http://arxiv.org/abs/2506.08201>) | Article | OpenAlex |
 | 2026‑12‑10 | [Reconstructing molecular structures with AI](<https://openai.com/index/reconstructing-molecular-structures-with-ai>) | Research post | Official page |
 | 2026‑12‑08 | [Heimdal\: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2](<https://arxiv.org/abs/2612.13614v1>) | Paper | Verified affiliation |

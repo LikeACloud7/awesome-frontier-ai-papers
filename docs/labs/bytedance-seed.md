@@ -1,8 +1,8 @@
 # ByteDance/Seed Papers
 
 - Region: `China`
-- Papers: `2039`
-- Latest: `2026-12-10`
+- Papers: `2042`
+- Latest: `2026-12-11`
 - [Back to README](../../README.md#bytedanceseed)
 
 ## No date
@@ -17,12 +17,15 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑11 | [Visual Thought Action Model\: Grounding Video Foundation Models for Generalizable Robot Manipulation](<https://arxiv.org/abs/2612.19032>) | Preprint | OpenAlex |
+| 2026‑12‑11 | [TREK\: Benchmarking Reaction-Level Transition-State Ensemble Recovery](<https://arxiv.org/abs/2612.18647>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [FastTGM\: Efficient Seed-Rooted Temporal Motif Counting with Compressed States](<https://doi.org/10.1145/3856343>) | Article | OpenAlex |
 | 2026‑12‑10 | [BRAVER\: Animating RGB References into Reusable RGBA Videos](<https://arxiv.org/abs/2612.16112>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [Can Language Models Learn When to Draw Scalar Implicatures?](<https://arxiv.org/abs/2612.14399>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [SG-GRPO\: Spatially Guided Group-Relative Policy Optimization for GUI Agents](<https://arxiv.org/abs/2612.14921>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [LORE\: Learning to Omit Redundant Experts](<https://arxiv.org/abs/2612.15200>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Building a Contract-Guided Agent for Big Data at ByteDance\: Evidence, Plans, and Verified Outcomes](<https://arxiv.org/abs/2612.10222v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑12‑05 | [AgenticST\: Rethinking Style Transfer with Multi-Agent Collaboration](<https://arxiv.org/abs/2612.19124>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [When to Write, Revise, and Retire\: Asset Lifecycle Management for LLM Agents](<https://arxiv.org/abs/2612.08291>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Flux Learns to Write](<https://arxiv.org/abs/2612.06439>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Thermal-aware floorplanning\: A graph convolutional network and dueling deep Q-network-based approach](<https://doi.org/10.1016/j.mejo.2026.107632>) | Article | OpenAlex |
@@ -54,8 +57,8 @@
 | 2026‑11‑17 | [SCRIPT\: Scalable Diffusion Policy with Multi-stage Training for Language-driven Physics-Based Humanoid Control](<https://arxiv.org/abs/2605.22894>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [SEAM\: Computer-Use Agents Know the Harm Between Screens, and Commit It Anyway](<https://arxiv.org/abs/2611.22971>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [DanceHMR\: Hand-Aware Whole-Body Human Mesh Recovery from Monocular Videos](<https://arxiv.org/abs/2605.18102>) | Conference paper | OpenAlex |
-| 2026‑11‑17 | [TexSpot\: 3D Texture Enhancement with Spatially-uniform Point Latent Representation](<http://arxiv.org/abs/2602.12157>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [VideoGym\: An Adaptive RL Environment for Long-Video Agents](<https://arxiv.org/abs/2611.28102>) | Preprint | OpenAlex |
+| 2026‑11‑17 | [TexSpot\: 3D Texture Enhancement with Spatially-uniform Point Latent Representation](<http://arxiv.org/abs/2602.12157>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [The Resolution Hypothesis\: Agent Evolution's Key Is Identifying Improvements](<https://arxiv.org/abs/2611.23068>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [ArtiAtlas\: A Holistic Ecosystem for Diverse 3D Articulation Modeling](<https://doi.org/10.1145/3829340.3842377>) | Conference paper | OpenAlex |
 | 2026‑11‑16 | [Lost in the Hallway\: Benchmarking Persistent Spatial Memory Across Revisits](<https://arxiv.org/abs/2611.21485>) | Preprint | OpenAlex |

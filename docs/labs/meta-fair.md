@@ -1,7 +1,7 @@
 # Meta/FAIR Papers
 
 - Region: `US`
-- Papers: `2018`
+- Papers: `2022`
 - Latest: `2026-12-10`
 - [Back to README](../../README.md#metafair)
 
@@ -80,11 +80,12 @@
 | 2026‑11‑20 | [Two Actions from One State\: Fork Futures Teach JEPA World Models to Compare](<https://arxiv.org/abs/2611.28350>) | Preprint | OpenAlex |
 | 2026‑11‑20 | [ViewDreamer\: A Robot World Model beyond Fixed Camera Setups](<https://arxiv.org/abs/2611.26981>) | Preprint | OpenAlex |
 | 2026‑11‑19 | [TouchBench\: Can Vision-Language Models Feel Invisible Physical Properties?](<https://arxiv.org/abs/2611.26883>) | Preprint | OpenAlex |
+| 2026‑11‑19 | [Neural Stochastic Differential Equations for Probabilistic Modeling\: Machine Learning, Sampling, and Inference](<https://doi.org/10.1515/9783111641263>) | Book | OpenAlex |
 | 2026‑11‑19 | [Learning Generative Ranking Policies for Whole-Page Optimization](<https://arxiv.org/abs/2611.25527>) | Preprint | OpenAlex |
 | 2026‑11‑19 | [Cost-Aware Agentic Feature Optimization System for Fleet-Scale Ranking Models](<https://arxiv.org/abs/2611.26531>) | Preprint | OpenAlex |
+| 2026‑11‑18 | [AVTR\: Adaptive Multimodal Reasoning with Visual Imagination](<https://arxiv.org/abs/2611.24161>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [Ground, Iterate, Trace\: Decomposing AI Research Ideation](<https://arxiv.org/abs/2611.24887>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [EyeDiT\: Anatomy-Grounded Multi-Modal Eye Generation and Simulation](<https://arxiv.org/abs/2611.23670>) | Preprint | OpenAlex |
-| 2026‑11‑18 | [AVTR\: Adaptive Multimodal Reasoning with Visual Imagination](<https://arxiv.org/abs/2611.24161>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [SARAH\: Spatially Aware Real-time Agentic Humans](<http://arxiv.org/abs/2602.18432>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [Unified Simulation of Lagrangian Particle Dynamics via Transformer](<https://arxiv.org/abs/2605.15305>) | Conference paper | OpenAlex |
 | 2026‑11‑17 | [Personalizing Causal Audio-Driven Facial Motion via Dynamic Multi-modal Retrieval](<https://arxiv.org/abs/2604.23692>) | Conference paper | OpenAlex |
@@ -164,6 +165,7 @@
 | 2026‑10‑13 | [A CaLLM Judge is a Better Judge\: Mitigating Bias in LLM-as-a-judge](<https://arxiv.org/abs/2610.18108>) | Preprint | OpenAlex |
 | 2026‑10‑12 | [IsoVRBench\: Video Reward Modeling Without Human Feedback](<https://arxiv.org/abs/2610.17234>) | Preprint | OpenAlex |
 | 2026‑10‑12 | [Scaling Multi-Agent Intelligence with Substrate-Centric Coordination](<https://arxiv.org/abs/2610.16120v1>) | Paper | Verified affiliation |
+| 2026‑10‑12 | [Heterogeneous Agentic Coevolution](<https://arxiv.org/abs/2610.16078>) | Paper | Verified affiliation |
 | 2026‑10‑09 | [X-AgentRed\: Red-Teaming Personal Agents in Evolving Multi-Service Ecosystems](<https://arxiv.org/abs/2610.13886>) | Preprint | OpenAlex |
 | 2026‑10‑09 | [Video health monitor\: continuous quality verification at trillion scale](<https://doi.org/10.1117/12.3111715>) | Conference abstract | OpenAlex |
 | 2026‑10‑09 | [Quality and performance benchmarking of learned image codecs with conventional image codecs](<https://doi.org/10.1117/12.3112771>) | Conference abstract | OpenAlex |
@@ -1924,6 +1926,7 @@
 | 2024‑03‑04 | [Perceptual Thresholds for Radial Optic Flow Distortion in Near-Eye Stereoscopic Displays](<http://arxiv.org/abs/2402.07916>) | Article | OpenAlex |
 | 2024‑03‑04 | [The Journey to a Knowledgeable Assistant with Retrieval-Augmented Generation (RAG)](<https://doi.org/10.1145/3626246.3655999>) | Conference abstract | OpenAlex |
 | 2024‑03‑04 | [Root Causing Prediction Anomalies Using Explainable AI](<http://arxiv.org/abs/2403.02439>) | Preprint | OpenAlex |
+| 2024‑03‑04 | [Wukong\: Towards a Scaling Law for Large-Scale Recommendation](<https://arxiv.org/abs/2403.02545>) | Paper | Verified affiliation |
 | 2024‑03‑01 | [Correction Focused Language Model Training for Speech Recognition](<https://ai.meta.com/research/publications/correction-focused-language-model-training-for-speech-recognition/>) | Publication | Official page, OpenAlex |
 | 2024‑03‑01 | [Determining the primes of bad reduction of cm curves of genus 3](<http://arxiv.org/abs/2212.14083>) | Article | OpenAlex |
 | 2024‑03‑01 | [Navigating the Future with VR/AR/MR Technologies\: A Perspective From Industry Leaders](<https://doi.org/10.1109/jstqe.2024.3378796>) | Article | OpenAlex |
@@ -1931,6 +1934,7 @@
 | 2024‑02‑28 | [Revealing Compiler Heuristics Through Automated Discovery and Optimization](<https://doi.org/10.1109/cgo57630.2024.10444847>) | Conference paper | OpenAlex |
 | 2024‑02‑28 | [Diffusion-Based Neural Network Weights Generation](<http://arxiv.org/abs/2402.18153>) | Preprint | OpenAlex |
 | 2024‑02‑27 | [RoboVisio\: A Micro-Robot Vision Domain-Specific SoC for Autonomous Navigation Enabling Fully-on-Chip Intelligence via 2-MB eMRAM](<https://doi.org/10.1109/jssc.2024.3368350>) | Article | OpenAlex |
+| 2024‑02‑27 | [Actions Speak Louder than Words\: Trillion-Parameter Sequential Transducers for Generative Recommendations](<https://arxiv.org/abs/2402.17152>) | Paper | Verified affiliation |
 | 2024‑02‑25 | [PDETime\: Rethinking Long-Term Multivariate Time Series Forecasting from the perspective of partial differential equations](<http://arxiv.org/abs/2402.16913>) | Preprint | OpenAlex |
 | 2024‑02‑21 | [Large language models for science and medicine](<https://doi.org/10.1111/eci.14183>) | Article | OpenAlex |
 | 2024‑02‑21 | [Watermarking Makes Language Models Radioactive](<https://ai.meta.com/research/publications/watermarking-makes-language-models-radioactive/>) | Publication | Official page |

@@ -1,7 +1,7 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1209`
+- Papers: `1210`
 - Latest: `2026-12-13`
 - [Back to README](../../README.md#baidu)
 
@@ -12,6 +12,7 @@
 | 2026‑12‑13 | [Voice Cloning-Based Data Augmentation for Speaker Recognition](<https://doi.org/10.1145/3862739.3863362>) | Conference paper | OpenAlex |
 | 2026‑12‑13 | [Pseudo Label Refining for Semi-supervised Automatic Speech Recognition](<https://doi.org/10.1145/3862739.3863361>) | Conference paper | OpenAlex |
 | 2026‑12‑13 | [FastVigor\: Reliability-Aware Cache Replay with Controllable Trade-offs for Autoregressive Video Generation](<https://doi.org/10.1145/3862739.3863218>) | Conference paper | OpenAlex |
+| 2026‑12‑12 | [CARTA\: Composing and Preserving Relational Structure for Deep-Search Training](<https://arxiv.org/abs/2612.20124>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Alcor\: CPU-Assisted Hot-Expert Load Balancing for Distributed MoE Inference](<https://arxiv.org/abs/2612.16088>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [JevPTS\: Prefill Time Scaling for System-1 Decision Models](<https://arxiv.org/abs/2612.15110>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [EvoMAN\: An Evolution-Driven Memory-Augmented Network for Infrared and Visible Video Fusion](<https://arxiv.org/abs/2612.14183>) | Preprint | OpenAlex |

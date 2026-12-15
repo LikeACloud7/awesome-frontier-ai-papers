@@ -1,8 +1,8 @@
 # Huawei/Noah Papers
 
 - Region: `China`
-- Papers: `4432`
-- Latest: `2026-12-12`
+- Papers: `4437`
+- Latest: `2026-12-14`
 - [Back to README](../../README.md#huaweinoah)
 
 ## No date
@@ -15,9 +15,14 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑14 | [Subtext\: Condensing and Serving Knowledge for Data Agents at Tencent WeData](<https://arxiv.org/abs/2612.21432v1>) | Paper | Verified affiliation |
 | 2026‑12‑12 | [A tactile-informed bi-level framework with complementary motion-contact planning and tracking for robust model-based in-hand manipulation](<https://arxiv.org/abs/2505.04978>) | Article | OpenAlex |
+| 2026‑12‑12 | [ReMemGeo\: Recurrent Memory of Geometry for UAV Navigation](<https://arxiv.org/abs/2612.20068>) | Preprint | OpenAlex |
+| 2026‑12‑12 | [Knowing When to Stop\: Risk-Controlled Internal Stopping for Vision-Language-Action Policies](<https://arxiv.org/abs/2612.19947>) | Preprint | OpenAlex |
+| 2026‑12‑12 | [DocRLVR\: Self-Supervised Reinforcement Learning with Verifiable Rewards for Long Document Understanding](<https://arxiv.org/abs/2612.19987>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [Small-Data-Driven Design of Compositionally Complex Low-Melting-Point Alloys](<https://doi.org/10.1088/3050-287x/aecd9e>) | Article | OpenAlex |
 | 2026‑12‑11 | [Low-Complexity Multi-Channel Target Speaker Extraction on Hearables with Seamless Speaker Enrollment](<https://arxiv.org/abs/2612.18019>) | Preprint | OpenAlex |
+| 2026‑12‑11 | [Gen-Fi\: A Generative Data Framework for Wireless Foundation Models](<https://doi.org/10.1145/3857966>) | Article | OpenAlex |
 | 2026‑12‑10 | [Warp Your View, Rethink Your Action\: Geometry-Predictive VLA for Fine-Grained UAV Navigation](<https://arxiv.org/abs/2612.17206>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Machine-Generated Text Compression via Adaptive Template Mining](<https://doi.org/10.1145/3856355>) | Article | OpenAlex |
 | 2026‑12‑10 | [M-Claw\: Synthesizing High-Quality Multilingual Instruction Data through Expert-Guided Multi-Agent Collaboration](<https://arxiv.org/abs/2612.16525>) | Preprint | OpenAlex |
@@ -117,8 +122,8 @@
 | 2026‑11‑25 | [FlipVLA\: Backdoor Attacks on Vision-Language-Action(VLA) Models Only Through Bit Flips](<https://arxiv.org/abs/2611.33810v1>) | Paper | Verified affiliation |
 | 2026‑11‑24 | [RubikSQL-HB\: Agentic Text-to-SQL with Knowledge in the Loop](<https://arxiv.org/abs/2611.32772>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [VC-OPD\: Learning to See What Matters via Visual Cue On-Policy Self-Distillation](<https://arxiv.org/abs/2611.32292>) | Preprint | OpenAlex |
-| 2026‑11‑24 | [Towards a Multimodal Aesthetic Agent for Photographic Reference Grading](<https://arxiv.org/abs/2611.32299>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [RISE\: Reasoning with Implicit State Embeddings for GUI Agents](<https://arxiv.org/abs/2611.32102>) | Preprint | OpenAlex |
+| 2026‑11‑24 | [Towards a Multimodal Aesthetic Agent for Photographic Reference Grading](<https://arxiv.org/abs/2611.32299>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [HiCal\: Offline Calibration for Hierarchical Scale Encoding in Accurate HiF4 Quantization](<https://arxiv.org/abs/2611.32624>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [GUI-PRISM\: Efficient Action Decoding for GUI Agents](<https://arxiv.org/abs/2611.32097>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [From Memory Access to Evidence Sufficiency\: Diagnosing and Addressing Demand--Evidence Misalignment](<https://arxiv.org/abs/2611.32088>) | Preprint | OpenAlex |

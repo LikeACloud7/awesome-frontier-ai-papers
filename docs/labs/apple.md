@@ -1,20 +1,22 @@
 # Apple Papers
 
 - Region: `US`
-- Papers: `1605`
-- Latest: `2026-12-10`
+- Papers: `1609`
+- Latest: `2026-12-11`
 - [Back to README](../../README.md#apple)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑11 | [The Scar of RL\: Membership Inference Attack for Reasoning Models](<https://arxiv.org/abs/2612.18954>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Knack\: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks](<https://machinelearning.apple.com/research/knack-sample-efficient-learning>) | Publication | Official page |
 | 2026‑12‑10 | [ASTRA-bench\: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context](<https://machinelearning.apple.com/research/astra-bench>) | Publication | Official page |
 | 2026‑12‑10 | [A Unified Framework for Probability Estimation of Data-Dependent Events](<https://machinelearning.apple.com/research/unified-framework-probability-estimation>) | Publication | Official page |
 | 2026‑12‑09 | [AI Agents Need Persistent Awareness, Not Just External Memory](<https://machinelearning.apple.com/research/persistent-awareness-external-memory>) | Publication | Official page |
 | 2026‑12‑07 | [Rubrics as Privileged Information for Open-Ended Generation](<https://machinelearning.apple.com/research/rubrics-privileged-information>) | Publication | Official page |
 | 2026‑12‑07 | [PhotoPeel\: Decomposing Photos into Multiple Layers](<https://arxiv.org/abs/2612.11925>) | Preprint | OpenAlex |
+| 2026‑12‑05 | [SimpleFold2\: Efficient Biomolecular Co-folding with Transformers](<https://arxiv.org/abs/2612.08478>) | Paper | Verified affiliation |
 | 2026‑12‑04 | [PIVOT\: A Unified Agentic Framework for Streaming Long-Video Understanding](<https://arxiv.org/abs/2612.07981>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Points That Matter\: Informative Point Selection for Training-Free Referring Segmentation](<https://machinelearning.apple.com/research/informative-point-selection>) | Publication | Official page |
 | 2026‑12‑03 | [HyperTransport\: Amortized Conditioning of T2I Generative Models](<https://machinelearning.apple.com/research/hypertransport-amortized-conditioning>) | Publication | Official page |
@@ -27,6 +29,8 @@
 | 2026‑11‑27 | [Explanation-Guided Distillation for Human-Aligned LLM-Judges](<https://arxiv.org/abs/2611.37828v1>) | Paper | Verified affiliation |
 | 2026‑11‑25 | [Tune for Retention, Not Just Gain\: SFT Forgets Far Less than You Think](<https://arxiv.org/abs/2611.34579>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [Starlight\: Predicting Design Ranking Reversals in an Autonomous Cars from Measured Steering Gains](<https://doi.org/10.21203/rs.3.rs-11830339/v1>) | Preprint | OpenAlex |
+| 2026‑11‑25 | [Hydrophile Glaskörperersatzstoffe zur gezielten Wirkstofffreisetzung](<https://doi.org/10.1007/s00347-026-02567-w>) | Article | OpenAlex |
+| 2026‑11‑25 | [Diverse Alternative Reasoning Traces for Hard Math Problems](<https://arxiv.org/abs/2611.34928v1>) | Paper | Verified affiliation |
 | 2026‑11‑23 | [Statistically Optimal and Near Linear Time Hypothesis Selection](<https://machinelearning.apple.com/research/optimal-hypothesis-selection>) | Publication | Official page, OpenAlex |
 | 2026‑11‑23 | [CoRe\: Jointly Learning Contextual Representations for Understanding and Generation](<https://machinelearning.apple.com/research/core-contextual-representations>) | Publication | Official page, OpenAlex |
 | 2026‑11‑23 | [BRAG\: Bayesian Retrieval Augmented Generation](<https://arxiv.org/abs/2611.31656v1>) | Paper | Verified affiliation |
