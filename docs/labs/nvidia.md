@@ -1,7 +1,7 @@
 # NVIDIA Papers
 
 - Region: `US`
-- Papers: `2463`
+- Papers: `2469`
 - Latest: `2026-12-14`
 - [Back to README](../../README.md#nvidia)
 
@@ -18,6 +18,12 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2026‑12‑14 | [Towards accurate extreme event likelihoods from diffusion model climate emulators](<https://arxiv.org/abs/2605.03802>) | Article | OpenAlex |
+| 2026‑12‑14 | [Streaming Parallax Imaging and Direct Ptychography for Tuning Defocused, Large-Step 4D-STEM Scans](<https://arxiv.org/abs/2612.22062>) | Preprint | OpenAlex |
+| 2026‑12‑14 | [RSI-Audit\: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement](<https://arxiv.org/abs/2612.22670>) | Preprint | OpenAlex |
+| 2026‑12‑14 | [NeMo Safe Synthesizer\: Multimodal Synthetic Time Series Generation for Sensitive Data](<https://arxiv.org/abs/2612.23422>) | Preprint | OpenAlex |
+| 2026‑12‑14 | [Learning Local Solution Maps for Nonlinear Finite Element Static Condensation](<https://arxiv.org/abs/2612.21304>) | Preprint | OpenAlex |
+| 2026‑12‑14 | [Language Models Reject Claims Made in Their Own Explanations](<https://arxiv.org/abs/2612.22117>) | Preprint | OpenAlex |
+| 2026‑12‑14 | [Collective Robot Learning through Shared Motor Experience](<https://arxiv.org/abs/2612.22644>) | Preprint | OpenAlex |
 | 2026‑12‑12 | [Toward scalable virtual imaging trials\: Synthesizing virtual patient populations using guided diffusion models informed by body size](<https://arxiv.org/abs/2612.19554>) | Preprint | OpenAlex |
 | 2026‑12‑12 | [Reshaping Action Flow\: Behavior Correction for Flow-Matching Vision-Language-Action Policies](<https://arxiv.org/abs/2612.19798>) | Preprint | OpenAlex |
 | 2026‑12‑12 | [LightWeave\: A Unified Physics-to-Workload Infrastructure for Photonics-Empowered AI Systems at Scale](<https://arxiv.org/abs/2612.19758>) | Preprint | OpenAlex |
@@ -150,13 +156,13 @@
 | 2026‑11‑24 | [PyRUA-Dex\: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents](<https://arxiv.org/abs/2611.33144>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Recursive Collective Intelligence\: Emergence on an Equal-Budget Ladder in Multi-Agent LLM Systems](<https://arxiv.org/abs/2611.32606>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Reliable and grounded reporting of any computed tomography scan with FORA](<https://arxiv.org/abs/2611.32823>) | Preprint | OpenAlex |
-| 2026‑11‑24 | [TimeTravelContainer\: A Live Forking Sandbox for Stateful Agent Exploration](<https://arxiv.org/abs/2611.32255>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Reducing T gates in product formulas with agent loops](<https://arxiv.org/abs/2611.33509>) | Preprint | OpenAlex |
+| 2026‑11‑24 | [TimeTravelContainer\: A Live Forking Sandbox for Stateful Agent Exploration](<https://arxiv.org/abs/2611.32255>) | Preprint | OpenAlex |
+| 2026‑11‑24 | [Attestation is All You Need\: Toward a Zero-Trust Architecture for HPC AI Agents](<https://arxiv.org/abs/2611.32958>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [ShellBench\: What Matters More for AI Agents, Models, or Harness for Everyday Tasks](<https://arxiv.org/abs/2611.32946>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Regularizing elastic full-waveform inversion using a conditional denoising probabilistic model](<https://doi.org/10.36922/jse026230099>) | Article | OpenAlex |
 | 2026‑11‑24 | [DraftKV\: Protecting Persistent Worlds through Hierarchical Streaming Retrieval](<https://arxiv.org/abs/2611.31944>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [CoT-Proxy\: Cross-Format Transfer for Distilling Long-Horizon Policies](<https://arxiv.org/abs/2611.33148>) | Preprint | OpenAlex |
-| 2026‑11‑24 | [Attestation is All You Need\: Toward a Zero-Trust Architecture for HPC AI Agents](<https://arxiv.org/abs/2611.32958>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [A Mesh to Remember\: Persistent Appearance for Interactive Video Worlds](<https://arxiv.org/abs/2611.32445v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑24 | [Instant LiDAR\: Feed-Forward Gaussian Reconstruction for LiDAR Simulation](<https://arxiv.org/abs/2611.32042v1>) | Paper | Verified affiliation |
 | 2026‑11‑24 | [Generalized Tensor Parallelism\: Powering Trillion-Parameter LLM Training at 10+ EFLOP/s](<https://arxiv.org/abs/2611.32057v1>) | Paper | Verified affiliation |
