@@ -1,8 +1,8 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `4064`
-- Latest: `2026-12-15`
+- Papers: `4072`
+- Latest: `2026-12-16`
 - [Back to README](../../README.md#amazon)
 
 ## No date
@@ -16,7 +16,12 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑16 | [Watch Continuously, Answer Selectively\: Gating VLMs for Proactive Streaming Video Understanding](<https://arxiv.org/abs/2612.25971>) | Preprint | OpenAlex |
+| 2026‑12‑16 | [It's the Decoder, Not the Representation\: Frozen Generalist Transformers for 3D Medical Segmentation](<https://arxiv.org/abs/2612.25821>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Ultimate3D\: teaching multimodal LLMs 3D camera-object relations by large-scale visual instruction data](<https://doi.org/10.1007/s00138-026-01968-w>) | Article | OpenAlex |
+| 2026‑12‑15 | [The Shape of Sample Complexity in Bayesian Best-Arm Identification](<https://arxiv.org/abs/2612.24843>) | Preprint | OpenAlex |
+| 2026‑12‑15 | [From Offline Trajectories to Online Adaptation\: A Multimodal JEPA Pretraining Study on Pokemon Red](<https://arxiv.org/abs/2612.24160>) | Preprint | OpenAlex |
+| 2026‑12‑15 | [Flow-ReID\: Cross-View Spherical Flow Matching for Aerial-Ground Person Re-Identification](<https://arxiv.org/abs/2612.24355>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [CloudFS\: An Agent-Native Interface for Cloud Infrastructure Management](<https://arxiv.org/abs/2612.23711>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [VGGM-Nexus\: Unified Visual Geometry-Grounded Model](<https://arxiv.org/abs/2612.22103>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Semi-Privileged Critics for Real-World RL](<https://arxiv.org/abs/2612.23433>) | Preprint | OpenAlex |
@@ -85,10 +90,10 @@
 | 2026‑11‑28 | [CAPTURE\: Minimizing Watch Time for Reliable Temporal Video Grounding](<https://arxiv.org/abs/2611.38466>) | Preprint | OpenAlex |
 | 2026‑11‑28 | [Bootstrap Once, Then Update Conservatively\: Simplifying State-based Online 3D Reconstruction](<https://arxiv.org/abs/2611.39108>) | Preprint | OpenAlex |
 | 2026‑11‑28 | [Beyond Copy-Paste\: How Well Do Subject-Driven Video Models Understand Their Subjects?](<https://arxiv.org/abs/2611.38456>) | Preprint | OpenAlex |
+| 2026‑11‑27 | [Gated Recursive Self-Improvement for Robot Policies\: From Self-Practice to Program Adaptation](<https://arxiv.org/abs/2611.36868>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [REE-BoN\: Efficient Best-of-N Scoring via Depth-wise Retrieve-Rerank](<https://arxiv.org/abs/2611.37705>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [MetaFraud-ICL\: Gradient-Free Strategic Fraud Detection via In-Context Meta-Learning](<https://doi.org/10.1007/978-981-92-8110-7_1>) | Conference paper | OpenAlex |
 | 2026‑11‑27 | [L++\: A Language for Programming Life](<https://doi.org/10.64898/2026.11.25.769129>) | Preprint | OpenAlex |
-| 2026‑11‑27 | [Gated Recursive Self-Improvement for Robot Policies\: From Self-Practice to Program Adaptation](<https://arxiv.org/abs/2611.36868>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [Cost-Effective Quality Evaluation Challenges for Evolving Knowledge Graphs](<https://doi.org/10.1145/3836769>) | Article | OpenAlex |
 | 2026‑11‑26 | [VideoDispatch\: Global Planning and Local Searching for Long Video Understanding](<https://arxiv.org/abs/2611.35368>) | Preprint | OpenAlex |
 | 2026‑11‑26 | [Putting Meaning Back in Abstract Meaning Representation\: Using LLMs to Repair Semantic Errors of AMR Parsers](<https://arxiv.org/abs/2611.36601>) | Preprint | OpenAlex |
@@ -1084,6 +1089,7 @@
 | 2026 | [Finny\: A multi-agent system for structured decision-making with LLMs](<https://www.amazon.science/publications/finny-a-multi-agent-system-for-structured-decision-making-with-llms>) | Publication | Official page |
 | 2026 | [Exploring fine-tuning for in-context retrieval and efficient KV-caching in long-context language models](<https://www.amazon.science/publications/exploring-fine-tuning-for-in-context-retrieval-and-efficient-kv-caching-in-long-context-language-models>) | Publication | Official page, Verified affiliation, OpenAlex |
 | 2026 | [Domain-specific LLM adaptation\: Bridging personalization and efficiency through synthetic data and optimization](<https://www.amazon.science/publications/domain-specific-llm-adaptation-bridging-personalization-and-efficiency-through-synthetic-data-and-optimization>) | Publication | Official page |
+| 2026 | [DialectLLM\: A dialect-aware dialog\[ue\] generation framework beyond standard American English](<https://www.amazon.science/publications/dialectllm-a-dialect-aware-dialogue-generation-framework-beyond-standard-american-english>) | Publication | Official page |
 | 2026 | [Confidence-calibrated small-large language model collaboration for cost-efficient reasoning](<https://www.amazon.science/publications/confidence-calibrated-small-large-language-model-collaboration-for-cost-efficient-reasoning>) | Publication | Official page, OpenAlex |
 | 2026 | [APEX-MEM\: Agentic Semi-Structured Memory with Temporal Reasoning for Long-Term Conversational AI](<https://arxiv.org/abs/2604.14362>) | Article | Official page, OpenAlex |
 | 2026 | [Scale\: Semantic Chunking and Label-Delay Engine For Streaming Speech-LLM](<https://doi.org/10.1109/icassp55912.2026.11462898>) | Article | Official page, OpenAlex |
@@ -1346,6 +1352,7 @@
 | 2026 | [MM-ReCoder\: Advancing chart-to-code generation with reinforcement learning and self-correction](<https://www.amazon.science/publications/mm-recoder-advancing-chart-to-code-generation-with-reinforcement-learning-and-self-correction>) | Publication | Official page |
 | 2026 | [MERIT\: Mitigating exposure bias in generative XMC for user-interest propensity modeling](<https://www.amazon.science/publications/merit-mitigating-exposure-bias-in-generative-xmc-for-user-interest-propensity-modeling>) | Publication | Verified affiliation, Official page |
 | 2026 | [MASLOW\: Multi-agent synthetic data generation for underspecified, low-resource e-commerce classification](<https://www.amazon.science/publications/maslow-multi-agent-synthetic-data-generation-for-underspecified-low-resource-e-commerce-classification>) | Publication | Official page |
+| 2026 | [MAPLE (Multi-Agent Prediction for Lift Estimation)\: Designing multi-agent systems for automated machine learning](<https://www.amazon.science/publications/maple-multi-agent-prediction-for-lift-estimation-designing-multi-agent-systems-for-automated-machine-learning>) | Publication | Official page |
 | 2026 | [Low-rank embedding adaptation for models with expanding vocabularies](<https://www.amazon.science/publications/low-rank-embedding-adaptation-for-models-with-expanding-vocabularies>) | Publication | Official page |
 | 2026 | [Look where you're told\: Instruction-consistent attention for GUI grounding](<https://www.amazon.science/publications/look-where-youre-told-instruction-consistent-attention-for-gui-grounding>) | Publication | Official page, OpenAlex |
 | 2026 | [Long-horizon shopping dialogue simulation with journey-aware user simulation and critic-guided revision](<https://www.amazon.science/publications/long-horizon-shopping-dialogue-simulation-with-journey-aware-user-simulation-and-critic-guided-revision>) | Publication | Official page |
@@ -1389,6 +1396,7 @@
 | 2026 | [Hybrid generative–tagging decoding for efficient product attribute–value extraction](<https://www.amazon.science/publications/hybrid-generative-tagging-decoding-for-efficient-product-attribute-value-extraction>) | Publication | Verified affiliation, Official page |
 | 2026 | [Human-anchored factuality evaluation with strategic annotation](<https://www.amazon.science/publications/human-anchored-factuality-evaluation-with-strategic-annotation>) | Publication | Verified affiliation, Official page |
 | 2026 | [Huddle\: Parallel shape assembly using decentralized, minimalistic robots](<https://www.amazon.science/publications/huddle-parallel-shape-assembly-using-decentralized-minimalistic-robots>) | Publication | Official page |
+| 2026 | [HotelQuEST\: Balancing quality and efficiency in agentic search](<https://www.amazon.science/publications/hotelquest-balancing-quality-and-efficiency-in-agentic-search>) | Publication | Official page |
 | 2026 | [Hindsight-anchored policy optimization\: Turning failure into feedback in sparse reward settings](<https://www.amazon.science/publications/hindsight-anchored-policy-optimization-turning-failure-into-feedback-in-sparse-reward-settings>) | Publication | Official page |
 | 2026 | [HetRL\: Efficient reinforcement learning for LLMs in heterogeneous environments](<https://www.amazon.science/publications/hetrl-efficient-reinforcement-learning-for-llms-in-heterogeneous-environments>) | Publication | Official page |
 | 2026 | [Harness updating is not harness benefit\: Disentangling evolution capabilities in self-evolving LLM agents](<https://www.amazon.science/publications/harness-updating-is-not-harness-benefit-disentangling-evolution-capabilities-in-self-evolving-llm-agents>) | Publication | Official page |
@@ -1476,7 +1484,6 @@
 | 2026 | [Do LLM attribution metrics transfer? Auditing retrieval-augmented generation evaluation across datasets and constructs](<https://www.amazon.science/publications/do-llm-attribution-metrics-transfer-auditing-retrieval-augmented-generation-evaluation-across-datasets-and-constructs>) | Publication | Official page |
 | 2026 | [Distill globally, adapt locally\: Reasoning distillation and product-type test-time training for scalable trade-up recommendation](<https://www.amazon.science/publications/distill-globally-adapt-locally-reasoning-distillation-and-product-type-test-time-training-for-scalable-trade-up-recommendation>) | Publication | OpenAlex, Official page |
 | 2026 | [Directional alignment mitigates reward hacking in reinforcement learning for language models](<https://www.amazon.science/publications/directional-alignment-mitigates-reward-hacking-in-reinforcement-learning-for-language-models>) | Publication | Official page |
-| 2026 | [DialectLLM\: A dialect-aware dialog\[ue\] generation framework beyond standard American English](<https://www.amazon.science/publications/dialectllm-a-dialect-aware-dialogue-generation-framework-beyond-standard-american-english>) | Publication | Official page |
 | 2026 | [Diagnostic knowledge graphs\: Automated benchmark construction and deterministic evaluation for multi-step reasoning agents](<https://www.amazon.science/publications/diagnostic-knowledge-graphs-automated-benchmark-construction-and-deterministic-evaluation-for-multi-step-reasoning-agents>) | Publication | Official page |
 | 2026 | [DiTailed\: Ensuring visual object consistency in text-image-to-image flow matching models](<https://www.amazon.science/publications/ditailed-ensuring-visual-object-consistency-in-text-image-to-image-flow-matching-models>) | Publication | Official page, OpenAlex |
 | 2026 | [Detecting hallucinations in SpeechLLMs at inference time using attention maps](<https://www.amazon.science/publications/detecting-hallucinations-in-speechllms-at-inference-time-using-attention-maps>) | Publication | Official page |
@@ -1574,6 +1581,7 @@
 | 2026 | [Align-RAG\: Alignment is (almost) all you need for TSFM in-context learning](<https://www.amazon.science/publications/align-rag-alignment-is-almost-all-you-need-for-tsfm-in-context-learning>) | Publication | Official page |
 | 2026 | [Agentic translation of C to Rust](<https://www.amazon.science/publications/agentic-translation-of-c-to-rust>) | Publication | Official page |
 | 2026 | [Agentic AI for subsurface intelligence\: Automated SEG-Y to MDIO migration at scale](<https://www.amazon.science/publications/agentic-ai-for-subsurface-intelligence-automated-seg-y-to-mdio-migration-at-scale>) | Publication | Official page |
+| 2026 | [Agent-guided reinforcement learning for robot policy improvement](<https://www.amazon.science/publications/agent-guided-reinforcement-learning-for-robot-policy-improvement>) | Publication | Official page |
 | 2026 | [Agent-guided de novo design of nanobody binders against a novel cancer target](<https://www.amazon.science/publications/agent-guided-de-novo-design-of-nanobody-binders-against-a-novel-cancer-target>) | Publication | Official page, OpenAlex |
 | 2026 | [AgenTwin\: An end-to-end framework for building agentic twins of mobile users](<https://www.amazon.science/publications/agentwin-an-end-to-end-framework-for-building-agentic-twins-of-mobile-users>) | Publication | Official page |
 | 2026 | [Adversarial Arena\: Crowdsourcing Data Generation through Interactive Competition](<https://arxiv.org/abs/2604.17803>) | Article | Official page |

@@ -1,14 +1,16 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1215`
-- Latest: `2026-12-15`
+- Papers: `1217`
+- Latest: `2026-12-16`
 - [Back to README](../../README.md#baidu)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑16 | [Direction-Stratified Distillation\: Directional Supervision and Gradient Concentration in On-Policy Distillation](<https://arxiv.org/abs/2612.26111v1>) | Paper | Verified affiliation |
+| 2026‑12‑15 | [Reasoning Geometry Guides Agentic Reinforcement Learning](<https://arxiv.org/abs/2612.24136>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [A Multi-Dimensional Exploration of Comfort Zone-Oriented Rest Area Selection for Ride-Hailing Drivers](<https://doi.org/10.1145/3858334>) | Article | OpenAlex |
 | 2026‑12‑14 | [Unlimited SVG Works\: Trace On - Projection of Visual Worlds into SVG-Anything](<https://huggingface.co/papers/2612.24780>) | Preprint | Official page, Verified affiliation |
 | 2026‑12‑14 | [dMRI-Agent\: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows](<https://arxiv.org/abs/2612.22002>) | Preprint | OpenAlex |

@@ -1,8 +1,8 @@
 # ByteDance/Seed Papers
 
 - Region: `China`
-- Papers: `2043`
-- Latest: `2026-12-14`
+- Papers: `2045`
+- Latest: `2026-12-16`
 - [Back to README](../../README.md#bytedanceseed)
 
 ## No date
@@ -17,6 +17,8 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑16 | [Web-VLA\: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](<https://arxiv.org/abs/2612.25745>) | Preprint | OpenAlex |
+| 2026‑12‑16 | [C-Bench\: State-Conditional Rubric Compliance for Agent Trajectory Auditing](<https://arxiv.org/abs/2612.25888>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [TRACS\: Combining LLM-Generated Plan Trajectories with Classical Search for Numeric Planning](<https://arxiv.org/abs/2612.21833>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [Visual Thought Action Model\: Grounding Video Foundation Models for Generalizable Robot Manipulation](<https://arxiv.org/abs/2612.19032>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [TREK\: Benchmarking Reaction-Level Transition-State Ensemble Recovery](<https://arxiv.org/abs/2612.18647>) | Preprint | OpenAlex |
@@ -532,7 +534,7 @@
 | 2026‑04‑09 | [Joint Similar User Exploration and Informative Behavior Guidance for Multi-Modal New Item Recommendation](<https://doi.org/10.1145/3774904.3792302>) | Conference paper | OpenAlex |
 | 2026‑04‑09 | [EDTF\: A Plug-and-Play Learning Framework for Estimated Delivery Time Task](<https://doi.org/10.1145/3774904.3792917>) | Conference paper | OpenAlex |
 | 2026‑04‑09 | [Coarse-Fine\: A Novel VPA Strategy for Boosting Resource Utilization of Transient Offline Tasks](<https://doi.org/10.1145/3774904.3792910>) | Conference paper | OpenAlex |
-| 2026‑04‑08 | [Topological invariant of periodic many body wavefunction from charge pumping simulation](<https://seed.bytedance.com/en/research/topological-invariant-of-periodic-many-body-wavefunction-from-charge-pumping-simulation>) | Publication | Official page |
+| 2026‑04‑08 | [Topological invariant of periodic many body wavefunction from charge pumping simulation](<https://seed.bytedance.com/en/research/topological-invariant-of-periodic-many-body-wavefunction-from-charge-pumping-simulation>) | Publication | Official page, OpenAlex |
 | 2026‑04‑08 | [Zero-Shot Cellular Trajectory Map Matching](<http://arxiv.org/abs/2508.06674>) | Article | OpenAlex |
 | 2026‑04‑08 | [LASER\: A Data-Centric Method for Low-Cost and Efficient SQL Rewriting based on SQL-GRPO](<http://arxiv.org/abs/2604.06804>) | Preprint | OpenAlex |
 | 2026‑04‑07 | [Not all tokens contribute equally to diffusion learning](<https://seed.bytedance.com/en/research/not-all-tokens-contribute-equally-to-diffusion-learning>) | Publication | Official page |
@@ -654,8 +656,8 @@
 | 2026‑02‑15 | [MixFormer\: Co-Scaling Up Dense and Sequence in Industrial Recommenders](<https://doi.org/10.1145/3770855.3818447>) | Conference paper | OpenAlex |
 | 2026‑02‑15 | [13\.1 HYDAR\: A 390K QPS, 1574K QPS/W Hybrid Analog/Digital Compute-in-RRAM Accelerator for Efficient Recommendation System](<https://doi.org/10.1109/isscc49663.2026.11409110>) | Conference paper | OpenAlex |
 | 2026‑02‑14 | [The dilemma of coordinated communication in China’s e-cigarette governance\: A computational discourse analysis of a social media controversy](<https://doi.org/10.18332/tid/215389>) | Article | OpenAlex |
+| 2026‑02‑13 | [SkillsBench\: Benchmarking How Well Agent Skills Work Across Diverse Tasks](<https://www.microsoft.com/en-us/research/publication/skillsbench-benchmarking-how-well-agent-skills-work-across-diverse-tasks/>) | Publication | OpenAlex, Official page |
 | 2026‑02‑13 | [Valley\: Video Assistant with Large Language Model Enhanced Ability](<https://doi.org/10.1145/3796716>) | Article | OpenAlex |
-| 2026‑02‑13 | [SkillsBench\: Benchmarking How Well Agent Skills Work Across Diverse Tasks](<https://arxiv.org/abs/2602.12670>) | Preprint | OpenAlex |
 | 2026‑02‑12 | [FLAC\: Maximum Entropy RL via Kinetic Energy Regularized Bridge Matching](<https://seed.bytedance.com/en/research/flac-maximum-entropy-rl-via-kinetic-energy-regularized-bridge-matching>) | Publication | Official page, OpenAlex |
 | 2026‑02‑12 | [Echo\: Towards Advanced Audio Comprehension via Audio-Interleaved Reasoning](<http://arxiv.org/abs/2602.11909>) | Preprint | OpenAlex |
 | 2026‑02‑11 | [Thinking with Drafting\: Optical Decompression via Logical Reconstruction](<https://seed.bytedance.com/en/research/thinking-with-drafting-optical-decompression-via-logical-reconstruction>) | Publication | Official page, OpenAlex |

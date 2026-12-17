@@ -1,8 +1,8 @@
 # Huawei/Noah Papers
 
 - Region: `China`
-- Papers: `4448`
-- Latest: `2026-12-15`
+- Papers: `4455`
+- Latest: `2026-12-16`
 - [Back to README](../../README.md#huaweinoah)
 
 ## No date
@@ -15,9 +15,16 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑16 | [A Survey of the Evolution of Language Model-Based Dialogue Systems\: Data, Task and Models](<http://arxiv.org/abs/2311.16789>) | Article | OpenAlex |
+| 2026‑12‑16 | [ResLorB\: Residual Connections with Nonlinear Low-rank Branches](<https://arxiv.org/abs/2612.25762>) | Preprint | OpenAlex |
+| 2026‑12‑16 | [ReCast\: Customizing and Recasting Subjects on the Fly in Streaming Video Generation](<https://arxiv.org/abs/2612.25882>) | Preprint | OpenAlex |
+| 2026‑12‑16 | [One Map, Many Recipes\: Configuration Dependence in Training-Free PCA Localization](<https://arxiv.org/abs/2612.25879>) | Preprint | OpenAlex |
+| 2026‑12‑16 | [Knowing the Questions before the Exam\: Enabling Selective Memory in Linear Attention Layers](<https://arxiv.org/abs/2612.25687>) | Preprint | OpenAlex |
+| 2026‑12‑16 | [DiffuSchEd\: Encoder-only Diffusion for Job Shop Scheduling in Latent Solution Space](<https://arxiv.org/abs/2612.26156>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Where the Interconnect Time Goes in MoE Decode - from System-on-Wafer to Scale-Out Clusters](<https://arxiv.org/abs/2612.24012>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [SpeCo\: Unifying Draft Model Training for Speculative Decoding](<https://arxiv.org/abs/2612.23918>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [SolarJEPA\: Multimodal Self-Supervision for Solar Forecasting with Transition Alignment](<https://arxiv.org/abs/2612.24096>) | Preprint | OpenAlex |
+| 2026‑12‑15 | [Merging RL Experts\: Skills Add, Drifts Compound](<https://arxiv.org/abs/2612.24751>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [CAPTGait\: Confidence-Aware Part-Temporal Representation for Skeleton-Based Quadruped Gait Identity Recognition](<https://doi.org/10.21203/rs.3.rs-11792315/v1>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Subtext\: Condensing and Serving Knowledge for Data Agents at Tencent WeData](<https://arxiv.org/abs/2612.21432v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑14 | [Think Acoustically, Speak Expressively\: Zero-Resource Agent-Driven Synthesis for Controllable Speech Dialogue](<https://arxiv.org/abs/2612.21454>) | Preprint | OpenAlex |
@@ -1048,9 +1055,9 @@
 | 2026‑04‑21 | [Visual Keys to Symphonies\: Latent Diffusion for Multi-Scene Video-to-Music Generation](<https://doi.org/10.1109/icassp55912.2026.11462058>) | Article | OpenAlex |
 | 2026‑04‑21 | [Summary on The Multilingual Conversational Speech Language Model Challenge\: Datasets, Tasks, Baselines, and Methods](<http://arxiv.org/abs/2509.13785>) | Article | OpenAlex |
 | 2026‑04‑21 | [Easy Turn\: Integrating Acoustic and Linguistic Modalities for Robust Turn-Taking in Full-Duplex Spoken Dialogue Systems](<http://arxiv.org/abs/2509.23938>) | Article | OpenAlex |
+| 2026‑04‑21 | [Towards Reliable Generation of Executable Workflows by Foundation Models](<http://arxiv.org/abs/2509.25117>) | Article | OpenAlex |
 | 2026‑04‑21 | [The ICASSP 2026 Humdial Challenge\: Benchmarking Human-Like Spoken Dialogue Systems in the LLM Era](<https://doi.org/10.1109/icassp55912.2026.11460911>) | Conference paper | OpenAlex |
 | 2026‑04‑21 | [Hebbian Learning with Global Direction](<https://arxiv.org/abs/2601.21367>) | Conference paper | OpenAlex |
-| 2026‑04‑21 | [Towards Reliable Generation of Executable Workflows by Foundation Models](<http://arxiv.org/abs/2509.25117>) | Article | OpenAlex |
 | 2026‑04‑21 | [SmoothCLAP\: Soft-Target Enhanced Contrastive Language-Audio Pretraining for Affective Computing](<https://doi.org/10.1109/icassp55912.2026.11462634>) | Article | OpenAlex |
 | 2026‑04‑21 | [Sing2Song\: An Accompaniment Generation System Based on Solo Singing](<https://doi.org/10.1109/icassp55912.2026.11463633>) | Conference paper | OpenAlex |
 | 2026‑04‑21 | [ScaleGS\: Towards Scalable and Efficient 3d Gaussian Splatting](<https://doi.org/10.1109/icassp55912.2026.11462326>) | Conference paper | OpenAlex |
@@ -3029,8 +3036,8 @@
 | 2024‑11‑16 | [DomainFusion\: Generalizing to Unseen Domains with Latent Diffusion Models](<https://doi.org/10.1007/978-3-031-72940-9_27>) | Conference paper | OpenAlex |
 | 2024‑11‑16 | [Efficient, Low-Regret, Online Reinforcement Learning for Linear MDPs](<http://arxiv.org/abs/2411.10906>) | Preprint | OpenAlex |
 | 2024‑11‑15 | [Partial Scene Text Retrieval](<https://doi.org/10.1109/tpami.2024.3496576>) | Article | OpenAlex |
-| 2024‑11‑14 | [VidMan\: Exploiting Implicit Dynamics from Video Diffusion Model for Effective Robot Manipulation](<http://arxiv.org/abs/2411.09153>) | Preprint | OpenAlex |
 | 2024‑11‑14 | [Software Performance Engineering for Foundation Model-Powered Software](<https://doi.org/10.1145/3794844>) | Article | OpenAlex |
+| 2024‑11‑14 | [VidMan\: Exploiting Implicit Dynamics from Video Diffusion Model for Effective Robot Manipulation](<http://arxiv.org/abs/2411.09153>) | Preprint | OpenAlex |
 | 2024‑11‑14 | [Accelerating Transfer Learning with Near-Data Computation on Cloud Object Stores](<http://arxiv.org/abs/2210.08650>) | Conference paper | OpenAlex |
 | 2024‑11‑13 | [Modeling Blockchain-Based Wireless Access\: A Queuing Perspective](<https://doi.org/10.1109/tcomm.2024.3490741>) | Article | OpenAlex |
 | 2024‑11‑13 | [Cooperative Multi-Model Training for Personalized Federated Learning Over Heterogeneous Devices](<https://doi.org/10.1109/jstsp.2024.3497660>) | Article | OpenAlex |

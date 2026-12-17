@@ -1,7 +1,7 @@
 # Alibaba/Qwen Papers
 
 - Region: `China`
-- Papers: `4328`
+- Papers: `4329`
 - Latest: `2026-12-15`
 - [Back to README](../../README.md#alibabaqwen)
 
@@ -26,6 +26,7 @@
 | 2026‑12‑15 | [Hinge\: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries](<https://arxiv.org/abs/2612.23859>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [HAVE\: A Hierarchical and Fine-Grained Evaluation Framework for Text-to-Audio-Visual Generation](<https://arxiv.org/abs/2612.24030>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [From Frequent Patterns to Agentic Discovery\: How KDD Can Lift the Ceiling of LLMs](<https://doi.org/10.1145/3864028>) | Article | OpenAlex |
+| 2026‑12‑15 | [Film World Model\: Films as Observations of Executable Worlds](<https://arxiv.org/abs/2612.24488>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [MapSearchBench\: Evaluating and Enhancing LLMs for Intelligent Map Search with Real-World User Interactions](<https://arxiv.org/abs/2612.21859>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [When to Remember\: Working-Set Scheduling for Agentic RL Rollouts](<https://arxiv.org/abs/2612.22039>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [SAEVoting\: Auditable Feature-Level Cross-Lingual Safety Alignment via Sparse Autoencoders](<https://arxiv.org/abs/2612.21562>) | Preprint | OpenAlex |
@@ -43,8 +44,8 @@
 | 2026‑12‑11 | [Cross-modal Heterogeneous Privileged Policy Optimization for Medical Image Understanding](<https://arxiv.org/abs/2612.18150>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [CEMA\: Cross-Entity Multimodal Alignment for Local-Life Note Retrieval at AMAP](<https://arxiv.org/abs/2612.18101>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Qwen-Image-2\.1\: A General, Fast, and Strong Open Image Generation Foundation Model](<https://huggingface.co/papers/2612.18943>) | Preprint | Official page, Hugging Face |
+| 2026‑12‑10 | [Zero-Overhead Online Tile Planning for Expert-Parallel MoE Decoding](<https://arxiv.org/abs/2612.16465>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [RRL-HOI\: Reflective Reinforcement Learning for Open-Vocabulary HOI Detection](<https://arxiv.org/abs/2612.16593>) | Preprint | OpenAlex |
-| 2026‑12‑10 | [GC-ECO\: Breaking the Latency Wall in Large-Scale MoE Decoding](<https://arxiv.org/abs/2612.16465>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [CARTER\: Capability-Aware Reinforcement for Tool-Efficient visual Reasoning](<https://arxiv.org/abs/2612.16930>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [Can Language Models Learn When to Draw Scalar Implicatures?](<https://arxiv.org/abs/2612.14399>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [StreamST\: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models](<https://arxiv.org/abs/2612.14373>) | Preprint | OpenAlex |

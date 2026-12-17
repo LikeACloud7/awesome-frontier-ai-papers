@@ -1,8 +1,8 @@
 # Tencent/Hunyuan Papers
 
 - Region: `China`
-- Papers: `4179`
-- Latest: `2026-12-14`
+- Papers: `4183`
+- Latest: `2026-12-16`
 - [Back to README](../../README.md#tencenthunyuan)
 
 ## No date
@@ -26,6 +26,10 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑16 | [RecFormer\: Unified Feature Interaction and Sequence Modeling from Co-Scaling to Industrial Serving](<https://arxiv.org/abs/2612.26106>) | Preprint | OpenAlex |
+| 2026‑12‑16 | [Internalizing the Unspoken\: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models](<https://arxiv.org/abs/2612.25816>) | Preprint | OpenAlex |
+| 2026‑12‑15 | [TileStream\: A Codec-Guided Omni Model for Offline and Streaming Video Understanding](<https://arxiv.org/abs/2612.24502>) | Preprint | OpenAlex |
+| 2026‑12‑15 | [Think, SteerACT, and Verify\: Orchestrating Intent-Driven Robot Systems in Real Time](<https://arxiv.org/abs/2612.24688>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [MapSearchBench\: Evaluating and Enhancing LLMs for Intelligent Map Search with Real-World User Interactions](<https://arxiv.org/abs/2612.21859>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Subtext\: Condensing and Serving Knowledge for Data Agents at Tencent WeData](<https://arxiv.org/abs/2612.21432v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑14 | [VideoLedger\: Index-and-Revisit Memory for Long-Horizon Video Stream Understanding](<https://arxiv.org/abs/2612.22519>) | Preprint | OpenAlex |
@@ -33,7 +37,7 @@
 | 2026‑12‑14 | [One Rollout Is Enough\: Offline On-Policy Distillation for Vision-Language Models](<https://arxiv.org/abs/2612.21623>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Just-in-Time Worlds\: An Agentic World Model That Grows Where You Go](<https://arxiv.org/abs/2612.22951>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [COHPB\: Blocking Hallucination Propagation via Counterfactual-Guided Attention Interventions in Multimodal Large Language Models](<https://arxiv.org/abs/2612.22157>) | Preprint | OpenAlex |
-| 2026‑12‑14 | [AS1Bench\: Evaluating System-One Decisions Across the Agent Lifecycle](<https://arxiv.org/abs/2612.22634v1>) | Paper | Verified affiliation |
+| 2026‑12‑13 | [AS1Bench\: Evaluating System-One Decisions Across the Agent Lifecycle](<https://huggingface.co/papers/2612.22634>) | Preprint | Verified affiliation, Official page |
 | 2026‑12‑13 | [ReGen\: Agentic Video World Modeling with Synergized Reasoning and Generation](<https://arxiv.org/abs/2612.21024>) | Preprint | OpenAlex |
 | 2026‑12‑12 | [When the Reviewer Goes Silent, Who Answers the Rebuttal?](<https://arxiv.org/abs/2612.19583>) | Preprint | OpenAlex |
 | 2026‑12‑12 | [Reading Space, Learning Regions\: Grounding and Policy Optimization for Medical Reasoning Segmentation](<https://arxiv.org/abs/2612.19652>) | Preprint | OpenAlex |

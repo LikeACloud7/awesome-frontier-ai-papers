@@ -1,14 +1,15 @@
 # Apple Papers
 
 - Region: `US`
-- Papers: `1611`
-- Latest: `2026-12-14`
+- Papers: `1612`
+- Latest: `2026-12-15`
 - [Back to README](../../README.md#apple)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑15 | [Scaling Laws for Speech-Only Language Models](<https://arxiv.org/abs/2612.24604>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Global Geometry Hides Local Conflict\: Coordinate-Level Control of Preference Drift Under Continual Learning](<https://arxiv.org/abs/2612.23314>) | Preprint | OpenAlex |
 | 2026‑12‑12 | [Towards Generalizable Medical Vision-Language Models for Pathology Classification via Reinforcement Learning](<https://arxiv.org/abs/2612.20265>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [The Scar of RL\: Membership Inference Attack for Reasoning Models](<https://arxiv.org/abs/2612.18954>) | Preprint | OpenAlex |
@@ -17,7 +18,7 @@
 | 2026‑12‑10 | [A Unified Framework for Probability Estimation of Data-Dependent Events](<https://machinelearning.apple.com/research/unified-framework-probability-estimation>) | Publication | Official page |
 | 2026‑12‑09 | [AI Agents Need Persistent Awareness, Not Just External Memory](<https://machinelearning.apple.com/research/persistent-awareness-external-memory>) | Publication | Official page |
 | 2026‑12‑07 | [Rubrics as Privileged Information for Open-Ended Generation](<https://machinelearning.apple.com/research/rubrics-privileged-information>) | Publication | Official page |
-| 2026‑12‑07 | [PhotoPeel\: Decomposing Photos into Multiple Layers](<https://arxiv.org/abs/2612.11925>) | Preprint | OpenAlex |
+| 2026‑12‑07 | [PhotoPeel\: Decomposing Photos into Multiple Layers](<https://machinelearning.apple.com/research/photopeel-layer-decomposition>) | Publication | OpenAlex, Official page |
 | 2026‑12‑05 | [SimpleFold2\: Efficient Biomolecular Co-folding with Transformers](<https://arxiv.org/abs/2612.08478>) | Paper | Verified affiliation |
 | 2026‑12‑04 | [PIVOT\: A Unified Agentic Framework for Streaming Long-Video Understanding](<https://arxiv.org/abs/2612.07981>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Points That Matter\: Informative Point Selection for Training-Free Referring Segmentation](<https://machinelearning.apple.com/research/informative-point-selection>) | Publication | Official page |
@@ -33,7 +34,7 @@
 | 2026‑11‑25 | [Starlight\: Predicting Design Ranking Reversals in an Autonomous Cars from Measured Steering Gains](<https://doi.org/10.21203/rs.3.rs-11830339/v1>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [Hydrophile Glaskörperersatzstoffe zur gezielten Wirkstofffreisetzung](<https://doi.org/10.1007/s00347-026-02567-w>) | Article | OpenAlex |
 | 2026‑11‑25 | [Diverse Alternative Reasoning Traces for Hard Math Problems](<https://arxiv.org/abs/2611.34928v1>) | Paper | Verified affiliation |
-| 2026‑11‑23 | [Statistically Optimal and Near Linear Time Hypothesis Selection](<https://machinelearning.apple.com/research/optimal-hypothesis-selection>) | Publication | Official page, OpenAlex |
+| 2026‑11‑23 | [Statistically Optimal and Near Linear Time Hypothesis Selection](<https://machinelearning.apple.com/research/optimal-hypothesis-selection>) | Publication | Official page, OpenAlex, Verified affiliation |
 | 2026‑11‑23 | [CoRe\: Jointly Learning Contextual Representations for Understanding and Generation](<https://machinelearning.apple.com/research/core-contextual-representations>) | Publication | Official page, OpenAlex |
 | 2026‑11‑23 | [BRAG\: Bayesian Retrieval Augmented Generation](<https://arxiv.org/abs/2611.31656v1>) | Paper | Verified affiliation |
 | 2026‑11‑22 | [Who Makes the Decision? Auditing an Agentic LLM Pipeline for Illicit Cryptocurrency Transaction Monitoring](<https://arxiv.org/abs/2611.29829>) | Preprint | OpenAlex |
@@ -220,9 +221,9 @@
 | 2026‑07‑09 | [Recursive Language Models Meet Uncertainty\: The Surprising Effectiveness of Self-Reflective Program Search for Long Context](<https://machinelearning.apple.com/research/self-reflective-program-search>) | Publication | Official page |
 | 2026‑07‑09 | [Incentivizing Temporal-Awareness in Egocentric Video Understanding Models](<https://machinelearning.apple.com/research/incentivizing-temporal-awareness-egocentric>) | Publication | Official page |
 | 2026‑07‑09 | [Dimensionality Reduction Meets Network Science\: Sensemaking on UMAP’s kNN Graph](<https://machinelearning.apple.com/research/umap-knn-graph-sensemaking>) | Publication | Official page, OpenAlex |
+| 2026‑07‑07 | [LensVLM\: Selective Context Expansion for Compressed Visual Representation of Text](<https://machinelearning.apple.com/research/lensvlm-context-expansion>) | Publication | Official page |
 | 2026‑07‑07 | [Weblica\: Scalable and Reproducible Training Environments for Visual Web Agents](<https://machinelearning.apple.com/research/weblica-visual-web-agents>) | Publication | Official page |
 | 2026‑07‑07 | [MT-EditFlow\: Reinforcement Learning for Multi-Turn Image Editing with Flow Matching](<https://machinelearning.apple.com/research/mt-editflow-image-editing>) | Publication | Official page |
-| 2026‑07‑07 | [LensVLM\: Selective Context Expansion for Compressed Visual Representation of Text](<https://machinelearning.apple.com/research/lensvlm-context-expansion>) | Publication | Official page |
 | 2026‑07‑07 | [DynaMiCS\: Fine-Tuning LLMs with Performance Constraints Using Dynamic Mixtures](<https://machinelearning.apple.com/research/dynamics-fine-tuning-llms>) | Publication | Official page |
 | 2026‑07‑07 | [A Single Neuron Is Sufficient to Bypass Safety Alignment in Large Language Models](<https://machinelearning.apple.com/research/single-neuron-safety-alignment>) | Publication | Official page |
 | 2026‑07‑06 | [TopoPrimer\: The Missing Topological Context in Forecasting Models](<https://machinelearning.apple.com/research/topoprimer-topological-context>) | Publication | Official page |
