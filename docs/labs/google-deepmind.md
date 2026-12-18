@@ -1,7 +1,7 @@
 # Google/DeepMind Papers
 
 - Region: `US`
-- Papers: `6147`
+- Papers: `6150`
 - Latest: `2026-12-16`
 - [Back to README](../../README.md#googledeepmind)
 
@@ -19,9 +19,11 @@
 | 2026‑12‑16 | [Gemini Live 1 Model Card](<https://deepmind.google/models/model-cards/gemini-live-1/>) | Model card | Official page |
 | 2026‑12‑16 | [Near-Optimal Regret in U-Calibration for Every Proper Loss](<https://arxiv.org/abs/2612.25866>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [Deep-tissue hemodynamic sensing\: comparative morphological analysis and single-occasion blood pressure status classification using bioimpedance and photoplethysmography](<https://doi.org/10.1038/s44401-026-00172-2>) | Article | OpenAlex |
+| 2026‑12‑16 | [Formally Verifying Signal's Security at the Machine-Code Level](<https://arxiv.org/abs/2612.26424v1>) | Paper | Verified affiliation |
 | 2026‑12‑15 | [Lyria 4 Model Card](<https://deepmind.google/models/model-cards/lyria-4/>) | Model card | Official page |
 | 2026‑12‑15 | [Non-Uniform Language Identification in the Limit](<https://arxiv.org/abs/2612.23785>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Knowing How Far Is Not Knowing Which Way\: Robotics Progress Ranking Model for Test-Time Steering](<https://arxiv.org/abs/2612.23627>) | Preprint | OpenAlex |
+| 2026‑12‑15 | [Useful, Ubiquitous, Uneven\: Findings from Google's AI &amp; Economy ATLAS 2\.0](<https://arxiv.org/abs/2612.24667v1>) | Paper | Verified affiliation |
 | 2026‑12‑14 | [Using Knowledge Graphs to Support Accurate Enterprise AI Answers](<https://doi.org/10.14445/22312803/ijctt-v74i11p102>) | Article | OpenAlex |
 | 2026‑12‑14 | [Training Health Agents for Proactive User Understanding](<https://arxiv.org/abs/2612.21495>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [The Metacognitive Anatomy of Multi-Turn Failures in LLMs](<https://arxiv.org/abs/2612.22939>) | Preprint | OpenAlex |
@@ -95,6 +97,7 @@
 | 2026‑12‑01 | [OmniIR\: A Bio-Inspired Network for Efficient Universal Image Restoration](<https://doi.org/10.1109/tpami.2026.3759049>) | Article | OpenAlex |
 | 2026‑12‑01 | [MEANDER\: Diagnosing and Bridging the Motion-Geometry Gap in Vision-Language Models](<https://arxiv.org/abs/2612.02737>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Honey, I Shrunk the Video Model\: Ultra-Low-Memory Perception with Tapped Feature Delays](<https://arxiv.org/abs/2612.00818>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Engineering Trustworthy Data for Reliable AI Systems](<https://doi.org/10.1109/mrl.2026.3745337>) | Article | OpenAlex |
 | 2026‑12‑01 | [ColPiPNN\: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval](<https://arxiv.org/abs/2612.02602>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [A Cross-Cultural Perspective on Human-AI Interaction for Women's Reproductive Well-Being](<https://arxiv.org/abs/2612.00736>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [How Not to Anonymize Search Logs](<https://arxiv.org/abs/2612.02344v1>) | Paper | Verified affiliation |
@@ -1751,6 +1754,7 @@
 | 2026 | [Promise or Peril? Exploring Black Adults' Perspectives on the Use of Artificial Intelligence in Health Contexts](<https://research.google/pubs/promise-or-peril-exploring-black-adults-perspectives-on-the-use-of-artificial-intelligence-in-health-contexts/>) | Publication | Official page, OpenAlex |
 | 2026 | [OpenClaw in the Wild\: Security Analysis of Autonomous Agents](<https://research.google/pubs/openclaw-in-the-wild-security-analysis-of-autonomous-agents/>) | Publication | Official page, OpenAlex |
 | 2026 | [How Tech Workers Contend with Hazards of Humanlikeness in Generative AI](<https://research.google/pubs/how-tech-workers-contend-with-hazards-of-humanlikeness-in-generative-ai/>) | Publication | Official page, OpenAlex |
+| 2026 | [Dream-Folding-Bench\: Can Coding Agents Fold Proteins on Their Own?](<https://research.google/pubs/dream-folding-bench-can-coding-agents-fold-proteins-on-their-own/>) | Publication | Official page, Verified affiliation, OpenAlex |
 | 2026 | [Designing Privacy Choice in Generative AI Chatbot Ecosystems](<https://research.google/pubs/designing-privacy-choice-in-generative-ai-chatbot-ecosystems/>) | Publication | Official page, OpenAlex |
 | 2026 | [Aptamers as a sandbox for lab-in-the-loop agentic molecular discovery](<https://research.google/pubs/aptamers-as-a-sandbox-for-lab-in-the-loop-agentic-molecular-discovery/>) | Publication | Official page, OpenAlex |
 | 2026 | [Agentic AI for Personalized Physiotherapy\: A Multi-Agent Framework for Generative Video Training and Real-Time Pose Correction](<https://research.google/pubs/agentic-ai-for-personalized-physiotherapy-a-multi-agent-framework-for-generative-video-training-and-real-time-pose-correction/>) | Publication | OpenAlex, Official page |
@@ -2028,7 +2032,6 @@
 | 2026 | [ECO\: Accurate Quantization-Aware Training Without Master Weights](<https://research.google/pubs/eco-accurate-quantization-aware-training-without-master-weights/>) | Publication | Official page |
 | 2026 | [Dynamic Learning and Optimal Advertising Mechanism for LLM Platforms](<https://research.google/pubs/dynamic-learning-and-optimal-advertising-mechanism-for-llm-platforms/>) | Publication | OpenAlex, Official page |
 | 2026 | [Dynamic Case Precedent\: An Architecture for Accelerating Agent Proficiency and Resolution Consistency in Large-Scale People Operations](<https://research.google/pubs/dynamic-case-precedent-an-architecture-for-accelerating-agent-proficiency-and-resolution-consistency-in-large-scale-people-operations/>) | Publication | Official page |
-| 2026 | [Dream-Folding-Bench\: Can Coding Agents Fold Proteins on Their Own?](<https://research.google/pubs/dream-folding-bench-can-coding-agents-fold-proteins-on-their-own/>) | Publication | Official page, Verified affiliation, OpenAlex |
 | 2026 | [Don't Pause! Every Predictions Matter in a Streaming Video](<https://research.google/pubs/dont-pause-every-predictions-matter-in-a-streaming-video/>) | Publication | Official page |
 | 2026 | [Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting](<https://research.google/pubs/does-ai-assistance-enhance-or-erode-expertise-evidence-from-a-three-month-field-experiment-in-patent-drafting/>) | Publication | Official page |
 | 2026 | [DocLens\: A Tool-Augmented Multi-Agent Framework for Long Visual Document Understanding](<https://research.google/pubs/doclens-a-tool-augmented-multi-agent-framework-for-long-visual-document-understanding/>) | Publication | Official page, OpenAlex |

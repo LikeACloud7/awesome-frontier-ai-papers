@@ -1,7 +1,7 @@
 # NVIDIA Papers
 
 - Region: `US`
-- Papers: `2473`
+- Papers: `2474`
 - Latest: `2026-12-15`
 - [Back to README](../../README.md#nvidia)
 
@@ -65,6 +65,7 @@
 | 2026‑12‑05 | [PhySpark\: Physics-Aligned Post-Training for Video World Models](<https://arxiv.org/abs/2612.08573>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [LoopTransX\: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs](<https://arxiv.org/abs/2612.08874>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis\: Evidence From an Out-of-Distribution Aquaplanet Test](<https://arxiv.org/abs/2612.08463>) | Preprint | OpenAlex |
+| 2026‑12‑04 | [Has the Physical Layer Matured?](<https://arxiv.org/abs/2609.28852>) | Article | OpenAlex |
 | 2026‑12‑04 | [VLPolypSeg\: Video-Level Weakly Supervised Polyp Segmentation in Colonoscopy Videos](<https://arxiv.org/abs/2612.07183>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [Physics-Informed Neural Operator Surrogate for FeNAND Retention Prediction](<https://arxiv.org/abs/2612.07765>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [DepthPivot\: Moving the Prefill-Decode Boundary in LLM Serving](<https://arxiv.org/abs/2612.07221>) | Preprint | OpenAlex |

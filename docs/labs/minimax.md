@@ -1,8 +1,8 @@
 # MiniMax Papers
 
 - Region: `China`
-- Papers: `44`
-- Latest: `2026-12-10`
+- Papers: `46`
+- Latest: `2026-12-16`
 - [Back to README](../../README.md#minimax)
 
 ## No date
@@ -20,6 +20,8 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑16 | [Noisy Latent Semantics Matter\: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](<https://arxiv.org/abs/2612.27231v1>) | Paper | Verified affiliation |
+| 2026‑12‑14 | [Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models](<https://arxiv.org/abs/2612.22854v1>) | Paper | Verified affiliation |
 | 2026‑12‑10 | [Tree-MSA\: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention](<https://arxiv.org/abs/2612.16864v1>) | Paper | Verified affiliation |
 | 2026‑12‑07 | [MiniMax Code\: Harness Engineering for Agent Efficiency](<https://huggingface.co/papers/2612.13801>) | Preprint | Official page, Hugging Face, Verified affiliation |
 | 2026‑12‑06 | [MiniMax-M4\: Scaling Model Intelligence Under Compute Constraints](<https://huggingface.co/papers/2612.11484>) | Preprint | Official page, Hugging Face |

@@ -1,21 +1,22 @@
 # Apple Papers
 
 - Region: `US`
-- Papers: `1612`
-- Latest: `2026-12-15`
+- Papers: `1628`
+- Latest: `2026-12-17`
 - [Back to README](../../README.md#apple)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑17 | [Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation](<https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding>) | Publication | Official page |
+| 2026‑12‑16 | [Where Taste Meets Intent\: Relevance-Gated Personalization for Apple Music Search](<https://machinelearning.apple.com/research/relevance-gated-personalization>) | Publication | Official page, Verified affiliation |
 | 2026‑12‑15 | [Scaling Laws for Speech-Only Language Models](<https://arxiv.org/abs/2612.24604>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Global Geometry Hides Local Conflict\: Coordinate-Level Control of Preference Drift Under Continual Learning](<https://arxiv.org/abs/2612.23314>) | Preprint | OpenAlex |
 | 2026‑12‑12 | [Towards Generalizable Medical Vision-Language Models for Pathology Classification via Reinforcement Learning](<https://arxiv.org/abs/2612.20265>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [The Scar of RL\: Membership Inference Attack for Reasoning Models](<https://arxiv.org/abs/2612.18954>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Knack\: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks](<https://machinelearning.apple.com/research/knack-sample-efficient-learning>) | Publication | Official page |
 | 2026‑12‑10 | [ASTRA-bench\: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context](<https://machinelearning.apple.com/research/astra-bench>) | Publication | Official page |
-| 2026‑12‑10 | [A Unified Framework for Probability Estimation of Data-Dependent Events](<https://machinelearning.apple.com/research/unified-framework-probability-estimation>) | Publication | Official page |
 | 2026‑12‑09 | [AI Agents Need Persistent Awareness, Not Just External Memory](<https://machinelearning.apple.com/research/persistent-awareness-external-memory>) | Publication | Official page |
 | 2026‑12‑07 | [Rubrics as Privileged Information for Open-Ended Generation](<https://machinelearning.apple.com/research/rubrics-privileged-information>) | Publication | Official page |
 | 2026‑12‑07 | [PhotoPeel\: Decomposing Photos into Multiple Layers](<https://machinelearning.apple.com/research/photopeel-layer-decomposition>) | Publication | OpenAlex, Official page |
@@ -54,9 +55,7 @@
 | 2026‑11‑11 | [TIDE\: Every Layer Knows the Token Beneath the Context](<https://machinelearning.apple.com/research/tide-token-embedding>) | Publication | Official page |
 | 2026‑11‑11 | [Do Multimodal Models Imagine Electric Sheep?](<https://machinelearning.apple.com/research/multimodal-models-imagine-sheep>) | Publication | Official page |
 | 2026‑11‑10 | [On Evaluating Performance of LLM Inference Systems](<http://arxiv.org/abs/2507.09019>) | Conference paper | OpenAlex |
-| 2026‑11‑10 | [Weighted State Souping for Efficient Long-Context Retrieval](<https://machinelearning.apple.com/research/weighted-state-souping>) | Publication | Official page |
 | 2026‑11‑10 | [Toward a Theory of Evaluability](<https://machinelearning.apple.com/research/theory-evaluability>) | Publication | Official page |
-| 2026‑11‑10 | [On the Importance of Gating\: Memorization vs\. In-Context Learning in State Space Models](<https://machinelearning.apple.com/research/gating-memorization-in-context>) | Publication | Official page |
 | 2026‑11‑10 | [OmniDiMM\: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling](<https://machinelearning.apple.com/research/omnidimm-multimodal-modeling>) | Publication | Official page, OpenAlex |
 | 2026‑11‑10 | [Evaluating the Evaluators\: Investigating LLM Judges for Personalized Writing Style Assessment](<https://machinelearning.apple.com/research/evaluating-evaluators-llm-judges>) | Publication | Official page |
 | 2026‑11‑10 | [EngineAgent\: Agentizing On-Device LLM Inference Engines with Inference Stack Hierarchy Awareness and Hardware Abilities](<https://arxiv.org/abs/2611.14356>) | Preprint | OpenAlex |
@@ -70,13 +69,15 @@
 | 2026‑11‑04 | [Future Jobs After AI\: A Field Guide for Leaders](<https://doi.org/10.70593/978-81-6632-208-2>) | Book | OpenAlex |
 | 2026‑11‑04 | [Perceptive Humanoid Motion from Simulation](<https://arxiv.org/abs/2611.06908v1>) | Paper | Verified affiliation |
 | 2026‑11‑03 | [Attention to Mamba\: A Recipe for Cross-Architecture Distillation](<https://machinelearning.apple.com/research/attention-mamba-distillation>) | Publication | Official page |
-| 2026‑11‑03 | [Agnostic Learning by Imitating](<https://arxiv.org/abs/2611.05346v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑03 | [Universal Hardness From Masking Channels](<https://arxiv.org/abs/2611.05296v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑11‑03 | [Agnostic Learning by Imitating](<https://arxiv.org/abs/2611.05346v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑02 | [Towards Benchmarking Screen Reader Use in Computer Use Agents](<https://doi.org/10.1145/3830397.3841803>) | Conference paper | OpenAlex |
 | 2026‑11‑02 | [Revibing HCI\: Agentic Reimplementation as Community Practice](<https://doi.org/10.1145/3830397.3842697>) | Conference paper | OpenAlex |
+| 2026‑10‑30 | [A Unified Framework for Probability Estimation of Data-Dependent Events](<https://machinelearning.apple.com/research/unified-framework-probability-estimation>) | Publication | Official page, OpenAlex |
 | 2026‑10‑29 | [Understanding and Mitigating Role Spoofing in LLMs](<https://arxiv.org/abs/2610.40396>) | Preprint | OpenAlex |
 | 2026‑10‑29 | [Online Dense Reinforcement Learning with Planning-Grounding Agent for UI Navigation on Live IOS Apps](<https://arxiv.org/abs/2610.39264>) | Preprint | OpenAlex |
 | 2026‑10‑28 | [Complexity of Differentially Private Selection via Federated APIs](<https://machinelearning.apple.com/research/differentially-private-selection>) | Publication | Official page, OpenAlex |
+| 2026‑10‑28 | [Skillful and realistic precipitation forecasting with reinforced diffusion](<https://arxiv.org/abs/2610.38775>) | Preprint | OpenAlex |
 | 2026‑10‑27 | [Beyond the Readout\: A Latent Numerical Frame Shared Across Modality and Operation](<https://arxiv.org/abs/2610.37422>) | Preprint | OpenAlex |
 | 2026‑10‑27 | [Scaling Laws for Tool-Use Agents via Controllable Environment Synthesis](<https://arxiv.org/abs/2610.37648v1>) | Paper | Verified affiliation |
 | 2026‑10‑26 | [Compression of Genetic Variation Data in VCF Files](<https://doi.org/10.1142/9789819833696_0007>) | Book chapter | OpenAlex |
@@ -84,11 +85,14 @@
 | 2026‑10‑26 | [EvoBench\: An Evolving, Diagnostic Benchmark Framework for Environmental Modeling](<https://arxiv.org/abs/2610.35464>) | Preprint | OpenAlex |
 | 2026‑10‑23 | [PRISM\: Promoting Sampling Diversity of Large Language Models with Implicit Stochastic Modulation](<https://arxiv.org/abs/2610.32101>) | Preprint | OpenAlex |
 | 2026‑10‑22 | [Humanoid Mobility via Attention-based Contacts](<https://arxiv.org/abs/2610.31608>) | Preprint | OpenAlex |
+| 2026‑10‑21 | [DiffLTM\: Continuous Diffusions Large Tabular Models for Conditional Generation](<https://arxiv.org/abs/2610.30472>) | Preprint | OpenAlex |
+| 2026‑10‑20 | [Rewards for Budget-Aware Multi-Turn Agents That Adapt to Arbitrary Test-Time Constraints](<https://arxiv.org/abs/2610.28409>) | Preprint | OpenAlex |
 | 2026‑10‑20 | [Reliability-Calibrated Temporal Gated–LiDAR Fusion for 3D Detection Proposals under Simulated Fog](<http://irjas.com/index.php/sciencejournal/article/view/20>) | Article | OpenAlex |
+| 2026‑10‑19 | [Weighted State Souping for Efficient Long-Context Retrieval](<https://machinelearning.apple.com/research/weighted-state-souping>) | Publication | Official page, OpenAlex |
 | 2026‑10‑19 | [Unsupervised source separation and clustering of soundscape recordings predicts avian richness in hyperdiverse systems](<https://doi.org/10.64898/2026.10.13.758826>) | Preprint | OpenAlex |
+| 2026‑10‑19 | [OpenVLHarness\: Real World Visual Agentic Tool-Use with Multimodal Memory](<https://arxiv.org/abs/2610.26860>) | Preprint | OpenAlex |
 | 2026‑10‑18 | [Latent World Models Should Plan with Distances Along the Latent Manifold](<https://arxiv.org/abs/2610.25013>) | Preprint | OpenAlex |
 | 2026‑10‑18 | [Transformers Learn Two Competing Sorting Algorithms, and Only One Length-Generalizes](<https://arxiv.org/abs/2610.26974>) | Preprint | OpenAlex |
-| 2026‑10‑15 | [Selection-Based Structured Reasoning\: Toward Efficient Multimodal Search Agents](<https://machinelearning.apple.com/research/selection-structured-reasoning>) | Publication | Official page |
 | 2026‑10‑15 | [Plan or Retrieve First? A Scale Study of Tool Discovery Architectures](<https://machinelearning.apple.com/research/plan-retrieve-tool-discovery>) | Publication | Official page |
 | 2026‑10‑15 | [Local and Distributed Large LLM Inference with MLX and RDMA on Mac Studio](<https://machinelearning.apple.com/research/mlx-distributed-inference>) | Research post | Official page |
 | 2026‑10‑14 | [The Design Space of Tri-Modal Masked Diffusion Models](<https://machinelearning.apple.com/research/tri-modal-masked-diffusion>) | Publication | Official page |
@@ -98,19 +102,26 @@
 | 2026‑10‑12 | [Large Language Models for Machine Translation Quality Annotation\: Humans and Models Are Both Challenged](<https://machinelearning.apple.com/research/llm-translation-quality-annotation>) | Publication | Official page |
 | 2026‑10‑11 | [Fewer Bits, More Tries\: Recovering Capability Under Memory Constraints](<https://arxiv.org/abs/2610.15372>) | Preprint | OpenAlex |
 | 2026‑10‑09 | [Minions\: A Dynamic and Distributed Virtual GPU Cloud Built on Idle Apple Silicon Devices](<https://machinelearning.apple.com/research/distributed-gpu-cloud>) | Publication | Verified affiliation, Official page, OpenAlex |
+| 2026‑10‑09 | [On the Design Space of Continuous Diffusion Language Models](<https://arxiv.org/abs/2610.13834>) | Preprint | OpenAlex |
 | 2026‑10‑09 | [FlippingAGR\: A Flipping Aerial-Ground Robot With Dual-Mode Terrestrial Locomotion](<https://doi.org/10.1109/lra.2026.3742271>) | Article | OpenAlex |
 | 2026‑10‑08 | [Normalizing Trajectory Models](<https://machinelearning.apple.com/research/normalizing-trajectory-models>) | Publication | Official page |
 | 2026‑10‑07 | [GHARP\: Real-Time Gaussian Head Animation from Large-Scale Reconstruction Prior](<https://machinelearning.apple.com/research/gharp-head-animation>) | Publication | Official page, OpenAlex |
 | 2026‑10‑07 | [Homogenization in Multi-Agent Systems](<https://arxiv.org/abs/2610.09824>) | Preprint | OpenAlex |
 | 2026‑10‑07 | [ORCA\: Hunting Compositional Failures in Text-to-Image Diffusion](<https://arxiv.org/abs/2610.09841>) | Preprint | OpenAlex |
+| 2026‑10‑06 | [SIGMA\: Self-Improving Alignment Generalization from a Model Spec](<https://arxiv.org/abs/2610.07935>) | Preprint | OpenAlex |
 | 2026‑10‑06 | [MS-ECG-FM\: Towards a More Universal Electrocardiogram Foundation Model for Health Monitoring using Multi-source Contrastive Learning](<https://arxiv.org/abs/2610.07662>) | Preprint | OpenAlex |
+| 2026‑10‑06 | [End-to-End AI-Enabled mmWave Amplifier Design Combining Reinforcement Learning and Inverse Design](<https://doi.org/10.1109/jssc.2026.3734922>) | Article | OpenAlex |
+| 2026‑10‑06 | ["Just Like This"\: Manner Deixis at the Graphics Interface](<https://arxiv.org/abs/2610.09099>) | Preprint | OpenAlex |
 | 2026‑10‑05 | [Visual Grounding Safety in Vision-Language Models](<https://huggingface.co/papers/2610.05637>) | Paper | Hugging Face, OpenAlex |
-| 2026‑10‑05 | [Structuring MoE Expert Selection for Agentic Reinforcement Learning](<https://huggingface.co/papers/2610.07332>) | Paper | Hugging Face |
+| 2026‑10‑05 | [Structuring MoE Expert Selection for Agentic Reinforcement Learning](<https://huggingface.co/papers/2610.07332>) | Paper | Hugging Face, OpenAlex |
 | 2026‑10‑05 | [Stepped MoE\: Segment-Level Routing with Configurable Inference Complexity](<https://arxiv.org/abs/2610.07348v1>) | Paper | Verified affiliation, Hugging Face |
+| 2026‑10‑03 | [Rethinking Self-Distillation for Multi-Teacher Capability Merging](<https://arxiv.org/abs/2610.04272>) | Preprint | OpenAlex |
 | 2026‑10‑03 | [When Specialists Meet Generalists\: Segmenter-Coordinated Asymmetric Learning for Label-Deficient Concealed Object Segmentation](<https://doi.org/10.1007/978-3-032-37450-9_17>) | Conference paper | OpenAlex |
 | 2026‑10‑02 | [Language Discrimination Improves Linguistic Learning in Multilingual Speech Models](<https://machinelearning.apple.com/research/language-discrimination-multilingual-learning>) | Publication | Official page |
 | 2026‑10‑02 | [Revealing Epistemic Uncertainty in MLLMs via Causal-Invariant Masking](<https://arxiv.org/abs/2610.02887>) | Preprint | OpenAlex |
 | 2026‑10‑01 | [RISED\: Rubrics for Agentic Multi-Environment Selection and Self-Distillation](<https://machinelearning.apple.com/research/rised-multi-environment-selection>) | Publication | OpenAlex, Official page |
+| 2026‑10‑01 | [Selection-Based Structured Reasoning\: Toward Efficient Multimodal Search Agents](<https://machinelearning.apple.com/research/selection-structured-reasoning>) | Publication | Official page, OpenAlex |
+| 2026‑10‑01 | [Mechanisms of Multimodal Synchronization\: Insights from Decoder-Based Video-Text-to-Speech Synthesis](<https://arxiv.org/abs/2411.17690>) | Article | OpenAlex |
 | 2026‑10‑01 | [Inference-time personality control for LLM-based game NPCs\: A multi-seed study of behavioral consistency and player steering](<https://doi.org/10.1016/j.entcom.2026.101257>) | Article | OpenAlex |
 | 2026‑10‑01 | [DeReAct\: Decomposed Reasoning and Acting for Reliable AI Agents](<https://arxiv.org/abs/2610.02351>) | Preprint | OpenAlex |
 | 2026‑09‑30 | [How Much of a Harness Does a Strong Agent Need for Autonomous ML Engineering?](<https://machinelearning.apple.com/research/harness-autonomous-ml-engineering>) | Publication | Official page, OpenAlex |
@@ -119,8 +130,11 @@
 | 2026‑09‑29 | [Understanding Private Evolution as Learning-Augmented Clustering](<https://machinelearning.apple.com/research/private-evolution-clustering>) | Publication | OpenAlex, Official page |
 | 2026‑09‑29 | [RLTL;DR\: Self-Improvement by Internalizing Self-Generated Feedback](<https://machinelearning.apple.com/research/rltl-dr-self-improvement>) | Publication | Official page, Verified affiliation |
 | 2026‑09‑29 | [Evaluating Sample Utility for Efficient Data Selection by Mimicking Model Weights](<https://arxiv.org/abs/2501.06708>) | Conference paper | OpenAlex |
+| 2026‑09‑29 | [Normalized Rewards for Preference Optimization](<https://arxiv.org/abs/2607.16240>) | Conference paper | OpenAlex |
+| 2026‑09‑29 | [iGRPO\: Fast Online RL for Flow Matching Model with Instant Reward](<https://proceedings.mlr.press/v306/ren26b.html>) | Conference paper | OpenAlex |
+| 2026‑09‑29 | [Fast and Near-Optimal Algorithms for Private Hypothesis Selection](<https://proceedings.mlr.press/v306/asi26a.html>) | Conference paper | OpenAlex |
 | 2026‑09‑29 | [A Bifurcation-Based Domain Decomposition Method with Neural Operators for Blood Flow Simulation](<https://arxiv.org/abs/2610.02238>) | Preprint | OpenAlex |
-| 2026‑09‑29 | [On Trajectory-Aware Training for Masked Diffusion Language Models](<https://arxiv.org/abs/2609.37974v1>) | Paper | Verified affiliation |
+| 2026‑09‑29 | [On Trajectory-Aware Training for Masked Diffusion Language Models](<https://arxiv.org/abs/2609.37974v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑09‑29 | [KV-Kaizen\: Learning Context-Adaptive Cache Compression Choices](<https://arxiv.org/abs/2609.37988v2>) | Paper | Verified affiliation |
 | 2026‑09‑28 | [Cartridges++\: KV Cache Compression without Off-Context Derailment](<https://arxiv.org/abs/2609.35621v1>) | Paper | Verified affiliation |
 | 2026‑09‑26 | [SCLATE\: A Substrate for Continual-Learning Agent Training and Evaluation](<https://machinelearning.apple.com/research/sclate-agent-training-evaluation>) | Publication | Official page, Verified affiliation |
@@ -135,12 +149,14 @@
 | 2026‑09‑18 | [Dynamically Scaled Activation Steering](<https://machinelearning.apple.com/research/dynamically-scaled-activation-steering>) | Publication | Official page |
 | 2026‑09‑17 | [Limits of Confidence in Diffusion](<https://machinelearning.apple.com/research/limits-confidence-diffusion>) | Publication | Official page, Verified affiliation |
 | 2026‑09‑16 | [How Value Induction Reshapes LLM Behaviour](<https://machinelearning.apple.com/research/value-induction-llm-behaviour>) | Publication | Official page |
+| 2026‑09‑15 | [On the Importance of Gating\: Memorization vs\. In-Context Learning in State Space Models](<https://machinelearning.apple.com/research/gating-memorization-in-context>) | Publication | Official page, OpenAlex |
 | 2026‑09‑15 | [REVERSAL-BENCH\: A Reversibility Axis and Reset Oracle for Measuring the Reset-Free RL Cliff](<https://machinelearning.apple.com/research/reversal-bench-rl-cliff>) | Publication | Official page, OpenAlex |
 | 2026‑09‑14 | [Principal-timestep Restricted Init via Sparse Matrix-decomposition in Flow-matching](<https://arxiv.org/abs/2609.15643>) | Preprint | OpenAlex |
 | 2026‑09‑12 | [Hardware-Aware Learned Representation Compression for Distributed In-Sensor Vision](<https://arxiv.org/abs/2609.13947v1>) | Paper | Verified affiliation |
 | 2026‑09‑11 | [Putting Captions to the Test\: Evaluating Video Caption Quality through Multiple-Choice Question Answering](<https://machinelearning.apple.com/research/video-caption-quality>) | Publication | Official page |
 | 2026‑09‑10 | [Your Model Already Knows Don't Teach It, Learn to Ask It\: Soft Prompting for Few-Shot Adaptation of Vision-Language Models](<https://arxiv.org/abs/2609.11310>) | Preprint | OpenAlex |
 | 2026‑09‑09 | [Glyph\: A Multi-Strategy Agentic System for Column Description and Sensitivity-Ontology Tagging of Enterprise Data Catalogs](<https://machinelearning.apple.com/research/glyph-column-description-tagging>) | Publication | Official page, OpenAlex |
+| 2026‑09‑09 | [LogSync\: A Low-Power Logarithmic SoC for Cross-Regional Synchrony Extraction and Adaptive Psychiatric State Classification](<https://doi.org/10.1109/jssc.2026.3728617>) | Article | OpenAlex |
 | 2026‑09‑08 | [Real-world sleep phenotyping in autism\: compliance, domain shift, and scalable wearable biomarkers](<https://proceedings.mlr.press/v340/vedula26a.html>) | Conference paper | OpenAlex |
 | 2026‑09‑03 | [SimpleDesign\: A Joint Model for Protein Sequence and Structure Codesign](<https://machinelearning.apple.com/research/simpledesign-protein-codesign>) | Publication | Verified affiliation, Official page |
 | 2026‑09‑03 | [Compressing Streaming Neural Audio Encoders via Latent-Space Distillation](<https://machinelearning.apple.com/research/latent-space-distillation>) | Publication | Verified affiliation, Official page |
@@ -226,28 +242,28 @@
 | 2026‑07‑07 | [MT-EditFlow\: Reinforcement Learning for Multi-Turn Image Editing with Flow Matching](<https://machinelearning.apple.com/research/mt-editflow-image-editing>) | Publication | Official page |
 | 2026‑07‑07 | [DynaMiCS\: Fine-Tuning LLMs with Performance Constraints Using Dynamic Mixtures](<https://machinelearning.apple.com/research/dynamics-fine-tuning-llms>) | Publication | Official page |
 | 2026‑07‑07 | [A Single Neuron Is Sufficient to Bypass Safety Alignment in Large Language Models](<https://machinelearning.apple.com/research/single-neuron-safety-alignment>) | Publication | Official page |
+| 2026‑07‑06 | [Scaling Properties of Continuous Diffusion Spoken Language Models](<https://machinelearning.apple.com/research/scaling-properties-continuous-diffusion>) | Publication | Official page, OpenAlex |
 | 2026‑07‑06 | [TopoPrimer\: The Missing Topological Context in Forecasting Models](<https://machinelearning.apple.com/research/topoprimer-topological-context>) | Publication | Official page |
 | 2026‑07‑06 | [Segmental Attention Decoding with Long Form Acoustic Encodings](<https://machinelearning.apple.com/research/segmental-attention-decoding>) | Publication | Official page, OpenAlex |
-| 2026‑07‑06 | [Scaling Properties of Continuous Diffusion Spoken Language Models](<https://machinelearning.apple.com/research/scaling-properties-continuous-diffusion>) | Publication | Official page |
 | 2026‑07‑06 | [Revisiting ASR Error Correction with Specialized Models](<https://machinelearning.apple.com/research/asr-error-correction>) | Publication | Official page |
 | 2026‑07‑06 | [Progressive Refinement\: An Iterative Pseudo-Labeling Approach for Mandarin-English Code-Switching ASR](<https://machinelearning.apple.com/research/progressive-refinement-pseudo-labeling>) | Publication | Official page, OpenAlex |
 | 2026‑07‑06 | [Path-Constrained Mixture-of-Experts](<https://machinelearning.apple.com/research/path-constrained-mixture-experts>) | Publication | Official page |
 | 2026‑07‑02 | [Multi-Agent Teams Hold Experts Back](<https://machinelearning.apple.com/research/multi-agent-teams-experts>) | Publication | Official page, OpenAlex |
-| 2026‑07‑02 | [Conformal Thinking\: Risk Control for Reasoning on a Compute Budget](<https://machinelearning.apple.com/research/conformal-thinking-risk-control>) | Publication | Official page, OpenAlex |
 | 2026‑07‑02 | [Residual Context Diffusion Language Models](<https://machinelearning.apple.com/research/residual-context-diffusion>) | Publication | Official page, OpenAlex |
 | 2026‑07‑02 | [VideoFlexTok\: Flexible-Length Coarse-to-Fine Video Tokenization](<https://machinelearning.apple.com/research/videoflextok>) | Publication | Official page, OpenAlex |
+| 2026‑07‑02 | [On Robustness and Chain-of-Thought Consistency of RL-Finetuned VLMs](<https://machinelearning.apple.com/research/robustness-chain-thought-consistency>) | Publication | Official page, OpenAlex |
+| 2026‑07‑02 | [Conformal Thinking\: Risk Control for Reasoning on a Compute Budget](<https://machinelearning.apple.com/research/conformal-thinking-risk-control>) | Publication | Official page, OpenAlex |
+| 2026‑07‑02 | [Balanced LoRA\: Removing Parameter Invariance to Accelerate Convergence](<https://machinelearning.apple.com/research/balanced-lora-convergence>) | Publication | Official page, OpenAlex |
+| 2026‑07‑02 | [MemoryLLM\: Plug-n-Play Interpretable Feed-Forward Memory for Transformers](<https://machinelearning.apple.com/research/memoryllm>) | Publication | Official page, OpenAlex |
+| 2026‑07‑02 | [Amortizing Maximum Inner Product Search with Learned Support Functions](<https://machinelearning.apple.com/research/amortizing-inner-product-search>) | Publication | Official page, OpenAlex |
+| 2026‑07‑02 | [Learning Structured Reasoning via Tractable Trajectory Control](<https://machinelearning.apple.com/research/learning-structured-reasoning>) | Publication | Official page, OpenAlex |
+| 2026‑07‑02 | [Anti-Causal Domain Generalization\: Leveraging Unlabeled Data](<https://machinelearning.apple.com/research/anti-casual>) | Publication | Official page, OpenAlex |
+| 2026‑07‑02 | [(1D) Ordered Tokens Enable Efficient Test-Time Search](<https://machinelearning.apple.com/research/ordered-tokens-test-time-search>) | Publication | Official page, OpenAlex |
 | 2026‑07‑02 | [Sparse Autoencoders Are Capable LLM Jailbreak Mitigators](<https://machinelearning.apple.com/research/sparse-autoencoders-jailbreak-mitigators>) | Publication | Official page |
-| 2026‑07‑02 | [On Robustness and Chain-of-Thought Consistency of RL-Finetuned VLMs](<https://machinelearning.apple.com/research/robustness-chain-thought-consistency>) | Publication | Official page |
 | 2026‑07‑02 | [Normalized Rewards for Preference Learning](<https://machinelearning.apple.com/research/normalized-rewards>) | Publication | Official page |
-| 2026‑07‑02 | [MemoryLLM\: Plug-n-Play Interpretable Feed-Forward Memory for Transformers](<https://machinelearning.apple.com/research/memoryllm>) | Publication | Official page |
 | 2026‑07‑02 | [Learning from Self Critique and Refinement for Faithful LLM Summarization](<https://machinelearning.apple.com/research/faithful-llm-summarization>) | Publication | Official page |
-| 2026‑07‑02 | [Learning Structured Reasoning via Tractable Trajectory Control](<https://machinelearning.apple.com/research/learning-structured-reasoning>) | Publication | Official page |
 | 2026‑07‑02 | [Emergent Symbolic Structure in Health Foundation Models\: Extraction, Alignment, and Cross-Modal Transfer](<https://machinelearning.apple.com/research/health-foundation-models>) | Publication | Official page |
 | 2026‑07‑02 | [Device Passport\: Enabling Spatio-Temporal Pretrained Models to Generalize Across Input Layouts](<https://machinelearning.apple.com/research/device-passport-input-layouts>) | Publication | Official page |
-| 2026‑07‑02 | [Balanced LoRA\: Removing Parameter Invariance to Accelerate Convergence](<https://machinelearning.apple.com/research/balanced-lora-convergence>) | Publication | Official page |
-| 2026‑07‑02 | [Anti-Causal Domain Generalization\: Leveraging Unlabeled Data](<https://machinelearning.apple.com/research/anti-casual>) | Publication | Official page |
-| 2026‑07‑02 | [Amortizing Maximum Inner Product Search with Learned Support Functions](<https://machinelearning.apple.com/research/amortizing-inner-product-search>) | Publication | Official page |
-| 2026‑07‑02 | [(1D) Ordered Tokens Enable Efficient Test-Time Search](<https://machinelearning.apple.com/research/ordered-tokens-test-time-search>) | Publication | Official page |
 | 2026‑06‑30 | [Fairness and Bias Mitigation in AI-Driven Financial Systems\: Building Accountable and Equitable Financial AI Through Human-Centered Design](<https://doi.org/10.4018/979-8-3373-8217-3.ch007>) | Book chapter | OpenAlex |
 | 2026‑06‑28 | [Agentic AI in Supply Chain Orchestration\: Towards a Framework for Autonomous, Resilient, and Intelligent Supply Networks](<https://doi.org/10.59160/ijscm.v15i3.6410>) | Article | OpenAlex |
 | 2026‑06‑28 | [Voice AI Systems in Embedded Environments\: Operational Challenges in Real-Time Automotive Assistant Platforms](<https://doi.org/10.47119/ijrp1001991620269502>) | Article | OpenAlex |
@@ -289,12 +305,12 @@
 | 2026‑05‑08 | [It Just Takes Two\: Scaling Amortized Inference to Large Sets](<https://arxiv.org/abs/2605.07972>) | Preprint | OpenAlex |
 | 2026‑05‑07 | [Examining Human-Like Behaviors in LLMs\: A Multi-Dimensional Analysis of Model Behaviors, User Factors, and System Prompts](<https://machinelearning.apple.com/research/human-like-behaviors-llms>) | Publication | Official page, OpenAlex |
 | 2026‑05‑07 | [PersonaTeaming\: Supporting Persona-Driven Red-Teaming for Generative AI](<https://www.microsoft.com/en-us/research/publication/personateaming-supporting-persona-driven-red-teaming-for-generative-ai/>) | Publication | Official page, OpenAlex |
+| 2026‑05‑07 | [Text-Conditional JEPA for Learning Semantically Rich Visual Representations](<https://machinelearning.apple.com/research/text-conditional-jepa-visual-representations>) | Publication | Official page, OpenAlex |
 | 2026‑05‑07 | [What Matters in Practical Learned Image Compression](<https://machinelearning.apple.com/research/compression>) | Publication | Official page |
-| 2026‑05‑07 | [Text-Conditional JEPA for Learning Semantically Rich Visual Representations](<https://machinelearning.apple.com/research/text-conditional-jepa-visual-representations>) | Publication | Official page |
 | 2026‑05‑07 | [Optimizer-Model Consistency\: Full Finetuning with the Same Optimizer as Pretraining Forgets Less](<https://arxiv.org/abs/2605.06654>) | Preprint | OpenAlex |
 | 2026‑05‑06 | [Understanding Annotator Safety Policy with Interpretability](<https://arxiv.org/abs/2605.05329>) | Article | Official page, OpenAlex |
-| 2026‑05‑06 | [SpecMD\: A Comprehensive Study on Speculative Expert Prefetching](<https://machinelearning.apple.com/research/specmd-expert-prefetching>) | Publication | Official page |
-| 2026‑05‑06 | [Normalizing Flows with Iterative Denoising](<https://machinelearning.apple.com/research/normalizing-flows-iterative-denoising>) | Publication | Official page |
+| 2026‑05‑06 | [SpecMD\: A Comprehensive Study on Speculative Expert Prefetching](<https://machinelearning.apple.com/research/specmd-expert-prefetching>) | Publication | Official page, OpenAlex |
+| 2026‑05‑06 | [Normalizing Flows with Iterative Denoising](<https://machinelearning.apple.com/research/normalizing-flows-iterative-denoising>) | Publication | Official page, OpenAlex |
 | 2026‑05‑06 | [From Where Things Are to What They’re For\: Benchmarking Spatial–Functional Intelligence for Multimodal LLMs](<https://machinelearning.apple.com/research/spatial>) | Publication | Official page |
 | 2026‑05‑06 | [A Risk-Driven Cyber Threat Intelligence Framework using Graph-based Analysis and Zero- Trust Sharing](<https://doi.org/10.1109/icpcsn68523.2026.11543877>) | Conference paper | OpenAlex |
 | 2026‑05‑05 | [Stochastic KV Routing\: Enabling Adaptive Depth-Wise Cache Sharing](<https://machinelearning.apple.com/research/stochastic-kv-routing>) | Publication | Official page |
@@ -317,8 +333,8 @@
 | 2026‑04‑21 | [StereoFoley\: Object-Aware Stereo Audio Generation from Video](<https://machinelearning.apple.com/research/stereofoley-object-aware-stereo-audio>) | Publication | Official page, OpenAlex |
 | 2026‑04‑20 | [What Do Your Logits Know? (The Answer May Surprise You!)](<https://machinelearning.apple.com/research/what-do-your-logits-know>) | Publication | Official page |
 | 2026‑04‑16 | [MixAtlas\: Uncertainty-aware Data Mixture Optimization for Multimodal LLM Midtraining](<https://machinelearning.apple.com/research/mixatlas>) | Publication | Official page |
-| 2026‑04‑13 | [Efficient Privacy Loss Accounting for Subsampling and Random Allocation](<https://machinelearning.apple.com/research/efficient-privacy-loss>) | Publication | Official page |
-| 2026‑04‑13 | [Cram Less to Fit More\: Training Data Pruning Improves Memorization of Facts](<https://machinelearning.apple.com/research/cram-less>) | Publication | Official page |
+| 2026‑04‑13 | [Efficient Privacy Loss Accounting for Subsampling and Random Allocation](<https://machinelearning.apple.com/research/efficient-privacy-loss>) | Publication | Official page, OpenAlex |
+| 2026‑04‑13 | [Cram Less to Fit More\: Training Data Pruning Improves Memorization of Facts](<https://machinelearning.apple.com/research/cram-less>) | Publication | Official page, OpenAlex |
 | 2026‑04‑13 | [SceneScout\: Towards AI-Driven Access to Street Level Imagery for Blind Users](<https://doi.org/10.1145/3772318.3790449>) | Article | OpenAlex |
 | 2026‑04‑13 | [Speech AI for All\: The What, How, and Who of Measurement](<https://doi.org/10.1145/3772363.3778768>) | Article | OpenAlex |
 | 2026‑04‑13 | [Human-AI-UI Interactions Across Modalities](<https://doi.org/10.1145/3772363.3778737>) | Article | OpenAlex |
@@ -348,7 +364,7 @@
 | 2026‑03‑24 | [Scaling Synthetic Task Generation for Agents via Exploration](<https://machinelearning.apple.com/research/scaling-synthetic-task>) | Publication | Official page |
 | 2026‑03‑24 | [SafetyPairs\: Isolating Safety Critical Image Features with Counterfactual Image Generation](<https://machinelearning.apple.com/research/safetypairs>) | Publication | Official page |
 | 2026‑03‑24 | [Scientific advances in post-exercise hypotension\: a bibliometric review](<https://doi.org/10.1038/s41371-026-01129-6>) | Article | OpenAlex |
-| 2026‑03‑23 | [Optimal Splitting of Language Models from Mixtures to Specialized Domains](<https://machinelearning.apple.com/research/optimal-splitting>) | Publication | Official page |
+| 2026‑03‑23 | [Optimal Splitting of Language Models from Mixtures to Specialized Domains](<https://machinelearning.apple.com/research/optimal-splitting>) | Publication | Official page, OpenAlex |
 | 2026‑03‑22 | [Lightweight Physics-Based and Event-Guided Unsupervised Learning for Low-Light Enhancement](<https://doi.org/10.1109/ssiai68148.2026.11553814>) | Conference paper | OpenAlex |
 | 2026‑03‑18 | [Goldilocks RL\: Tuning Task Difficulty to Escape Sparse Rewards for Reasoning](<https://machinelearning.apple.com/research/goldilocks>) | Publication | Official page |
 | 2026‑03‑17 | [AMES\: Approximate Multi-modal Enterprise Search via Late Interaction Retrieval](<https://machinelearning.apple.com/research/ames>) | Publication | Official page |
@@ -378,7 +394,7 @@
 | 2026‑02‑24 | [depyf\: Open the Opaque Box of PyTorch Compiler for Machine Learning Researchers](<https://machinelearning.apple.com/research/depyf-open>) | Publication | Official page |
 | 2026‑02‑24 | [The Potential of CoT for Reasoning\: A Closer Look at Trace Dynamics](<https://machinelearning.apple.com/research/cot>) | Publication | Official page |
 | 2026‑02‑24 | [AMUSE\: Audio-Visual Benchmark and Alignment Framework for Agentic Multi-Speaker Understanding](<https://machinelearning.apple.com/research/amuse>) | Publication | Official page |
-| 2026‑02‑23 | [Learning to Evict from Key-Value Cache](<https://machinelearning.apple.com/research/evict>) | Publication | Official page |
+| 2026‑02‑23 | [Learning to Evict from Key-Value Cache](<https://machinelearning.apple.com/research/evict>) | Publication | Official page, OpenAlex |
 | 2026‑02‑20 | [Fortress\: A Case Study in Stabilizing Search Recommendations via Temporal Data Augmentation and Feature Pruning](<https://machinelearning.apple.com/research/fortress-stabilizing-search-recommendations>) | Publication | Official page, OpenAlex |
 | 2026‑02‑20 | [Stochastic Power Forecasting Framework for Hyperscale AI Data Centers](<https://doi.org/10.1109/southeastcon63549.2026.11476307>) | Conference paper | OpenAlex |
 | 2026‑02‑18 | [Unifying Ranking and Generation in Query Auto-Completion via Retrieval-Augmented Generation and Multi-Objective Alignment](<https://machinelearning.apple.com/research/query-auto-completion>) | Publication | Official page, OpenAlex |
@@ -400,7 +416,7 @@
 | 2026‑01‑27 | [SelfReflect\: Can LLMs Communicate Their Internal Answer Distribution?](<https://machinelearning.apple.com/research/selfreflect>) | Publication | Official page |
 | 2026‑01‑27 | [Principled Coarse-Grained Acceptance for Speculative Decoding in Speech](<https://machinelearning.apple.com/research/coarse-grained>) | Publication | Official page, OpenAlex |
 | 2026‑01‑22 | [Wavelets and State Space Models](<https://doi.org/10.1007/s44007-025-00192-8>) | Article | OpenAlex |
-| 2026‑01‑16 | [The Data-Quality Illusion\: Rethinking Classifier-Based Quality Filtering for LLM Pretraining](<https://machinelearning.apple.com/research/data-quality-illusion>) | Publication | Official page |
+| 2026‑01‑16 | [The Data-Quality Illusion\: Rethinking Classifier-Based Quality Filtering for LLM Pretraining](<https://machinelearning.apple.com/research/data-quality-illusion>) | Publication | Official page, OpenAlex |
 | 2026‑01‑16 | [ParaRNN\: Unlocking Parallel Training of Nonlinear RNNs for Large Language Models](<https://machinelearning.apple.com/research/pararnn>) | Publication | Official page |
 | 2026‑01‑12 | [Over-Searching in Search-Augmented Large Language Models](<https://machinelearning.apple.com/research/search-augmented>) | Publication | Official page |
 | 2026‑01‑12 | [DeepMMSearch-R1\: Empowering Multimodal LLMs in Multimodal Web Search](<https://machinelearning.apple.com/research/r1>) | Publication | Official page |
@@ -417,8 +433,8 @@
 | 2026‑01‑01 | [RayRoPE\: Projective Ray Positional Encoding for Multi-View Attention](<https://machinelearning.apple.com/research/rayrope-projective-ray>) | Publication | Official page, OpenAlex |
 | 2026‑01‑01 | [Towards Uni fied W orld M odels for Visual Navigation via Memory-Augmented Planning and Foresight](<https://arxiv.org/abs/2510.08713>) | Conference paper | OpenAlex |
 | 2026‑01‑01 | [Taming Text-to-Sounding Video Generation via Advanced Modality Condition and Interaction](<https://machinelearning.apple.com/research/sounding-video-generation>) | Publication | Official page, OpenAlex |
-| 2026‑01‑01 | [Prose2Policy (P2P)\: A Practical LLM Pipeline for Translating Natural-Language Access Policies into Executable Rego](<https://machinelearning.apple.com/research/prose2policy>) | Publication | Official page, OpenAlex |
 | 2026‑01‑01 | [Accelerating Text-to-Video Generation with Calibrated Sparse Attention](<https://machinelearning.apple.com/research/calibrated-sparse-attention>) | Publication | Official page, OpenAlex |
+| 2026‑01‑01 | [Prose2Policy (P2P)\: A Practical LLM Pipeline for Translating Natural-Language Access Policies into Executable Rego](<https://machinelearning.apple.com/research/prose2policy>) | Publication | Official page, OpenAlex |
 | 2026‑01‑01 | [NarrativeTrack\: Evaluating Entity-Centric Reasoning for Narrative Understanding](<https://machinelearning.apple.com/research/narrativetrack>) | Publication | Official page, OpenAlex |
 | 2026‑01‑01 | [Drop-In Perceptual Optimization for 3D Gaussian Splatting](<https://machinelearning.apple.com/research/drop-in>) | Publication | Official page, OpenAlex |
 | 2026‑01‑01 | [GH-ESD\: Grounded Hypothesis-Driven Error Slice Discovery for Instance-Level Vision Tasks](<https://machinelearning.apple.com/research/gh-esd>) | Publication | Official page, OpenAlex |
@@ -548,7 +564,7 @@
 | 2025‑09‑25 | [Leveraging Audio-Visual Data to Reduce the Multilingual Gap in Self-Supervised Speech Models](<https://machinelearning.apple.com/research/leveraging-audio-visual>) | Publication | Official page, OpenAlex |
 | 2025‑09‑24 | [SimpleFold\: Folding Proteins is Simpler than You Think](<https://machinelearning.apple.com/research/simplefold>) | Publication | Official page |
 | 2025‑09‑23 | [The Illusion of Thinking](<https://doi.org/10.70777/si.v2i6.15919>) | Article | OpenAlex |
-| 2025‑09‑23 | [EpiCache\: Episodic KV Cache Management for Long-Term Conversation on Resource-Constrained Environments](<https://machinelearning.apple.com/research/epicache>) | Publication | Official page |
+| 2025‑09‑23 | [EpiCache\: Episodic KV Cache Management for Long-Term Conversation on Resource-Constrained Environments](<https://machinelearning.apple.com/research/epicache>) | Publication | Official page, OpenAlex |
 | 2025‑09‑23 | [Adversarial Distilled Retrieval-Augmented Guarding Model for Online Malicious Intent Detection](<https://machinelearning.apple.com/research/adversarial-distilled>) | Publication | Official page |
 | 2025‑09‑23 | [RATTENTION\: Towards the Minimal Sliding Window Size in Local-Global Attention Models](<https://machinelearning.apple.com/research/rattention>) | Publication | Official page |
 | 2025‑09‑23 | [Identifiable Multi-View Causal Discovery Without Non-Gaussianity](<https://machinelearning.apple.com/research/non-gaussianity>) | Publication | Official page |

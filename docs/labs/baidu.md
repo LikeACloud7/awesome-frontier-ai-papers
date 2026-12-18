@@ -1,7 +1,7 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1217`
+- Papers: `1218`
 - Latest: `2026-12-16`
 - [Back to README](../../README.md#baidu)
 
@@ -9,9 +9,10 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
-| 2026‑12‑16 | [Direction-Stratified Distillation\: Directional Supervision and Gradient Concentration in On-Policy Distillation](<https://arxiv.org/abs/2612.26111v1>) | Paper | Verified affiliation |
+| 2026‑12‑16 | [Direction-Stratified Distillation\: Directional Supervision and Gradient Concentration in On-Policy Distillation](<https://arxiv.org/abs/2612.26111v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑15 | [Reasoning Geometry Guides Agentic Reinforcement Learning](<https://arxiv.org/abs/2612.24136>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [A Multi-Dimensional Exploration of Comfort Zone-Oriented Rest Area Selection for Ride-Hailing Drivers](<https://doi.org/10.1145/3858334>) | Article | OpenAlex |
+| 2026‑12‑15 | [Assayer\: A Self-Applicable Graph Format for Evolving Multi-Agent Systems](<https://arxiv.org/abs/2612.28472v1>) | Paper | Verified affiliation |
 | 2026‑12‑14 | [Unlimited SVG Works\: Trace On - Projection of Visual Worlds into SVG-Anything](<https://huggingface.co/papers/2612.24780>) | Preprint | Official page, Verified affiliation |
 | 2026‑12‑14 | [dMRI-Agent\: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows](<https://arxiv.org/abs/2612.22002>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Making Sense of the Indiscernible\: Multi-Class Counting and Localization via Joint Scoring and Adaptive Thresholding](<https://doi.org/10.1109/tip.2026.3761550>) | Article | OpenAlex |

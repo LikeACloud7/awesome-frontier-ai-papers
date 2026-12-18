@@ -1,8 +1,8 @@
 # Huawei/Noah Papers
 
 - Region: `China`
-- Papers: `4455`
-- Latest: `2026-12-16`
+- Papers: `4457`
+- Latest: `2026-12-17`
 - [Back to README](../../README.md#huaweinoah)
 
 ## No date
@@ -15,6 +15,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑17 | [A survey of code review benchmarks and evaluation practices in Pre-LLM and LLM era](<https://arxiv.org/abs/2602.13377>) | Article | OpenAlex |
 | 2026‑12‑16 | [A Survey of the Evolution of Language Model-Based Dialogue Systems\: Data, Task and Models](<http://arxiv.org/abs/2311.16789>) | Article | OpenAlex |
 | 2026‑12‑16 | [ResLorB\: Residual Connections with Nonlinear Low-rank Branches](<https://arxiv.org/abs/2612.25762>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [ReCast\: Customizing and Recasting Subjects on the Fly in Streaming Video Generation](<https://arxiv.org/abs/2612.25882>) | Preprint | OpenAlex |
@@ -100,6 +101,7 @@
 | 2026‑12‑01 | [ContextWorld\: Benchmarking In-Context Dynamics Adaptation in Latent World Models](<https://arxiv.org/abs/2612.01530>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [VeriPower\: A Spiral Approach to Agentic Chip Design and Verification](<https://arxiv.org/abs/2612.01084>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [LegoReview\: Scaling Code Review Data with Verification from Pull Request Histories](<https://arxiv.org/abs/2612.00862>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [GAS\: An I/O-Efficient GPU-Centric ANNS System Toward Billion-Scale Datasets](<https://doi.org/10.1109/tcad.2026.3724797>) | Article | OpenAlex |
 | 2026‑12‑01 | [From incident narratives to reliability decisions\: Incident-informed human reliability analysis with Trust-Calibrated Bayesian networks](<https://doi.org/10.1016/j.ress.2026.114024>) | Article | OpenAlex |
 | 2026‑12‑01 | [Duet-PRM\: Factorizing Plan Reliability and Step Correctness in Process Reward Models](<https://arxiv.org/abs/2612.02167>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [CoMeT-VLA\: Towards Compact Driving Decisions through Trajectory Feedback](<https://arxiv.org/abs/2612.01352>) | Preprint | OpenAlex |

@@ -1,7 +1,7 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `4072`
+- Papers: `4073`
 - Latest: `2026-12-16`
 - [Back to README](../../README.md#amazon)
 
@@ -70,6 +70,7 @@
 | 2026‑12‑02 | [CORO-V\: Consistent Orientations of Multiple Objects in Video](<https://arxiv.org/abs/2612.04204>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Using LLMs for market research](<https://doi.org/10.1007/s11129-026-09317-x>) | Article | OpenAlex |
 | 2026‑12‑01 | [SealKV\: Accurate Low-Bit KV Compression for Faster LLM Inference](<https://arxiv.org/abs/2612.02036>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Online activity prediction via generalized Indian buffet process models](<https://arxiv.org/abs/2505.19643>) | Article | OpenAlex |
 | 2026‑12‑01 | [Structured Multi-Modal Prompting for Vision-Language Reasoning in Complex Retail Scenes\: Out-of-Stock Prediction as a Case Study](<https://arxiv.org/abs/2612.00863>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [SparTrack3D\: Spatial Attention Distributions for Robust Tracking in 3D](<https://arxiv.org/abs/2612.01257>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Queueing-Aware Learning for Multi-Price Dynamic Pricing](<https://arxiv.org/abs/2612.02534>) | Preprint | OpenAlex |

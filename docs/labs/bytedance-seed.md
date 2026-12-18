@@ -1,7 +1,7 @@
 # ByteDance/Seed Papers
 
 - Region: `China`
-- Papers: `2045`
+- Papers: `2046`
 - Latest: `2026-12-16`
 - [Back to README](../../README.md#bytedanceseed)
 
@@ -46,6 +46,7 @@
 | 2026‑11‑25 | [Mixture-of-Loops Transformer](<https://arxiv.org/abs/2611.34923>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [RWKV-MIL\: Efficient Weakly Supervised Histopathology Image Segmentation via Hilbert Curve-Based Linear Attention](<https://doi.org/10.3390/diagnostics16233950>) | Article | OpenAlex |
 | 2026‑11‑24 | [VividAudio\: Multi-Event Reference-Conditioned Video-to-Audio Generation](<https://arxiv.org/abs/2611.32458>) | Preprint | OpenAlex |
+| 2026‑11‑24 | [Open-OmniCoach\: Evidence-Enhanced Trajectory Learning for Omni Video Agents](<https://arxiv.org/abs/2611.31891v1>) | Paper | Verified affiliation |
 | 2026‑11‑22 | [Agentic Discovery of Simple Symbolic Inventory Policies](<https://arxiv.org/abs/2611.29440>) | Preprint | OpenAlex |
 | 2026‑11‑22 | [Human-AI Collaboration in Accounting Judgment\: A Proposed Cognitive Coding Scheme and a Rule-Based Adaptive Collaboration Protocol](<https://arxiv.org/abs/2611.29442>) | Preprint | OpenAlex |
 | 2026‑11‑22 | [BenchMint\: From Real-World Tasks to Executable Benchmarks](<https://arxiv.org/abs/2611.29367>) | Preprint | OpenAlex |
@@ -1606,8 +1607,8 @@
 | 2024‑12‑02 | [Beyond Text-Visual Attention\: Exploiting Visual Cues for Effective Token Pruning in VLMs](<https://doi.org/10.1109/iccv51701.2025.01939>) | Conference paper | OpenAlex |
 | 2024‑12‑02 | [Query Performance Explanation through Large Language Model for HTAP Systems](<http://arxiv.org/abs/2412.01709>) | Preprint | OpenAlex |
 | 2024‑12‑02 | [I Can See Your Secrets, A Way to Recognize User Pin Codes by Surveillance Camera](<https://doi.org/10.1109/swc62898.2024.00358>) | Conference paper | OpenAlex |
-| 2024‑12‑01 | [DocPedia\: unleashing the power of large multimodal model in the frequency domain for versatile document understanding](<https://doi.org/10.1007/s11432-024-4250-y>) | Article | OpenAlex |
 | 2024‑12‑01 | [MuxFlow\: efficient GPU sharing in production-level clusters with more than 10000 GPUs](<https://doi.org/10.1007/s11432-024-4227-2>) | Article | OpenAlex |
+| 2024‑12‑01 | [DocPedia\: unleashing the power of large multimodal model in the frequency domain for versatile document understanding](<https://doi.org/10.1007/s11432-024-4250-y>) | Article | OpenAlex |
 | 2024‑12‑01 | [ROSE\: A Reward-Oriented Data Selection Framework for LLM Task-Specific Instruction Tuning](<http://arxiv.org/abs/2412.00631>) | Preprint | OpenAlex |
 | 2024‑11‑27 | [SALMONN-omni\: A Codec-free LLM for Full-duplex Speech Understanding and Generation](<http://arxiv.org/abs/2411.18138>) | Preprint | OpenAlex |
 | 2024‑11‑27 | [A Real-World Benchmark for Evaluating Fine-Grained Issue Solving Capabilities of Large Language Models](<http://arxiv.org/abs/2411.18019>) | Preprint | OpenAlex |
