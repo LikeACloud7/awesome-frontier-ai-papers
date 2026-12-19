@@ -11,7 +11,7 @@
 |---|---|---|---|
 | 2026‑12‑17 | [Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation](<https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding>) | Publication | Official page |
 | 2026‑12‑16 | [Where Taste Meets Intent\: Relevance-Gated Personalization for Apple Music Search](<https://machinelearning.apple.com/research/relevance-gated-personalization>) | Publication | Official page, Verified affiliation |
-| 2026‑12‑15 | [Scaling Laws for Speech-Only Language Models](<https://arxiv.org/abs/2612.24604>) | Preprint | OpenAlex |
+| 2026‑12‑15 | [Scaling Laws for Speech-Only Language Models](<https://machinelearning.apple.com/research/scaling-laws-speech-models>) | Publication | OpenAlex, Official page |
 | 2026‑12‑14 | [Global Geometry Hides Local Conflict\: Coordinate-Level Control of Preference Drift Under Continual Learning](<https://arxiv.org/abs/2612.23314>) | Preprint | OpenAlex |
 | 2026‑12‑12 | [Towards Generalizable Medical Vision-Language Models for Pathology Classification via Reinforcement Learning](<https://arxiv.org/abs/2612.20265>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [The Scar of RL\: Membership Inference Attack for Reasoning Models](<https://arxiv.org/abs/2612.18954>) | Preprint | OpenAlex |

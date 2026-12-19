@@ -1,8 +1,8 @@
 # Meta/FAIR Papers
 
 - Region: `US`
-- Papers: `2052`
-- Latest: `2026-12-15`
+- Papers: `2053`
+- Latest: `2026-12-18`
 - [Back to README](../../README.md#metafair)
 
 ## No date
@@ -22,7 +22,6 @@
 | n\.d\. | [aepsych](<https://github.com/facebookresearch/aepsych/blob/main/pubs/owenetal/paper/figs/audio_lse_grids_fig.pdf>) | Technical report | Official repo |
 | n\.d\. | [WybeCoder\: Verified Imperative Code Generation](<https://github.com/facebookresearch/wybecoder/blob/main/docs/paper.pdf>) | Technical report | Official repo |
 | n\.d\. | [VIP\: Towards Universal Visual Reward and Representation via Value-Implicit Pre-Training (ICLR 2023, Spotlight)](<https://github.com/facebookresearch/vip/blob/main/evaluation/mj_envs/mj_envs/white_paper_2020.pdf>) | Technical report | Official repo |
-| n\.d\. | [Unbiased Prevalence Estimation with Multicalibrated LLMs](<https://github.com/facebookresearch/multicalibrated_llm_measurement/blob/main/paper/paper.pdf>) | Technical report | Official repo |
 | n\.d\. | [Tutorial on Amortized Optimization](<https://github.com/facebookresearch/amortized-optimization-tutorial/blob/main/paper/fig/control-model-based-iter.pdf>) | Technical report | Official repo |
 | n\.d\. | [This repo is deprecated\.](<https://github.com/facebookresearch/dynabench/blob/main/frontends/web/public/paper.pdf>) | Technical report | Official repo |
 | n\.d\. | [The Differentiable Cross-Entropy Method](<https://github.com/facebookresearch/dcem/blob/main/paper/images/cartpole/all-convergence.pdf>) | Technical report | Official repo |
@@ -33,6 +32,7 @@
 | n\.d\. | [PCS (Private Computation Solutions)](<https://github.com/facebookresearch/fbpcs/blob/main/docs/security_reviews/NCC_Group_MetaPlatformsInc_E004159_DLOE_Report_2022-08-05_DLOE-Multi-Key-Private-ID.pdf>) | Technical report | Official repo |
 | n\.d\. | [PCF (Private Computation Framework)](<https://github.com/facebookresearch/fbpcf/blob/main/docs/security_reviews/NCC_Group_MetaPlatformsInc_E003028_DLOE_Report_2022-06-27_DLOE-ORAM.pdf>) | Technical report | Official repo |
 | n\.d\. | [Narwhal and Tusk](<https://github.com/facebookresearch/narwhal/blob/main/benchmark/data/paper-data/committee-latency-faults.pdf>) | Technical report | Official repo |
+| n\.d\. | [Multicalibration for Unbiased Model-Based Prevalence Estimation](<https://github.com/facebookresearch/multicalibrated_llm_measurement/blob/main/paper/paper.pdf>) | Technical report | Official repo |
 | n\.d\. | [MoDem\: Accelerating Visual Model-Based Reinforcement Learning with Demonstrations](<https://github.com/facebookresearch/modem/blob/main/tasks/mj_envs/mj_envs/white_paper_2020.pdf>) | Technical report | Official repo |
 | n\.d\. | [MoCA\: Motion-Conditioned Image Animation for Video Editing](<https://github.com/facebookresearch/MoCA/blob/main/paper/MoCA.pdf>) | Technical report | Official repo |
 | n\.d\. | [Metaseq](<https://github.com/facebookresearch/metaseq/blob/main/projects/OPT-IML/optiml_paper_v1.pdf>) | Technical report | Official repo |
@@ -46,6 +46,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑18 | [Curse of Corpus\: Do Models Reason Beyond Counting and Composition?](<https://ai.meta.com/research/publications/curse-of-corpus-do-models-reason-beyond-counting-and-composition/>) | Publication | Official page |
 | 2026‑12‑15 | [Reconstruct to Recognize\: Geometric Pretraining as a Foundation for Visual Disambiguation](<https://arxiv.org/abs/2612.25124>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Generative Contextual Ranking\: Request-Level Global Optimization of Recommendation Slates](<https://arxiv.org/abs/2612.25623>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Thanks for Failing\: Better Test-Time Search from Wrong Attempts](<https://arxiv.org/abs/2612.21487>) | Preprint | OpenAlex |

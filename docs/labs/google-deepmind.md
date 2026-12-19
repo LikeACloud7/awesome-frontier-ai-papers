@@ -1,8 +1,8 @@
 # Google/DeepMind Papers
 
 - Region: `US`
-- Papers: `6150`
-- Latest: `2026-12-16`
+- Papers: `6151`
+- Latest: `2026-12-18`
 - [Back to README](../../README.md#googledeepmind)
 
 ## No date
@@ -15,6 +15,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑18 | [Gemini Helium Model Card](<https://deepmind.google/models/model-cards/gemini-helium/>) | Model card | Official page |
 | 2026‑12‑16 | [Gemini Live Duplex 1 Model Card](<https://deepmind.google/models/model-cards/gemini-live-duplex-1/>) | Model card | Official page |
 | 2026‑12‑16 | [Gemini Live 1 Model Card](<https://deepmind.google/models/model-cards/gemini-live-1/>) | Model card | Official page |
 | 2026‑12‑16 | [Near-Optimal Regret in U-Calibration for Every Proper Loss](<https://arxiv.org/abs/2612.25866>) | Preprint | OpenAlex |
@@ -102,7 +103,6 @@
 | 2026‑12‑01 | [A Cross-Cultural Perspective on Human-AI Interaction for Women's Reproductive Well-Being](<https://arxiv.org/abs/2612.00736>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [How Not to Anonymize Search Logs](<https://arxiv.org/abs/2612.02344v1>) | Paper | Verified affiliation |
 | 2026‑11‑30 | [JARVIS-Bench\: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](<https://www.microsoft.com/en-us/research/publication/jarvis-bench-benchmarking-personal-intelligence-agents-on-long-horizon-real-user-daily-traces/>) | Publication | OpenAlex, Official page |
-| 2026‑11‑30 | [Source Exclusion and Datamarking in Scientific Claim Verification under Prompt Injection](<https://arxiv.org/abs/2612.00409>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Remote Sensing Vision-Language Models for Zero-Shot Multi-Retrieval](<https://arxiv.org/abs/2611.41201>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Proteus\: A Scalable Data Engine for Template-Aligned Clothed Humans](<https://arxiv.org/abs/2611.40830>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Mining the Shadows\: Distilling Dark Ranking Knowledge for OOD Detection](<https://arxiv.org/abs/2611.40337>) | Preprint | OpenAlex |
@@ -1831,6 +1831,7 @@
 | 2026 | [Spectrally-Guided Diffusion Noise Schedules](<https://research.google/pubs/spectrally-guided-diffusion-noise-schedules/>) | Publication | Official page |
 | 2026 | [SpatialStack\: Layered Geometry-Language Fusion for 3D VLM Spatial Reasoning](<https://research.google/pubs/spatialstack-layered-geometry-language-fusion-for-3d-vlm-spatial-reasoning/>) | Publication | Official page, OpenAlex |
 | 2026 | [Spatial Multiverse Analysis\: GenAI as an Automated Critic for Robustness in Spatial Analysis](<https://research.google/pubs/spatial-multiverse-analysis-genai-as-an-automated-critic-for-robustness-in-spatial-analysis/>) | Publication | Official page |
+| 2026 | [Source Exclusion and Datamarking in Scientific Claim Verification under Prompt Injection](<https://research.google/pubs/source-exclusion-and-datamarking-in-scientific-claim-verification-under-prompt-injection/>) | Publication | OpenAlex, Official page |
 | 2026 | [Solving an open problem in theoretical physics using AI-assisted discovery](<https://research.google/pubs/solving-an-open-problem-in-theoretical-physics-using-ai-assisted-discovery/>) | Publication | Official page, OpenAlex |
 | 2026 | [SoK\: Systems Security Foundations for Agentic Computing](<https://research.google/pubs/sok-systems-security-foundations-for-agentic-computing/>) | Publication | Official page |
 | 2026 | [SoK\: Security Vulnerabilities in Agentic AI Systems](<https://research.google/pubs/sok-security-vulnerabilities-in-agentic-ai-systems/>) | Publication | OpenAlex, Official page |

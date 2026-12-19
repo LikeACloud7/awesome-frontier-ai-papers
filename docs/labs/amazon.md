@@ -1,7 +1,7 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `4073`
+- Papers: `4076`
 - Latest: `2026-12-16`
 - [Back to README](../../README.md#amazon)
 
@@ -18,7 +18,6 @@
 |---|---|---|---|
 | 2026‑12‑16 | [Watch Continuously, Answer Selectively\: Gating VLMs for Proactive Streaming Video Understanding](<https://arxiv.org/abs/2612.25971>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [It's the Decoder, Not the Representation\: Frozen Generalist Transformers for 3D Medical Segmentation](<https://arxiv.org/abs/2612.25821>) | Preprint | OpenAlex |
-| 2026‑12‑15 | [Ultimate3D\: teaching multimodal LLMs 3D camera-object relations by large-scale visual instruction data](<https://doi.org/10.1007/s00138-026-01968-w>) | Article | OpenAlex |
 | 2026‑12‑15 | [The Shape of Sample Complexity in Bayesian Best-Arm Identification](<https://arxiv.org/abs/2612.24843>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [From Offline Trajectories to Online Adaptation\: A Multimodal JEPA Pretraining Study on Pokemon Red](<https://arxiv.org/abs/2612.24160>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Flow-ReID\: Cross-View Spherical Flow Matching for Aerial-Ground Person Re-Identification](<https://arxiv.org/abs/2612.24355>) | Preprint | OpenAlex |
@@ -133,6 +132,7 @@
 | 2026‑11‑19 | [Can an LLM Repair a Language Model in Weight Space Without Gradient Training?](<https://arxiv.org/abs/2611.25613>) | Preprint | OpenAlex |
 | 2026‑11‑19 | [Held While Waiting\: What LLM Agent Sessions Reserve on Serverless and Agent Runtimes](<https://arxiv.org/abs/2611.26480v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑18 | [WEVO\: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation](<https://arxiv.org/abs/2611.25251>) | Preprint | OpenAlex |
+| 2026‑11‑18 | [Ultimate3D\: Teaching Multimodal LLMs 3D Camera-Object Relations by Large-Scale Visual Instruction Data](<https://arxiv.org/abs/2611.24795v1>) | Paper | OpenAlex, Verified affiliation |
 | 2026‑11‑18 | [Replay, Don't Resample\: Off-Policy Consolidation of Long-Horizon RL Experts](<https://arxiv.org/abs/2611.24059>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [From Research to Regulatory Infrastructure\: A Deployment Framework for Auditable AI in Financial Regulation](<https://doi.org/10.2139/ssrn.7720820>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [EDiff\: A Diffusion LLM Inference Engine with Efficient Computation and KV Cache Management](<https://doi.org/10.1145/3828161.3857882>) | Conference paper | OpenAlex |
@@ -141,6 +141,7 @@
 | 2026‑11‑17 | [Motion-Aware Reward Modeling for Instruction-Guided Video Editing](<https://arxiv.org/abs/2611.22495>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [Know When to Zoom\: How Small Is Too Small for Vision-Language Models?](<https://arxiv.org/abs/2611.22709>) | Preprint | OpenAlex |
 | 2026‑11‑17 | [Cluster-Guided Decoding with Trust-Region Constraints for Personalized Recommendation](<https://arxiv.org/abs/2611.22163>) | Preprint | OpenAlex |
+| 2026‑11‑17 | [ARISE\: Practical Self-Evolving Memory for Accurate and Cost-Efficient Enterprise Agents](<https://arxiv.org/abs/2611.23588v1>) | Paper | Verified affiliation |
 | 2026‑11‑16 | [Inventa\: Decentralized Self-Improving Agents for Autonomous Scientific Discovery](<https://arxiv.org/abs/2611.21847>) | Preprint | OpenAlex |
 | 2026‑11‑16 | [AdMem\: Expectation-Grounded Procedural Memory for Long-Horizon Task-Solving Agents](<https://arxiv.org/abs/2611.20605>) | Preprint | OpenAlex |
 | 2026‑11‑16 | [Margin Dynamics for Large Language Model Alignment](<https://arxiv.org/abs/2611.21766v1>) | Paper | Verified affiliation |
@@ -154,6 +155,7 @@
 | 2026‑11‑13 | [Learn then Bet\: Learning Interpretable Rules for Reliable Agent Intervention](<https://arxiv.org/abs/2611.17662>) | Preprint | OpenAlex |
 | 2026‑11‑13 | [LLM-Guided Cluster Lifecycle Management\: Deciding When and How to Evolve Behavioral Clusters](<https://arxiv.org/abs/2611.17616>) | Preprint | OpenAlex |
 | 2026‑11‑13 | [Bloom unifies brain cell representations across modalities and contexts](<https://doi.org/10.64898/2026.11.11.765881>) | Preprint | OpenAlex |
+| 2026‑11‑13 | [KUDEX\: A Zero-Shot Decompositional Framework for Logical Analysis in Natural Language](<https://arxiv.org/abs/2611.18851v1>) | Paper | Verified affiliation |
 | 2026‑11‑12 | [From More to Better\: Causal Inference and Digital Experimentation in the Age of AI](<https://arxiv.org/abs/2611.16335>) | Preprint | OpenAlex |
 | 2026‑11‑12 | [Reinforcement Learning to Rank Using Coarse-grained Rewards](<http://arxiv.org/abs/2208.07563>) | Article | OpenAlex |
 | 2026‑11‑12 | [Compiling Known Rules into Compact Neural Agents\: Weight-Space Programming on Unseen Games](<https://arxiv.org/abs/2611.16981>) | Preprint | OpenAlex |
@@ -589,6 +591,7 @@
 | 2026‑07‑13 | [Interactive World Simulator for Robot Policy Training and Evaluation](<http://arxiv.org/abs/2603.08546>) | Conference paper | OpenAlex |
 | 2026‑07‑13 | [HydroShear\: Hydroelastic Shear Simulation for Tactile Sim-to-Real Reinforcement Learning](<http://arxiv.org/abs/2603.00446>) | Conference paper | OpenAlex |
 | 2026‑07‑11 | [Dynamics of ML-based Morphological Features Indicate a Shear Stress-Dependent Bifurcation of hiPSC-Derived Endothelial Cell States](<https://doi.org/10.64898/2026.07.07.736803>) | Preprint | OpenAlex |
+| 2026‑07‑11 | [Quantum Circuit Vision\: Cost-Aware Evaluation of Visual AI Agents for Quantum Code Generation](<https://arxiv.org/abs/2607.10057v1>) | Paper | Verified affiliation |
 | 2026‑07‑10 | [Temporal Information Retrieval and Extraction\: From Foundations to RAG](<https://doi.org/10.1145/3805712.3808638>) | Article | OpenAlex |
 | 2026‑07‑10 | [Building a Production Shopping Agent at Scale](<https://doi.org/10.1145/3805712.3808408>) | Conference paper | OpenAlex |
 | 2026‑07‑10 | [Why Advanced Encoders Lag on Sparse Retrieval? The Answer and an Approach to Bridging Vocabulary Gaps](<https://arxiv.org/abs/2607.00004>) | Article | OpenAlex |
@@ -1488,7 +1491,7 @@
 | 2026 | [Diagnostic knowledge graphs\: Automated benchmark construction and deterministic evaluation for multi-step reasoning agents](<https://www.amazon.science/publications/diagnostic-knowledge-graphs-automated-benchmark-construction-and-deterministic-evaluation-for-multi-step-reasoning-agents>) | Publication | Official page |
 | 2026 | [DiTailed\: Ensuring visual object consistency in text-image-to-image flow matching models](<https://www.amazon.science/publications/ditailed-ensuring-visual-object-consistency-in-text-image-to-image-flow-matching-models>) | Publication | Official page, OpenAlex |
 | 2026 | [Detecting hallucinations in SpeechLLMs at inference time using attention maps](<https://www.amazon.science/publications/detecting-hallucinations-in-speechllms-at-inference-time-using-attention-maps>) | Publication | Official page |
-| 2026 | [Deployment risk assessment using diff-aware features\: A case study at Prime Video](<https://www.amazon.science/publications/deployment-risk-assessment-using-diff-aware-features-a-case-study-at-prime-video>) | Publication | Official page, OpenAlex |
+| 2026 | [Deployment risk assessment using diff-aware features\: A case study at Prime Video](<https://www.amazon.science/publications/deployment-risk-assessment-using-diff-aware-features-a-case-study-at-prime-video>) | Publication | Official page, OpenAlex, Verified affiliation |
 | 2026 | [Deploying programmatic tool calling with pre-execution validation for production agentic systems](<https://www.amazon.science/publications/deploying-programmatic-tool-calling-with-pre-execution-validation-for-production-agentic-systems>) | Publication | Official page |
 | 2026 | [Dependence-aware label aggregation for LLM-as-a-judge via Ising models](<https://www.amazon.science/publications/dependence-aware-label-aggregation-for-llm-as-a-judge-via-ising-models>) | Publication | Official page |
 | 2026 | [Demographic pluralism\: Inference-time modeling of pluralistic human preference distributions](<https://www.amazon.science/publications/demographic-pluralism-inference-time-modeling-of-pluralistic-human-preference-distributions>) | Publication | OpenAlex, Official page |
