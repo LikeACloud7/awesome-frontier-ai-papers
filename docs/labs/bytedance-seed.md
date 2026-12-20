@@ -1,7 +1,7 @@
 # ByteDance/Seed Papers
 
 - Region: `China`
-- Papers: `2046`
+- Papers: `2047`
 - Latest: `2026-12-16`
 - [Back to README](../../README.md#bytedanceseed)
 
@@ -17,8 +17,8 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
-| 2026‑12‑16 | [Web-VLA\: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](<https://arxiv.org/abs/2612.25745>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [C-Bench\: State-Conditional Rubric Compliance for Agent Trajectory Auditing](<https://arxiv.org/abs/2612.25888>) | Preprint | OpenAlex |
+| 2026‑12‑16 | [Web-VLA\: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](<https://arxiv.org/abs/2612.25745>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [TRACS\: Combining LLM-Generated Plan Trajectories with Classical Search for Numeric Planning](<https://arxiv.org/abs/2612.21833>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [Visual Thought Action Model\: Grounding Video Foundation Models for Generalizable Robot Manipulation](<https://arxiv.org/abs/2612.19032>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [TREK\: Benchmarking Reaction-Level Transition-State Ensemble Recovery](<https://arxiv.org/abs/2612.18647>) | Preprint | OpenAlex |
@@ -41,9 +41,10 @@
 | 2026‑11‑28 | [GUIOpsBench\: Evaluating Multimodal Agents on GUI-Centric Cloud Operations](<https://arxiv.org/abs/2611.38462>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [Not All Tokens Should Be Treated Equally\: Context Credits Reassignment](<https://arxiv.org/abs/2611.37368>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [Conformal Cache\: Reliable Proxy-Discrepancy Caching for Fast Generative Inference](<https://arxiv.org/abs/2611.37574>) | Preprint | OpenAlex |
-| 2026‑11‑26 | [A-Train\: Agentic End-to-End Optimization for Efficient ML Training](<https://arxiv.org/abs/2611.35680>) | Preprint | OpenAlex |
 | 2026‑11‑26 | [When Does a Memory Descendant Need Repair? Structural Lineage vs\. Stale State in Persistent Agent Memory](<https://arxiv.org/abs/2611.35443>) | Preprint | OpenAlex |
+| 2026‑11‑26 | [A-Train\: Agentic End-to-End Optimization for Efficient ML Training](<https://arxiv.org/abs/2611.35680>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [Mixture-of-Loops Transformer](<https://arxiv.org/abs/2611.34923>) | Preprint | OpenAlex |
+| 2026‑11‑25 | [OS-Omni\: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms](<https://arxiv.org/abs/2611.34232>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [RWKV-MIL\: Efficient Weakly Supervised Histopathology Image Segmentation via Hilbert Curve-Based Linear Attention](<https://doi.org/10.3390/diagnostics16233950>) | Article | OpenAlex |
 | 2026‑11‑24 | [VividAudio\: Multi-Event Reference-Conditioned Video-to-Audio Generation](<https://arxiv.org/abs/2611.32458>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Open-OmniCoach\: Evidence-Enhanced Trajectory Learning for Omni Video Agents](<https://arxiv.org/abs/2611.31891v1>) | Paper | Verified affiliation |

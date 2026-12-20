@@ -1,7 +1,7 @@
 # MiniMax Papers
 
 - Region: `China`
-- Papers: `46`
+- Papers: `48`
 - Latest: `2026-12-16`
 - [Back to README](../../README.md#minimax)
 
@@ -22,6 +22,8 @@
 |---|---|---|---|
 | 2026‑12‑16 | [Noisy Latent Semantics Matter\: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](<https://arxiv.org/abs/2612.27231v1>) | Paper | Verified affiliation |
 | 2026‑12‑14 | [Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models](<https://arxiv.org/abs/2612.22854v1>) | Paper | Verified affiliation |
+| 2026‑12‑12 | [MTVEdit-Bench\: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing](<https://arxiv.org/abs/2612.20174v1>) | Paper | Verified affiliation |
+| 2026‑12‑11 | [A 1\.8-V Second-Order VCO Delta-Sigma ADC with Linear V-to-I and On-Chip Sinc^3 CIC in 130-nm CMOS](<https://arxiv.org/abs/2612.18739v1>) | Paper | Verified affiliation |
 | 2026‑12‑10 | [Tree-MSA\: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention](<https://arxiv.org/abs/2612.16864v1>) | Paper | Verified affiliation |
 | 2026‑12‑07 | [MiniMax Code\: Harness Engineering for Agent Efficiency](<https://huggingface.co/papers/2612.13801>) | Preprint | Official page, Hugging Face, Verified affiliation |
 | 2026‑12‑06 | [MiniMax-M4\: Scaling Model Intelligence Under Compute Constraints](<https://huggingface.co/papers/2612.11484>) | Preprint | Official page, Hugging Face |

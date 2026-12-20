@@ -1,8 +1,8 @@
 # Microsoft Papers
 
 - Region: `US`
-- Papers: `4716`
-- Latest: `2026-12-17`
+- Papers: `4721`
+- Latest: `2026-12-18`
 - [Back to README](../../README.md#microsoft)
 
 ## No date
@@ -318,7 +318,6 @@
 | n\.d\. | [AI Agents Push Humans Out of the Loop](<https://www.microsoft.com/en-us/research/publication/ai-agents-push-humans-out-of-the-loop/>) | Publication | Official page |
 | n\.d\. | [ACES\: Generating a Diversity of Challenging Programming Puzzles with Autotelic Generative Models](<https://www.microsoft.com/en-us/research/publication/aces-generating-a-diversity-of-challenging-programming-puzzles-with-autotelic-generative-models/>) | Publication | Official page |
 | n\.d\. | [A2Eval\: Agentic and Automated Evaluation for Embodied Brain](<https://www.microsoft.com/en-us/research/publication/a2eval-agentic-and-automated-evaluation-for-embodied-brain/>) | Publication | Official page |
-| n\.d\. | [A multi-temporal RGB satellite dataset for archaeological looting detection in Afghanistan and cross-geography monitoring](<https://www.microsoft.com/en-us/research/publication/a-multi-temporal-rgb-satellite-dataset-for-archaeological-looting-detection-in-afghanistan-and-cross-geography-monitoring/>) | Publication | Official page |
 | n\.d\. | [A Unifying View of Coverage in Linear Off-Policy Evaluation](<https://www.microsoft.com/en-us/research/publication/a-unifying-view-of-coverage-in-linear-off-policy-evaluation/>) | Publication | Official page |
 | n\.d\. | [A Systematic Investigation of Bias in Large Language Models for Advertising Relevance](<https://www.microsoft.com/en-us/research/publication/a-systematic-investigation-of-bias-in-large-language-models-for-advertising-relevance/>) | Publication | Official page |
 | n\.d\. | [A Process-Level Evaluation of LLM Discovery Agents](<https://www.microsoft.com/en-us/research/publication/a-process-level-evaluation-of-llm-discovery-agents/>) | Publication | Official page |
@@ -332,12 +331,16 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑18 | [A multi-temporal RGB satellite dataset for archaeological looting detection in Afghanistan and cross-geography monitoring](<https://www.microsoft.com/en-us/research/publication/a-multi-temporal-rgb-satellite-dataset-for-archaeological-looting-detection-in-afghanistan-and-cross-geography-monitoring/>) | Publication | Official page, OpenAlex |
 | 2026‑12‑17 | [Jailbreaking LLMs\: A Survey of Attacks, Defenses and Evaluation](<https://doi.org/10.1145/3875017>) | Article | OpenAlex |
+| 2026‑12‑17 | [RigiTree\: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](<https://arxiv.org/abs/2612.27727>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Dittos at Work\: Mentoring and Social Scaffolding with Mimetic Agents](<https://doi.org/10.1145/3859402>) | Article | OpenAlex |
 | 2026‑12‑17 | [Catching Up with Your Delegate\: Keeping Apprised of How an AI Delegate Interacts on Your Behalf](<https://doi.org/10.1145/3859398>) | Article | OpenAlex |
 | 2026‑12‑16 | [Generative causal testing bridges data-driven models and scientific theories in language neuroscience](<https://arxiv.org/abs/2410.00812>) | Article | OpenAlex |
 | 2026‑12‑16 | [Unlocking battery futures with chemistry-aware foundation models](<https://doi.org/10.1038/s43588-026-01101-x>) | Article | OpenAlex |
 | 2026‑12‑16 | [Recovering Tool Caches from Mutable Contexts via Projection Steering](<https://arxiv.org/abs/2612.25827>) | Preprint | OpenAlex |
+| 2026‑12‑16 | [EviLoom\: Query-Time Evidence Weaving from Multimodal Memory](<https://arxiv.org/abs/2612.26268>) | Preprint | OpenAlex |
+| 2026‑12‑16 | [ACES\: Specializing Query Engines with AI Agents under Assumption Contracts](<https://arxiv.org/abs/2612.26905>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [RetroInferV2\: A Faster and More Accurate Sparse Attention Engine via Second-Order Estimation and GPU-Centric Fused Execution](<https://arxiv.org/abs/2612.25912v1>) | Paper | Verified affiliation |
 | 2026‑12‑15 | [Learning Latent Specifications from Structural Peers](<https://arxiv.org/abs/2612.25449>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Lean Mean Tracing Machines\: Continuous Validation of the Confidential Consortium Framework](<https://arxiv.org/abs/2612.24719>) | Preprint | OpenAlex |
@@ -448,6 +451,7 @@
 | 2026‑12‑01 | [SpecRouter\: Reusable Payoff Prediction for Cost-Aware Speculative Decoding](<https://www.microsoft.com/en-us/research/publication/specrouter-reusable-payoff-prediction-for-cost-aware-speculative-decoding/>) | Publication | OpenAlex, Official page |
 | 2026‑12‑01 | [Proact-VL2\: Reinforcement Learning for Open-Ended Proactive Real-Time Streaming Interaction](<https://www.microsoft.com/en-us/research/publication/proact-vl2-reinforcement-learning-for-open-ended-proactive-real-time-streaming-interaction/>) | Publication | OpenAlex, Official page |
 | 2026‑12‑01 | [Evaluating and Improving Concept Prediction Models for Histopathological Discovery](<https://www.microsoft.com/en-us/research/publication/evaluating-and-improving-concept-prediction-models-for-histopathological-discovery/>) | Publication | Verified affiliation, OpenAlex, Official page |
+| 2026‑12‑01 | [GRIP\: Feedback-Guided Prompt Retrieval for Large Multimodal Models](<https://arxiv.org/abs/2606.12744>) | Article | OpenAlex |
 | 2026‑12‑01 | [Use What Helps, Ignore What Doesn't\: Utility-Aware One-Step Diffusion for Reference-Based Super-Resolution](<https://arxiv.org/abs/2612.01952>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [TDXtracted\: Systematic Analysis and Exploitation of In-Band and Out-of-Band Package-Scoped Performance Telemetry in TDX](<https://doi.org/10.1109/tcad.2026.3725522>) | Article | OpenAlex |
 | 2026‑12‑01 | [EvalOpt\: Evolving Evaluators for Open-Ended Tasks with Human Feedback](<https://arxiv.org/abs/2612.02431>) | Preprint | OpenAlex |
@@ -465,6 +469,7 @@
 | 2026‑11‑30 | [Reciprocal World Models\: Mutual Refinement of Planning and Imagination](<https://arxiv.org/abs/2611.41827>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [Learning from Failures\: When Contrastive Post-Training Beats Success Conditioning](<https://www.microsoft.com/en-us/research/publication/learning-from-failures-when-contrastive-post-training-beats-success-conditioning/>) | Publication | OpenAlex, Official page, Verified affiliation |
 | 2026‑11‑28 | [OMNIA\: Universal Neural Samplers for Atomistic Simulation](<https://arxiv.org/abs/2611.39058>) | Preprint | OpenAlex |
+| 2026‑11‑28 | [Methods and Foundation of Causal Effect Estimation](<https://discovery.ucl.ac.uk/id/eprint/10233725/>) | Dissertation | OpenAlex |
 | 2026‑11‑28 | [DescOver\: Descriptor Overlap Leaks the Image](<https://arxiv.org/abs/2611.39084>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [Disentangling Policy Design in Task-Driven MRI Acquisition](<https://www.microsoft.com/en-us/research/publication/disentangling-policy-design-in-task-driven-mri-acquisition/>) | Publication | OpenAlex, Official page |
 | 2026‑11‑27 | [CogACT2\: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation](<https://www.microsoft.com/en-us/research/publication/cogact2-pretraining-simple-vision-language-action-models-for-strong-and-generalizable-robotic-manipulation/>) | Publication | OpenAlex, Official page |

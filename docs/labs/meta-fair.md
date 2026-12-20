@@ -1,7 +1,7 @@
 # Meta/FAIR Papers
 
 - Region: `US`
-- Papers: `2053`
+- Papers: `2057`
 - Latest: `2026-12-18`
 - [Back to README](../../README.md#metafair)
 
@@ -47,6 +47,10 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2026‑12‑18 | [Curse of Corpus\: Do Models Reason Beyond Counting and Composition?](<https://ai.meta.com/research/publications/curse-of-corpus-do-models-reason-beyond-counting-and-composition/>) | Publication | Official page |
+| 2026‑12‑17 | [MEO-WM\: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](<https://arxiv.org/abs/2612.29441>) | Preprint | OpenAlex |
+| 2026‑12‑16 | [Streaming Contextual Biasing for On-Device Speech LLMs](<https://arxiv.org/abs/2612.27663>) | Preprint | OpenAlex |
+| 2026‑12‑16 | [StatValidBench\: Benchmarking Statistical Conclusion Support in Data Analysis Agents](<https://arxiv.org/abs/2612.26972>) | Preprint | OpenAlex |
+| 2026‑12‑16 | [Cameras Inside My Heads\: In-Head Ray Encoding for Video Diffusion Transformers](<https://arxiv.org/abs/2612.26568>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Reconstruct to Recognize\: Geometric Pretraining as a Foundation for Visual Disambiguation](<https://arxiv.org/abs/2612.25124>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Generative Contextual Ranking\: Request-Level Global Optimization of Recommendation Slates](<https://arxiv.org/abs/2612.25623>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Thanks for Failing\: Better Test-Time Search from Wrong Attempts](<https://arxiv.org/abs/2612.21487>) | Preprint | OpenAlex |

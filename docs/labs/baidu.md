@@ -1,18 +1,20 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1218`
-- Latest: `2026-12-16`
+- Papers: `1220`
+- Latest: `2026-12-17`
 - [Back to README](../../README.md#baidu)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑17 | [Gated Delta Hyper-Connections\: Separating Residual Mixing from State Retention](<https://arxiv.org/abs/2612.29156>) | Preprint | OpenAlex |
+| 2026‑12‑17 | [DIC\: Decoupling GPU-Initiated Communication from RNIC Control Interfaces](<https://arxiv.org/abs/2612.28874>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [Direction-Stratified Distillation\: Directional Supervision and Gradient Concentration in On-Policy Distillation](<https://arxiv.org/abs/2612.26111v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑15 | [Reasoning Geometry Guides Agentic Reinforcement Learning](<https://arxiv.org/abs/2612.24136>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [A Multi-Dimensional Exploration of Comfort Zone-Oriented Rest Area Selection for Ride-Hailing Drivers](<https://doi.org/10.1145/3858334>) | Article | OpenAlex |
-| 2026‑12‑15 | [Assayer\: A Self-Applicable Graph Format for Evolving Multi-Agent Systems](<https://arxiv.org/abs/2612.28472v1>) | Paper | Verified affiliation |
+| 2026‑12‑15 | [Assayer\: A Self-Applicable Graph Format for Evolving Multi-Agent Systems](<https://arxiv.org/abs/2612.28472v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑14 | [Unlimited SVG Works\: Trace On - Projection of Visual Worlds into SVG-Anything](<https://huggingface.co/papers/2612.24780>) | Preprint | Official page, Verified affiliation |
 | 2026‑12‑14 | [dMRI-Agent\: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows](<https://arxiv.org/abs/2612.22002>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Making Sense of the Indiscernible\: Multi-Class Counting and Localization via Joint Scoring and Adaptive Thresholding](<https://doi.org/10.1109/tip.2026.3761550>) | Article | OpenAlex |
@@ -32,12 +34,12 @@
 | 2026‑12‑06 | [Janus-Talker\: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis](<https://arxiv.org/abs/2612.09697>) | Preprint | OpenAlex |
 | 2026‑12‑06 | [CatchAnything\: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking](<https://arxiv.org/abs/2612.09833>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [Equal Predictive Information, Unequal Context Utilization\: Evidence Structure in Long-Context Language Models](<https://arxiv.org/abs/2612.07339>) | Preprint | OpenAlex |
-| 2026‑12‑03 | [CARE-VLA\: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning](<https://arxiv.org/abs/2612.05148>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Bit-Aware Scaling Laws for Memory-Bounded Dense Retrieval](<https://arxiv.org/abs/2612.05551>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [CARE-VLA\: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning](<https://arxiv.org/abs/2612.05148>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [PaddleOCR-VL-1\.8\: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing](<https://arxiv.org/abs/2612.04209>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [AutoModelX\: Long-Horizon AutoResearch for Industrial Machine Learning](<https://arxiv.org/abs/2612.03221>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [MSPGL\: multi-stage pyramid graph learning for point-level browsing target identification in virtual trajectories](<https://doi.org/10.1080/10095020.2026.2758470>) | Article | OpenAlex |
 | 2026‑12‑02 | [D$^2$RO\: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis](<https://arxiv.org/abs/2612.03383>) | Preprint | OpenAlex |
-| 2026‑12‑02 | [AutoModelX\: Long-Horizon AutoResearch for Industrial Machine Learning](<https://arxiv.org/abs/2612.03221>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [AeroChrono\: A Geometry-Guided Temporal Vision-Language-Action Model for Fine-Grained UAV Flight](<https://arxiv.org/abs/2612.03337>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Beers\: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](<https://arxiv.org/abs/2612.03216v1>) | Paper | OpenAlex, Verified affiliation |
 | 2026‑12‑01 | [Towards trustworthy person re-identification\: A frequency-domain approach for backdoor vulnerability analysis](<https://doi.org/10.1016/j.neucom.2026.135844>) | Article | OpenAlex |

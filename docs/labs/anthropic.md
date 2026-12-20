@@ -1,8 +1,8 @@
 # Anthropic Papers
 
 - Region: `US`
-- Papers: `417`
-- Latest: `2026-12-14`
+- Papers: `418`
+- Latest: `2026-12-18`
 - [Back to README](../../README.md#anthropic)
 
 ## No date
@@ -23,6 +23,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑18 | [Scaling agentic discovery reveals anomalous biological phenomena](<https://doi.org/10.64898/2026.12.17.774882>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [SIEVE\: Scalable Interpretability &amp; EValuation Engine](<https://arxiv.org/abs/2612.24307>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [What Do Daily AI Users Want? Wider Use and Human Control in Anthropic's Global Interviews](<https://arxiv.org/abs/2612.22732v1>) | Paper | Verified affiliation |
 | 2026‑12‑08 | [Autonomous de novo protein binder design with Claude](<https://doi.org/10.64898/2026.11.29.770055>) | Preprint | OpenAlex |

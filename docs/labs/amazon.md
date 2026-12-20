@@ -1,8 +1,8 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `4076`
-- Latest: `2026-12-16`
+- Papers: `4088`
+- Latest: `2026-12-18`
 - [Back to README](../../README.md#amazon)
 
 ## No date
@@ -16,8 +16,19 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑18 | [HYBRID TRANSFORMER–REINFORCEMENT LEARNING ARCHITECTURE FOR INTELLIGENT FUNCTION SCHEDULING IN SERVERLESS COMPUTING](<https://doi.org/10.30574/ijsra.2026.21.3.2140>) | Article | OpenAlex |
+| 2026‑12‑17 | [How Far Does the First Post Go? LLM and Human Diagnosis of Performance Problems Reported by FPGA HLS Developers](<https://arxiv.org/abs/2612.27861>) | Preprint | OpenAlex |
+| 2026‑12‑17 | [Zero-Budget Denoising for Optimizing Differentially Private Synthetic Data Generation](<https://arxiv.org/abs/2612.29134>) | Preprint | OpenAlex |
+| 2026‑12‑17 | [Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution](<https://arxiv.org/abs/2612.28717>) | Preprint | OpenAlex |
+| 2026‑12‑17 | [Faster, lighter, better\: compressed earth observation foundation models](<https://arxiv.org/abs/2612.28965>) | Preprint | OpenAlex |
+| 2026‑12‑17 | [Every Token Counts\: A Self-Similarity based Framework for Counting in Video-LLMs](<https://arxiv.org/abs/2612.28588>) | Preprint | OpenAlex |
+| 2026‑12‑17 | [DreamTeam4D\: Collaborative Motion Understanding via Forecasting](<https://arxiv.org/abs/2612.27848>) | Preprint | OpenAlex |
+| 2026‑12‑17 | [Depth- and Rank-Selective Multilinear Transformation Layers for Compact CNNs](<https://arxiv.org/abs/2612.27737>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [Watch Continuously, Answer Selectively\: Gating VLMs for Proactive Streaming Video Understanding](<https://arxiv.org/abs/2612.25971>) | Preprint | OpenAlex |
+| 2026‑12‑16 | [Toward Living Surveys\: A Typed Relation Graph for Generating and Updating Literature Reviews](<https://arxiv.org/abs/2612.27329>) | Preprint | OpenAlex |
+| 2026‑12‑16 | [Optimizing RAG Performance through Regime-Dependent Causal Modeling](<https://arxiv.org/abs/2612.26285>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [It's the Decoder, Not the Representation\: Frozen Generalist Transformers for 3D Medical Segmentation](<https://arxiv.org/abs/2612.25821>) | Preprint | OpenAlex |
+| 2026‑12‑16 | [BrainTRACE v2\: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI](<https://arxiv.org/abs/2612.27086>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [The Shape of Sample Complexity in Bayesian Best-Arm Identification](<https://arxiv.org/abs/2612.24843>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [From Offline Trajectories to Online Adaptation\: A Multimodal JEPA Pretraining Study on Pokemon Red](<https://arxiv.org/abs/2612.24160>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Flow-ReID\: Cross-View Spherical Flow Matching for Aerial-Ground Person Re-Identification](<https://arxiv.org/abs/2612.24355>) | Preprint | OpenAlex |
@@ -28,14 +39,15 @@
 | 2026‑12‑13 | [Toward Semantically Guided ROI Video Coding and Its Impact on Video Quality](<https://doi.org/10.1145/3862739.3863357>) | Conference paper | OpenAlex |
 | 2026‑12‑13 | [Test-Time Training for Pretrained LLMs\: An Empirical Study of Limited Fast-Weight Utilization](<https://arxiv.org/abs/2612.20740>) | Preprint | OpenAlex |
 | 2026‑12‑12 | [Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models](<https://arxiv.org/abs/2612.20272>) | Preprint | OpenAlex |
-| 2026‑12‑10 | [READ\: Evidence-Grounded Memorization Mitigation in Vision-Language Models](<https://arxiv.org/abs/2612.17785>) | Preprint | OpenAlex |
+| 2026‑12‑11 | [Blockchain-Enabled Traceability and Fraud Prevention for Resilient Vaccine Cold Chain Logistics](<https://doi.org/10.4018/979-8-2600-2183-5.ch003>) | Book chapter | OpenAlex |
 | 2026‑12‑10 | [DocTwin\: A Paired, Factorized Dataset for Generative Document Forgery Detection](<https://arxiv.org/abs/2612.17277>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [READ\: Evidence-Grounded Memorization Mitigation in Vision-Language Models](<https://arxiv.org/abs/2612.17785>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [StruC\: Structured SVG Generation via Contour Latent Flow](<https://arxiv.org/abs/2612.15910>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [FreeGround\: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models](<https://arxiv.org/abs/2612.14271>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [A Stratified Shrinkage Estimation Method for Demand Forecasting in Small and Medium-Sized Enterprises Under Small-Sample Conditions](<https://doi.org/10.21203/rs.3.rs-12043263/v1>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [Proof or Hack? Hacks are Contagious, Intelligence is Less So](<https://huggingface.co/papers/2612.15466>) | Paper | Hugging Face |
-| 2026‑12‑08 | [UpBeat\: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation](<https://arxiv.org/abs/2612.12298>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [Training Language Models to Orchestrate Their Own Exploration](<https://arxiv.org/abs/2612.13552>) | Preprint | OpenAlex |
+| 2026‑12‑08 | [UpBeat\: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation](<https://arxiv.org/abs/2612.12298>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [SELAS\: Self-Evolving Legal Agent System](<https://arxiv.org/abs/2612.12551>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [Asking Only When Necessary\: Selective Human Intervention for Lab-Protocol-Aware VLA Adaptation](<https://arxiv.org/abs/2612.14004>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [Agentic Parsing\: Reading CSV Files the Way Humans Do](<https://arxiv.org/abs/2612.13274>) | Preprint | OpenAlex |
@@ -70,12 +82,12 @@
 | 2026‑12‑01 | [Using LLMs for market research](<https://doi.org/10.1007/s11129-026-09317-x>) | Article | OpenAlex |
 | 2026‑12‑01 | [SealKV\: Accurate Low-Bit KV Compression for Faster LLM Inference](<https://arxiv.org/abs/2612.02036>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Online activity prediction via generalized Indian buffet process models](<https://arxiv.org/abs/2505.19643>) | Article | OpenAlex |
+| 2026‑12‑01 | [Anchor\: Amortized KV-Cache Compaction for Procedural Skills](<https://arxiv.org/abs/2612.02283>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Structured Multi-Modal Prompting for Vision-Language Reasoning in Complex Retail Scenes\: Out-of-Stock Prediction as a Case Study](<https://arxiv.org/abs/2612.00863>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [SparTrack3D\: Spatial Attention Distributions for Robust Tracking in 3D](<https://arxiv.org/abs/2612.01257>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Queueing-Aware Learning for Multi-Price Dynamic Pricing](<https://arxiv.org/abs/2612.02534>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [QDMAC\: Query-Distribution Mask-Aligned Context for TabPFN](<https://arxiv.org/abs/2612.00821>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Design and Deployment of the Neuro Adaptive‐Driven Federated Hybrid Cryptographic Model in Python Open Source Cloud Privacy Framework](<https://doi.org/10.1002/cpe.70996>) | Article | OpenAlex |
-| 2026‑12‑01 | [Anchor\: Amortized KV-Cache Compaction for Procedural Skills](<https://arxiv.org/abs/2612.02283>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [AUT-SLR\: Articulatory unit tokenization for isolated sign language recognition using duration-aware transformers](<https://doi.org/10.1016/j.jcmds.2026.100146>) | Article | OpenAlex |
 | 2026‑12‑01 | [Forecast Information\: A Practitioner's Guide to Incorporating AI Predictions Into Empirical Measurement](<https://arxiv.org/abs/2612.02894v1>) | Paper | Verified affiliation |
 | 2026‑11‑30 | [JARVIS-Bench\: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](<https://www.microsoft.com/en-us/research/publication/jarvis-bench-benchmarking-personal-intelligence-agents-on-long-horizon-real-user-daily-traces/>) | Publication | OpenAlex, Official page |
@@ -103,11 +115,11 @@
 | 2026‑11‑25 | [EgoCARBS\: Egocentric Video Meets Active Acoustics for Kitchen Action Understanding](<https://arxiv.org/abs/2611.33565>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [Efficient Indirect LLM Jailbreak by Leveraging Visual Modality](<https://doi.org/10.1109/tpami.2026.3757178>) | Article | OpenAlex |
 | 2026‑11‑25 | [Anatomical Priors and Voxel Selection as Interchangeable Dimensionality Controls in fMRI Decoding\: A Leakage-Free Study](<https://doi.org/10.21203/rs.3.rs-10828698/v2>) | Preprint | OpenAlex |
+| 2026‑11‑24 | [Constructive Causal Abstraction and a Case Study in Mechanistic Interpretability](<https://arxiv.org/abs/2611.31795>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Sound Distributed Runtime Verification under Incomplete Evidence](<https://arxiv.org/abs/2611.32868>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [PhysMend\: Verification-Guided Program Refinement for Physics-Aware Video Generation](<https://arxiv.org/abs/2611.32821>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [MELODI\: Similarity-Identity Decoupling for Lightweight Ranking](<https://arxiv.org/abs/2611.31940>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [DreamTour\: Layout Steering for Training-Free World Exploration](<https://arxiv.org/abs/2611.33378>) | Preprint | OpenAlex |
-| 2026‑11‑24 | [Constructive Causal Abstraction and a Case Study in Mechanistic Interpretability](<https://arxiv.org/abs/2611.31795>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [Wavefront\: Low-Rank Drafting with Parallel Causal Refinement for Speculative Decoding](<https://arxiv.org/abs/2611.31638>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [Ultrasound Watermark\: Real-time Acoustic Watermarking against Voice Scams on Smartphones](<https://arxiv.org/abs/2611.30106>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [Safe Autoformalization\: Sufficiency and Necessity with Entailment Graphs](<https://arxiv.org/abs/2611.31571>) | Preprint | OpenAlex |
@@ -1145,12 +1157,14 @@
 | 2026 | [Agentic prompt optimization with visual contrastive reasoning for fine-grained classification](<https://www.amazon.science/publications/agentic-prompt-optimization-with-visual-contrastive-reasoning-for-fine-grained-classification>) | Publication | Official page |
 | 2026 | [Agent-Ops\: A multi-agent orchestration framework for end-to-end SOP automation in e-commerce operations](<https://www.amazon.science/publications/agent-ops-a-multi-agent-orchestration-framework-for-end-to-end-sop-automation-in-e-commerce-operations>) | Publication | Official page, OpenAlex |
 | 2026 | [A framework for prompt optimization and translation across foundation models](<https://www.amazon.science/publications/a-framework-for-prompt-optimization-and-translation-across-foundation-models>) | Publication | Official page |
+| 2026 | [Substrate-portable execution for production LLM workflows](<https://www.amazon.science/publications/substrate-portable-execution-for-production-llm-workflows>) | Publication | Verified affiliation, OpenAlex, Official page |
 | 2026 | [ReCodeAgent\: A multi-agent workflow for language-agnostic translation and validation of large-scale repositories](<https://www.amazon.science/publications/recodeagent-a-multi-agent-workflow-for-language-agnostic-translation-and-validation-of-large-scale-repositories>) | Publication | OpenAlex, Official page |
 | 2026 | [ToolGraph as a Q-function for test-time scaling of tool-use agents](<https://www.amazon.science/publications/toolgraph-as-a-q-function-for-test-time-scaling-of-tool-use-agents>) | Publication | Official page, OpenAlex |
 | 2026 | [Temporal-consistent video restoration with pre-trained diffusion models](<https://www.amazon.science/publications/temporal-consistent-video-restoration-with-pre-trained-diffusion-models>) | Publication | Official page, OpenAlex |
 | 2026 | [Symbolic planning and multi-agent path finding in extremely dense environments with unassigned agents](<https://www.amazon.science/publications/symbolic-planning-and-multi-agent-path-finding-in-extremely-dense-environments-with-unassigned-agents>) | Publication | Official page, OpenAlex |
 | 2026 | [SLATE\: A large-scale benchmark for long-horizon API selection in e-commerce tool use](<https://www.amazon.science/publications/slate-a-large-scale-benchmark-for-long-horizon-api-selection-in-e-commerce-tool-use>) | Publication | Official page, OpenAlex, Verified affiliation |
 | 2026 | [Comparative evaluation of agent assessment frameworks\: Stability, detection, and discovery in enterprise analytics agents](<https://www.amazon.science/publications/comparative-evaluation-of-agent-assessment-frameworks-stability-detection-and-discovery-in-enterprise-analytics-agents>) | Publication | Official page, OpenAlex |
+| 2026 | [Benchmarking continual learning in orchestration agents](<https://www.amazon.science/publications/benchmarking-continual-learning-in-orchestration-agents>) | Publication | Official page, OpenAlex |
 | 2026 | [Aligning recommendations with user popularity preferences](<https://www.amazon.science/publications/aligning-recommendations-with-user-popularity-preferences>) | Publication | Official page, OpenAlex |
 | 2026 | [Align to structure\: Aligning large language models with structural information](<https://www.amazon.science/publications/align-to-structure-aligning-large-language-models-with-structural-information>) | Publication | Official page, OpenAlex |
 | 2026 | [A neurosymbolic approach to natural language formalization and verification](<https://www.amazon.science/publications/a-neurosymbolic-approach-to-natural-language-formalization-and-verification>) | Publication | Official page, OpenAlex |
@@ -1238,7 +1252,6 @@
 | 2026 | [Surface-form neural sparse retrieval\: Robust fuzzy matching for industrial music search](<https://www.amazon.science/publications/surface-form-neural-sparse-retrieval-robust-fuzzy-matching-for-industrial-music-search>) | Publication | Official page, OpenAlex |
 | 2026 | [Supplement generation training for enhancing agentic task performance](<https://www.amazon.science/publications/supplement-generation-training-for-enhancing-agentic-task-performance>) | Publication | Official page, OpenAlex |
 | 2026 | [Super Weights in LLMs and the Failure of Selective Training](<https://arxiv.org/abs/2607.08733>) | Preprint | Official page |
-| 2026 | [Substrate-portable execution for production LLM workflows](<https://www.amazon.science/publications/substrate-portable-execution-for-production-llm-workflows>) | Publication | Verified affiliation, OpenAlex, Official page |
 | 2026 | [Stress tests REVEAL fragile temporal and visual grounding in video-language models](<https://www.amazon.science/publications/stress-tests-reveal-fragile-temporal-and-visual-grounding-in-video-language-models>) | Publication | Official page |
 | 2026 | [Stratified consistency distillation for natural language formalization](<https://www.amazon.science/publications/stratified-consistency-distillation-for-natural-language-formalization>) | Publication | Official page |
 | 2026 | [Steering large reasoning models towards concise reasoning via flow matching](<https://www.amazon.science/publications/steering-large-reasoning-models-towards-concise-reasoning-via-flow-matching>) | Publication | Official page |
@@ -1563,7 +1576,6 @@
 | 2026 | [Better literary translation\: A multi-aspect data generation and LLM training approach](<https://www.amazon.science/publications/better-literary-translation-a-multi-aspect-data-generation-and-llm-training-approach>) | Publication | Official page, OpenAlex |
 | 2026 | [Benchmarking multilingual temporal reasoning in LLMs\: The temporal reasoning dataset](<https://www.amazon.science/publications/benchmarking-multilingual-temporal-reasoning-in-llms-the-temporal-reasoning-dataset>) | Publication | Official page |
 | 2026 | [Benchmarking deflection and hallucination in large vision-language models](<https://www.amazon.science/publications/benchmarking-deflection-and-hallucination-in-large-vision-language-models>) | Publication | Official page, OpenAlex |
-| 2026 | [Benchmarking continual learning in orchestration agents](<https://www.amazon.science/publications/benchmarking-continual-learning-in-orchestration-agents>) | Publication | Official page, OpenAlex |
 | 2026 | [Bee private compute\: Privacy-preserving intelligence for Bee](<https://www.amazon.science/publications/bee-private-compute-privacy-preserving-intelligence-for-bee>) | Publication | Official page |
 | 2026 | [BasketFormer\: Contrastive masked language modeling with temporal encoding and repeat-explore gating for next-basket recommendation](<https://www.amazon.science/publications/basketformer-contrastive-masked-language-modeling-with-temporal-encoding-and-repeat-explore-gating-for-next-basket-recommendation>) | Publication | Official page, OpenAlex |
 | 2026 | [Base items overfit, new items underfit\: The hidden cost of joint training in incremental adaptation](<https://www.amazon.science/publications/base-items-overfit-new-items-underfit-the-hidden-cost-of-joint-training-in-incremental-adaptation>) | Publication | Official page |
