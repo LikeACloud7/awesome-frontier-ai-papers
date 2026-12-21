@@ -1,14 +1,15 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1220`
-- Latest: `2026-12-17`
+- Papers: `1221`
+- Latest: `2026-12-18`
 - [Back to README](../../README.md#baidu)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑18 | [Self-Induced Rectifying for Test-Time Visual Adaptation](<https://arxiv.org/abs/2612.30225>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Gated Delta Hyper-Connections\: Separating Residual Mixing from State Retention](<https://arxiv.org/abs/2612.29156>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [DIC\: Decoupling GPU-Initiated Communication from RNIC Control Interfaces](<https://arxiv.org/abs/2612.28874>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [Direction-Stratified Distillation\: Directional Supervision and Gradient Concentration in On-Policy Distillation](<https://arxiv.org/abs/2612.26111v1>) | Paper | Verified affiliation, OpenAlex |

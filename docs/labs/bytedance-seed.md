@@ -1,8 +1,8 @@
 # ByteDance/Seed Papers
 
 - Region: `China`
-- Papers: `2047`
-- Latest: `2026-12-16`
+- Papers: `2048`
+- Latest: `2026-12-18`
 - [Back to README](../../README.md#bytedanceseed)
 
 ## No date
@@ -17,6 +17,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑18 | [TraceConf\: Visually Traceable and Calibrated Confidence in Multimodal Large Language Models](<https://arxiv.org/abs/2612.30194>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [C-Bench\: State-Conditional Rubric Compliance for Agent Trajectory Auditing](<https://arxiv.org/abs/2612.25888>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [Web-VLA\: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](<https://arxiv.org/abs/2612.25745>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [TRACS\: Combining LLM-Generated Plan Trajectories with Classical Search for Numeric Planning](<https://arxiv.org/abs/2612.21833>) | Preprint | OpenAlex |

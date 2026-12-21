@@ -1,7 +1,7 @@
 # Google/DeepMind Papers
 
 - Region: `US`
-- Papers: `6157`
+- Papers: `6160`
 - Latest: `2026-12-18`
 - [Back to README](../../README.md#googledeepmind)
 
@@ -16,11 +16,14 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2026‑12‑18 | [Gemini Helium Model Card](<https://deepmind.google/models/model-cards/gemini-helium/>) | Model card | Official page |
+| 2026‑12‑18 | [Fast, Cheap, and Faithful\: A Regional Sandbox for Autonomous RecSys Research](<https://arxiv.org/abs/2612.30146>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [How Far Does the First Post Go? LLM and Human Diagnosis of Performance Problems Reported by FPGA HLS Developers](<https://arxiv.org/abs/2612.27861>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [What Do Additional Agents Buy? A Controlled Comparison of Single- &amp; Multi-Agent Systems](<https://arxiv.org/abs/2612.28759>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Training at the Capability Frontier\: Self-Improving Search Agents via Policy-Guided Task Synthesis](<https://arxiv.org/abs/2612.28290>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Negotiation-Based Attacks on Language Model Agents](<https://arxiv.org/abs/2612.29325>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [How Students Adapt to Technological Change\: Career Expectations and Human Capital Decisions](<https://arxiv.org/abs/2612.29231>) | Preprint | OpenAlex |
+| 2026‑12‑17 | [How Many Adapters Does a Mixture-of-Experts Model Need? Shared Expert Adapters for Efficient Tuning and Multi-Tenant Serving](<https://arxiv.org/abs/2612.29764>) | Preprint | OpenAlex |
+| 2026‑12‑17 | [CVDP-Verified\: Auditing Verifier Soundness, Automated Harness Repair, and Cross-Family Equivalence Gaps in Hardware LLM Benchmarks](<https://arxiv.org/abs/2612.29579v1>) | Paper | Verified affiliation |
 | 2026‑12‑16 | [Gemini Live Duplex 1 Model Card](<https://deepmind.google/models/model-cards/gemini-live-duplex-1/>) | Model card | Official page |
 | 2026‑12‑16 | [Gemini Live 1 Model Card](<https://deepmind.google/models/model-cards/gemini-live-1/>) | Model card | Official page |
 | 2026‑12‑16 | [Sampling a Language Model by Perturbing Its Weights](<https://arxiv.org/abs/2612.27227>) | Preprint | OpenAlex |
@@ -1759,13 +1762,16 @@
 | 2026 | [Raman Spectroscopy Pre-Trained Encoder\: A Self-Supervised Learning Approach For Data-Efficient Domain-Independent Spectroscopy Analysis](<https://research.google/pubs/raman-spectroscopy-pre-trained-encoder-a-self-supervised-learning-approach-for-data-efficient-domain-independent-spectroscopy-analysis/>) | Publication | Official page, OpenAlex |
 | 2026 | [Promise or Peril? Exploring Black Adults' Perspectives on the Use of Artificial Intelligence in Health Contexts](<https://research.google/pubs/promise-or-peril-exploring-black-adults-perspectives-on-the-use-of-artificial-intelligence-in-health-contexts/>) | Publication | Official page, OpenAlex |
 | 2026 | [OpenClaw in the Wild\: Security Analysis of Autonomous Agents](<https://research.google/pubs/openclaw-in-the-wild-security-analysis-of-autonomous-agents/>) | Publication | Official page, OpenAlex |
+| 2026 | [Monotonicity of Expected Face Numbers of Random Polytopes in R³](<https://research.google/pubs/monotonicity-of-expected-face-numbers-of-random-polytopes-in-r3/>) | Publication | Official page, OpenAlex |
 | 2026 | [How Tech Workers Contend with Hazards of Humanlikeness in Generative AI](<https://research.google/pubs/how-tech-workers-contend-with-hazards-of-humanlikeness-in-generative-ai/>) | Publication | Official page, OpenAlex |
+| 2026 | [Exponential Parallel Repetition for All Multiplayer Games\: An Exposition](<https://research.google/pubs/exponential-parallel-repetition-for-all-multiplayer-games-an-exposition/>) | Publication | OpenAlex, Verified affiliation, Official page |
 | 2026 | [Dream-Folding-Bench\: Can Coding Agents Fold Proteins on Their Own?](<https://research.google/pubs/dream-folding-bench-can-coding-agents-fold-proteins-on-their-own/>) | Publication | Official page, Verified affiliation, OpenAlex |
 | 2026 | [Designing Privacy Choice in Generative AI Chatbot Ecosystems](<https://research.google/pubs/designing-privacy-choice-in-generative-ai-chatbot-ecosystems/>) | Publication | Official page, OpenAlex |
 | 2026 | [Aptamers as a sandbox for lab-in-the-loop agentic molecular discovery](<https://research.google/pubs/aptamers-as-a-sandbox-for-lab-in-the-loop-agentic-molecular-discovery/>) | Publication | Official page, OpenAlex |
 | 2026 | [Agentic AI for Personalized Physiotherapy\: A Multi-Agent Framework for Generative Video Training and Real-Time Pose Correction](<https://research.google/pubs/agentic-ai-for-personalized-physiotherapy-a-multi-agent-framework-for-generative-video-training-and-real-time-pose-correction/>) | Publication | OpenAlex, Official page |
 | 2026 | [A prospective clinical feasibility study of a conversational diagnostic AI in an ambulatory primary care clinic](<https://research.google/pubs/a-prospective-clinical-feasibility-study-of-a-conversational-diagnostic-ai-in-an-ambulatory-primary-care-clinic/>) | Publication | Official page, Verified affiliation, OpenAlex |
 | 2026 | [A comparison of machine learning and human graders for glaucoma diagnosis from fundus images for population screening](<https://research.google/pubs/a-comparison-of-machine-learning-and-human-graders-for-glaucoma-diagnosis-from-fundus-images-for-population-screening-2/>) | Publication | OpenAlex, Official page |
+| 2026 | [A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing](<https://research.google/pubs/a-multi-agent-prover-verifier-framework-for-root-cause-analysis-in-semiconductor-manufacturing/>) | Publication | Verified affiliation, OpenAlex, Official page |
 | 2026 | [“That Experience Still Haunts Me to This Day”\: A Multi-Region Survey on AI-Generated Image-Based Sexual Abuse Victimization](<https://research.google/pubs/that-experience-still-haunts-me-to-this-day-a-multi-region-survey-on-ai-generated-image-based-sexual-abuse-victimization/>) | Publication | OpenAlex, Official page |
 | 2026 | [“That Experience Still Haunts Me to This Day”\: A Multi-Country Survey of AI-Image based Sexual Abuse Victimization](<https://research.google/pubs/that-experience-still-haunts-me-to-this-day-a-multi-country-survey-of-ai-image-based-sexual-abuse-victimization/>) | Publication | Official page |
 | 2026 | [“I want to be pushed, I want to grow”\: Enabling social workers to design evaluations of LLM augmentation in their work](<https://research.google/pubs/i-want-to-be-pushed-i-want-to-grow-enabling-social-workers-to-design-evaluations-of-llm-augmentation-in-their-work/>) | Publication | OpenAlex, Official page |
@@ -1926,7 +1932,6 @@
 | 2026 | [Multi-Modal Multi-Agent Robotic Cognitive Alignment enabled by Non-invasive Consumer Brain Computer Interfaces\: A Proof of Concept Exploration](<https://research.google/pubs/multi-modal-multi-agent-robotic-cognitive-alignment-enabled-by-non-invasive-consumer-brain-computer-interfaces-a-proof-of-concept-exploration/>) | Publication | Official page, OpenAlex |
 | 2026 | [Multi-Agent Design\: Optimizing Agents with Better Prompts and Topologies](<https://research.google/pubs/multi-agent-design-optimizing-agents-with-better-prompts-and-topologies/>) | Publication | Official page |
 | 2026 | [Mull-Tokens\: Modality-Agnostic Latent Thinking](<https://research.google/pubs/mull-tokens-modality-agnostic-latent-thinking/>) | Publication | Official page |
-| 2026 | [Monotonicity of Expected Face Numbers of Random Polytopes in R³](<https://research.google/pubs/monotonicity-of-expected-face-numbers-of-random-polytopes-in-r3/>) | Publication | Official page, OpenAlex |
 | 2026 | [Modeling multi-chiplet architectures for TPU co-design](<https://research.google/pubs/modeling-multi-chiplet-architectures-for-tpu-co-design/>) | Publication | Official page |
 | 2026 | [Mobility-Embedded POIs\: Learning What a Place Is and How It’s Used from Human Movement](<https://research.google/pubs/mobility-embedded-pois-learning-what-a-place-is-and-how-its-used-from-human-movement/>) | Publication | Official page |
 | 2026 | [MoGen\: Detailed Neuronal Morphology Generation via Point Cloud Flow Matching](<https://research.google/pubs/mogen-detailed-neuronal-morphology-generation-via-point-cloud-flow-matching/>) | Publication | Official page |
@@ -2025,7 +2030,6 @@
 | 2026 | [Extractable Memorization from First Principles](<https://research.google/pubs/extractable-memorization-from-first-principles/>) | Publication | OpenAlex, Official page |
 | 2026 | [Extending the UXR Point of View Playbook\: Triangulating Insights in Complex Developer Domains](<https://research.google/pubs/extending-the-uxr-point-of-view-playbook-triangulating-insights-in-complex-developer-domains/>) | Publication | OpenAlex, Official page |
 | 2026 | [Exponential quantum advantage in processing massive classical data](<https://research.google/pubs/exponential-quantum-advantage-in-processing-massive-classical-data/>) | Publication | Official page, OpenAlex |
-| 2026 | [Exponential Parallel Repetition for All Multiplayer Games\: An Exposition](<https://research.google/pubs/exponential-parallel-repetition-for-all-multiplayer-games-an-exposition/>) | Publication | OpenAlex, Verified affiliation, Official page |
 | 2026 | [Expert evaluation of LLM world models\: A high-Tc superconductivity case study](<https://research.google/pubs/expert-evaluation-of-llm-world-models-a-high-tc-superconductivity-case-study/>) | Publication | Official page |
 | 2026 | [Exact oracle complexity for function-value suboptimality under weighted initial conditions](<https://research.google/pubs/exact-oracle-complexity-for-function-value-suboptimality-under-weighted-initial-conditions/>) | Publication | Official page |
 | 2026 | [Evaluating Contextual Illegality\: AI Compliance in Corporate Law Scenarios](<https://research.google/pubs/evaluating-contextual-illegality-ai-compliance-in-corporate-law-scenarios/>) | Publication | Official page |
@@ -2143,7 +2147,6 @@
 | 2026 | [A Survey on Agent Skills\: Externalized Procedural Knowledge in Language Models](<https://research.google/pubs/a-survey-on-agent-skills-externalized-procedural-knowledge-in-language-models/>) | Publication | Official page |
 | 2026 | [A Multi-agent AI System for Deep Learning Model Migration from TensorFlow to Jax](<https://research.google/pubs/a-multi-agent-ai-system-for-deep-learning-model-migration-from-tensorflow-to-jax/>) | Publication | Verified affiliation, Official page |
 | 2026 | [A Multi-Layered Framework for Behavioral Governance of Non-Deterministic AI Agents](<https://research.google/pubs/a-multi-layered-framework-for-behavioral-governance-of-non-deterministic-ai-agents/>) | Publication | Official page |
-| 2026 | [A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing](<https://research.google/pubs/a-multi-agent-prover-verifier-framework-for-root-cause-analysis-in-semiconductor-manufacturing/>) | Publication | Verified affiliation, OpenAlex, Official page |
 | 2026 | [A Graph-Based Infrastructure Change Modeling System with Dependency-Aware Risk Propagation for Pre-Deployment Failure Prediction](<https://research.google/pubs/a-graph-based-infrastructure-change-modeling-system-with-dependency-aware-risk-propagation-for-pre-deployment-failure-prediction/>) | Publication | Official page |
 | 2026 | [A Generative AI and RAG-Driven Framework for Zero-Touch Gate level simulations and Timing Debug](<https://research.google/pubs/a-generative-ai-and-rag-driven-framework-for-zero-touch-gate-level-simulations-and-timing-debug/>) | Publication | Official page |
 | 2026 | [A Framework for Product Detection and Context-Aware Generative Ad Creation in Broadcast and OTT](<https://research.google/pubs/a-framework-for-product-detection-and-context-aware-generative-ad-creation-in-broadcast-and-ott/>) | Publication | Official page |
@@ -3265,6 +3268,7 @@
 | 2025‑01‑01 | [Rigor in AI\: Doing Rigorous AI Work Requires a Broader, Responsible AI-Informed Conception of Rigor](<https://www.microsoft.com/en-us/research/publication/rigor-in-ai-doing-rigorous-ai-work-requires-a-broader-responsible-ai-informed-conception-of-rigor/>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [MindJourney\: Test-Time Scaling with World Models for Spatial Reasoning](<https://www.microsoft.com/en-us/research/publication/mindjourney-test-time-scaling-with-world-models-for-spatial-reasoning/>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [Informed Correctors for Discrete Diffusion Models](<https://www.microsoft.com/en-us/research/publication/informed-correctors-for-discrete-diffusion-models/>) | Publication | Official page, OpenAlex |
+| 2025‑01‑01 | [OpenVLThinker\: Complex Vision-Language Reasoning via Iterative SFT-RL Cycles](<http://arxiv.org/abs/2503.17352>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [KRIS-Bench\: Benchmarking Next-Level Intelligent Image Editing Models](<http://arxiv.org/abs/2505.16707>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [UniGen\: Enhanced Training &amp; Test-Time Strategies for Unified Multimodal Understanding and Generation](<https://machinelearning.apple.com/research/unigen-enhanced-training>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [CANAIRI\: the Collaboration for Translational Artificial Intelligence Trials in healthcare](<https://doi.org/10.1038/s41591-024-03364-1>) | Article | OpenAlex |
@@ -3285,7 +3289,6 @@
 | 2025‑01‑01 | [QuestBench\: Can LLMs ask the right question to acquire information in reasoning tasks?](<https://deepmind.google/research/publications/121987/>) | Publication | Official page, Verified affiliation, OpenAlex |
 | 2025‑01‑01 | [Prompt design for medical question answering with Large Language Models](<https://doi.org/10.1016/j.mlwa.2025.100758>) | Article | OpenAlex |
 | 2025‑01‑01 | [Polynomial Time Cryptanalytic Extraction of Deep Neural Networks in the Hard-Label Setting](<https://doi.org/10.1007/978-3-031-91107-1_13>) | Conference paper | OpenAlex |
-| 2025‑01‑01 | [OpenVLThinker\: Complex Vision-Language Reasoning via Iterative SFT-RL Cycles](<http://arxiv.org/abs/2503.17352>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [Nested Learning\: The Illusion of Deep Learning Architectures](<https://doi.org/10.52202/085713-1565>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [HALoGEN\: Fantastic LLM Hallucinations and Where to Find Them](<https://doi.org/10.18653/v1/2025.acl-long.71>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [Force Prompting\: Video Generation Models Can Learn And Generalize Physics-based Control Signals](<http://arxiv.org/abs/2505.19386>) | Conference paper | OpenAlex |

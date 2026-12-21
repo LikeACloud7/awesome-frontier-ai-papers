@@ -1,7 +1,7 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `4088`
+- Papers: `4091`
 - Latest: `2026-12-18`
 - [Back to README](../../README.md#amazon)
 
@@ -16,9 +16,12 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑18 | [Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation](<https://arxiv.org/abs/2612.30247>) | Preprint | OpenAlex |
+| 2026‑12‑18 | [PromptDub\: Multimodal Director Prompts for Expressive Dubbing Resynthesis](<https://arxiv.org/abs/2612.29967>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [HYBRID TRANSFORMER–REINFORCEMENT LEARNING ARCHITECTURE FOR INTELLIGENT FUNCTION SCHEDULING IN SERVERLESS COMPUTING](<https://doi.org/10.30574/ijsra.2026.21.3.2140>) | Article | OpenAlex |
 | 2026‑12‑17 | [How Far Does the First Post Go? LLM and Human Diagnosis of Performance Problems Reported by FPGA HLS Developers](<https://arxiv.org/abs/2612.27861>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Zero-Budget Denoising for Optimizing Differentially Private Synthetic Data Generation](<https://arxiv.org/abs/2612.29134>) | Preprint | OpenAlex |
+| 2026‑12‑17 | [Refuto\: Testing Formalized Mathematics by Interpretation](<https://arxiv.org/abs/2612.29792>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution](<https://arxiv.org/abs/2612.28717>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Faster, lighter, better\: compressed earth observation foundation models](<https://arxiv.org/abs/2612.28965>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Every Token Counts\: A Self-Similarity based Framework for Counting in Video-LLMs](<https://arxiv.org/abs/2612.28588>) | Preprint | OpenAlex |
@@ -1493,7 +1496,7 @@
 | 2026 | [Don't prompt, graph it\: Reliable SOP compliance via workflow graphs](<https://www.amazon.science/publications/dont-prompt-graph-it-reliable-sop-compliance-via-workflow-graphs>) | Publication | Official page |
 | 2026 | [Domain-adaptive contrastive embeddings for frugal skill routing in agentic e-commerce evaluation](<https://www.amazon.science/publications/domain-adaptive-contrastive-embeddings-for-frugal-skill-routing-in-agentic-e-commerce-evaluation>) | Publication | Official page |
 | 2026 | [Does the optimal hallucination detector for agentic tool calls depend on model scale?](<https://www.amazon.science/publications/does-the-optimal-hallucination-detector-for-agentic-tool-calls-depend-on-model-scale>) | Publication | Official page |
-| 2026 | [Does the LLM earn its place? Benchmark validity and a deployable cascade for LLM-based CVE triage](<https://www.amazon.science/publications/does-the-llm-earn-its-place-benchmark-validity-and-a-deployable-cascade-for-llm-based-cve-triage>) | Publication | Official page |
+| 2026 | [Does the LLM earn its place? Benchmark validity and a deployable cascade for LLM-based CVE triage](<https://www.amazon.science/publications/does-the-llm-earn-its-place-benchmark-validity-and-a-deployable-cascade-for-llm-based-cve-triage>) | Publication | Official page, OpenAlex |
 | 2026 | [Does task decomposition improve automatic NLG evaluation?](<https://www.amazon.science/publications/does-task-decomposition-improve-automatic-nlg-evaluation>) | Publication | OpenAlex, Official page |
 | 2026 | [Does synthetic data generation strategy affect agent memory evaluation?](<https://www.amazon.science/publications/does-synthetic-data-generation-strategy-affect-agent-memory-evaluation>) | Publication | Official page |
 | 2026 | [DocSplit\: A comprehensive benchmark dataset and evaluation approach for document packet recognition and splitting](<https://www.amazon.science/publications/docsplit-a-comprehensive-benchmark-dataset-and-evaluation-approach-for-document-packet-recognition-and-splitting>) | Publication | Official page, OpenAlex |

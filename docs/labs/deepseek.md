@@ -1,7 +1,7 @@
 # DeepSeek Papers
 
 - Region: `China`
-- Papers: `61`
+- Papers: `62`
 - Latest: `2026-12-14`
 - [Back to README](../../README.md#deepseek)
 
@@ -19,6 +19,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑14 | [Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models](<https://arxiv.org/abs/2612.22854v1>) | Paper | Verified affiliation |
 | 2026‑12‑14 | [RiverBio\: Benchmark for Biodiversity Understanding and Ecological Reasoning](<https://arxiv.org/abs/2612.21481v1>) | Paper | Verified affiliation |
 | 2026‑12‑03 | [Lower Cost, Better Actions\: ManipISA for Open-Weight Robot Agents](<https://arxiv.org/abs/2612.05002v1>) | Paper | Verified affiliation |
 | 2026‑11‑24 | [RubikSQL-HB\: Agentic Text-to-SQL with Knowledge in the Loop](<https://arxiv.org/abs/2611.32772>) | Preprint | OpenAlex |

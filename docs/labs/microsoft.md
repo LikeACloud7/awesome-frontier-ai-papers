@@ -1,7 +1,7 @@
 # Microsoft Papers
 
 - Region: `US`
-- Papers: `4721`
+- Papers: `4725`
 - Latest: `2026-12-18`
 - [Back to README](../../README.md#microsoft)
 
@@ -332,8 +332,12 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2026‑12‑18 | [A multi-temporal RGB satellite dataset for archaeological looting detection in Afghanistan and cross-geography monitoring](<https://www.microsoft.com/en-us/research/publication/a-multi-temporal-rgb-satellite-dataset-for-archaeological-looting-detection-in-afghanistan-and-cross-geography-monitoring/>) | Publication | Official page, OpenAlex |
+| 2026‑12‑18 | [Etak\: General Embodied Navigation with Evolving Associative Memory and Agentic Harness](<https://arxiv.org/abs/2612.30218>) | Preprint | OpenAlex |
+| 2026‑12‑18 | [DiffBench\: How Well Do MLLMs Understand Visual Differences?](<https://arxiv.org/abs/2612.30043>) | Preprint | OpenAlex |
+| 2026‑12‑18 | [Bridges to Support\: Understanding Practical Opportunities and Boundaries for AI during Mental Health Crisis](<https://arxiv.org/abs/2612.30217>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Jailbreaking LLMs\: A Survey of Attacks, Defenses and Evaluation](<https://doi.org/10.1145/3875017>) | Article | OpenAlex |
 | 2026‑12‑17 | [RigiTree\: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](<https://arxiv.org/abs/2612.27727>) | Preprint | OpenAlex |
+| 2026‑12‑17 | [Educators as Evaluators\: Designing for Educator-Led Evaluation of GenAI in Education](<https://arxiv.org/abs/2612.29754>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Dittos at Work\: Mentoring and Social Scaffolding with Mimetic Agents](<https://doi.org/10.1145/3859402>) | Article | OpenAlex |
 | 2026‑12‑17 | [Catching Up with Your Delegate\: Keeping Apprised of How an AI Delegate Interacts on Your Behalf](<https://doi.org/10.1145/3859398>) | Article | OpenAlex |
 | 2026‑12‑16 | [Generative causal testing bridges data-driven models and scientific theories in language neuroscience](<https://arxiv.org/abs/2410.00812>) | Article | OpenAlex |
@@ -2408,7 +2412,7 @@
 | 2026‑02‑02 | [AgentRx\: Diagnosing AI Agent Failures from Execution Trajectories](<https://www.microsoft.com/en-us/research/publication/agentrx-diagnosing-ai-agent-failures-from-execution-trajectories/>) | Publication | Official page |
 | 2026‑02‑02 | [How Well Do Models Follow Visual Instructions? VIBE\: A Systematic Benchmark for Visual Instruction-Driven Image Editing](<https://www.microsoft.com/en-us/research/publication/how-well-do-models-follow-visual-instructions-vibe-a-systematic-benchmark-for-visual-instruction-driven-image-editing/>) | Publication | Official page |
 | 2026‑02‑02 | [RE-TRAC\: REcursive TRAjectory Compression for Deep Search Agents](<https://www.microsoft.com/en-us/research/publication/re-trac-recursive-trajectory-compression-for-deep-search-agents/>) | Publication | Official page, Verified affiliation |
-| 2026‑02‑02 | [Learning Sparse Visual Representations via Spatial-Semantic Factorization](<https://www.microsoft.com/en-us/research/publication/learning-sparse-visual-representations-via-spatial-semantic-factorization/>) | Publication | Official page, Verified affiliation |
+| 2026‑02‑02 | [Learning Sparse Visual Representations via Spatial-Semantic Factorization](<https://www.microsoft.com/en-us/research/publication/learning-sparse-visual-representations-via-spatial-semantic-factorization/>) | Publication | Official page, Verified affiliation, OpenAlex |
 | 2026‑02‑02 | [One Model, All Roles\: Multi-Turn, Multi-Agent Self-Play Reinforcement Learning for Conversational Social Intelligence](<https://www.microsoft.com/en-us/research/publication/one-model-all-roles-multi-turn-multi-agent-self-play-reinforcement-learning-for-conversational-social-intelligence/>) | Publication | Official page |
 | 2026‑02‑02 | [Understanding When Declarative Feature Definitions Are Beneficial\: Observations from Feature Materialization](<https://doi.org/10.1109/cloudsummit68932.2026.00011>) | Conference paper | OpenAlex |
 | 2026‑02‑02 | [Beyond the Single Turn\: Reframing Refusals as Dynamic Experiences Embedded in the Context of Mental Health Support Interactions with LLMs](<https://doi.org/10.1145/3805689.3806723>) | Conference paper | OpenAlex |

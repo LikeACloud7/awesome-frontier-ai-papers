@@ -1,7 +1,7 @@
 # Meta/FAIR Papers
 
 - Region: `US`
-- Papers: `2057`
+- Papers: `2058`
 - Latest: `2026-12-18`
 - [Back to README](../../README.md#metafair)
 
@@ -47,6 +47,7 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2026‑12‑18 | [Curse of Corpus\: Do Models Reason Beyond Counting and Composition?](<https://ai.meta.com/research/publications/curse-of-corpus-do-models-reason-beyond-counting-and-composition/>) | Publication | Official page |
+| 2026‑12‑18 | [C4RT\: Complete 4D Reconstruction and Tracking, No Surface Left Behind](<https://arxiv.org/abs/2612.29812>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [MEO-WM\: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](<https://arxiv.org/abs/2612.29441>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [Streaming Contextual Biasing for On-Device Speech LLMs](<https://arxiv.org/abs/2612.27663>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [StatValidBench\: Benchmarking Statistical Conclusion Support in Data Analysis Agents](<https://arxiv.org/abs/2612.26972>) | Preprint | OpenAlex |
@@ -1279,6 +1280,7 @@
 | 2025‑01‑01 | [UMA\: A Family of Universal Models for Atoms](<https://ai.meta.com/research/publications/uma-a-family-of-universal-models-for-atoms/>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [Perception Encoder\: The best visual embeddings are not at the output of the network](<https://ai.meta.com/research/publications/perception-encoder-the-best-visual-embeddings-are-not-at-the-output-of-the-network/>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [SuperGPQA\: Scaling LLM Evaluation across 285 Graduate Disciplines](<https://seed.bytedance.com/en/research/supergpqa-scaling-llm-evaluation-across-285-graduate-disciplines>) | Publication | Official page, OpenAlex |
+| 2025‑01‑01 | [Reasoning by Superposition\: A Theoretical Perspective on Chain of Continuous Thought](<http://arxiv.org/abs/2505.12514>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [Anomaly Detection in Network Traffic Using Advanced Machine Learning Techniques](<https://doi.org/10.1109/access.2025.3526988>) | Article | OpenAlex |
 | 2025‑01‑01 | [PerceptionLM\: Open-Access Data and Models for Detailed Visual Understanding](<https://ai.meta.com/research/publications/perceptionlm-open-access-data-and-models-for-detailed-visual-understanding/>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [Gymnasium\: A Standard Interface for Reinforcement Learning Environments](<https://doi.org/10.52202/085713-4916>) | Conference paper | OpenAlex |
@@ -1357,7 +1359,6 @@
 | 2025‑01‑01 | [Scaling and context steer LLMs along the same computational path as the human brain](<http://arxiv.org/abs/2512.01591>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [S'MoRE\: Structural Mixture of Residual Experts for Parameter-Efficient LLM Fine-tuning](<https://doi.org/10.52202/085713-2721>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [Rethinking the Role of Verbatim Memorization in LLM Privacy](<https://doi.org/10.52202/085713-4760>) | Conference paper | OpenAlex |
-| 2025‑01‑01 | [Reasoning by Superposition\: A Theoretical Perspective on Chain of Continuous Thought](<http://arxiv.org/abs/2505.12514>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [Probabilistic Token Alignment for Large Language Model Fusion](<http://arxiv.org/abs/2509.17276>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [Predicting Visible Differences in Virtual and Augmented Reality](<https://doi.org/10.1364/isa.2025.itu3d.5>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [Physics of Language Models\: Part 4\.1, Architecture Design and the Magic of Canon Layers](<https://doi.org/10.2139/ssrn.5240330>) | Preprint | OpenAlex |

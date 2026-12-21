@@ -1,7 +1,7 @@
 # Apple Papers
 
 - Region: `US`
-- Papers: `1631`
+- Papers: `1633`
 - Latest: `2026-12-17`
 - [Back to README](../../README.md#apple)
 
@@ -10,6 +10,8 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2026‑12‑17 | [Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation](<https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding>) | Publication | Official page |
+| 2026‑12‑17 | [TriAD\: A Tri-Mode Autoregressive-Diffusion Language Model](<https://arxiv.org/abs/2612.29567>) | Preprint | OpenAlex |
+| 2026‑12‑17 | [FLiTo\: Fast High-Fidelity 3D Generation via Image Supervision](<https://arxiv.org/abs/2612.29504>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Ageval\: Composable and Durable Framework for Evaluating Long-Running Agents](<https://arxiv.org/abs/2612.28044>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [A Few Experts Suffice\: Near-Optimal (Private) Online Learning with Limited Subscriptions](<https://arxiv.org/abs/2612.28113>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [Where Taste Meets Intent\: Relevance-Gated Personalization for Apple Music Search](<https://machinelearning.apple.com/research/relevance-gated-personalization>) | Publication | Official page, Verified affiliation |

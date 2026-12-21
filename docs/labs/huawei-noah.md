@@ -1,8 +1,8 @@
 # Huawei/Noah Papers
 
 - Region: `China`
-- Papers: `4468`
-- Latest: `2026-12-17`
+- Papers: `4471`
+- Latest: `2026-12-18`
 - [Back to README](../../README.md#huaweinoah)
 
 ## No date
@@ -15,10 +15,12 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑18 | [One Advantage, Many Denoising Steps\: Credit Assignment in Flow-VLA Reinforcement Learning](<https://arxiv.org/abs/2612.30083>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [A survey of code review benchmarks and evaluation practices in Pre-LLM and LLM era](<https://arxiv.org/abs/2602.13377>) | Article | OpenAlex |
 | 2026‑12‑17 | [When One Sequence Stops\: Stopping Semantics and Batched Expert Computation in Diffusion Language Model Serving](<https://arxiv.org/abs/2612.29041>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Variance Versus Relevance in Class Activation Maps](<https://arxiv.org/abs/2612.28433>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [The Matched-Outcome Paradox\: Minimax Topologies for Credit Assignment in Verifiable RL](<https://arxiv.org/abs/2612.28033>) | Preprint | OpenAlex |
+| 2026‑12‑17 | [SCHEMA\: Hierarchical Reinforcement Learning for Scheduling Under Communication Contention](<https://arxiv.org/abs/2612.29590>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [JUMEAU\: Joint Diffusion for Map-Ego Alignment in Urban Scene Generation](<https://arxiv.org/abs/2612.29057>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Inference Scaling](<https://arxiv.org/abs/2612.27736>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Composable and Exact Context Parallelism for Million-Token LLM Training](<https://arxiv.org/abs/2612.28227>) | Preprint | OpenAlex |
@@ -73,6 +75,7 @@
 | 2026‑12‑08 | [FedMPTCP\: privacy-preserving, Byzantine-robust federated reinforcement learning for energy-efficient MPTCP scheduling in 5G/6G heterogeneous networks](<https://doi.org/10.1080/1206212x.2026.2773400>) | Article | OpenAlex |
 | 2026‑12‑08 | [AnyTool-Agent\: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization](<https://arxiv.org/abs/2612.12533v1>) | Paper | Verified affiliation |
 | 2026‑12‑07 | [Evolutionary perspectives on the evaluation of LLM-based AI agents\: a comprehensive survey](<http://arxiv.org/abs/2506.11102>) | Article | OpenAlex |
+| 2026‑12‑07 | [Recursive Task Evolution\: Learner-Guided Task Construction for Terminal Agents](<https://huggingface.co/papers/2612.10994>) | Preprint | Official page |
 | 2026‑12‑07 | [HOI-GPT\: Agentic 4D Hand-Object Reconstruction](<https://arxiv.org/abs/2612.11062>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [CATS\: Evaluating Agentic LLMs Without Rollouts via Capability-Aware Trajectory Scoring](<https://arxiv.org/abs/2612.11019>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [BizTrans-Bench\: A Traceable, Layered Benchmark for Evaluating LLM Translation in Real-World Business Scenarios](<https://arxiv.org/abs/2612.10447>) | Preprint | OpenAlex |
