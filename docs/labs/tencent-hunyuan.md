@@ -1,8 +1,8 @@
 # Tencent/Hunyuan Papers
 
 - Region: `China`
-- Papers: `4197`
-- Latest: `2026-12-18`
+- Papers: `4206`
+- Latest: `2026-12-22`
 - [Back to README](../../README.md#tencenthunyuan)
 
 ## No date
@@ -26,9 +26,16 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑22 | [Merge and Guide\: Unifying Model Merging and Guided Decoding for Controllable Multi-Objective Generation](<http://arxiv.org/abs/2510.03782>) | Article | OpenAlex |
+| 2026‑12‑19 | [Same Objective, Different Moments\: Residual-Guided Temporal Resampling for VLA Continuation](<https://arxiv.org/abs/2612.32184>) | Preprint | OpenAlex |
+| 2026‑12‑19 | [Reframing GUI Grounding as Intent-Level Object Detection](<https://arxiv.org/abs/2612.32063>) | Preprint | OpenAlex |
+| 2026‑12‑19 | [A Fold Within a Fold\: Protecting Sensitive Biomolecular Designs via Protein Steganography](<https://arxiv.org/abs/2612.32021>) | Preprint | OpenAlex |
+| 2026‑12‑18 | [WorldMirror 3\: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention](<https://arxiv.org/abs/2612.30758>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [SnapWeave\: Cross-Snapshot Page Sharing for Agent Sandboxes](<https://arxiv.org/abs/2612.30388>) | Preprint | OpenAlex |
+| 2026‑12‑18 | [Role-GAD\: Role-Aware Graph Anomaly Detection via Dual-Codebook Vector Quantization](<https://arxiv.org/abs/2612.30929>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [Learn in Space\: On-Policy Distillation via Spatial Divergence for Vision-Centric Reasoning](<https://arxiv.org/abs/2612.30065>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [FIRE\: Failure-Informed REcovery Post-Training for Real-Time Visual Combat](<https://arxiv.org/abs/2612.29995>) | Preprint | OpenAlex |
+| 2026‑12‑18 | [Delta3R\: Delta Memory for Streaming 3D Reconstruction](<https://arxiv.org/abs/2612.31363>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Remembering What Still Holds\: Deploying Versioned Memory for Advertiser Support](<https://huggingface.co/papers/2612.30884>) | Preprint | Official page |
 | 2026‑12‑17 | [TwinCore\: Native-Exact Heterogeneous CPU-GPU Serving for Memory-Constrained MoE Models](<https://arxiv.org/abs/2612.28716>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Merge Once, Then Distill\: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation](<https://arxiv.org/abs/2612.28478>) | Preprint | OpenAlex |
@@ -38,6 +45,7 @@
 | 2026‑12‑17 | [AdMuse Video\: A Video Agent for End-to-End Advertising Video Production](<https://arxiv.org/abs/2612.28881v1>) | Paper | Verified affiliation |
 | 2026‑12‑16 | [Web2LongTraj\: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training](<https://huggingface.co/papers/2612.29491>) | Preprint | Official page |
 | 2026‑12‑16 | [SelfLoop-RL\: Separating Accuracy Gains from Token Savings in Looped Language Models](<https://huggingface.co/papers/2612.28220>) | Preprint | Official page |
+| 2026‑12‑16 | [StyleRecall\: Long-Term Appearance Consistency for Rendered Video Stylization](<https://arxiv.org/abs/2612.31079>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [RecFormer\: Unified Feature Interaction and Sequence Modeling from Co-Scaling to Industrial Serving](<https://arxiv.org/abs/2612.26106>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [JevAgent\: Bringing Decision Models into Agent Systems](<https://arxiv.org/abs/2612.26255>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [Internalizing the Unspoken\: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models](<https://arxiv.org/abs/2612.25816>) | Preprint | OpenAlex |
@@ -191,6 +199,7 @@
 | 2026‑11‑23 | [Evaluating Persona Consistency in LLM User Simulators Without External Reference Annotations](<https://arxiv.org/abs/2611.30280>) | Preprint | OpenAlex |
 | 2026‑11‑23 | [CocoonBench\: Can Multilingual Search Agents Escape Language Information Cocoons?](<https://arxiv.org/abs/2611.30727>) | Preprint | OpenAlex |
 | 2026‑11‑22 | [WeMM-Ecom\: Advancing Multimodal Content Understanding for WeChat E-Commerce](<https://huggingface.co/papers/2611.30662>) | Preprint | Official page, OpenAlex |
+| 2026‑11‑22 | [GameCrafter\: An Agentic Framework for Multi-Gameplay Game World Generation](<https://huggingface.co/papers/2612.31544>) | Preprint | Official page |
 | 2026‑11‑22 | [A Pipeline-Parallel System for Depth-Recurrent Models](<https://huggingface.co/papers/2611.30581>) | Preprint | Official page |
 | 2026‑11‑22 | [A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation](<https://arxiv.org/abs/2611.29338>) | Preprint | OpenAlex |
 | 2026‑11‑22 | [GravHMR\: Coupling SLAM and Human Mesh Recovery in a Shared Gravity Frame](<https://arxiv.org/abs/2611.29614>) | Preprint | OpenAlex |

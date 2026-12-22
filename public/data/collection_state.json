@@ -1,5 +1,5 @@
 {
-  "next_lab": 9,
+  "next_lab": 10,
   "labs": {
     "OpenAI": {
       "last_attempt": "2026-12-13",
@@ -47,7 +47,7 @@
       "since": "2024-01-01"
     },
     "Alibaba/Qwen": {
-      "last_attempt": "2026-12-03",
+      "last_attempt": "2026-12-22",
       "status": "partial",
       "since": "2024-01-01"
     },

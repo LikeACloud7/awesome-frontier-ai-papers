@@ -1,14 +1,15 @@
 # Apple Papers
 
 - Region: `US`
-- Papers: `1633`
-- Latest: `2026-12-17`
+- Papers: `1634`
+- Latest: `2026-12-18`
 - [Back to README](../../README.md#apple)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑18 | [Strategy Discovery, APE-Systems and Provable Separation from Planless LLMs](<https://arxiv.org/abs/2612.30682>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation](<https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding>) | Publication | Official page |
 | 2026‑12‑17 | [TriAD\: A Tri-Mode Autoregressive-Diffusion Language Model](<https://arxiv.org/abs/2612.29567>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [FLiTo\: Fast High-Fidelity 3D Generation via Image Supervision](<https://arxiv.org/abs/2612.29504>) | Preprint | OpenAlex |

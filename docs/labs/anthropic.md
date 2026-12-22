@@ -1,7 +1,7 @@
 # Anthropic Papers
 
 - Region: `US`
-- Papers: `418`
+- Papers: `428`
 - Latest: `2026-12-18`
 - [Back to README](../../README.md#anthropic)
 
@@ -12,10 +12,20 @@
 | n\.d\. | [paper PDF](<https://github.com/MoonshotAI/TCSExam/blob/master/paper.pdf>) | Technical report | Official repo |
 | n\.d\. | [formal-math](<https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf>) | Technical report | Official repo |
 | n\.d\. | [Uplifting biomolecular modeling](<https://github.com/anthropics/uplifting-biomolecular-modeling/blob/main/openfold3/stock/src/assets/of3p1_technical_report.pdf>) | Technical report | Official repo |
+| n\.d\. | [Training a helpful and harmless assistant with reinforcement learning from human feedback](<https://www.anthropic.com/research/training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback>) | Research post | Official page |
 | n\.d\. | [Tracing Model Outputs to the Training Data](<https://www.anthropic.com/research/influence-functions>) | Research post | Official page |
+| n\.d\. | [Towards understanding sycophancy in language models](<https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models>) | Research post | Official page |
+| n\.d\. | [Studying large language model generalization with influence functions](<https://www.anthropic.com/research/studying-large-language-model-generalization-with-influence-functions>) | Research post | Official page |
+| n\.d\. | [Specific versus general principles for Constitutional AI](<https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai>) | Research post | Official page |
 | n\.d\. | [Red-teaming Claude Code's auto-mode monitor](<https://github.com/safety-research/red-teaming-auto-mode/blob/main/arena/replay/figures/paper/out/affordance_pm_grid.pdf>) | Technical report | Official repo |
+| n\.d\. | [Question decomposition improves the faithfulness of model-generated reasoning](<https://www.anthropic.com/research/question-decomposition-improves-the-faithfulness-of-model-generated-reasoning>) | Research post | Official page |
 | n\.d\. | [Publicly Releasing CoT Faithfulness Evaluations](<https://drive.google.com/drive/folders/1l0pkcZxvFwMtczst_hhiCC44v-IiODlY?usp=sharing>) | Research post | Official page |
+| n\.d\. | [Measuring progress on scalable oversight for large language models](<https://www.anthropic.com/research/measuring-progress-on-scalable-oversight-for-large-language-models>) | Research post | Official page |
+| n\.d\. | [Measuring faithfulness in chain-of-thought reasoning](<https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning>) | Research post | Official page |
+| n\.d\. | [Language models (mostly) know what they know](<https://www.anthropic.com/research/language-models-mostly-know-what-they-know>) | Research post | Official page |
+| n\.d\. | [Discovering language model behaviors with model-written evaluations](<https://www.anthropic.com/research/discovering-language-model-behaviors-with-model-written-evaluations>) | Research post | Official page |
 | n\.d\. | [Data for "Autonomous AI agents discover reverse transcriptases with tandem repeat arrays"](<https://github.com/anthropics/art-paper-data/blob/main/original_campaign_reports/ART_report/B-gp206-phage-rt.pdf>) | Technical report | Official repo |
+| n\.d\. | [Constitutional AI\: Harmlessness from AI feedback](<https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback>) | Research post | Official page |
 | n\.d\. | [Claude for Healthcare](<https://github.com/anthropics/healthcare/blob/main/plugins/healthcare/skills/prior-auth/assets/sample/03_CT_Chest_Report.pdf>) | Technical report | Official repo |
 | n\.d\. | [Claude Cookbooks](<https://github.com/anthropics/claude-cookbooks/blob/main/multimodal/documents/constitutional-ai-paper.pdf>) | Technical report | Official repo |
 

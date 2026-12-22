@@ -1,8 +1,8 @@
 # NVIDIA Papers
 
 - Region: `US`
-- Papers: `2489`
-- Latest: `2026-12-18`
+- Papers: `2494`
+- Latest: `2026-12-21`
 - [Back to README](../../README.md#nvidia)
 
 ## No date
@@ -17,6 +17,8 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑21 | [A forward look on AI foundation models in computational fluid dynamics](<http://arxiv.org/abs/2511.20455>) | Article | OpenAlex |
+| 2026‑12‑21 | [Machine Learning Interatomic Potentials for Accurate, Large-Scale Simulations of Materials](<https://doi.org/10.1021/acs.chemrev.6c00401>) | Review | OpenAlex |
 | 2026‑12‑18 | [OrganPhys\: Scope Captures to CT‐Informed, Mesh‐Free, Physics Sim‐Ready Deformables](<https://doi.org/10.1111/cgf.70577>) | Article | OpenAlex |
 | 2026‑12‑18 | [AGEN-Compiler\: An Agent-Assisted Meta-Compiler for Neural Network Accelerators](<https://arxiv.org/abs/2612.29913>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [SAM-FoundationX\: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation](<https://arxiv.org/abs/2612.29622>) | Preprint | OpenAlex |
@@ -26,6 +28,7 @@
 | 2026‑12‑16 | [One Rule for Every Scale\: Recovering Fine Detail with Self-Similarity](<https://arxiv.org/abs/2612.26730>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [Malicious Thoughts\: Compiling Malware into Language Models without Training](<https://arxiv.org/abs/2612.26854>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [When Theory of Mind Becomes Bargaining Power\: Behavioral Profiles of LLM Negotiators](<https://arxiv.org/abs/2612.24649>) | Preprint | OpenAlex |
+| 2026‑12‑15 | [REINFORCE-K\: Stable Asynchronous RL with KL-Regularized Importance Sampling](<https://arxiv.org/abs/2612.27713>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [LesionRG\: Quantitative-Aware, Lesion-Grounded 3D Vision-Language Modeling for PSMA PET/CT Report Generation](<https://arxiv.org/abs/2612.25596>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Count the Books, Not the Words\: Scaling Laws for Neural PDE Surrogates in Physics](<https://arxiv.org/abs/2612.25545>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Towards accurate extreme event likelihoods from diffusion model climate emulators](<https://arxiv.org/abs/2605.03802>) | Article | OpenAlex |
@@ -73,9 +76,11 @@
 | 2026‑12‑06 | [A Fast Summation Method for the DFT-D3 Dispersion Correction](<https://arxiv.org/abs/2607.15103>) | Article | OpenAlex |
 | 2026‑12‑06 | [AI Scientists' Last Exam\: Nature as the Last Verifier Towards Closed-Loop Discovery](<https://arxiv.org/abs/2612.09490>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [Generalized recognition of basic surgical actions enables skill assessment and vision-language-model-based surgical planning](<http://arxiv.org/abs/2603.12787>) | Article | OpenAlex |
-| 2026‑12‑05 | [SuspensionNet\: Inferring Hidden Concentration and Stress Fields with Physics-Informed Neural Networks](<https://arxiv.org/abs/2612.08616>) | Preprint | OpenAlex |
-| 2026‑12‑05 | [PhySpark\: Physics-Aligned Post-Training for Video World Models](<https://arxiv.org/abs/2612.08573>) | Preprint | OpenAlex |
+| 2026‑12‑05 | [REINFORCE Zero\: Kernel Alignment Unlocks Stable Asynchronous RL With Importance Sampling](<https://doi.org/10.83249/9645-nk93>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [LoopTransX\: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs](<https://arxiv.org/abs/2612.08874>) | Preprint | OpenAlex |
+| 2026‑12‑05 | [SuspensionNet\: Inferring Hidden Concentration and Stress Fields with Physics-Informed Neural Networks](<https://arxiv.org/abs/2612.08616>) | Preprint | OpenAlex |
+| 2026‑12‑05 | [Skill2Env\: Reinforcing Agents with Collective Skills](<https://arxiv.org/abs/2612.31936>) | Preprint | OpenAlex |
+| 2026‑12‑05 | [PhySpark\: Physics-Aligned Post-Training for Video World Models](<https://arxiv.org/abs/2612.08573>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [A Deep Learning Weather Prediction Model That Learns Transferable Dynamics from Reanalysis\: Evidence From an Out-of-Distribution Aquaplanet Test](<https://arxiv.org/abs/2612.08463>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [Has the Physical Layer Matured?](<https://arxiv.org/abs/2609.28852>) | Article | OpenAlex |
 | 2026‑12‑04 | [VLPolypSeg\: Video-Level Weakly Supervised Polyp Segmentation in Colonoscopy Videos](<https://arxiv.org/abs/2612.07183>) | Preprint | OpenAlex |
@@ -173,13 +178,13 @@
 | 2026‑11‑25 | [Improving Tail-Augmented Speculative Drafting with Hidden State Mixing and Gradient Detach](<https://arxiv.org/abs/2611.34092v1>) | Paper | Verified affiliation |
 | 2026‑11‑24 | [PyRUA-Dex\: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents](<https://arxiv.org/abs/2611.33144>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Recursive Collective Intelligence\: Emergence on an Equal-Budget Ladder in Multi-Agent LLM Systems](<https://arxiv.org/abs/2611.32606>) | Preprint | OpenAlex |
-| 2026‑11‑24 | [Reducing T gates in product formulas with agent loops](<https://arxiv.org/abs/2611.33509>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [TimeTravelContainer\: A Live Forking Sandbox for Stateful Agent Exploration](<https://arxiv.org/abs/2611.32255>) | Preprint | OpenAlex |
+| 2026‑11‑24 | [Reducing T gates in product formulas with agent loops](<https://arxiv.org/abs/2611.33509>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Reliable and grounded reporting of any computed tomography scan with FORA](<https://arxiv.org/abs/2611.32823>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [Attestation is All You Need\: Toward a Zero-Trust Architecture for HPC AI Agents](<https://arxiv.org/abs/2611.32958>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [ShellBench\: What Matters More for AI Agents, Models, or Harness for Everyday Tasks](<https://arxiv.org/abs/2611.32946>) | Preprint | OpenAlex |
-| 2026‑11‑24 | [Regularizing elastic full-waveform inversion using a conditional denoising probabilistic model](<https://doi.org/10.36922/jse026230099>) | Article | OpenAlex |
 | 2026‑11‑24 | [DraftKV\: Protecting Persistent Worlds through Hierarchical Streaming Retrieval](<https://arxiv.org/abs/2611.31944>) | Preprint | OpenAlex |
+| 2026‑11‑24 | [Regularizing elastic full-waveform inversion using a conditional denoising probabilistic model](<https://doi.org/10.36922/jse026230099>) | Article | OpenAlex |
 | 2026‑11‑24 | [CoT-Proxy\: Cross-Format Transfer for Distilling Long-Horizon Policies](<https://arxiv.org/abs/2611.33148>) | Preprint | OpenAlex |
 | 2026‑11‑24 | [A Mesh to Remember\: Persistent Appearance for Interactive Video Worlds](<https://arxiv.org/abs/2611.32445v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑11‑24 | [Instant LiDAR\: Feed-Forward Gaussian Reconstruction for LiDAR Simulation](<https://arxiv.org/abs/2611.32042v1>) | Paper | Verified affiliation |
@@ -1326,8 +1331,8 @@
 | 2025‑08‑30 | [Bridging Worlds\: Preparing Students for Hybrid, Quantum-Classical Computing through, Industry-Academic Collaboration](<https://doi.org/10.1109/qce65121.2025.20553>) | Conference abstract | OpenAlex |
 | 2025‑08‑28 | [Interactive Multi-Robot Flocking with Gesture Responsiveness and Musical Accompaniment](<https://doi.org/10.1145/3762675>) | Article | OpenAlex |
 | 2025‑08‑28 | [Lightweight Vision-transformer-based Coffee Bean Quality Inspection with Class-aware Unsupervised Domain Adaptation](<https://doi.org/10.18494/sam5701>) | Article | OpenAlex |
-| 2025‑08‑20 | [NVIDIA Nemotron Nano 2\: An Accurate and Efficient Hybrid Mamba-Transformer Reasoning Model](<https://huggingface.co/papers/2508.14444>) | Paper | Hugging Face |
 | 2025‑08‑20 | [Scalable Low-Energy Molecular Conformer Generation with Quantum Mechanical Accuracy](<https://doi.org/10.26434/chemrxiv-2025-k4h7v>) | Preprint | OpenAlex |
+| 2025‑08‑20 | [NVIDIA Nemotron Nano 2\: An Accurate and Efficient Hybrid Mamba-Transformer Reasoning Model](<https://huggingface.co/papers/2508.14444>) | Paper | Hugging Face |
 | 2025‑08‑18 | [Frozen Network Few-Shot Object Detection](<https://doi.org/10.1109/icip55913.2025.11084624>) | Conference paper | OpenAlex |
 | 2025‑08‑17 | [Benchmarking Population-Based Reinforcement Learning across Robotic Tasks with GPU-Accelerated Simulation](<http://arxiv.org/abs/2404.03336>) | Conference paper | OpenAlex |
 | 2025‑08‑17 | [6D Pose Tracking for Adaptive AR-Mediated Human-Robot Collaboration](<https://doi.org/10.1109/case58245.2025.11163977>) | Article | OpenAlex |

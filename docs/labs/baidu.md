@@ -1,7 +1,7 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1221`
+- Papers: `1223`
 - Latest: `2026-12-18`
 - [Back to README](../../README.md#baidu)
 
@@ -9,6 +9,8 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑18 | [MiaodaBench\: Benchmarking End-to-End Application Construction](<https://huggingface.co/papers/2612.32326>) | Preprint | Official page, OpenAlex |
+| 2026‑12‑18 | [Spec-MK\: Fusing the Draft and Target Models of Speculative Decoding in One Persistent MegaKernel](<https://arxiv.org/abs/2612.30452>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [Self-Induced Rectifying for Test-Time Visual Adaptation](<https://arxiv.org/abs/2612.30225>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Gated Delta Hyper-Connections\: Separating Residual Mixing from State Retention](<https://arxiv.org/abs/2612.29156>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [DIC\: Decoupling GPU-Initiated Communication from RNIC Control Interfaces](<https://arxiv.org/abs/2612.28874>) | Preprint | OpenAlex |

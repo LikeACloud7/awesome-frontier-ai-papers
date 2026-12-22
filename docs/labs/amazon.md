@@ -1,8 +1,8 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `4091`
-- Latest: `2026-12-18`
+- Papers: `4098`
+- Latest: `2026-12-22`
 - [Back to README](../../README.md#amazon)
 
 ## No date
@@ -16,9 +16,16 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑22 | [Discovering temporal structure\: an overview of hierarchical reinforcement learning](<https://arxiv.org/abs/2506.14045>) | Article | OpenAlex |
+| 2026‑12‑19 | [Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives](<https://arxiv.org/abs/2612.31943>) | Preprint | OpenAlex |
+| 2026‑12‑19 | [Questions as Codes\: Correcting Multimodal Reasoning at Test Time](<https://arxiv.org/abs/2612.32278>) | Preprint | OpenAlex |
+| 2026‑12‑19 | [PocketGraph\: Just-in-Time Knowledge Graphs for Efficient RAG](<https://arxiv.org/abs/2612.31845>) | Preprint | OpenAlex |
+| 2026‑12‑19 | [Learning to Scale at Test Time\: RL from LLM Feedback Loops](<https://arxiv.org/abs/2612.32382>) | Preprint | OpenAlex |
+| 2026‑12‑19 | [I Feel How You See\: A Dynamics Model for Predicting Forces and Kinematics for High-Touch Robotic Manipulation](<https://arxiv.org/abs/2612.31969>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation](<https://arxiv.org/abs/2612.30247>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [PromptDub\: Multimodal Director Prompts for Expressive Dubbing Resynthesis](<https://arxiv.org/abs/2612.29967>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [HYBRID TRANSFORMER–REINFORCEMENT LEARNING ARCHITECTURE FOR INTELLIGENT FUNCTION SCHEDULING IN SERVERLESS COMPUTING](<https://doi.org/10.30574/ijsra.2026.21.3.2140>) | Article | OpenAlex |
+| 2026‑12‑18 | [AgentCore RL Toolkit\: Scalable and Portable Reinforcement Learning for Long-Horizon LLM Agents](<https://arxiv.org/abs/2612.31645v1>) | Paper | Verified affiliation |
 | 2026‑12‑17 | [How Far Does the First Post Go? LLM and Human Diagnosis of Performance Problems Reported by FPGA HLS Developers](<https://arxiv.org/abs/2612.27861>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Zero-Budget Denoising for Optimizing Differentially Private Synthetic Data Generation](<https://arxiv.org/abs/2612.29134>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Refuto\: Testing Formalized Mathematics by Interpretation](<https://arxiv.org/abs/2612.29792>) | Preprint | OpenAlex |
@@ -47,7 +54,7 @@
 | 2026‑12‑10 | [READ\: Evidence-Grounded Memorization Mitigation in Vision-Language Models](<https://arxiv.org/abs/2612.17785>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [StruC\: Structured SVG Generation via Contour Latent Flow](<https://arxiv.org/abs/2612.15910>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [FreeGround\: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models](<https://arxiv.org/abs/2612.14271>) | Preprint | OpenAlex |
-| 2026‑12‑09 | [A Stratified Shrinkage Estimation Method for Demand Forecasting in Small and Medium-Sized Enterprises Under Small-Sample Conditions](<https://doi.org/10.21203/rs.3.rs-12043263/v1>) | Preprint | OpenAlex |
+| 2026‑12‑09 | [A Stratified Shrinkage Estimation Method for Demand Forecasting in Small and Medium-Sized Enterprises Under Small -Sample Conditions](<https://doi.org/10.2139/ssrn.7803739>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [Proof or Hack? Hacks are Contagious, Intelligence is Less So](<https://huggingface.co/papers/2612.15466>) | Paper | Hugging Face |
 | 2026‑12‑08 | [Training Language Models to Orchestrate Their Own Exploration](<https://arxiv.org/abs/2612.13552>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [UpBeat\: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation](<https://arxiv.org/abs/2612.12298>) | Preprint | OpenAlex |
@@ -1274,7 +1281,7 @@
 | 2026 | [Scaling robotics to 200 developers\: C++ planning and the lessons learned](<https://www.amazon.science/publications/scaling-robotics-to-200-developers-c-planning-and-the-lessons-learned>) | Publication | Official page |
 | 2026 | [Scalable visual attribute recognition in e-commerce products via automated synthetic label generation](<https://www.amazon.science/publications/scalable-visual-attribute-recognition-in-e-commerce-products-via-automated-synthetic-label-generation>) | Publication | Official page |
 | 2026 | [Scalable cross-embodiment dexterous grasping via morphology-prior diffusion](<https://www.amazon.science/publications/scalable-cross-embodiment-dexterous-grasping-via-morphology-prior-diffusion>) | Publication | Official page |
-| 2026 | [Scalable Explainability for Music Recommendation via Precomputed Reasoning](<https://www.amazon.science/publications/scalable-explainability-for-music-recommendation-via-precomputed-reasoning>) | Publication | Official page |
+| 2026 | [Scalable Explainability for Music Recommendation via Precomputed Reasoning](<https://www.amazon.science/publications/scalable-explainability-for-music-recommendation-via-precomputed-reasoning>) | Publication | Official page, OpenAlex |
 | 2026 | [Same text, different prediction\: Serving-context nondeterminism in text classifiers](<https://www.amazon.science/publications/same-text-different-prediction-serving-context-nondeterminism-in-text-classifiers>) | Publication | Official page |
 | 2026 | [Same method, different task\: What the bitter lesson does not license in social simulation](<https://www.amazon.science/publications/same-method-different-task-what-the-bitter-lesson-does-not-license-in-social-simulation>) | Publication | Official page |
 | 2026 | [Safe and sufficient caching\: Per-request validated evidence reuse for production retrieval-augmented generation](<https://www.amazon.science/publications/safe-and-sufficient-caching-per-request-validated-evidence-reuse-for-production-retrieval-augmented-generation>) | Publication | Official page |
@@ -1351,7 +1358,7 @@
 | 2026 | [Non-parametric spatiotemporal trajectory prediction via state-conditioned transition sampling](<https://www.amazon.science/publications/non-parametric-spatiotemporal-trajectory-prediction-via-state-conditioned-transition-sampling>) | Publication | Official page |
 | 2026 | [NSync\: Automated cloud infrastructure-as-code reconciliation with AI agents](<https://www.amazon.science/publications/nsync-automated-cloud-infrastructure-as-code-reconciliation-with-ai-agents>) | Publication | OpenAlex, Official page |
 | 2026 | [NKI-Agent\: Domain-specific fine-tuning and agentic tool use for neuron kernel generation](<https://www.amazon.science/publications/nki-agent-domain-specific-fine-tuning-and-agentic-tool-use-for-neuron-kernel-generation>) | Publication | Official page |
-| 2026 | [MusicContainerNet\: Learning Representations of Musical Artists Using Aggregation-Based Networks](<https://www.amazon.science/publications/musiccontainernet-learning-representations-of-musical-artists-using-aggregation-based-networks>) | Publication | Official page |
+| 2026 | [MusicContainerNet\: Learning Representations of Musical Artists Using Aggregation-Based Networks](<https://www.amazon.science/publications/musiccontainernet-learning-representations-of-musical-artists-using-aggregation-based-networks>) | Publication | Official page, OpenAlex |
 | 2026 | [Multimodal road closure mapping via cross-modal graph attention](<https://www.amazon.science/publications/multimodal-road-closure-mapping-via-cross-modal-graph-attention>) | Publication | Official page |
 | 2026 | [Multi-token completion for text anonymization](<https://www.amazon.science/publications/multi-token-completion-for-text-anonymization>) | Publication | Official page, OpenAlex |
 | 2026 | [Multi-scale model compression via nested matrix learning](<https://www.amazon.science/publications/multi-scale-model-compression-via-nested-matrix-learning>) | Publication | Official page |
@@ -1389,7 +1396,7 @@
 | 2026 | [Large lemma miners\: Can LLMs do induction proofs for hardware?](<https://www.amazon.science/publications/large-lemma-miners-can-llms-do-induction-proofs-for-hardware>) | Publication | OpenAlex, Official page |
 | 2026 | [LRBENCH and Judge-R1\: Principled evaluation and training of LLM-based judges for long-context reasoning](<https://www.amazon.science/publications/lrbench-and-judge-r1-principled-evaluation-and-training-of-llm-based-judges-for-long-context-reasoning>) | Publication | Official page, OpenAlex |
 | 2026 | [LLMDP-U\: Compiling LLM reasoning into persistent time-series anomaly detectors](<https://www.amazon.science/publications/llmdp-u-compiling-llm-reasoning-into-persistent-time-series-anomaly-detectors>) | Publication | Official page, OpenAlex |
-| 2026 | [LLM-based playlist curation\: A music reasoning approach at scale](<https://www.amazon.science/publications/llm-based-playlist-curation-a-music-reasoning-approach-at-scale>) | Publication | Official page |
+| 2026 | [LLM-based playlist curation\: A music reasoning approach at scale](<https://www.amazon.science/publications/llm-based-playlist-curation-a-music-reasoning-approach-at-scale>) | Publication | Official page, OpenAlex |
 | 2026 | [LLM-assisted diagnostics for simulation–reality discrepancies in manufacturing systems](<https://www.amazon.science/publications/llm-assisted-diagnostics-for-simulation-reality-discrepancies-in-manufacturing-systems>) | Publication | Official page |
 | 2026 | [LFPformer\: Geometry-aware self-supervised electrophysiology representation learning](<https://www.amazon.science/publications/lfpformer-geometry-aware-self-supervised-electrophysiology-representation-learning>) | Publication | Official page |
 | 2026 | [LACE\: Lattice attention for cross-thread exploration](<https://www.amazon.science/publications/lace-lattice-attention-for-cross-thread-exploration>) | Publication | Official page |

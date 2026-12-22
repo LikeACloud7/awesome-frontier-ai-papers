@@ -1,14 +1,15 @@
 # xAI Papers
 
 - Region: `US`
-- Papers: `38`
-- Latest: `2026-12-09`
+- Papers: `39`
+- Latest: `2026-12-21`
 - [Back to README](../../README.md#xai)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑21 | [CloudOpsBench\: Evaluating AI Agents on Real-World Cloud Operations Tasks](<https://arxiv.org/abs/2612.35297v1>) | Paper | Verified affiliation |
 | 2026‑12‑09 | [A Protocol-Based XAI Framework for 5G Intrusion Detection](<https://arxiv.org/abs/2612.15844v1>) | Paper | Verified affiliation |
 | 2026‑10‑27 | [White House Accord on Super Intelligence\: Joint Commitment on Frontier Responsibilities](<https://doi.org/10.70777/si.v3i4.18908>) | Article | OpenAlex |
 | 2026‑06‑04 | [SJD++\: Improved Speculative Jacobi Decoding for Training-Free Acceleration of Discrete Auto-Regressive Text-to-Image Generation](<https://doi.org/10.1109/tpami.2026.3700227>) | Article | OpenAlex |

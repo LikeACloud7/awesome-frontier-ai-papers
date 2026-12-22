@@ -1,8 +1,8 @@
 # Microsoft Papers
 
 - Region: `US`
-- Papers: `4725`
-- Latest: `2026-12-18`
+- Papers: `4730`
+- Latest: `2026-12-21`
 - [Back to README](../../README.md#microsoft)
 
 ## No date
@@ -331,7 +331,12 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑21 | [Machine Learning Interatomic Potentials for Accurate, Large-Scale Simulations of Materials](<https://doi.org/10.1021/acs.chemrev.6c00401>) | Review | OpenAlex |
+| 2026‑12‑19 | [From Causal Fragility to Causal Resilience\: Enhancing Jailbreak Transferability](<https://arxiv.org/abs/2612.32216>) | Preprint | OpenAlex |
+| 2026‑12‑18 | [SOLO\: Self-Supervised On-Policy RL from Offline Agent Interactions](<https://www.microsoft.com/en-us/research/publication/solo-self-supervised-on-policy-rl-from-offline-agent-interactions/>) | Publication | Official page, OpenAlex |
 | 2026‑12‑18 | [A multi-temporal RGB satellite dataset for archaeological looting detection in Afghanistan and cross-geography monitoring](<https://www.microsoft.com/en-us/research/publication/a-multi-temporal-rgb-satellite-dataset-for-archaeological-looting-detection-in-afghanistan-and-cross-geography-monitoring/>) | Publication | Official page, OpenAlex |
+| 2026‑12‑18 | [Spatial Intelligence\: Foundations, Architectures, Methodologies, Applications and Challenges](<https://arxiv.org/abs/2612.31362>) | Preprint | OpenAlex |
+| 2026‑12‑18 | [Sample the Order, Not the Token\: Test-Time Scaling for Masked Diffusion Language Models](<https://arxiv.org/abs/2612.30508>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [Etak\: General Embodied Navigation with Evolving Associative Memory and Agentic Harness](<https://arxiv.org/abs/2612.30218>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [DiffBench\: How Well Do MLLMs Understand Visual Differences?](<https://arxiv.org/abs/2612.30043>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [Bridges to Support\: Understanding Practical Opportunities and Boundaries for AI during Mental Health Crisis](<https://arxiv.org/abs/2612.30217>) | Preprint | OpenAlex |
@@ -346,8 +351,8 @@
 | 2026‑12‑16 | [EviLoom\: Query-Time Evidence Weaving from Multimodal Memory](<https://arxiv.org/abs/2612.26268>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [ACES\: Specializing Query Engines with AI Agents under Assumption Contracts](<https://arxiv.org/abs/2612.26905>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [RetroInferV2\: A Faster and More Accurate Sparse Attention Engine via Second-Order Estimation and GPU-Centric Fused Execution](<https://arxiv.org/abs/2612.25912v1>) | Paper | Verified affiliation |
+| 2026‑12‑15 | [Lean Mean Tracing Machines\: Continuous Validation of the Confidential Consortium Framework](<https://www.microsoft.com/en-us/research/publication/lean-mean-tracing-machines-continuous-validation-of-the-confidential-consortium-framework/>) | Publication | OpenAlex, Official page |
 | 2026‑12‑15 | [Learning Latent Specifications from Structural Peers](<https://arxiv.org/abs/2612.25449>) | Preprint | OpenAlex |
-| 2026‑12‑15 | [Lean Mean Tracing Machines\: Continuous Validation of the Confidential Consortium Framework](<https://arxiv.org/abs/2612.24719>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Knowing Where to Go\: Generalizing Mobile Manipulation to Unseen Environments from a Single Video](<https://arxiv.org/abs/2612.24470>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Hindsight Process Reward Modeling for Reinforcement Learning of Multi-turn LLM Agents](<https://arxiv.org/abs/2612.25436>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Graphene Aqueous Chemimemristor for Robust Electrochemical Reservoir Computing](<https://doi.org/10.1002/adfm.80246>) | Article | OpenAlex |
@@ -444,10 +449,10 @@
 | 2026‑12‑02 | [Hyenas\: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents](<https://www.microsoft.com/en-us/research/publication/hyenas-scalable-repository-wide-vulnerability-discovery-with-coordinated-agents/>) | Publication | OpenAlex, Official page |
 | 2026‑12‑02 | [Good Papers\: Telling Which Research Papers Are Worth Reading](<https://www.microsoft.com/en-us/research/publication/good-papers-telling-which-research-papers-are-worth-reading/>) | Publication | OpenAlex, Official page |
 | 2026‑12‑02 | [Axolotl\: Generation of Area Forecast Discussions From AI Weather Models](<https://arxiv.org/abs/2612.03043>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [Artificial intelligence and the future of public opinion research](<https://doi.org/10.1038/s41586-026-11396-5>) | Article | OpenAlex |
 | 2026‑12‑02 | [dfArena\: An Empirical Study of Coding Agent Behavior in DataFrame Programming](<https://arxiv.org/abs/2612.04701>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Rewind-HNSW\: Memory-Efficient Rewindable HNSW](<https://arxiv.org/abs/2612.03064>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Defect Severity Prediction Across Heterogeneous Projects](<https://doi.org/10.21203/rs.3.rs-11345973/v1>) | Preprint | OpenAlex |
-| 2026‑12‑02 | [Artificial intelligence and the future of public opinion research](<https://doi.org/10.1038/s41586-026-11396-5>) | Article | OpenAlex |
 | 2026‑12‑01 | [Freehand\: The Bitter Lesson Comes to Agent Harnesses](<https://www.microsoft.com/en-us/research/publication/freehand-the-bitter-lesson-comes-to-agent-harnesses/>) | Publication | Hugging Face, OpenAlex, Official page |
 | 2026‑12‑01 | [Using LLMs for market research](<https://doi.org/10.1007/s11129-026-09317-x>) | Article | OpenAlex |
 | 2026‑12‑01 | [ReasonGen-R1\: CoT for Autoregressive Image generation models through SFT and RL](<http://arxiv.org/abs/2505.24875>) | Article | OpenAlex |
