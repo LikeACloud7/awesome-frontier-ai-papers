@@ -1,8 +1,8 @@
 # StepFun Papers
 
 - Region: `China`
-- Papers: `199`
-- Latest: `2026-12-03`
+- Papers: `201`
+- Latest: `2026-12-21`
 - [Back to README](../../README.md#stepfun)
 
 ## No date
@@ -17,6 +17,8 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑21 | [WorldState\: Scalable Implicit Memory for Interactive Video World Models](<https://arxiv.org/abs/2612.34122>) | Preprint | OpenAlex |
+| 2026‑12‑21 | [Watermarking Values, Not Tokens\: Distribution-Free Verification for LLM Time-Series Forecasts](<https://arxiv.org/abs/2612.34075>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [PRProducer\: Automated Video Creation with a Human-Like Creative Workflow](<https://arxiv.org/abs/2612.05608>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [Sleep-Time Training\: From Deployment Experience to Persistent Agent Improvement](<https://arxiv.org/abs/2611.39784>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [AutoAlphaBench\: Can an Agent Find Alpha that Survives the Future?](<https://arxiv.org/abs/2611.37610v1>) | Paper | Verified affiliation, OpenAlex |

@@ -1,8 +1,8 @@
 # Meta/FAIR Papers
 
 - Region: `US`
-- Papers: `2058`
-- Latest: `2026-12-18`
+- Papers: `2066`
+- Latest: `2026-12-21`
 - [Back to README](../../README.md#metafair)
 
 ## No date
@@ -46,6 +46,12 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑21 | [Machine Learning Interatomic Potentials for Accurate, Large-Scale Simulations of Materials](<https://doi.org/10.1021/acs.chemrev.6c00401>) | Review | OpenAlex |
+| 2026‑12‑21 | [Universal Brain Model\: scaling a single architecture across recording devices](<https://arxiv.org/abs/2612.34411>) | Preprint | OpenAlex |
+| 2026‑12‑21 | [Preference Optimization for LLM-Native Music Recommendation](<https://arxiv.org/abs/2612.34227>) | Preprint | OpenAlex |
+| 2026‑12‑21 | [PILOT\: Parallel Domain Critics for Efficient Online Multitask Reinforcement Learning across Robots](<https://arxiv.org/abs/2612.34892>) | Preprint | OpenAlex |
+| 2026‑12‑21 | [MARGENT\: Measuring the Marginal Value of Delegation in Agentic Systems](<https://arxiv.org/abs/2612.33775>) | Preprint | OpenAlex |
+| 2026‑12‑20 | [Change Impact Analysis for Machine Learning Models at Scale](<https://arxiv.org/abs/2612.33523>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [Curse of Corpus\: Do Models Reason Beyond Counting and Composition?](<https://ai.meta.com/research/publications/curse-of-corpus-do-models-reason-beyond-counting-and-composition/>) | Publication | Official page |
 | 2026‑12‑18 | [C4RT\: Complete 4D Reconstruction and Tracking, No Surface Left Behind](<https://arxiv.org/abs/2612.29812>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [MEO-WM\: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](<https://arxiv.org/abs/2612.29441>) | Preprint | OpenAlex |
@@ -54,6 +60,7 @@
 | 2026‑12‑16 | [Cameras Inside My Heads\: In-Head Ray Encoding for Video Diffusion Transformers](<https://arxiv.org/abs/2612.26568>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Reconstruct to Recognize\: Geometric Pretraining as a Foundation for Visual Disambiguation](<https://arxiv.org/abs/2612.25124>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Generative Contextual Ranking\: Request-Level Global Optimization of Recommendation Slates](<https://arxiv.org/abs/2612.25623>) | Preprint | OpenAlex |
+| 2026‑12‑15 | [CoGCo\: Codec Guided Training-free Video-LLM Token Compressor](<https://arxiv.org/abs/2612.32460>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Thanks for Failing\: Better Test-Time Search from Wrong Attempts](<https://arxiv.org/abs/2612.21487>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Surround\: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning](<https://arxiv.org/abs/2612.22924>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [CHASER\: Consistent Human-Anchored Metric Reconstruction of People, Scene and Camera with Motion Priors](<https://arxiv.org/abs/2612.23448>) | Preprint | OpenAlex |
@@ -83,6 +90,7 @@
 | 2026‑11‑30 | [No Reset\: Evaluating and Training Persistent Agents on Task Sequences](<https://arxiv.org/abs/2611.41417>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [When Context Changes the Reading\: Causal Audits of Document Transcription](<https://arxiv.org/abs/2612.00531>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Tabula Rasa\: Monte Carlo estimation of unit-variance noise with controlled spatio-temporal correlation](<https://arxiv.org/abs/2610.11653>) | Conference paper | OpenAlex |
+| 2026‑11‑30 | [Quantization Everywhere with Rotated Fourier Surrogate](<https://arxiv.org/abs/2612.00568v2>) | Paper | Verified affiliation |
 | 2026‑11‑27 | [Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics](<https://arxiv.org/abs/2611.37579>) | Preprint | OpenAlex |
 | 2026‑11‑26 | [MemRSI\: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](<https://arxiv.org/abs/2611.36706>) | Preprint | OpenAlex |
 | 2026‑11‑25 | [RBioBench\: an execution-based benchmark for biomedical R code generation](<https://arxiv.org/abs/2612.02482>) | Preprint | OpenAlex |

@@ -1,14 +1,18 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1223`
-- Latest: `2026-12-18`
+- Papers: `1227`
+- Latest: `2026-12-22`
 - [Back to README](../../README.md#baidu)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑22 | [Moran-Guided Pyramid Spatio-Temporal Graph Network for Multilevel Virtual Activity Forecasting on Web Map](<https://arxiv.org/abs/2612.36061>) | Preprint | OpenAlex |
+| 2026‑12‑21 | [BlackHoleMerge\: Content-Adaptive Visual Token Compression from Within Document Parsing VLMs](<https://arxiv.org/abs/2612.33950>) | Preprint | OpenAlex |
+| 2026‑12‑20 | [OmegaLoop\: Towards Scalable Deep Looping in Language Models](<https://huggingface.co/papers/2612.35519>) | Preprint | Official page, OpenAlex |
+| 2026‑12‑20 | [Intent-Aware Selective Correction for Frozen Vision-Language-Action Policies](<https://arxiv.org/abs/2612.32977>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [MiaodaBench\: Benchmarking End-to-End Application Construction](<https://huggingface.co/papers/2612.32326>) | Preprint | Official page, OpenAlex |
 | 2026‑12‑18 | [Spec-MK\: Fusing the Draft and Target Models of Speculative Decoding in One Persistent MegaKernel](<https://arxiv.org/abs/2612.30452>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [Self-Induced Rectifying for Test-Time Visual Adaptation](<https://arxiv.org/abs/2612.30225>) | Preprint | OpenAlex |
@@ -37,8 +41,8 @@
 | 2026‑12‑06 | [Janus-Talker\: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis](<https://arxiv.org/abs/2612.09697>) | Preprint | OpenAlex |
 | 2026‑12‑06 | [CatchAnything\: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking](<https://arxiv.org/abs/2612.09833>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [Equal Predictive Information, Unequal Context Utilization\: Evidence Structure in Long-Context Language Models](<https://arxiv.org/abs/2612.07339>) | Preprint | OpenAlex |
-| 2026‑12‑03 | [Bit-Aware Scaling Laws for Memory-Bounded Dense Retrieval](<https://arxiv.org/abs/2612.05551>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [CARE-VLA\: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning](<https://arxiv.org/abs/2612.05148>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [Bit-Aware Scaling Laws for Memory-Bounded Dense Retrieval](<https://arxiv.org/abs/2612.05551>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [PaddleOCR-VL-1\.8\: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing](<https://arxiv.org/abs/2612.04209>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [AutoModelX\: Long-Horizon AutoResearch for Industrial Machine Learning](<https://arxiv.org/abs/2612.03221>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [MSPGL\: multi-stage pyramid graph learning for point-level browsing target identification in virtual trajectories](<https://doi.org/10.1080/10095020.2026.2758470>) | Article | OpenAlex |

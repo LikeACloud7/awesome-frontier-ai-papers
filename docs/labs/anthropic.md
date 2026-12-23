@@ -1,8 +1,8 @@
 # Anthropic Papers
 
 - Region: `US`
-- Papers: `428`
-- Latest: `2026-12-18`
+- Papers: `429`
+- Latest: `2026-12-21`
 - [Back to README](../../README.md#anthropic)
 
 ## No date
@@ -33,6 +33,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑21 | [Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL](<https://arxiv.org/abs/2612.33811>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [Scaling agentic discovery reveals anomalous biological phenomena](<https://doi.org/10.64898/2026.12.17.774882>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [SIEVE\: Scalable Interpretability &amp; EValuation Engine](<https://arxiv.org/abs/2612.24307>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [What Do Daily AI Users Want? Wider Use and Human Control in Anthropic's Global Interviews](<https://arxiv.org/abs/2612.22732v1>) | Paper | Verified affiliation |

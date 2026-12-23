@@ -1,8 +1,8 @@
 # ByteDance/Seed Papers
 
 - Region: `China`
-- Papers: `2048`
-- Latest: `2026-12-18`
+- Papers: `2054`
+- Latest: `2026-12-21`
 - [Back to README](../../README.md#bytedanceseed)
 
 ## No date
@@ -17,6 +17,12 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑21 | [HoltSeer\: Exponential Smoothing for Robust Cache-then-Forecast in Highly Accelerated Diffusion Sampling](<https://arxiv.org/abs/2612.34558v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑12‑21 | [View4D\: Synchronized Multi-View Video Generation in the Open World](<https://arxiv.org/abs/2612.35197>) | Preprint | OpenAlex |
+| 2026‑12‑20 | [Videopus\: Parallel Multimodal Evidence Seeking for Long-Horizon Video Understanding](<https://arxiv.org/abs/2612.33620>) | Preprint | OpenAlex |
+| 2026‑12‑20 | [RackRelay\: Dynamic, High-Density Multi-LLM Serving on Rack-Scale GPUs](<https://arxiv.org/abs/2612.32713>) | Preprint | OpenAlex |
+| 2026‑12‑20 | [HALO\: Hybrid Attention-Linear Block Diffusion Language Models](<https://arxiv.org/abs/2612.33231>) | Preprint | OpenAlex |
+| 2026‑12‑20 | [Generative Co-Evolution\: Rethinking Weakly-Supervised Video Highlight Detection in the MLLM Era](<https://arxiv.org/abs/2612.33287>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [TraceConf\: Visually Traceable and Calibrated Confidence in Multimodal Large Language Models](<https://arxiv.org/abs/2612.30194>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [C-Bench\: State-Conditional Rubric Compliance for Agent Trajectory Auditing](<https://arxiv.org/abs/2612.25888>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [Web-VLA\: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](<https://arxiv.org/abs/2612.25745>) | Preprint | OpenAlex |
@@ -1390,6 +1396,7 @@
 | 2025‑01‑01 | [PaSa\: An LLM Agent for Comprehensive Academic Paper Search](<https://seed.bytedance.com/en/research/pasa-an-llm-agent-for-comprehensive-academic-paper-search>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [SuperGPQA\: Scaling LLM Evaluation across 285 Graduate Disciplines](<https://seed.bytedance.com/en/research/supergpqa-scaling-llm-evaluation-across-285-graduate-disciplines>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [OmniSVG\: A Unified Scalable Vector Graphics Generation Model](<https://huggingface.co/papers/2504.06263>) | Technical report | Official page, OpenAlex |
+| 2025‑01‑01 | [MoonCast\: High-Quality Zero-Shot Podcast Generation](<https://doi.org/10.52202/085713-0220>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [A survey of multilingual large language models](<https://doi.org/10.1016/j.patter.2024.101118>) | Article | OpenAlex |
 | 2025‑01‑01 | [Multi-SWE-bench\: A Multilingual Benchmark for Issue Resolving](<https://seed.bytedance.com/en/research/multi-swe-bench-a-multilingual-benchmark-for-issue-resolving>) | Publication | Official page, OpenAlex |
 | 2025‑01‑01 | [Recitation over Reasoning\: How Cutting-Edge Language Models Can Fail on Elementary School-Level Reasoning Problems?](<https://seed.bytedance.com/en/research/recitation-over-reasoning-how-cutting-edge-language-models-can-fail-on-elementary-school-level-reasoning-problems>) | Publication | Official page, OpenAlex |
@@ -1417,7 +1424,6 @@
 | 2025‑01‑01 | [SensorLM\: Learning the Language of Wearable Sensors](<http://arxiv.org/abs/2506.09108>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [Q-Insight\: Understanding Image Quality via Visual Reinforcement Learning](<http://arxiv.org/abs/2503.22679>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [PartCrafter\: Structured 3D Mesh Generation via Compositional Latent Diffusion Transformers](<http://arxiv.org/abs/2506.05573>) | Conference paper | OpenAlex |
-| 2025‑01‑01 | [MoonCast\: High-Quality Zero-Shot Podcast Generation](<https://doi.org/10.52202/085713-0220>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [SoRFT\: Issue Resolving with Subtask-oriented Reinforced Fine-Tuning](<https://doi.org/10.18653/v1/2025.acl-long.559>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [SAM-R1\: Leveraging SAM for Reward Feedback in Multimodal Segmentation via Reinforcement Learning](<http://arxiv.org/abs/2505.22596>) | Conference paper | OpenAlex |
 | 2025‑01‑01 | [Complete Chess Games Enable LLM Become A Chess Master](<https://doi.org/10.18653/v1/2025.naacl-short.1>) | Conference paper | OpenAlex |

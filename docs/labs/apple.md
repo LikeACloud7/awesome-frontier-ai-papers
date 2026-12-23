@@ -1,14 +1,15 @@
 # Apple Papers
 
 - Region: `US`
-- Papers: `1634`
-- Latest: `2026-12-18`
+- Papers: `1635`
+- Latest: `2026-12-21`
 - [Back to README](../../README.md#apple)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑21 | [Formal Theorem Proving with Lean World Models](<https://arxiv.org/abs/2612.34760>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [Strategy Discovery, APE-Systems and Provable Separation from Planless LLMs](<https://arxiv.org/abs/2612.30682>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation](<https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding>) | Publication | Official page |
 | 2026‑12‑17 | [TriAD\: A Tri-Mode Autoregressive-Diffusion Language Model](<https://arxiv.org/abs/2612.29567>) | Preprint | OpenAlex |
@@ -170,7 +171,7 @@
 | 2026‑09‑03 | [B2B Customer Conversion Prediction\: A Document Representation, Graph Theory, and CatBoost Driven Methodology](<https://arxiv.org/abs/2609.03239>) | Preprint | OpenAlex |
 | 2026‑09‑02 | [REFACTOR-VLA\: Unsupervised Library Learning of Typed Motor Programs](<https://machinelearning.apple.com/research/refactor-vla-motor-programs>) | Publication | Official page |
 | 2026‑09‑02 | [DiscoSign\: Discourse-Aware Text to Sign Language Gloss Translation](<https://machinelearning.apple.com/research/discosign-gloss-translation>) | Publication | Official page, OpenAlex |
-| 2026‑09‑01 | [It Takes Two to Match\: Co-Evolving Generative Retriever with Reinforcement Learning](<https://arxiv.org/abs/2609.00638>) | Preprint | OpenAlex |
+| 2026‑09‑01 | [It Takes Two to Match\: Co-Evolving Generative Retriever with Reinforcement Learning](<https://machinelearning.apple.com/research/co-evolving-generative-retriever>) | Publication | OpenAlex, Official page |
 | 2026‑09‑01 | [Pre-Decision Personality Grounding Improves the Robustness of LLM NPCs Against Adversarial Prompts](<https://doi.org/10.1109/ictiia70925.2026.11717422>) | Conference paper | OpenAlex |
 | 2026‑09‑01 | [NeuSight\: Predicting the Performance of Future AI on Emerging GPUs](<https://doi.org/10.1109/mm.2026.3704835>) | Article | OpenAlex |
 | 2026‑09‑01 | [Adopting Large Language Model Agents in Software Testing\: A User-Centered Framework](<https://doi.org/10.1109/ms.2026.3696850>) | Article | OpenAlex |

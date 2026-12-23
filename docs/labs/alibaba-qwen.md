@@ -1,8 +1,8 @@
 # Alibaba/Qwen Papers
 
 - Region: `China`
-- Papers: `4351`
-- Latest: `2026-12-21`
+- Papers: `4361`
+- Latest: `2026-12-22`
 - [Back to README](../../README.md#alibabaqwen)
 
 ## No date
@@ -21,7 +21,17 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
-| 2026‑12‑21 | [HoltSeer\: Exponential Smoothing for Robust Cache-then-Forecast in Highly Accelerated Diffusion Sampling](<https://arxiv.org/abs/2612.34558v1>) | Paper | Verified affiliation |
+| 2026‑12‑22 | [Sound Follows Contact\: Streaming Audio-Visual Generation with Contact-Aware State Grounding](<https://arxiv.org/abs/2612.36346>) | Preprint | OpenAlex |
+| 2026‑12‑22 | [How Cut Layers and Protocols Shape the Generalization of Split Learning](<https://arxiv.org/abs/2612.36372>) | Preprint | OpenAlex |
+| 2026‑12‑22 | [BridgeSQL\: Bridging the Synthesis-Execution Gap in Text-to-SQL with Execution-Grounded Data Curation](<https://arxiv.org/abs/2612.36467>) | Preprint | OpenAlex |
+| 2026‑12‑21 | [HoltSeer\: Exponential Smoothing for Robust Cache-then-Forecast in Highly Accelerated Diffusion Sampling](<https://arxiv.org/abs/2612.34558v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑12‑21 | [Where Safety Lives in Joint Attention\: Localizing and Suppressing Unsafe Content in Multimodal Diffusion Transformers](<https://arxiv.org/abs/2612.34704>) | Preprint | OpenAlex |
+| 2026‑12‑21 | [VAR\: Mining Visual Anchors from Vision Encoders for Entity Retrieval in Knowledge-Based Visual Question Answering](<https://arxiv.org/abs/2612.34757>) | Preprint | OpenAlex |
+| 2026‑12‑21 | [Same Cap, Twice the Tokens\: When Published Tables Can and Cannot Certify Cost-Matched Rankings](<https://arxiv.org/abs/2612.34992>) | Preprint | OpenAlex |
+| 2026‑12‑21 | [Omni-CoWork\: From Collaborative Audio-Visual Discussions to Workspace Edits](<https://arxiv.org/abs/2612.33997>) | Preprint | OpenAlex |
+| 2026‑12‑21 | [CSForge\: Towards Autonomous Construction of Verifiable Environments for Computer Science Research Agents](<https://arxiv.org/abs/2612.35575>) | Preprint | OpenAlex |
+| 2026‑12‑21 | [Action Error Is Not Consequence\: Closed-Loop Memory Allocation for Vision-Language-Action Policies](<https://arxiv.org/abs/2612.35054>) | Preprint | OpenAlex |
+| 2026‑12‑20 | [FrontierAnimation\: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks](<https://arxiv.org/abs/2612.33372>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [One Lesion, Many Views\: Disentangled Vision-Language Pretraining for Multi-Dimensional Lesion Understanding](<https://arxiv.org/abs/2612.30409>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [MemRetain\: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay](<https://arxiv.org/abs/2612.30181>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [KKT-DPO\: Direct Preference Optimization with Optimality-Derived Per-Prompt $β$](<https://arxiv.org/abs/2612.30260>) | Preprint | OpenAlex |

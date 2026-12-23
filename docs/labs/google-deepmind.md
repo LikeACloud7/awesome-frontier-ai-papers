@@ -1,8 +1,8 @@
 # Google/DeepMind Papers
 
 - Region: `US`
-- Papers: `6165`
-- Latest: `2026-12-20`
+- Papers: `6175`
+- Latest: `2026-12-22`
 - [Back to README](../../README.md#googledeepmind)
 
 ## No date
@@ -15,7 +15,17 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑22 | [Identification of anonymous authors from a single text by language models](<https://doi.org/10.21203/rs.3.rs-12077971/v1>) | Preprint | OpenAlex |
+| 2026‑12‑21 | [DMap\: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction](<https://arxiv.org/abs/2612.35478>) | Preprint | OpenAlex |
+| 2026‑12‑21 | [Learning Self-Supervised Multimodal Health Time Series Representations by Selecting from a Library of Shared Dynamical Systems](<https://arxiv.org/abs/2612.35302>) | Preprint | OpenAlex |
+| 2026‑12‑21 | [Generative Auto Encoders via Picard Iterated Wasserstein Gradient Flows](<https://arxiv.org/abs/2612.35692>) | Preprint | OpenAlex |
+| 2026‑12‑21 | [GenDynA\: Generating 4D Surface Dynamics for Static Avatars from Video Diffusion Priors](<https://arxiv.org/abs/2612.35497>) | Preprint | OpenAlex |
+| 2026‑12‑21 | [Convex Information-Theoretic Formulation for Source-Free Multiple-Source Domain Adaptation](<https://arxiv.org/abs/2612.35825>) | Preprint | OpenAlex |
+| 2026‑12‑21 | [Continual Learning from a Year of News\: How Data Exposure Shapes Fact Acquisition and Forgetting in LLMs](<https://arxiv.org/abs/2612.34737>) | Preprint | OpenAlex |
+| 2026‑12‑20 | [On-Demand Feed-Forward 4D Gaussian Splatting](<https://arxiv.org/abs/2612.32778>) | Preprint | OpenAlex |
+| 2026‑12‑20 | [How Much Is Inferred? Measuring Lexically-Grounded Inferential Distance in Datasets and Models](<https://arxiv.org/abs/2612.33079>) | Preprint | OpenAlex |
 | 2026‑12‑20 | [AGENTIC OPTICAL CHEMICAL STRUCTURE RECOGNITION WITH RECOGNIZER-CONSENSUS GUARDRAILS FOR HEAVILY DEGRADED DEPICTIONS](<https://doi.org/10.26434/chemrxiv.15014514/v1>) | Preprint | OpenAlex |
+| 2026‑12‑19 | [The beta window, betatone filters, and FIR auditory filterbanks](<https://arxiv.org/abs/2612.32453>) | Preprint | OpenAlex |
 | 2026‑12‑19 | [MapFlâneur\: Non-Visual Maps for Mental Spatial Modelling and Free Exploration](<https://arxiv.org/abs/2612.32368>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [Gemini Helium Model Card](<https://deepmind.google/models/model-cards/gemini-helium/>) | Model card | Official page |
 | 2026‑12‑18 | [Tracing Compositional Instability\: Temporal Dynamics of Attribute-Object Correspondence in Diffusion Transformers](<https://arxiv.org/abs/2612.31664>) | Preprint | OpenAlex |
@@ -44,8 +54,8 @@
 | 2026‑12‑14 | [The Metacognitive Anatomy of Multi-Turn Failures in LLMs](<https://arxiv.org/abs/2612.22939>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Global Fidelity Hides Queue Churn\: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review](<https://arxiv.org/abs/2612.23208>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists](<https://arxiv.org/abs/2612.22663>) | Preprint | OpenAlex |
-| 2026‑12‑13 | [Evaluating AI Agents on Open-Ended Computer Architecture Design](<https://arxiv.org/abs/2612.21142>) | Preprint | OpenAlex |
 | 2026‑12‑13 | [A PTAS for the Minimum Sum of Radii Problem](<https://arxiv.org/abs/2612.20647>) | Preprint | OpenAlex |
+| 2026‑12‑13 | [ArchEval v1\: Evaluating AI Agents on Open-Ended Computer Architecture Design](<https://arxiv.org/abs/2612.21142>) | Preprint | OpenAlex |
 | 2026‑12‑12 | [Mind and Moral Status Attribution in Large Language Models](<https://arxiv.org/abs/2612.19509>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [Structure-based prediction of kinase signalling across evolution](<https://doi.org/10.64898/2026.12.10.772706>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [When to Trust a Signal\: Optimal Stopping Beyond Secretaries](<https://arxiv.org/abs/2612.18137>) | Preprint | OpenAlex |
