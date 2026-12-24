@@ -1,7 +1,7 @@
 # Google/DeepMind Papers
 
 - Region: `US`
-- Papers: `6175`
+- Papers: `6176`
 - Latest: `2026-12-22`
 - [Back to README](../../README.md#googledeepmind)
 
@@ -25,6 +25,7 @@
 | 2026‑12‑20 | [On-Demand Feed-Forward 4D Gaussian Splatting](<https://arxiv.org/abs/2612.32778>) | Preprint | OpenAlex |
 | 2026‑12‑20 | [How Much Is Inferred? Measuring Lexically-Grounded Inferential Distance in Datasets and Models](<https://arxiv.org/abs/2612.33079>) | Preprint | OpenAlex |
 | 2026‑12‑20 | [AGENTIC OPTICAL CHEMICAL STRUCTURE RECOGNITION WITH RECOGNIZER-CONSENSUS GUARDRAILS FOR HEAVILY DEGRADED DEPICTIONS](<https://doi.org/10.26434/chemrxiv.15014514/v1>) | Preprint | OpenAlex |
+| 2026‑12‑20 | [Varia\: Multi-Dimensional and Pass-Targeted Differential Testing of Machine Learning Compilers](<https://arxiv.org/abs/2612.32772v1>) | Paper | Verified affiliation |
 | 2026‑12‑19 | [The beta window, betatone filters, and FIR auditory filterbanks](<https://arxiv.org/abs/2612.32453>) | Preprint | OpenAlex |
 | 2026‑12‑19 | [MapFlâneur\: Non-Visual Maps for Mental Spatial Modelling and Free Exploration](<https://arxiv.org/abs/2612.32368>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [Gemini Helium Model Card](<https://deepmind.google/models/model-cards/gemini-helium/>) | Model card | Official page |
@@ -295,7 +296,6 @@
 | 2026‑11‑04 | [Systolic Linear Attention\: Co-Designing Tile-Grouped Gated Delta Attention for TPUs](<https://arxiv.org/abs/2611.06828v1>) | Paper | Verified affiliation |
 | 2026‑11‑03 | [GRAIL 2026\: Workshop on Generative, Retrieval-augmented, and Agentic Intelligence for Personalization](<https://doi.org/10.1145/3799682.3839287>) | Conference paper | OpenAlex |
 | 2026‑11‑03 | [Towards Multi-Method Evaluation of AI in Health\: Integrating Benchmarks, Autoraters, and Expert Evaluation](<https://arxiv.org/abs/2611.05127>) | Preprint | OpenAlex |
-| 2026‑11‑03 | [Reliability Stress Testing of RAG Retrieval under Query-Relevant Corpus Poisoning](<https://arxiv.org/abs/2611.04264>) | Preprint | OpenAlex |
 | 2026‑11‑03 | [REACH-AI 2026\: Community-Informed Evaluation and Benchmarking of Culturally Competent Generative AI](<https://doi.org/10.1145/3799682.3839293>) | Conference paper | OpenAlex |
 | 2026‑11‑03 | [Learning vs\. Optimizing Players in Budgeted Games](<https://arxiv.org/abs/2611.05580>) | Preprint | OpenAlex |
 | 2026‑11‑03 | [Factorized MLLM Embeddings for Composed Image Retrieval](<https://arxiv.org/abs/2611.05193>) | Preprint | OpenAlex |
@@ -1885,6 +1885,7 @@
 | 2026 | [Rethinking Context-Enriched Time-Series Forecasting Evaluation](<https://research.google/pubs/rethinking-context-enriched-time-series-forecasting-evaluation/>) | Publication | Official page |
 | 2026 | [Responsible Health AI\: Psychometric Validation of a Novel Health Information Quality Assessment Tool for GenAI](<https://research.google/pubs/responsible-health-ai-psychometric-validation-of-a-novel-health-information-quality-assessment-tool-for-genai/>) | Publication | Official page |
 | 2026 | [ResidencyRL\: Reinforcement Learning in Simulated Clinical Environments](<https://research.google/pubs/residencyrl-reinforcement-learning-in-simulated-clinical-environments/>) | Publication | OpenAlex, Official page |
+| 2026 | [Reliability Stress Testing of RAG Retrieval under Query-Relevant Corpus Poisoning](<https://research.google/pubs/reliability-stress-testing-of-rag-retrieval-under-query-relevant-corpus-poisoning/>) | Publication | OpenAlex, Official page |
 | 2026 | [Reinforcement Learning with Discrete Diffusion Policies for Combinatorial Action-Spaces](<https://research.google/pubs/reinforcement-learning-with-discrete-diffusion-policies-for-combinatorial-action-spaces/>) | Publication | Official page |
 | 2026 | [Redesigning the Dashboard\: Cultivating Trust over Gamification in AI Adoption](<https://research.google/pubs/redesigning-the-dashboard-cultivating-trust-over-gamification-in-ai-adoption/>) | Publication | OpenAlex, Official page |
 | 2026 | [Reasoning-Driven Synthetic Data Generation and Evaluation](<https://research.google/pubs/reasoning-driven-synthetic-data-generation-and-evaluation/>) | Publication | Official page |

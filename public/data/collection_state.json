@@ -1,5 +1,5 @@
 {
-  "next_lab": 11,
+  "next_lab": 12,
   "labs": {
     "OpenAI": {
       "last_attempt": "2026-12-13",
@@ -57,7 +57,7 @@
       "since": "2024-01-01"
     },
     "DeepSeek": {
-      "last_attempt": "2026-12-05",
+      "last_attempt": "2026-12-24",
       "status": "partial",
       "since": "2024-01-01"
     },

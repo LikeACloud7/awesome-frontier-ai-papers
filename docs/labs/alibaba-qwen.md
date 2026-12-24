@@ -1,8 +1,8 @@
 # Alibaba/Qwen Papers
 
 - Region: `China`
-- Papers: `4361`
-- Latest: `2026-12-22`
+- Papers: `4364`
+- Latest: `2026-12-23`
 - [Back to README](../../README.md#alibabaqwen)
 
 ## No date
@@ -21,6 +21,8 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑23 | [Agentic Sandboxes in the Wild\: Workloads, Resource Use, and Failures](<https://arxiv.org/abs/2612.38219v1>) | Paper | Verified affiliation |
+| 2026‑12‑22 | [Imagining\: Text-Only Training for Streaming Omni-Modal Interaction](<https://huggingface.co/papers/2612.38500>) | Preprint | Official page |
 | 2026‑12‑22 | [Sound Follows Contact\: Streaming Audio-Visual Generation with Contact-Aware State Grounding](<https://arxiv.org/abs/2612.36346>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [How Cut Layers and Protocols Shape the Generalization of Split Learning](<https://arxiv.org/abs/2612.36372>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [BridgeSQL\: Bridging the Synthesis-Execution Gap in Text-to-SQL with Execution-Grounded Data Curation](<https://arxiv.org/abs/2612.36467>) | Preprint | OpenAlex |
@@ -77,6 +79,7 @@
 | 2026‑12‑09 | [EpisodicBench\: Do Multimodal Embedding Models Really Understand Videos?](<https://arxiv.org/abs/2612.14662>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [Cross-Lingual Voice-Preservation Evaluation in Speech-to-Speech Translation](<https://arxiv.org/abs/2612.14337>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [ShadowSched\: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation](<https://arxiv.org/abs/2612.14428v1>) | Paper | OpenAlex, Verified affiliation |
+| 2026‑12‑09 | [Qwen-Audio-3\.1-Captioner Technical Report](<https://arxiv.org/abs/2612.14740v1>) | Paper | Verified affiliation |
 | 2026‑12‑08 | [Qwen-SVG\: Unified Vision-Language-Audio Generation via Pure Code Representation](<https://huggingface.co/papers/2612.15631>) | Preprint | Official page, Hugging Face |
 | 2026‑12‑08 | [WearAct\: Streaming, High-Quality and Interactive Video Virtual Try-On](<https://huggingface.co/papers/2612.13700>) | Paper | Hugging Face |
 | 2026‑12‑08 | [TWMI-Bench\: Benchmarking Active Visual Agents across Multiple Images](<https://arxiv.org/abs/2612.13699>) | Preprint | OpenAlex |

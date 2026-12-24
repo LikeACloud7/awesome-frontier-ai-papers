@@ -1,7 +1,7 @@
 # NVIDIA Papers
 
 - Region: `US`
-- Papers: `2501`
+- Papers: `2502`
 - Latest: `2026-12-22`
 - [Back to README](../../README.md#nvidia)
 
@@ -35,6 +35,7 @@
 | 2026‑12‑15 | [When Theory of Mind Becomes Bargaining Power\: Behavioral Profiles of LLM Negotiators](<https://arxiv.org/abs/2612.24649>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [LesionRG\: Quantitative-Aware, Lesion-Grounded 3D Vision-Language Modeling for PSMA PET/CT Report Generation](<https://arxiv.org/abs/2612.25596>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Count the Books, Not the Words\: Scaling Laws for Neural PDE Surrogates in Physics](<https://arxiv.org/abs/2612.25545>) | Preprint | OpenAlex |
+| 2026‑12‑15 | [VisualReasoningGym\: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images](<https://arxiv.org/abs/2612.24740v1>) | Paper | Verified affiliation |
 | 2026‑12‑14 | [Towards accurate extreme event likelihoods from diffusion model climate emulators](<https://arxiv.org/abs/2605.03802>) | Article | OpenAlex |
 | 2026‑12‑14 | [Streaming Parallax Imaging and Direct Ptychography for Tuning Defocused, Large-Step 4D-STEM Scans](<https://arxiv.org/abs/2612.22062>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [RSI-Audit\: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement](<https://arxiv.org/abs/2612.22670>) | Preprint | OpenAlex |
@@ -146,7 +147,7 @@
 | 2026‑12 | [Zone of Proximal Policy Optimization\: Teacher in Prompts, Not Gradients](<https://research.nvidia.com/publication/2026-12_zone-proximal-policy-optimization-teacher-prompts-not-gradients>) | Publication | Official page |
 | 2026‑12 | [Imitation Learning of Avoidance Modes for Efficient Multimodal Model Predictive Control](<https://research.nvidia.com/publication/2026-12_imitation-learning-avoidance-modes-efficient-multimodal-model-predictive>) | Publication | Official page |
 | 2026‑12 | [EdgeWise\: Bringing Long-Horizon Agents to the Edge via Selective Cloud Delegation](<https://research.nvidia.com/publication/2026-12_edgewise-bringing-long-horizon-agents-edge-selective-cloud-delegation>) | Publication | Official page |
-| 2026‑12 | [A Code-Agnostic Streaming AI Decoder for Real-Time Quantum Error Correction](<https://research.nvidia.com/publication/2026-12_code-agnostic-streaming-ai-decoder-real-time-quantum-error-correction>) | Publication | Official page, OpenAlex |
+| 2026‑12 | [A Code-Agnostic Streaming AI Decoder for Real-Time Quantum Error Correction](<https://research.nvidia.com/publication/2026-12_code-agnostic-streaming-ai-decoder-real-time-quantum-error-correction>) | Publication | Official page, OpenAlex, Verified affiliation |
 | 2026‑11‑30 | [JARVIS-Bench\: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](<https://www.microsoft.com/en-us/research/publication/jarvis-bench-benchmarking-personal-intelligence-agents-on-long-horizon-real-user-daily-traces/>) | Publication | OpenAlex, Official page |
 | 2026‑11‑30 | [RoboVerify\: A Self-Verification Framework for Agentic Robotics](<https://arxiv.org/abs/2611.40769>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [TracksTo4DGS\: Feed-Forward 4D Gaussian Splatting from Dense Tracks](<https://arxiv.org/abs/2612.00210>) | Preprint | OpenAlex |
@@ -324,7 +325,7 @@
 | 2026‑11 | [cuArms\: GPU-Accelerated Conflict-Based Planning for Multi-Arm Manipulation](<https://research.nvidia.com/publication/2026-11_cuarms-gpu-accelerated-conflict-based-planning-multi-arm-manipulation>) | Publication | Official page |
 | 2026‑11 | [TAMPAgent\: Agentic Belief-Space Planning for Mobile Manipulation](<https://research.nvidia.com/publication/2026-11_tampagent-agentic-belief-space-planning-mobile-manipulation>) | Publication | Official page, Verified affiliation |
 | 2026‑11 | [Human2Any\: Human-to-Robot Transfer via Constraint-Aware Compositional Planning](<https://research.nvidia.com/publication/2026-11_human2any-human-robot-transfer-constraint-aware-compositional-planning>) | Publication | Official page |
-| 2026‑11 | [FOVI-Dex\: Foveation enables efficient perceptive learning of dexterous manipulation in simulation](<https://research.nvidia.com/publication/2026-11_fovi-dex-foveation-enables-efficient-perceptive-learning-dexterous-manipulation>) | Publication | Official page |
+| 2026‑11 | [FOVI-Dex\: Foveation enables efficient perceptive learning of dexterous manipulation in simulation](<https://research.nvidia.com/publication/2026-11_fovi-dex-foveation-enables-efficient-perceptive-learning-dexterous-manipulation>) | Publication | Official page, Verified affiliation |
 | 2026‑11 | [DemoStream\: Batched Task-and-Motion-Plan Optimization for Automated Learning from Demonstration](<https://research.nvidia.com/publication/2026-11_demostream-batched-task-and-motion-plan-optimization-automated-learning>) | Publication | Official page |
 | 2026‑11 | [ScheduleGen\: Demonstration Generation via Skill Scheduling for Multi-Arm Imitation Learning](<https://research.nvidia.com/publication/2026-11_schedulegen-demonstration-generation-skill-scheduling-multi-arm-imitation>) | Publication | Official page |
 | 2026‑11 | [DOPER\: Deep Object Pose Estimation Revisited](<https://research.nvidia.com/publication/2026-11_doper-deep-object-pose-estimation-revisited>) | Publication | Official page, Verified affiliation |

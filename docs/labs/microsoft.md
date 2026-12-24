@@ -1,7 +1,7 @@
 # Microsoft Papers
 
 - Region: `US`
-- Papers: `4745`
+- Papers: `4746`
 - Latest: `2026-12-22`
 - [Back to README](../../README.md#microsoft)
 
@@ -206,6 +206,7 @@
 | n\.d\. | [Holdout Best-of-N\: Unbiased Evaluation and Its Cost](<https://www.microsoft.com/en-us/research/publication/holdout-best-of-n-unbiased-evaluation-and-its-cost/>) | Publication | Official page |
 | n\.d\. | [HiTVideo\: Hierarchical Tokenizers for Enhancing Text-to-Video Generation with Autoregressive Large Language Models](<https://www.microsoft.com/en-us/research/publication/hitvideo-hierarchical-tokenizers-for-enhancing-text-to-video-generation-with-autoregressive-large-language-models/>) | Publication | Official page |
 | n\.d\. | [Hegelian Self-Reflection for Improved Mathematical and Symbolic Reasoning, and Scientific Discovery in Large Language Models](<https://www.microsoft.com/en-us/research/publication/hegelian-self-reflection-for-improved-mathematical-and-symbolic-reasoning-and-scientific-discovery-in-large-language-models/>) | Publication | Official page |
+| n\.d\. | [HarnessMinusMinus\: A Technical Report on Efficient Agent Harnesses](<https://www.microsoft.com/en-us/research/publication/harnessminusminus-a-technical-report-on-efficient-agent-harnesses/>) | Publication | Official page |
 | n\.d\. | [Harbor Adapters and Harbor-Mix\: Infrastructure and a Curated Meta-Dataset for Large-Scale Agentic Evaluation](<https://www.microsoft.com/en-us/research/publication/harbor-adapters-and-harbor-mix-infrastructure-and-a-curated-meta-dataset-for-large-scale-agentic-evaluation/>) | Publication | Official page |
 | n\.d\. | [Goals as a Representational Layer for Human-AI Collaboration](<https://www.microsoft.com/en-us/research/publication/goals-as-a-representational-layer-for-human-ai-collaboration/>) | Publication | Official page |
 | n\.d\. | [GlyphBench\: A Playground for Language-Model Reinforcement Learning](<https://www.microsoft.com/en-us/research/publication/glyphbench-a-playground-for-language-model-reinforcement-learning/>) | Publication | Official page |
