@@ -1,8 +1,8 @@
 # StepFun Papers
 
 - Region: `China`
-- Papers: `201`
-- Latest: `2026-12-21`
+- Papers: `202`
+- Latest: `2026-12-22`
 - [Back to README](../../README.md#stepfun)
 
 ## No date
@@ -17,6 +17,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑22 | [Nested-MoE\: Learning a Model Family Across Memory Budgets from One Pretrained MoE](<https://arxiv.org/abs/2612.37744>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [WorldState\: Scalable Implicit Memory for Interactive Video World Models](<https://arxiv.org/abs/2612.34122>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Watermarking Values, Not Tokens\: Distribution-Free Verification for LLM Time-Series Forecasts](<https://arxiv.org/abs/2612.34075>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [PRProducer\: Automated Video Creation with a Human-Like Creative Workflow](<https://arxiv.org/abs/2612.05608>) | Preprint | OpenAlex |

@@ -1,8 +1,8 @@
 # ByteDance/Seed Papers
 
 - Region: `China`
-- Papers: `2054`
-- Latest: `2026-12-21`
+- Papers: `2057`
+- Latest: `2026-12-24`
 - [Back to README](../../README.md#bytedanceseed)
 
 ## No date
@@ -17,6 +17,9 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑24 | [The Limits of Quadratic Intuition\: Hessian Rotation in Large-Step LLM Optimization](<https://arxiv.org/abs/2612.40275>) | Preprint | OpenAlex |
+| 2026‑12‑23 | [See2Work\: Benchmarking Working Agents in Realistic Visual Workspaces](<https://arxiv.org/abs/2612.39200>) | Preprint | OpenAlex |
+| 2026‑12‑22 | [Open-World 4D Visual Grounding in Dynamic Point Cloud Sequences](<https://arxiv.org/abs/2612.36647>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [HoltSeer\: Exponential Smoothing for Robust Cache-then-Forecast in Highly Accelerated Diffusion Sampling](<https://arxiv.org/abs/2612.34558v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑21 | [View4D\: Synchronized Multi-View Video Generation in the Open World](<https://arxiv.org/abs/2612.35197>) | Preprint | OpenAlex |
 | 2026‑12‑20 | [Videopus\: Parallel Multimodal Evidence Seeking for Long-Horizon Video Understanding](<https://arxiv.org/abs/2612.33620>) | Preprint | OpenAlex |

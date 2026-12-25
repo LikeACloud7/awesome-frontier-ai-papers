@@ -1,15 +1,18 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1227`
-- Latest: `2026-12-22`
+- Papers: `1230`
+- Latest: `2026-12-23`
 - [Back to README](../../README.md#baidu)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑23 | [Beyond Linear Exploration\: Tree-Guided Code Retrieval for Automated Program Repair](<https://arxiv.org/abs/2612.38524>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [Moran-Guided Pyramid Spatio-Temporal Graph Network for Multilevel Virtual Activity Forecasting on Web Map](<https://arxiv.org/abs/2612.36061>) | Preprint | OpenAlex |
+| 2026‑12‑22 | [FINALE\: Reconstructing Local Supervision with Terminal-Anchored Replay for End-to-End Web Agents](<https://arxiv.org/abs/2612.36579>) | Preprint | OpenAlex |
+| 2026‑12‑22 | [A Lesson Is a Hypothesis\: Gated Counterfactual Memory for Co-Evolving LLM Game Agents](<https://arxiv.org/abs/2612.36782>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [BlackHoleMerge\: Content-Adaptive Visual Token Compression from Within Document Parsing VLMs](<https://arxiv.org/abs/2612.33950>) | Preprint | OpenAlex |
 | 2026‑12‑20 | [OmegaLoop\: Towards Scalable Deep Looping in Language Models](<https://huggingface.co/papers/2612.35519>) | Preprint | Official page, OpenAlex |
 | 2026‑12‑20 | [Intent-Aware Selective Correction for Frozen Vision-Language-Action Policies](<https://arxiv.org/abs/2612.32977>) | Preprint | OpenAlex |
@@ -53,8 +56,8 @@
 | 2026‑12‑01 | [Towards efficient depth supervision for monocular 3D object detection](<https://doi.org/10.1016/j.jvcir.2026.105044>) | Article | OpenAlex |
 | 2026‑11‑30 | [AeroSkill\: From Composable Skills to Long-Horizon Aerial Autonomy](<https://arxiv.org/abs/2611.40566>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [DramaFlow\: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production](<https://huggingface.co/papers/2612.00084>) | Preprint | Official page, OpenAlex |
-| 2026‑11‑29 | [PACT\: Paper Implementation with Artifact Consistency and Traceability](<https://arxiv.org/abs/2611.39686>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [DFM-WAM\: Discrete Flow Matching World-Action Models from Pretraining to Post-Training](<https://arxiv.org/abs/2611.39651>) | Preprint | OpenAlex |
+| 2026‑11‑29 | [PACT\: Paper Implementation with Artifact Consistency and Traceability](<https://arxiv.org/abs/2611.39686>) | Preprint | OpenAlex |
 | 2026‑11‑28 | [Agentic Social Strategy Discovery\: Learning What Matters from Branched Futures](<https://arxiv.org/abs/2611.39019>) | Preprint | OpenAlex |
 | 2026‑11‑27 | [InstructMontage\: Beat-Aware Learning for Instruction-Guided Multi-Track Video Editing](<https://arxiv.org/abs/2611.36998>) | Preprint | OpenAlex |
 | 2026‑11‑26 | [Remembering with Foresight\: Pseudo-Query Guided Memory for Streaming Video Understanding](<https://arxiv.org/abs/2611.36475>) | Preprint | OpenAlex |

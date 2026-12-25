@@ -1,8 +1,8 @@
 # Meta/FAIR Papers
 
 - Region: `US`
-- Papers: `2066`
-- Latest: `2026-12-21`
+- Papers: `2068`
+- Latest: `2026-12-24`
 - [Back to README](../../README.md#metafair)
 
 ## No date
@@ -12,6 +12,7 @@
 | n\.d\. | [paper PDF](<https://github.com/MoonshotAI/TCSExam/blob/master/paper.pdf>) | Technical report | Official repo |
 | n\.d\. | [here](<https://github.com/QwenLM/Qwen/blob/main/QWEN_TECHNICAL_REPORT.pdf>) | Technical report | Official repo |
 | n\.d\. | [proxymate](<https://github.com/facebookresearch/proxymate/blob/main/paper_supplementary_material/proxymate_supplementary_simulation.pdf>) | Technical report | Official repo |
+| n\.d\. | [nonbin](<https://github.com/facebookresearch/nonbin/blob/main/tex/flattened/paper.pdf>) | Technical report | Official repo |
 | n\.d\. | [metapaired](<https://github.com/facebookresearch/metapaired/blob/main/tex/paper.pdf>) | Technical report | Official repo |
 | n\.d\. | [latticer](<https://github.com/facebookresearch/latticer/blob/main/tex/paper.pdf>) | Technical report | Official repo |
 | n\.d\. | [hcrbounds](<https://github.com/facebookresearch/hcrbounds/blob/main/tex/paper.pdf>) | Technical report | Official repo |
@@ -46,6 +47,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑24 | [PercepTune\: Human-Perception-Guided Code Search for Graphics Programming](<https://arxiv.org/abs/2612.40376>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Machine Learning Interatomic Potentials for Accurate, Large-Scale Simulations of Materials](<https://doi.org/10.1021/acs.chemrev.6c00401>) | Review | OpenAlex |
 | 2026‑12‑21 | [Universal Brain Model\: scaling a single architecture across recording devices](<https://arxiv.org/abs/2612.34411>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Preference Optimization for LLM-Native Music Recommendation](<https://arxiv.org/abs/2612.34227>) | Preprint | OpenAlex |
@@ -61,11 +63,11 @@
 | 2026‑12‑15 | [Reconstruct to Recognize\: Geometric Pretraining as a Foundation for Visual Disambiguation](<https://arxiv.org/abs/2612.25124>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Generative Contextual Ranking\: Request-Level Global Optimization of Recommendation Slates](<https://arxiv.org/abs/2612.25623>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [CoGCo\: Codec Guided Training-free Video-LLM Token Compressor](<https://arxiv.org/abs/2612.32460>) | Preprint | OpenAlex |
+| 2026‑12‑14 | [Beyond Coding Agents\: Deploying LLM Agents for Production Operations at WhatsApp](<https://arxiv.org/abs/2612.21445>) | Preprint | OpenAlex |
+| 2026‑12‑14 | [BCA\: Bidirectional Causal Attention](<https://arxiv.org/abs/2612.22625>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Thanks for Failing\: Better Test-Time Search from Wrong Attempts](<https://arxiv.org/abs/2612.21487>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Surround\: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning](<https://arxiv.org/abs/2612.22924>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [CHASER\: Consistent Human-Anchored Metric Reconstruction of People, Scene and Camera with Motion Priors](<https://arxiv.org/abs/2612.23448>) | Preprint | OpenAlex |
-| 2026‑12‑14 | [Beyond Coding Agents\: Deploying LLM Agents for Production Operations at WhatsApp](<https://arxiv.org/abs/2612.21445>) | Preprint | OpenAlex |
-| 2026‑12‑14 | [BCA\: Bidirectional Causal Attention](<https://arxiv.org/abs/2612.22625>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [ArtRL\: Adaptively Rewriting Tasks Online for Agentic RL](<https://arxiv.org/abs/2612.21970>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [GOHi\: Goal-Oriented Highlight Extraction for Long-Form Egocentric Video](<https://doi.org/10.1145/3857925>) | Article | OpenAlex |
 | 2026‑12‑10 | [Surrogate Choice Shapes Black-Box Optimization Benchmarking Conclusions\: An Industrial Case Study](<https://arxiv.org/abs/2612.15966>) | Preprint | OpenAlex |
@@ -78,9 +80,9 @@
 | 2026‑12‑07 | [Learning Semantic and Co-engagement Aware Embedding for Item-to-Item Recommendation](<https://arxiv.org/abs/2612.10396>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [Causally De-duplicated On-Policy Distillation](<https://arxiv.org/abs/2612.08461>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [Neural Microphone-Beamforming Fusion for Array-Agnostic Speech Enhancement with Smart Glasses](<https://arxiv.org/abs/2612.07338>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [LinearSpec\: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models](<https://arxiv.org/abs/2612.02985>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [RLEF\: Reinforcement Learning from Ecosystem Feedback for LLM-Powered Industrial Retrieval](<https://arxiv.org/abs/2612.03359>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [LongSTVG\: A Large-Scale Benchmark for Long-Form Spatio-Temporal Video Grounding](<https://arxiv.org/abs/2612.03197>) | Preprint | OpenAlex |
-| 2026‑12‑02 | [LinearSpec\: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models](<https://arxiv.org/abs/2612.02985>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Directed Upstream Learning\: Steering Auxiliary Models for Frozen Recommenders](<https://arxiv.org/abs/2612.04678>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Sentient Design\: Crafting Intelligent Interfaces With AI\: Josh Clark and Veronika Kindred\: \[Book Review\]](<https://doi.org/10.1109/tpc.2026.3737367>) | Book review | OpenAlex |
 | 2026‑12‑01 | [Remote Haptic Localization Through Wrist‐Based Actuation\: Experimental Characterization and Biomechanical Modeling](<https://doi.org/10.1002/aisy.70667>) | Article | OpenAlex |

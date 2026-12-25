@@ -1,8 +1,8 @@
 # Microsoft Papers
 
 - Region: `US`
-- Papers: `4746`
-- Latest: `2026-12-22`
+- Papers: `4757`
+- Latest: `2026-12-24`
 - [Back to README](../../README.md#microsoft)
 
 ## No date
@@ -100,6 +100,7 @@
 | n\.d\. | [SGD Provably Prioritizes a Shortcut Spurious Feature in the XOR Model](<https://www.microsoft.com/en-us/research/publication/sgd-provably-prioritizes-a-shortcut-spurious-feature-in-the-xor-model/>) | Publication | Official page |
 | n\.d\. | [SCOPE-RL\: Stable and Quantitative Control of Policy Entropy in RL Post-Training](<https://www.microsoft.com/en-us/research/publication/scope-rl-stable-and-quantitative-control-of-policy-entropy-in-rl-post-training/>) | Publication | Official page |
 | n\.d\. | [SAI++\: Cascaded Sparse Autoencoders Learn Multi-Level Visual Concepts in Multimodal LLMs](<https://www.microsoft.com/en-us/research/publication/cascaded-sparse-autoencoders-learnmulti-level-visual-concepts-in-multimodal-llms/>) | Publication | Official page |
+| n\.d\. | [S1bylSense\: Recursive Verifier Improvement with System 1 as Compute Investor](<https://www.microsoft.com/en-us/research/publication/s1bylsense-recursive-verifier-improvement-with-system-1-as-compute-investor/>) | Publication | Official page |
 | n\.d\. | [Rubrics Carry the Standard\: Shapley Attribution for Checklist-Based LLM Judges](<https://www.microsoft.com/en-us/research/publication/rubrics-carry-the-standard-shapley-attribution-for-checklist-based-llm-judges/>) | Publication | Official page |
 | n\.d\. | [RogueGPT\: A Controlled Stimulus Generation Framework for News Authenticity Research](<https://www.microsoft.com/en-us/research/publication/roguegpt-a-controlled-stimulus-generation-framework-for-news-authenticity-research/>) | Publication | Official page |
 | n\.d\. | [Riemannian--Lorentz Fusion of Vision Transformers and State-Space Models](<https://www.microsoft.com/en-us/research/publication/riemannian-lorentz-fusion-of-vision-transformers-and-state-space-models/>) | Publication | Official page |
@@ -332,6 +333,16 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑24 | [Faster Inference and Training of Large Language Models using Strassen-like Matrix Multiplication Algorithms](<https://arxiv.org/abs/2612.40290>) | Preprint | OpenAlex |
+| 2026‑12‑24 | [Enhancing LLM Factuality for Structured Data](<https://arxiv.org/abs/2612.40200>) | Preprint | OpenAlex |
+| 2026‑12‑23 | [TENANT\: Tenant-specific Evolution of Nomenclature for Accurate Network Triggering in Agentic Enterprise Search](<https://arxiv.org/abs/2612.39876>) | Preprint | OpenAlex |
+| 2026‑12‑23 | [SIEVE\: Schema-Adaptive Moral Evidence Selection for Large Language Models](<https://arxiv.org/abs/2612.39601>) | Preprint | OpenAlex |
+| 2026‑12‑23 | [RadFACETS\: A Multi-Modality Resource of Physician Ratings of Generated Reports for Validating Report Evaluation Metrics](<https://arxiv.org/abs/2612.39475>) | Preprint | OpenAlex |
+| 2026‑12‑23 | [From Linear Sequences to Conceptual Graphs\: Structural Topology of Chain-of-Thought Reasoning in Large Reasoning Models](<https://arxiv.org/abs/2612.38979>) | Preprint | OpenAlex |
+| 2026‑12‑23 | [CoMATE\: Consolidating Memory Across Trajectories for Long-Horizon Interactive Exploration](<https://arxiv.org/abs/2612.38711>) | Preprint | OpenAlex |
+| 2026‑12‑23 | [Bringing Expert Judgment into AI Grading\: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents](<https://arxiv.org/abs/2612.40017>) | Preprint | OpenAlex |
+| 2026‑12‑22 | [Tools for Thought\: AI Tools for Evolving Thinking in Evolving Environments](<https://arxiv.org/abs/2612.37122>) | Preprint | OpenAlex |
+| 2026‑12‑22 | [SpeechTherapyAgent\: A Clinician-in-the-Loop AI Virtual Speech Therapist for Personalized and Supervised Therapy](<https://hal.science/hal-05470591v1>) | Article | OpenAlex |
 | 2026‑12‑22 | [SAGER\: Fine-Grained and Dynamic GPU Scheduling for SLM-Agent Serving](<https://arxiv.org/abs/2612.36498>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [Feedback Is Not a Free Lunch\: The Exploration Cost of Auxiliary Information in Agentic Algorithm Discovery](<https://arxiv.org/abs/2612.36306>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning](<https://arxiv.org/abs/2612.37570v1>) | Paper | Verified affiliation |
@@ -441,11 +452,11 @@
 | 2026‑12‑06 | [Sparbliteration\: Compute-Efficient Refusal Removal Through Sparse Column Editing](<https://arxiv.org/abs/2612.10050>) | Preprint | OpenAlex |
 | 2026‑12‑06 | [SynOphsis\: Unified Ophthalmic Image and Volume Generation Across Modalities and Dimensions](<https://arxiv.org/abs/2612.10113>) | Preprint | OpenAlex |
 | 2026‑12‑06 | [LURIA\: Cognition-Aware Anatomy-Guided JEPA for Neurodegenerative Representation Learning](<https://arxiv.org/abs/2612.09329>) | Preprint | OpenAlex |
+| 2026‑12‑05 | [Not All Tokens Deserve Equal Resolution\: Score-Adaptive Indexing for Sparse Attention in Long-Context LLMs](<https://arxiv.org/abs/2612.09048>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [Vigil\: Automating Symbolic Verification for Mobile GUI Agents](<https://arxiv.org/abs/2612.08860>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [Tacit Data Work\: Eliciting Expertise in Human-Agent Collaborative Data Work](<https://arxiv.org/abs/2612.09122>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [Short Branching\: Revealing Early Resolvability in Software Engineering Agents](<https://arxiv.org/abs/2612.08921>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [SDFleap\: Neural SDF Just Needs a Good Start](<https://arxiv.org/abs/2612.08739>) | Preprint | OpenAlex |
-| 2026‑12‑05 | [Not All Tokens Deserve Equal Resolution\: Score-Adaptive Indexing for Sparse Attention in Long-Context LLMs](<https://arxiv.org/abs/2612.09048>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [ReviewBench-M\: Evaluating Repository-Level Maintainability Agents from Real Code Reviews](<https://arxiv.org/abs/2612.07307>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [Re-Aim\: Correcting Trajectory Drift in Frozen Video World Models](<https://arxiv.org/abs/2612.07976>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [StereoViT\: Stereo Vision Transformer for Robust Robot Manipulation](<https://arxiv.org/abs/2612.07985>) | Preprint | OpenAlex |

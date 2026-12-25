@@ -1,7 +1,7 @@
 # OpenAI Papers
 
 - Region: `US`
-- Papers: `587`
+- Papers: `588`
 - Latest: `2026-12-23`
 - [Back to README](../../README.md#openai)
 
@@ -22,6 +22,7 @@
 | 2026‑12‑23 | [Animating worlds](<https://openai.com/index/animating-worlds>) | Research post | Official page |
 | 2026‑12‑21 | [The next generation of game development](<https://openai.com/index/next-generation-game-development>) | Research post | Official page |
 | 2026‑12‑18 | [Staying in the loop\: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>) | Research post | Official page |
+| 2026‑12‑18 | [A Frontier de Sitter model in M theory](<https://arxiv.org/abs/2612.30255v1>) | Paper | Verified affiliation |
 | 2026‑12‑15 | [Dynamic Weird Machine Programming](<https://openai.com/index/dynamic-weird-machine-programming>) | Research post | Official page |
 | 2026‑12‑14 | [MedChemBench\: Evaluating complex multimodal reasoning in medicinal chemistry](<https://doi.org/10.64898/2026.12.10.773103>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Correlated noise mechanisms for differentially private learning\: a tutorial on mathematical foundations and practical aspects](<http://arxiv.org/abs/2506.08201>) | Article | OpenAlex |
