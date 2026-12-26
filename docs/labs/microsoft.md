@@ -1,7 +1,7 @@
 # Microsoft Papers
 
 - Region: `US`
-- Papers: `4757`
+- Papers: `4758`
 - Latest: `2026-12-24`
 - [Back to README](../../README.md#microsoft)
 
@@ -335,6 +335,7 @@
 |---|---|---|---|
 | 2026‑12‑24 | [Faster Inference and Training of Large Language Models using Strassen-like Matrix Multiplication Algorithms](<https://arxiv.org/abs/2612.40290>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Enhancing LLM Factuality for Structured Data](<https://arxiv.org/abs/2612.40200>) | Preprint | OpenAlex |
+| 2026‑12‑24 | [At the Edge of Medical Understanding\: Benchmark for Prediction and Insight Generation on Anomalous Cases](<https://arxiv.org/abs/2612.41423>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [TENANT\: Tenant-specific Evolution of Nomenclature for Accurate Network Triggering in Agentic Enterprise Search](<https://arxiv.org/abs/2612.39876>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [SIEVE\: Schema-Adaptive Moral Evidence Selection for Large Language Models](<https://arxiv.org/abs/2612.39601>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [RadFACETS\: A Multi-Modality Resource of Physician Ratings of Generated Reports for Validating Report Evaluation Metrics](<https://arxiv.org/abs/2612.39475>) | Preprint | OpenAlex |
@@ -411,8 +412,8 @@
 | 2026‑12‑11 | [CleanBench\: A Real-World Benchmark for Unsupervised Data Cleaning](<https://arxiv.org/abs/2612.17791>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [AI-Augmented Human Collaboration\: A Field Experiment in Meeting Intentionality](<https://arxiv.org/abs/2612.18618>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [UNAGI\: An Operational Framework for Measuring Developer Performance in Agentic Coding](<https://arxiv.org/abs/2612.16094>) | Preprint | OpenAlex |
-| 2026‑12‑10 | [Unmasking AI\: Where nurses stand today and the road ahead](<https://doi.org/10.1097/nmg.0000000000000431>) | Article | OpenAlex |
 | 2026‑12‑10 | [MatterGen2\: Inverse design of inorganic materials with up to 100 atoms](<https://arxiv.org/abs/2612.17224>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [Unmasking AI\: Where nurses stand today and the road ahead](<https://doi.org/10.1097/nmg.0000000000000431>) | Article | OpenAlex |
 | 2026‑12‑10 | [Look Ahead, Speak Once\: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles](<https://arxiv.org/abs/2612.15943>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [ExperienceReaderBench\: Diagnosing Whether Language Models Can Apply Supplied Experience](<https://arxiv.org/abs/2612.16090>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [ToolVisor\: Interface Virtualization for Speculative Tool Execution by AI Agents](<https://arxiv.org/abs/2612.17637v1>) | Paper | Verified affiliation |

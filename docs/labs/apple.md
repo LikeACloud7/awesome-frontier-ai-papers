@@ -63,7 +63,7 @@
 | 2026‑11‑11 | [Do Multimodal Models Imagine Electric Sheep?](<https://machinelearning.apple.com/research/multimodal-models-imagine-sheep>) | Publication | Official page |
 | 2026‑11‑10 | [On Evaluating Performance of LLM Inference Systems](<http://arxiv.org/abs/2507.09019>) | Conference paper | OpenAlex |
 | 2026‑11‑10 | [Toward a Theory of Evaluability](<https://machinelearning.apple.com/research/theory-evaluability>) | Publication | Official page |
-| 2026‑11‑10 | [OmniDiMM\: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling](<https://machinelearning.apple.com/research/omnidimm-multimodal-modeling>) | Publication | Official page, OpenAlex |
+| 2026‑11‑10 | [OmniDiMM\: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling](<https://machinelearning.apple.com/research/omnidimm-multimodal-modeling>) | Publication | Official page, OpenAlex, Verified affiliation |
 | 2026‑11‑10 | [Evaluating the Evaluators\: Investigating LLM Judges for Personalized Writing Style Assessment](<https://machinelearning.apple.com/research/evaluating-evaluators-llm-judges>) | Publication | Official page |
 | 2026‑11‑10 | [EngineAgent\: Agentizing On-Device LLM Inference Engines with Inference Stack Hierarchy Awareness and Hardware Abilities](<https://arxiv.org/abs/2611.14356>) | Preprint | OpenAlex |
 | 2026‑11‑09 | [Generalized Adaptive Boosting and the Geometry of Mistakes](<https://arxiv.org/abs/2611.12696>) | Preprint | OpenAlex |

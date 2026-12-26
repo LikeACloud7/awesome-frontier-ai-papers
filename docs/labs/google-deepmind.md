@@ -1,7 +1,7 @@
 # Google/DeepMind Papers
 
 - Region: `US`
-- Papers: `6186`
+- Papers: `6187`
 - Latest: `2026-12-24`
 - [Back to README](../../README.md#googledeepmind)
 
@@ -16,6 +16,7 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2026‑12‑24 | [The econometrics of matching with transferable utility\: A progress report](<https://arxiv.org/abs/2604.16127>) | Article | OpenAlex |
+| 2026‑12‑24 | [RSIBench\: Can AI Agents Improve Their Own Harnesses?](<https://arxiv.org/abs/2612.41450>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [WebsiteBench\: Can AI Agents Rebuild Websites Through Browser Exploration?](<https://arxiv.org/abs/2612.39766>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [Towards Minimax Optimal Regret Bounds for Stochastic Contextual MDPs](<https://arxiv.org/abs/2612.39355>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [Grid Optimization Foundational Models with Multi-Task Pre-Training](<https://arxiv.org/abs/2612.39979>) | Preprint | OpenAlex |
@@ -2409,11 +2410,11 @@
 | 2025‑10‑27 | [Traffic-aware Time of Day Breakpoints for Traffic Light Optimization at Scale with Probe Data](<https://doi.org/10.23919/cnsm67658.2025.11297560>) | Conference paper | OpenAlex |
 | 2025‑10‑27 | [Evaluating In Silico Creativity\: An Expert Review of AI Chess Compositions](<https://arxiv.org/abs/2510.23772v1>) | Paper | Verified affiliation |
 | 2025‑10‑26 | [Achieving Extremely Low Communication Overhead in Federated Learning via Zeroth-Order SignSGD](<https://doi.org/10.1109/ieeeconf67917.2025.11443933>) | Conference paper | OpenAlex |
+| 2025‑10‑25 | [Complementary human-AI clinical reasoning in ophthalmology](<https://research.google/pubs/complementary-human-ai-clinical-reasoning-in-ophthalmology/>) | Publication | Verified affiliation, Official page |
 | 2025‑10‑25 | [Twin Co-Adaptive Dialogue for Progressive Image Generation](<https://doi.org/10.1145/3746027.3755141>) | Article | OpenAlex |
 | 2025‑10‑25 | [Media integrity and literacy in the age of GenAI &amp; Deepfakes](<https://doi.org/10.1145/3746027.3764187>) | Article | OpenAlex |
 | 2025‑10‑25 | [User Simulator to Evaluate and Optimize AIGC](<https://doi.org/10.1145/3746262.3761972>) | Article | OpenAlex |
 | 2025‑10‑25 | [Google Industry Seminar\: Video Processing in the New Age of AI](<https://doi.org/10.1145/3746027.3764195>) | Conference paper | OpenAlex |
-| 2025‑10‑25 | [Complementary Human-AI Clinical Reasoning in Ophthalmology](<https://arxiv.org/abs/2510.22414v2>) | Paper | Verified affiliation |
 | 2025‑10‑24 | [An AI system to help scientists write expert-level empirical software](<https://research.google/pubs/an-ai-system-to-help-scientists-write-expert-level-empirical-software/>) | Publication | Official page, OpenAlex |
 | 2025‑10‑24 | [Epipolar Geometry Improves Video Generation Models](<https://arxiv.org/abs/2510.21615v2>) | Paper | Verified affiliation, OpenAlex |
 | 2025‑10‑24 | [ATLAS\: Adaptive Transfer Scaling Laws for Multilingual Pretraining, Finetuning, and Decoding the Curse of Multilinguality](<https://arxiv.org/abs/2510.22037v2>) | Paper | Verified affiliation |

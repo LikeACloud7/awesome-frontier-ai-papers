@@ -1,18 +1,20 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1230`
-- Latest: `2026-12-23`
+- Papers: `1233`
+- Latest: `2026-12-24`
 - [Back to README](../../README.md#baidu)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑24 | [PanPipe\: Generalized Sequence Pipeline Parallelism across Attention Mechanisms for Long-Context LLM Training](<https://arxiv.org/abs/2612.40826>) | Preprint | OpenAlex |
+| 2026‑12‑24 | [Group Advantage-Invariance Policy Optimization](<https://arxiv.org/abs/2612.40728>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [Beyond Linear Exploration\: Tree-Guided Code Retrieval for Automated Program Repair](<https://arxiv.org/abs/2612.38524>) | Preprint | OpenAlex |
+| 2026‑12‑22 | [A Lesson Is a Hypothesis\: Gated Counterfactual Memory for Co-Evolving LLM Game Agents](<https://arxiv.org/abs/2612.36782>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [Moran-Guided Pyramid Spatio-Temporal Graph Network for Multilevel Virtual Activity Forecasting on Web Map](<https://arxiv.org/abs/2612.36061>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [FINALE\: Reconstructing Local Supervision with Terminal-Anchored Replay for End-to-End Web Agents](<https://arxiv.org/abs/2612.36579>) | Preprint | OpenAlex |
-| 2026‑12‑22 | [A Lesson Is a Hypothesis\: Gated Counterfactual Memory for Co-Evolving LLM Game Agents](<https://arxiv.org/abs/2612.36782>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [BlackHoleMerge\: Content-Adaptive Visual Token Compression from Within Document Parsing VLMs](<https://arxiv.org/abs/2612.33950>) | Preprint | OpenAlex |
 | 2026‑12‑20 | [OmegaLoop\: Towards Scalable Deep Looping in Language Models](<https://huggingface.co/papers/2612.35519>) | Preprint | Official page, OpenAlex |
 | 2026‑12‑20 | [Intent-Aware Selective Correction for Frozen Vision-Language-Action Policies](<https://arxiv.org/abs/2612.32977>) | Preprint | OpenAlex |
@@ -54,6 +56,7 @@
 | 2026‑12‑02 | [Beers\: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](<https://arxiv.org/abs/2612.03216v1>) | Paper | OpenAlex, Verified affiliation |
 | 2026‑12‑01 | [Towards trustworthy person re-identification\: A frequency-domain approach for backdoor vulnerability analysis](<https://doi.org/10.1016/j.neucom.2026.135844>) | Article | OpenAlex |
 | 2026‑12‑01 | [Towards efficient depth supervision for monocular 3D object detection](<https://doi.org/10.1016/j.jvcir.2026.105044>) | Article | OpenAlex |
+| 2026‑12‑01 | [An intelligent framework for evaluating vitality in underground commercial spaces\: Evidence from Shanghai](<https://doi.org/10.1016/j.undsp.2026.11.008>) | Article | OpenAlex |
 | 2026‑11‑30 | [AeroSkill\: From Composable Skills to Long-Horizon Aerial Autonomy](<https://arxiv.org/abs/2611.40566>) | Preprint | OpenAlex |
 | 2026‑11‑29 | [DramaFlow\: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production](<https://huggingface.co/papers/2612.00084>) | Preprint | Official page, OpenAlex |
 | 2026‑11‑29 | [DFM-WAM\: Discrete Flow Matching World-Action Models from Pretraining to Post-Training](<https://arxiv.org/abs/2611.39651>) | Preprint | OpenAlex |

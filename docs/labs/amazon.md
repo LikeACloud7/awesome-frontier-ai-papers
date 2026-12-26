@@ -1,7 +1,7 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `4127`
+- Papers: `4130`
 - Latest: `2026-12-24`
 - [Back to README](../../README.md#amazon)
 
@@ -16,8 +16,10 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑24 | [Spatial World Model\: Spatially Structured Latent Dynamics and Planning](<https://arxiv.org/abs/2612.41156>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Data-Centric Reward Model Debiasing via Annotation Auditing](<https://arxiv.org/abs/2612.40318>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Aggregate stable matching with money burning](<https://arxiv.org/abs/2605.07528>) | Article | OpenAlex |
+| 2026‑12‑23 | [Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations](<https://arxiv.org/abs/2612.40066v1>) | Paper | Verified affiliation |
 | 2026‑12‑23 | [When Tools Drift\: Learning Self-Recovery in Multimodal Agents](<https://arxiv.org/abs/2612.38997>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [SimGuard\: Context-Aware Anomaly Filtering via Similarity-Guided Error Detection](<https://arxiv.org/abs/2612.39027>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [Macroeconomic Trend Modelling and Short-Term CPI Inflation Forecasting in India\: An Additive Decomposition and Machine Learning Approach](<https://doi.org/10.38124/ijisrt/26dec367>) | Article | OpenAlex |
@@ -26,13 +28,13 @@
 | 2026‑12‑23 | [Grounded Entity-Attribute-Value Extraction from Operational Documents](<https://arxiv.org/abs/2612.39997>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [Composed Document Image Retrieval via Edit-Localized Patch Prediction](<https://arxiv.org/abs/2612.38339>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [BEYOND\: A Dataset for Seven Layers of Human Interaction Understanding beyond Action Recognition](<https://arxiv.org/abs/2612.38095>) | Preprint | OpenAlex |
-| 2026‑12‑23 | [Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations](<https://arxiv.org/abs/2612.40066v1>) | Paper | Verified affiliation |
 | 2026‑12‑22 | [Discovering temporal structure\: an overview of hierarchical reinforcement learning](<https://arxiv.org/abs/2506.14045>) | Article | OpenAlex |
 | 2026‑12‑22 | [Spectral Latent World Models for Cadence-Flexible Planning](<https://arxiv.org/abs/2612.37900>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [Scale-aware Identifiers for Generative Recommendation](<https://arxiv.org/abs/2612.36146>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [RAP\: Resolution-Aware World-Model Planning via Error-Guided Early Stopping](<https://arxiv.org/abs/2612.37619>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [Learning When to Stop\: A Convergence-Predictor Cascade with Cold-Start Exits for Industrial Active Learning](<https://arxiv.org/abs/2612.37991>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [LEAH\: Jointly Training LLM Agents to Act and Revise Their Harness](<https://arxiv.org/abs/2612.36154>) | Preprint | OpenAlex |
+| 2026‑12‑22 | [A Cost Audit of Model Calls, Consensus and Review in an Open-Source Agent System](<https://arxiv.org/abs/2612.40969>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Which Memories Are Worth Consolidating? Selective Memory Consolidation for Language Model Agents](<https://arxiv.org/abs/2612.33999>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [SLS\: Structured Local Supervision for Fine-Grained Speech-Text Alignment](<https://arxiv.org/abs/2612.34272>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Probabilistic End-to-End Hierarchical Forecasting with Conditional Flow Matching](<https://arxiv.org/abs/2612.35874>) | Preprint | OpenAlex |
@@ -124,6 +126,7 @@
 | 2026‑12‑01 | [Queueing-Aware Learning for Multi-Price Dynamic Pricing](<https://arxiv.org/abs/2612.02534>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [QDMAC\: Query-Distribution Mask-Aligned Context for TabPFN](<https://arxiv.org/abs/2612.00821>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Design and Deployment of the Neuro Adaptive‐Driven Federated Hybrid Cryptographic Model in Python Open Source Cloud Privacy Framework](<https://doi.org/10.1002/cpe.70996>) | Article | OpenAlex |
+| 2026‑12‑01 | [Adversarial Modeling Supports Tail Concentration](<https://doi.org/10.1016/j.orl.2026.107596>) | Article | OpenAlex |
 | 2026‑12‑01 | [AUT-SLR\: Articulatory unit tokenization for isolated sign language recognition using duration-aware transformers](<https://doi.org/10.1016/j.jcmds.2026.100146>) | Article | OpenAlex |
 | 2026‑12‑01 | [Forecast Information\: A Practitioner's Guide to Incorporating AI Predictions Into Empirical Measurement](<https://arxiv.org/abs/2612.02894v1>) | Paper | Verified affiliation |
 | 2026‑11‑30 | [JARVIS-Bench\: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](<https://www.microsoft.com/en-us/research/publication/jarvis-bench-benchmarking-personal-intelligence-agents-on-long-horizon-real-user-daily-traces/>) | Publication | OpenAlex, Official page |

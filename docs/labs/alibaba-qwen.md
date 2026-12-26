@@ -1,7 +1,7 @@
 # Alibaba/Qwen Papers
 
 - Region: `China`
-- Papers: `4376`
+- Papers: `4380`
 - Latest: `2026-12-24`
 - [Back to README](../../README.md#alibabaqwen)
 
@@ -21,9 +21,12 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑24 | [Learning Action Manifold With Multi-View Latent Priors for Robotic Manipulation](<https://arxiv.org/abs/2605.11832>) | Article | OpenAlex |
 | 2026‑12‑24 | [Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis](<https://arxiv.org/abs/2612.40441>) | Preprint | OpenAlex |
+| 2026‑12‑24 | [Plan Where You Can Predict\: Continuous Visual Semantics for Video Generation](<https://arxiv.org/abs/2612.41068>) | Preprint | OpenAlex |
+| 2026‑12‑24 | [Do Soft Prompts Reduce Capability Interference in Multi-Teacher On-Policy Distillation?](<https://arxiv.org/abs/2612.40580>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Beyond Consensus\: Anchoring Self-Evolving Reasoning in Code Execution](<https://arxiv.org/abs/2612.40227>) | Preprint | OpenAlex |
-| 2026‑12‑23 | [CADFlow\: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](<https://huggingface.co/papers/2612.41332>) | Preprint | Official page |
+| 2026‑12‑23 | [CADFlow\: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](<https://huggingface.co/papers/2612.41332>) | Preprint | Official page, OpenAlex |
 | 2026‑12‑23 | [SkillCIR\: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval](<https://arxiv.org/abs/2612.38192>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [Search-ASR\: Training Speech Agents to Search for Entity-Aware Speech Recognition](<https://arxiv.org/abs/2612.38649>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [NetScribe\: Learning to Write Robot Policy Networks from Expert Networks](<https://arxiv.org/abs/2612.40615>) | Preprint | OpenAlex |
@@ -86,7 +89,7 @@
 | 2026‑12‑10 | [SP-ECO\: Zero-Overhead Online Tile Planning for Expert-Parallel MoE Decoding](<https://arxiv.org/abs/2612.16465>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [RRL-HOI\: Reflective Reinforcement Learning for Open-Vocabulary HOI Detection](<https://arxiv.org/abs/2612.16593>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [Can Language Models Learn When to Draw Scalar Implicatures?](<https://arxiv.org/abs/2612.14399>) | Preprint | OpenAlex |
-| 2026‑12‑09 | [StreamST\: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models](<https://arxiv.org/abs/2612.14373>) | Preprint | OpenAlex |
+| 2026‑12‑09 | [Stream-STVSR\: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models](<https://arxiv.org/abs/2612.14373>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [Recovering Degradations with Generative Models\: A Consistency-Aware Distillation Network for Infrared and Visible Image Fusion](<https://arxiv.org/abs/2612.14148>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [EpisodicBench\: Do Multimodal Embedding Models Really Understand Videos?](<https://arxiv.org/abs/2612.14662>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [Cross-Lingual Voice-Preservation Evaluation in Speech-to-Speech Translation](<https://arxiv.org/abs/2612.14337>) | Preprint | OpenAlex |
@@ -117,6 +120,7 @@
 | 2026‑12‑04 | [Criterion-guided Evidence Chain Composition and Symbolic Reasoning for Parent-Child Interaction Video Assessment](<https://arxiv.org/abs/2612.06956>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [CompactSkills\: From Textual Skills to Latent Steering for LLM Agents](<https://arxiv.org/abs/2612.07134>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [BAD\: Backtracking Autoregressive Decoding in Generative Recommendation](<https://arxiv.org/abs/2612.07775>) | Preprint | OpenAlex |
+| 2026‑12‑04 | [Twinkle\: A Composable Training-as-a-Service Infrastructure for Multi-Tenant Post-Training](<https://arxiv.org/abs/2612.07153v1>) | Paper | Verified affiliation |
 | 2026‑12‑03 | [MobileWorld-Safety\: Benchmarking Safe and Compliant Mobile-Use Agents](<https://huggingface.co/papers/2612.07271>) | Preprint | Official page, OpenAlex |
 | 2026‑12‑03 | [RSInfer\: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement](<https://arxiv.org/abs/2612.05815>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [CHALICE\: Hardware-Legal Code and Scale Optimization for FP4 Quantization](<https://arxiv.org/abs/2612.04850>) | Preprint | OpenAlex |
