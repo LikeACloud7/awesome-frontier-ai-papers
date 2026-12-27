@@ -1,15 +1,15 @@
 # Anthropic Papers
 
 - Region: `US`
-- Papers: `429`
-- Latest: `2026-12-21`
+- Papers: `430`
+- Latest: `2026-12-25`
 - [Back to README](../../README.md#anthropic)
 
 ## No date
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
-| n\.d\. | [paper PDF](<https://github.com/MoonshotAI/TCSExam/blob/master/paper.pdf>) | Technical report | Official repo |
+| n\.d\. | [Universal Brain Model](<https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf>) | Technical report | Official repo |
 | n\.d\. | [formal-math](<https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf>) | Technical report | Official repo |
 | n\.d\. | [Uplifting biomolecular modeling](<https://github.com/anthropics/uplifting-biomolecular-modeling/blob/main/openfold3/stock/src/assets/of3p1_technical_report.pdf>) | Technical report | Official repo |
 | n\.d\. | [Training a helpful and harmless assistant with reinforcement learning from human feedback](<https://www.anthropic.com/research/training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback>) | Research post | Official page |
@@ -33,6 +33,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑25 | [SciVisAgentBench\: A Benchmark for Evaluating Scientific Data Analysis and Visualization Agents](<https://arxiv.org/abs/2603.29139>) | Article | OpenAlex |
 | 2026‑12‑21 | [Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL](<https://arxiv.org/abs/2612.33811>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [Scaling agentic discovery reveals anomalous biological phenomena](<https://doi.org/10.64898/2026.12.17.774882>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [SIEVE\: Scalable Interpretability &amp; EValuation Engine](<https://arxiv.org/abs/2612.24307>) | Preprint | OpenAlex |

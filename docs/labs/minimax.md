@@ -9,7 +9,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
-| n\.d\. | [paper PDF](<https://github.com/MoonshotAI/TCSExam/blob/master/paper.pdf>) | Technical report | Official repo |
+| n\.d\. | [Universal Brain Model](<https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf>) | Technical report | Official repo |
 | n\.d\. | [Resume the same workspace session later by thread\.id](<https://github.com/MiniMax-AI/minimax-code/blob/main/docs/MiniMax_Code_Technical_Report_ZH.pdf>) | Technical report | Official repo |
 | n\.d\. | [MiniMax Code Technical Report (PDF)](<https://github.com/MiniMax-AI/minimax-code/blob/main/docs/MiniMax_Code_Technical_Report.pdf>) | Technical report | Official repo |
 | n\.d\. | [MiniMax GitHub Page](<https://github.com/MiniMax-AI/MiniMax-AI.github.io/blob/main/tts_tech_report/MiniMax_Speech.pdf>) | Technical report | Official repo |

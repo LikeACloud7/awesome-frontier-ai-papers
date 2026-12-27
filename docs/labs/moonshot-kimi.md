@@ -9,7 +9,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
-| n\.d\. | [paper PDF](<https://github.com/MoonshotAI/TCSExam/blob/master/paper.pdf>) | Technical report | Official repo |
+| n\.d\. | [Universal Brain Model](<https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf>) | Technical report | Official repo |
 | n\.d\. | [Your tool implementation](<https://github.com/MoonshotAI/Kimi-K2/blob/main/tech_report.pdf>) | Technical report | Official repo |
 | n\.d\. | [WorldVQA](<https://github.com/MoonshotAI/WorldVQA/blob/master/paper/worldvqa.pdf>) | Technical report | Official repo |
 | n\.d\. | [To use instant mode, pass {"thinking" = {"type"\:"disabled"}}](<https://github.com/MoonshotAI/Kimi-K2.5/blob/master/tech_report.pdf>) | Technical report | Official repo |

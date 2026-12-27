@@ -1,7 +1,7 @@
 # Tencent/Hunyuan Papers
 
 - Region: `China`
-- Papers: `4239`
+- Papers: `4240`
 - Latest: `2026-12-24`
 - [Back to README](../../README.md#tencenthunyuan)
 
@@ -109,6 +109,7 @@
 | 2026‑12‑09 | [One More Step Makes a Difference\: Trajectory Shaping via In-Context Self-Guidance for LLM Reinforcement Learning](<https://arxiv.org/abs/2612.14890>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [Decoupling Preconditioning from Prioritization\: Covariance-Aligned Flow Matching for Representation Autoencoders](<https://arxiv.org/abs/2612.14441>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [SafeGuide\: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment](<https://arxiv.org/abs/2612.15066v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑12‑09 | [Robot Daily Exam\: Benchmarking Self-Improving Robot-Use Agents in Daily Work](<https://arxiv.org/abs/2612.15352v1>) | Paper | Verified affiliation |
 | 2026‑12‑08 | [WeMM-Embedding-Omni\: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](<https://huggingface.co/papers/2612.15097>) | Preprint | Official page, OpenAlex |
 | 2026‑12‑08 | [Steer-S1\: Scaling World-Action Models via Steerability Pretraining](<https://huggingface.co/papers/2612.15277>) | Preprint | Official page, OpenAlex |
 | 2026‑12‑08 | [BiTonic\: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores](<https://arxiv.org/abs/2612.13790>) | Preprint | OpenAlex |
@@ -961,7 +962,7 @@
 | 2026‑07‑03 | [Bridging Interleaved Multi-Modal Reasoning as a Unified Decision Process](<https://huggingface.co/papers/2607.03748>) | Preprint | Official page |
 | 2026‑07‑03 | [VideoSearcher\: Empowering Video Deep Research with Multi-Tool Agentic Reasoning via Reinforcement Learning](<https://arxiv.org/abs/2607.02927>) | Preprint | OpenAlex |
 | 2026‑07‑03 | [LayerInbetween\: Occlusion-Aware Stroke Correspondence and Inbetweening with Automatic Layering](<https://doi.org/10.1145/3811364>) | Article | OpenAlex |
-| 2026‑07‑02 | [Hierarchical Sparse Attention Done Right\: Toward Infinite Context Modeling](<https://huggingface.co/papers/2607.02980>) | Preprint | Official page, OpenAlex |
+| 2026‑07‑02 | [Hierarchical Sparse Attention Done Right\: Toward Infinite Context Modeling](<https://huggingface.co/papers/2607.02980>) | Preprint | Official page, OpenAlex, Hugging Face |
 | 2026‑07‑01 | [Optimizing Visual Generative Models via Distribution-wise Rewards](<https://huggingface.co/papers/2607.02291>) | Technical report | Official page |
 | 2026‑07‑01 | [STRESS\: spatial transcriptomics resolution enhancing method based on the state-space model](<https://doi.org/10.1093/bib/bbag444>) | Article | OpenAlex |
 | 2026‑07‑01 | [OmniView-Space\: Reinforcing Spatial Reasoning via Multi-Perspective Spatial Mapping](<https://arxiv.org/abs/2607.00881>) | Preprint | OpenAlex |

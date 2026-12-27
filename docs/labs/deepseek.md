@@ -9,7 +9,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
-| n\.d\. | [paper PDF](<https://github.com/MoonshotAI/TCSExam/blob/master/paper.pdf>) | Technical report | Official repo |
+| n\.d\. | [Universal Brain Model](<https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf>) | Technical report | Official repo |
 | n\.d\. | [3FS Paper (PDF)](<https://github.com/deepseek-ai/3FS/blob/vnext/docs/3fs_paper.pdf>) | Technical report | Official repo |
 | n\.d\. | [specify the path to the model](<https://github.com/deepseek-ai/DeepSeek-VL2/blob/main/DeepSeek_VL2_paper.pdf>) | Technical report | Official repo |
 | n\.d\. | [prompt = " \\nFree OCR\. "](<https://github.com/deepseek-ai/DeepSeek-OCR-2/blob/main/DeepSeek_OCR2_paper.pdf>) | Technical report | Official repo |

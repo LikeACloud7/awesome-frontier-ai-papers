@@ -44,8 +44,8 @@
 | 2026‑12‑18 | [How Do Stories Influence Online Conversations?](<https://arxiv.org/abs/2612.31017>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [Fast, Cheap, and Faithful\: A Regional Sandbox for Autonomous RecSys Research](<https://arxiv.org/abs/2612.30146>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [How Far Does the First Post Go? LLM and Human Diagnosis of Performance Problems Reported by FPGA HLS Developers](<https://arxiv.org/abs/2612.27861>) | Preprint | OpenAlex |
-| 2026‑12‑17 | [Training at the Capability Frontier\: Self-Improving Search Agents via Policy-Guided Task Synthesis](<https://arxiv.org/abs/2612.28290>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [What Do Additional Agents Buy? A Controlled Comparison of Single- &amp; Multi-Agent Systems](<https://arxiv.org/abs/2612.28759>) | Preprint | OpenAlex |
+| 2026‑12‑17 | [Training at the Capability Frontier\: Self-Improving Search Agents via Policy-Guided Task Synthesis](<https://arxiv.org/abs/2612.28290>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Negotiation-Based Attacks on Language Model Agents](<https://arxiv.org/abs/2612.29325>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [How Students Adapt to Technological Change\: Career Expectations and Human Capital Decisions](<https://arxiv.org/abs/2612.29231>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [How Many Adapters Does a Mixture-of-Experts Model Need? Shared Expert Adapters for Efficient Tuning and Multi-Tenant Serving](<https://arxiv.org/abs/2612.29764>) | Preprint | OpenAlex |
@@ -93,8 +93,8 @@
 | 2026‑12‑08 | [JSIR\: A Reversible Intermediate Representation for JavaScript Analysis and Transformation](<https://arxiv.org/abs/2612.14022>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Predicting Transcriptional Responses to Diverse Perturbations with CellGemma](<https://doi.org/10.64898/2026.12.02.770332>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [RoboCodeVerse\: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation](<https://arxiv.org/abs/2612.10470>) | Preprint | OpenAlex |
-| 2026‑12‑07 | [Settling Pure Differentially Private Covariance Estimation](<https://arxiv.org/abs/2612.11336>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [A Constant-Competitive Algorithm for Stochastic Online Metric Matching](<https://arxiv.org/abs/2612.12210>) | Preprint | OpenAlex |
+| 2026‑12‑07 | [Settling Pure Differentially Private Covariance Estimation](<https://arxiv.org/abs/2612.11336>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Towards Scalable Speech Quality Assessment with Natural Language Reasoning and Descriptions](<https://arxiv.org/abs/2612.12166>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [EgoIDK\: Benchmarking Abstention under Missing Visual Evidence in Egocentric Videos](<https://arxiv.org/abs/2612.11598>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Customizing Agents from Past Trajectories\: An Interaction Design Space and Self-Grounded Probe](<https://arxiv.org/abs/2612.11660>) | Preprint | OpenAlex |

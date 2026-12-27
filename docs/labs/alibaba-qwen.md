@@ -1,7 +1,7 @@
 # Alibaba/Qwen Papers
 
 - Region: `China`
-- Papers: `4380`
+- Papers: `4382`
 - Latest: `2026-12-24`
 - [Back to README](../../README.md#alibabaqwen)
 
@@ -141,6 +141,7 @@
 | 2026‑12‑01 | [Let Diffusion Turn to Fidelity\: A One-Step x-Prediction Diffusion Model for Faithful Real-World Image Super-Resolution](<https://arxiv.org/abs/2612.00983>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [From Dilution to Alignment\: Understanding and Mitigating Long-Context Safety Degradation](<https://arxiv.org/abs/2612.01078>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Dianjin-DocBench\: A Full-Spectrum Benchmark for Financial Document OCR](<https://arxiv.org/abs/2612.08145>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Video-PiD\: One-Step High Resolution Streaming Pixel Diffusion Renderer for Video World Models](<https://arxiv.org/abs/2612.01206v1>) | Paper | Verified affiliation |
 | 2026‑11‑30 | [World As a Program\: Programmable Spatial Reasoning for Multimodal LLMs](<https://arxiv.org/abs/2611.40532>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Where You Put It Matters\: Characterizing Positional Sensitivity in Large Audio Language Models](<https://arxiv.org/abs/2611.41267>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [TutorialGUI\: Towards Generalizable GUI Agents via Tutorial-Driven Skill Learning](<https://arxiv.org/abs/2611.41263>) | Preprint | OpenAlex |
@@ -775,6 +776,7 @@
 | 2026‑08‑28 | [Building an Application Framework for Dynamic Smart City Governance\: A Case Study of a Four-Dimensional Spatial Intelligent Design](<https://doi.org/10.1007/978-3-032-28573-7_45>) | Conference paper | OpenAlex |
 | 2026‑08‑28 | [H-Scale\: Hessian-Guided Scale Refinement for NVFP4 Sub-Byte LLM Inference](<https://arxiv.org/abs/2608.28113v1>) | Paper | Verified affiliation |
 | 2026‑08‑28 | [EvoHarmBench\: Breaking Content Moderation with Iterative Human-Like Evasion](<https://arxiv.org/abs/2608.27844v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑08‑27 | [Chart2SVG\: Editable SVG Generation from Raster Chart Images](<https://arxiv.org/abs/2608.26544v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑08‑27 | [TTPO\: Test-Time Policy Optimization](<https://arxiv.org/abs/2608.27448>) | Preprint | OpenAlex |
 | 2026‑08‑27 | [RubricRM\: Generative Reward Modeling via Dynamic Rubrics for Image Generation and Editing](<https://arxiv.org/abs/2608.26956>) | Preprint | OpenAlex |
 | 2026‑08‑27 | [Learning from Limited phenotype-level annotations for promoting multiple instance learning in endoscopic helicobacter pylori infection diagnosis](<https://doi.org/10.1016/j.media.2026.104267>) | Article | OpenAlex |

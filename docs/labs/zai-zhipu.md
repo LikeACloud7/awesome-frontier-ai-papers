@@ -1,7 +1,7 @@
 # Z\.ai/Zhipu Papers
 
 - Region: `China`
-- Papers: `175`
+- Papers: `176`
 - Latest: `2026-12-15`
 - [Back to README](../../README.md#zaizhipu)
 
@@ -18,6 +18,7 @@
 |---|---|---|---|
 | 2026‑12‑15 | [TutorForge\: Learning to Assist, Not to Tell---A Self-Calibrating Multi-Turn Tutor for the Assistance Dilemma](<https://arxiv.org/abs/2612.24061>) | Preprint | OpenAlex |
 | 2026‑12‑06 | [CityLoop\: Sandbox for Tool-Grounded Urban Navigation](<https://arxiv.org/abs/2612.09755>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [Artificial Intelligence for Electric Power System (AI EPS)\: Basic Concepts, Key Technologies and Future Prospects](<https://doi.org/10.1016/j.pges.2026.100007>) | Article | OpenAlex |
 | 2026‑10‑31 | [Agent4FreeFem\: A Verification-Guided Framework for Autonomous Topology Optimization](<https://arxiv.org/abs/2611.00803v1>) | Paper | Verified affiliation |
 | 2026‑10‑16 | [WebCoder\: Scaling General Frontend Development with Artifact-Grounded Agentic Reinforcement Learning](<https://arxiv.org/abs/2610.23104v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑10‑14 | [Can Visual Generation Expand What Unified Multimodal Models Know?](<https://huggingface.co/papers/2610.21459>) | Preprint | Official page |

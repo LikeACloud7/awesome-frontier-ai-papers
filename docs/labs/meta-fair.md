@@ -9,7 +9,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
-| n\.d\. | [paper PDF](<https://github.com/MoonshotAI/TCSExam/blob/master/paper.pdf>) | Technical report | Official repo |
+| n\.d\. | [Universal Brain Model](<https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf>) | Technical report | Official repo |
 | n\.d\. | [here](<https://github.com/QwenLM/Qwen/blob/main/QWEN_TECHNICAL_REPORT.pdf>) | Technical report | Official repo |
 | n\.d\. | [proxymate](<https://github.com/facebookresearch/proxymate/blob/main/paper_supplementary_material/proxymate_supplementary_simulation.pdf>) | Technical report | Official repo |
 | n\.d\. | [nonbin](<https://github.com/facebookresearch/nonbin/blob/main/tex/flattened/paper.pdf>) | Technical report | Official repo |
