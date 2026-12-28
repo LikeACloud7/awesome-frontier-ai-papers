@@ -1,7 +1,7 @@
 # NVIDIA Papers
 
 - Region: `US`
-- Papers: `2519`
+- Papers: `2522`
 - Latest: `2026-12-24`
 - [Back to README](../../README.md#nvidia)
 
@@ -33,6 +33,7 @@
 | 2026‑12‑21 | [RoboNemesis\: Active Testing of Agentic Robotics](<https://arxiv.org/abs/2612.35259>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Do World Models Help Vision Language Models Anticipate Driving Risks](<https://arxiv.org/abs/2612.34715>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Statistical and numerical precision for scaling classical IQP training on GPUs](<https://arxiv.org/abs/2612.35464v1>) | Paper | Verified affiliation |
+| 2026‑12‑21 | [Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design](<https://arxiv.org/abs/2612.33788v1>) | Paper | Verified affiliation |
 | 2026‑12‑20 | [Encode, Mix, then Read\: An Adapted Token-Pruning Strategy for Encoder-Free Omnimodal LLMs](<https://arxiv.org/abs/2612.33695>) | Preprint | OpenAlex |
 | 2026‑12‑19 | [Admission Before Arithmetic\: Scaling and Anti-Scaling in LLM Inference](<https://arxiv.org/abs/2612.32537v1>) | Paper | Verified affiliation |
 | 2026‑12‑18 | [OrganPhys\: Scope Captures to CT‐Informed, Mesh‐Free, Physics Sim‐Ready Deformables](<https://doi.org/10.1111/cgf.70577>) | Article | OpenAlex |
@@ -40,6 +41,7 @@
 | 2026‑12‑17 | [SAM-FoundationX\: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation](<https://arxiv.org/abs/2612.29622>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [NVIDIA-Labs Open Computer Agent (NOCA)\: Secure, Scalable Computer Use](<https://arxiv.org/abs/2612.29645v1>) | Paper | Verified affiliation |
 | 2026‑12‑17 | [Metamorphysics\: A GPU Physics Engine for Real2Sim2Real Robotics](<https://arxiv.org/abs/2612.29337v1>) | Paper | OpenAlex, Verified affiliation |
+| 2026‑12‑17 | [Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving](<https://arxiv.org/abs/2612.29249v1>) | Paper | Verified affiliation |
 | 2026‑12‑16 | [Safety Handshakes\: Bidirectional Assurances for Hierarchical Embodied Systems](<https://arxiv.org/abs/2612.27056>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [acumen\: optimizing package-specific agentic skills](<https://arxiv.org/abs/2612.27552>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [One Rule for Every Scale\: Recovering Fine Detail with Self-Similarity](<https://arxiv.org/abs/2612.26730>) | Preprint | OpenAlex |
@@ -72,6 +74,7 @@
 | 2026‑12‑10 | [DriveVerse\: Agentic Driving World Modeling for Generation, Simulation and Evaluation](<https://arxiv.org/abs/2612.17071>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Comparing approaches to deep learning in Fortran](<https://arxiv.org/abs/2612.16490>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [PyRUA-Coder 1\.0\: Towards a Real-Time Open-World Robot-Use Agent](<https://arxiv.org/abs/2612.17172v1>) | Paper | Verified affiliation |
+| 2026‑12‑10 | [Flow Model Post-Training as Representation Distribution Matching](<https://arxiv.org/abs/2612.16508v1>) | Paper | Verified affiliation |
 | 2026‑12‑09 | [The safety and scalability trade-off over 20 years of autonomous driving](<https://doi.org/10.1038/s41586-026-11374-x>) | Article | OpenAlex |
 | 2026‑12‑09 | [Training LLMs to Guide Research by Studying AI Research Papers](<https://arxiv.org/abs/2612.15445>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [SeeWorld\: From Solving Physics to Seeing Physics](<https://arxiv.org/abs/2612.14728>) | Preprint | OpenAlex |

@@ -69,9 +69,9 @@
 | 2026‑12‑18 | [Learn in Space\: On-Policy Distillation via Spatial Divergence for Vision-Centric Reasoning](<https://arxiv.org/abs/2612.30065>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [FIRE\: Failure-Informed REcovery Post-Training for Real-Time Visual Combat](<https://arxiv.org/abs/2612.29995>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Remembering What Still Holds\: Deploying Versioned Memory for Advertiser Support](<https://huggingface.co/papers/2612.30884>) | Preprint | Official page |
+| 2026‑12‑17 | [Merge Once, Then Distill\: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation](<https://arxiv.org/abs/2612.28478>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Forging Obstacles into Reasoning via Guided Exploration](<https://arxiv.org/abs/2612.27975>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [TwinCore\: Native-Exact Heterogeneous CPU-GPU Serving for Memory-Constrained MoE Models](<https://arxiv.org/abs/2612.28716>) | Preprint | OpenAlex |
-| 2026‑12‑17 | [Merge Once, Then Distill\: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation](<https://arxiv.org/abs/2612.28478>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [CFDiffusion\: Toward Consistent and Faithful Human Image Animation with Diffusion Models](<https://doi.org/10.1109/tip.2026.3762969>) | Article | OpenAlex |
 | 2026‑12‑17 | [From Relevance to Utility\: Yuanbao Search for LLM Agents](<https://arxiv.org/abs/2612.29115v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑17 | [AdMuse Video\: A Video Agent for End-to-End Advertising Video Production](<https://arxiv.org/abs/2612.28881v1>) | Paper | Verified affiliation |

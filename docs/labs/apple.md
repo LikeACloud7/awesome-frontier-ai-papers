@@ -12,10 +12,10 @@
 | 2026‑12‑21 | [Formal Theorem Proving with Lean World Models](<https://arxiv.org/abs/2612.34760>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [Strategy Discovery, APE-Systems and Provable Separation from Planless LLMs](<https://arxiv.org/abs/2612.30682>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation](<https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding>) | Publication | Official page |
+| 2026‑12‑17 | [A Few Experts Suffice\: Near-Optimal (Private) Online Learning with Limited Subscriptions](<https://arxiv.org/abs/2612.28113>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [TriAD\: A Tri-Mode Autoregressive-Diffusion Language Model](<https://arxiv.org/abs/2612.29567>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [FLiTo\: Fast High-Fidelity 3D Generation via Image Supervision](<https://arxiv.org/abs/2612.29504>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Ageval\: Composable and Durable Framework for Evaluating Long-Running Agents](<https://arxiv.org/abs/2612.28044>) | Preprint | OpenAlex |
-| 2026‑12‑17 | [A Few Experts Suffice\: Near-Optimal (Private) Online Learning with Limited Subscriptions](<https://arxiv.org/abs/2612.28113>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [Where Taste Meets Intent\: Relevance-Gated Personalization for Apple Music Search](<https://machinelearning.apple.com/research/relevance-gated-personalization>) | Publication | Official page, Verified affiliation |
 | 2026‑12‑16 | [Improving Generalist Policies via Contrastive Flow at Test-Time](<https://arxiv.org/abs/2612.27445>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Scaling Laws for Speech-Only Language Models](<https://machinelearning.apple.com/research/scaling-laws-speech-models>) | Publication | OpenAlex, Official page |

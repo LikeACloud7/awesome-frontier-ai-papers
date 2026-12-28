@@ -26,12 +26,12 @@
 
 | Publications in the index | Tracked labs | Archive window | Latest snapshot |
 |:---:|:---:|:---:|:---:|
-| **38,067** | **19** · 9 US / 10 China | **2024 → present** | **2026-12-27** |
+| **38,085** | **19** · 9 US / 10 China | **2024 → present** | **2026-12-28** |
 
 AI research by the tracked labs, with links back to the source. Publication counts include papers, research posts, technical reports, and model or system cards.
 
 > [!NOTE]
-> **Collection is still catching up.** 42 sources need attention and 1350 records await metadata. [View collection status](public/data/collection_health.json).
+> **Collection is still catching up.** 41 sources need attention and 1340 records await metadata. [View collection status](public/data/collection_health.json).
 
 ## Latest Across Labs
 
@@ -68,13 +68,13 @@ Jump to a lab’s recent work, or open its complete archive.
 
 | Lab | Publications | Latest | Archive |
 |:---|---:|:---|:---|
-| [Amazon](#amazon) | **4,130** | 2026-12-24 | [Full list →](docs/labs/amazon.md) |
+| [Amazon](#amazon) | **4,131** | 2026-12-24 | [Full list →](docs/labs/amazon.md) |
 | [Anthropic](#anthropic) | **430** | 2026-12-25 | [Full list →](docs/labs/anthropic.md) |
 | [Apple](#apple) | **1,635** | 2026-12-21 | [Full list →](docs/labs/apple.md) |
 | [Google/DeepMind](#googledeepmind) | **6,187** | 2026-12-24 | [Full list →](docs/labs/google-deepmind.md) |
 | [Meta/FAIR](#metafair) | **2,070** | 2026-12-24 | [Full list →](docs/labs/meta-fair.md) |
 | [Microsoft](#microsoft) | **4,758** | 2026-12-24 | [Full list →](docs/labs/microsoft.md) |
-| [NVIDIA](#nvidia) | **2,519** | 2026-12-24 | [Full list →](docs/labs/nvidia.md) |
+| [NVIDIA](#nvidia) | **2,522** | 2026-12-24 | [Full list →](docs/labs/nvidia.md) |
 | [OpenAI](#openai) | **588** | 2026-12-23 | [Full list →](docs/labs/openai.md) |
 | [xAI](#xai) | **39** | 2026-12-21 | [Full list →](docs/labs/xai.md) |
 
@@ -83,11 +83,11 @@ Jump to a lab’s recent work, or open its complete archive.
 | Lab | Publications | Latest | Archive |
 |:---|---:|:---|:---|
 | [Alibaba/Qwen](#alibabaqwen) | **4,382** | 2026-12-24 | [Full list →](docs/labs/alibaba-qwen.md) |
-| [Baidu](#baidu) | **1,233** | 2026-12-24 | [Full list →](docs/labs/baidu.md) |
+| [Baidu](#baidu) | **1,246** | 2026-12-24 | [Full list →](docs/labs/baidu.md) |
 | [ByteDance/Seed](#bytedanceseed) | **2,067** | 2026-12-24 | [Full list →](docs/labs/bytedance-seed.md) |
 | [DeepSeek](#deepseek) | **63** | 2026-12-16 | [Full list →](docs/labs/deepseek.md) |
 | [Huawei/Noah](#huaweinoah) | **4,502** | 2026-12-24 | [Full list →](docs/labs/huawei-noah.md) |
-| [MiniMax](#minimax) | **48** | 2026-12-16 | [Full list →](docs/labs/minimax.md) |
+| [MiniMax](#minimax) | **49** | 2026-12-24 | [Full list →](docs/labs/minimax.md) |
 | [Moonshot/Kimi](#moonshotkimi) | **70** | 2026-11-05 | [Full list →](docs/labs/moonshot-kimi.md) |
 | [StepFun](#stepfun) | **202** | 2026-12-22 | [Full list →](docs/labs/stepfun.md) |
 | [Tencent/Hunyuan](#tencenthunyuan) | **4,240** | 2026-12-24 | [Full list →](docs/labs/tencent-hunyuan.md) |
@@ -99,7 +99,7 @@ The latest eight entries for every lab. Full archives are organized by year.
 
 ### Amazon
 
-🇺🇸 **4,130 publications** · Latest `2026-12-24` · [Full archive →](docs/labs/amazon.md)
+🇺🇸 **4,131 publications** · Latest `2026-12-24` · [Full archive →](docs/labs/amazon.md)
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
@@ -112,7 +112,7 @@ The latest eight entries for every lab. Full archives are organized by year.
 | 2026‑12‑23 | [Macroeconomic Trend Modelling and Short-Term CPI Inflation Forecasting in India\: An Additive Decomposition and Machine Learning Approach](<https://doi.org/10.38124/ijisrt/26dec367>) | Article | OpenAlex |
 | 2026‑12‑23 | [Learning Dynamics Reveal Adversarial Distance and Membership Risk](<https://arxiv.org/abs/2612.39494>) | Preprint | OpenAlex |
 
-[All 4,130 entries →](docs/labs/amazon.md) · [Back to labs ↑](#labs)
+[All 4,131 entries →](docs/labs/amazon.md) · [Back to labs ↑](#labs)
 
 ### Anthropic
 
@@ -140,10 +140,10 @@ The latest eight entries for every lab. Full archives are organized by year.
 | 2026‑12‑21 | [Formal Theorem Proving with Lean World Models](<https://arxiv.org/abs/2612.34760>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [Strategy Discovery, APE-Systems and Provable Separation from Planless LLMs](<https://arxiv.org/abs/2612.30682>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation](<https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding>) | Publication | Official page |
+| 2026‑12‑17 | [A Few Experts Suffice\: Near-Optimal (Private) Online Learning with Limited Subscriptions](<https://arxiv.org/abs/2612.28113>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [TriAD\: A Tri-Mode Autoregressive-Diffusion Language Model](<https://arxiv.org/abs/2612.29567>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [FLiTo\: Fast High-Fidelity 3D Generation via Image Supervision](<https://arxiv.org/abs/2612.29504>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Ageval\: Composable and Durable Framework for Evaluating Long-Running Agents](<https://arxiv.org/abs/2612.28044>) | Preprint | OpenAlex |
-| 2026‑12‑17 | [A Few Experts Suffice\: Near-Optimal (Private) Online Learning with Limited Subscriptions](<https://arxiv.org/abs/2612.28113>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [Where Taste Meets Intent\: Relevance-Gated Personalization for Apple Music Search](<https://machinelearning.apple.com/research/relevance-gated-personalization>) | Publication | Official page, Verified affiliation |
 
 [All 1,635 entries →](docs/labs/apple.md) · [Back to labs ↑](#labs)
@@ -201,7 +201,7 @@ The latest eight entries for every lab. Full archives are organized by year.
 
 ### NVIDIA
 
-🇺🇸 **2,519 publications** · Latest `2026-12-24` · [Full archive →](docs/labs/nvidia.md)
+🇺🇸 **2,522 publications** · Latest `2026-12-24` · [Full archive →](docs/labs/nvidia.md)
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
@@ -214,7 +214,7 @@ The latest eight entries for every lab. Full archives are organized by year.
 | 2026‑12‑22 | [Video2Commentary-Bench\: Can MLLMs Generate Clue-Grounded Commentary from Streaming Sports Videos?](<https://arxiv.org/abs/2612.37119>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [Scaling Hessian Interatomic Potentials via Self-Distillation](<https://arxiv.org/abs/2612.36853>) | Preprint | OpenAlex |
 
-[All 2,519 entries →](docs/labs/nvidia.md) · [Back to labs ↑](#labs)
+[All 2,522 entries →](docs/labs/nvidia.md) · [Back to labs ↑](#labs)
 
 ### OpenAI
 
@@ -269,7 +269,7 @@ The latest eight entries for every lab. Full archives are organized by year.
 
 ### Baidu
 
-🇨🇳 **1,233 publications** · Latest `2026-12-24` · [Full archive →](docs/labs/baidu.md)
+🇨🇳 **1,246 publications** · Latest `2026-12-24` · [Full archive →](docs/labs/baidu.md)
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
@@ -282,7 +282,7 @@ The latest eight entries for every lab. Full archives are organized by year.
 | 2026‑12‑21 | [BlackHoleMerge\: Content-Adaptive Visual Token Compression from Within Document Parsing VLMs](<https://arxiv.org/abs/2612.33950>) | Preprint | OpenAlex |
 | 2026‑12‑20 | [OmegaLoop\: Towards Scalable Deep Looping in Language Models](<https://huggingface.co/papers/2612.35519>) | Preprint | Official page, OpenAlex |
 
-[All 1,233 entries →](docs/labs/baidu.md) · [Back to labs ↑](#labs)
+[All 1,246 entries →](docs/labs/baidu.md) · [Back to labs ↑](#labs)
 
 ### ByteDance/Seed
 
@@ -337,10 +337,11 @@ The latest eight entries for every lab. Full archives are organized by year.
 
 ### MiniMax
 
-🇨🇳 **48 publications** · Latest `2026-12-16` · [Full archive →](docs/labs/minimax.md)
+🇨🇳 **49 publications** · Latest `2026-12-24` · [Full archive →](docs/labs/minimax.md)
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑24 | [Infinitely many positive solutions to the critical Neumann problem by minimax principle](<https://arxiv.org/abs/2612.40187v1>) | Paper | Verified affiliation |
 | 2026‑12‑16 | [Noisy Latent Semantics Matter\: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](<https://arxiv.org/abs/2612.27231v1>) | Paper | Verified affiliation |
 | 2026‑12‑14 | [Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models](<https://arxiv.org/abs/2612.22854v1>) | Paper | Verified affiliation |
 | 2026‑12‑12 | [MTVEdit-Bench\: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing](<https://arxiv.org/abs/2612.20174v1>) | Paper | Verified affiliation |
@@ -348,9 +349,8 @@ The latest eight entries for every lab. Full archives are organized by year.
 | 2026‑12‑10 | [Tree-MSA\: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention](<https://arxiv.org/abs/2612.16864v1>) | Paper | Verified affiliation |
 | 2026‑12‑07 | [MiniMax Code\: Harness Engineering for Agent Efficiency](<https://huggingface.co/papers/2612.13801>) | Preprint | Official page, Hugging Face, Verified affiliation |
 | 2026‑12‑06 | [MiniMax-M4\: Scaling Model Intelligence Under Compute Constraints](<https://huggingface.co/papers/2612.11484>) | Preprint | Official page, Hugging Face |
-| 2026‑12‑06 | [MGraph\: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training](<https://huggingface.co/papers/2612.11421>) | Preprint | Official page |
 
-[All 48 entries →](docs/labs/minimax.md) · [Back to labs ↑](#labs)
+[All 49 entries →](docs/labs/minimax.md) · [Back to labs ↑](#labs)
 
 ### Moonshot/Kimi
 

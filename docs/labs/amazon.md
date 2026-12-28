@@ -1,7 +1,7 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `4130`
+- Papers: `4131`
 - Latest: `2026-12-24`
 - [Back to README](../../README.md#amazon)
 
@@ -74,8 +74,8 @@
 | 2026‑12‑14 | [VGGM-Nexus\: Unified Visual Geometry-Grounded Model](<https://arxiv.org/abs/2612.22103>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Semi-Privileged Critics for Real-World RL](<https://arxiv.org/abs/2612.23433>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Genetic Algorithm Search for Compact Deep Intrusion Detectors\: A Multi-Dataset Evaluation Against Random Search and Tree Ensembles](<https://doi.org/10.35377/saucis...1962554>) | Article | OpenAlex |
-| 2026‑12‑13 | [Toward Semantically Guided ROI Video Coding and Its Impact on Video Quality](<https://doi.org/10.1145/3862739.3863357>) | Conference paper | OpenAlex |
 | 2026‑12‑13 | [Test-Time Training for Pretrained LLMs\: An Empirical Study of Limited Fast-Weight Utilization](<https://arxiv.org/abs/2612.20740>) | Preprint | OpenAlex |
+| 2026‑12‑13 | [Toward Semantically Guided ROI Video Coding and Its Impact on Video Quality](<https://doi.org/10.1145/3862739.3863357>) | Conference paper | OpenAlex |
 | 2026‑12‑12 | [Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models](<https://arxiv.org/abs/2612.20272>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [Blockchain-Enabled Traceability and Fraud Prevention for Resilient Vaccine Cold Chain Logistics](<https://doi.org/10.4018/979-8-2600-2183-5.ch003>) | Book chapter | OpenAlex |
 | 2026‑12‑10 | [DocTwin\: A Paired, Factorized Dataset for Generative Document Forgery Detection](<https://arxiv.org/abs/2612.17277>) | Preprint | OpenAlex |
@@ -120,6 +120,7 @@
 | 2026‑12‑01 | [Using LLMs for market research](<https://doi.org/10.1007/s11129-026-09317-x>) | Article | OpenAlex |
 | 2026‑12‑01 | [SealKV\: Accurate Low-Bit KV Compression for Faster LLM Inference](<https://arxiv.org/abs/2612.02036>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Online activity prediction via generalized Indian buffet process models](<https://arxiv.org/abs/2505.19643>) | Article | OpenAlex |
+| 2026‑12‑01 | [Heteroscedasticity of Denoising Score Matching with Generalised Smooth Noise](<https://arxiv.org/abs/2508.01597>) | Article | OpenAlex |
 | 2026‑12‑01 | [Anchor\: Amortized KV-Cache Compaction for Procedural Skills](<https://arxiv.org/abs/2612.02283>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Structured Multi-Modal Prompting for Vision-Language Reasoning in Complex Retail Scenes\: Out-of-Stock Prediction as a Case Study](<https://arxiv.org/abs/2612.00863>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [SparTrack3D\: Spatial Attention Distributions for Robust Tracking in 3D](<https://arxiv.org/abs/2612.01257>) | Preprint | OpenAlex |
