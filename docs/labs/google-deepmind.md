@@ -1,8 +1,8 @@
 # Google/DeepMind Papers
 
 - Region: `US`
-- Papers: `6187`
-- Latest: `2026-12-24`
+- Papers: `6191`
+- Latest: `2026-12-28`
 - [Back to README](../../README.md#googledeepmind)
 
 ## No date
@@ -15,6 +15,9 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑28 | [Introduction\: ACM-SIAM Symposium on Discrete Algorithms (SODA) 2025 Special Issue](<https://doi.org/10.1145/3875639>) | Article | OpenAlex |
+| 2026‑12‑28 | [A Networked, Process-first View of Creativity in the Age of Generative AI](<https://doi.org/10.1017/psa.2026.10308>) | Article | OpenAlex |
+| 2026‑12‑25 | [Beyond Fraud Detection\: Understanding Older Adult Financial Abuse and Consequences through Consumer Complaint Narratives](<https://arxiv.org/abs/2612.42340>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [The econometrics of matching with transferable utility\: A progress report](<https://arxiv.org/abs/2604.16127>) | Article | OpenAlex |
 | 2026‑12‑24 | [RSIBench\: Can AI Agents Improve Their Own Harnesses?](<https://arxiv.org/abs/2612.41450>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [WebsiteBench\: Can AI Agents Rebuild Websites Through Browser Exploration?](<https://arxiv.org/abs/2612.39766>) | Preprint | OpenAlex |
@@ -57,16 +60,16 @@
 | 2026‑12‑16 | [Deep-tissue hemodynamic sensing\: comparative morphological analysis and single-occasion blood pressure status classification using bioimpedance and photoplethysmography](<https://doi.org/10.1038/s44401-026-00172-2>) | Article | OpenAlex |
 | 2026‑12‑16 | [Formally Verifying Signal's Security at the Machine-Code Level](<https://arxiv.org/abs/2612.26424v1>) | Paper | Verified affiliation |
 | 2026‑12‑15 | [Lyria 4 Model Card](<https://deepmind.google/models/model-cards/lyria-4/>) | Model card | Official page |
-| 2026‑12‑15 | [Non-Uniform Language Identification in the Limit](<https://arxiv.org/abs/2612.23785>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Knowing How Far Is Not Knowing Which Way\: Robotics Progress Ranking Model for Test-Time Steering](<https://arxiv.org/abs/2612.23627>) | Preprint | OpenAlex |
+| 2026‑12‑15 | [Non-Uniform Language Identification in the Limit](<https://arxiv.org/abs/2612.23785>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [Useful, Ubiquitous, Uneven\: Findings from Google's AI &amp; Economy ATLAS 2\.0](<https://arxiv.org/abs/2612.24667v1>) | Paper | Verified affiliation |
 | 2026‑12‑14 | [The Metacognitive Anatomy of Multi-Turn Failures in LLMs](<https://arxiv.org/abs/2612.22939>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Using Knowledge Graphs to Support Accurate Enterprise AI Answers](<https://doi.org/10.14445/22312803/ijctt-v74i11p102>) | Article | OpenAlex |
 | 2026‑12‑14 | [Training Health Agents for Proactive User Understanding](<https://arxiv.org/abs/2612.21495>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Global Fidelity Hides Queue Churn\: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review](<https://arxiv.org/abs/2612.23208>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists](<https://arxiv.org/abs/2612.22663>) | Preprint | OpenAlex |
-| 2026‑12‑13 | [ArchEval v1\: Evaluating AI Agents on Open-Ended Computer Architecture Design](<https://arxiv.org/abs/2612.21142>) | Preprint | OpenAlex |
 | 2026‑12‑13 | [A PTAS for the Minimum Sum of Radii Problem](<https://arxiv.org/abs/2612.20647>) | Preprint | OpenAlex |
+| 2026‑12‑13 | [ArchEval v1\: Evaluating AI Agents on Open-Ended Computer Architecture Design](<https://arxiv.org/abs/2612.21142>) | Preprint | OpenAlex |
 | 2026‑12‑12 | [Mind and Moral Status Attribution in Large Language Models](<https://arxiv.org/abs/2612.19509>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [Structure-based prediction of kinase signalling across evolution](<https://doi.org/10.64898/2026.12.10.772706>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [When to Trust a Signal\: Optimal Stopping Beyond Secretaries](<https://arxiv.org/abs/2612.18137>) | Preprint | OpenAlex |
@@ -99,8 +102,8 @@
 | 2026‑12‑07 | [EgoIDK\: Benchmarking Abstention under Missing Visual Evidence in Egocentric Videos](<https://arxiv.org/abs/2612.11598>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Customizing Agents from Past Trajectories\: An Interaction Design Space and Self-Grounded Probe](<https://arxiv.org/abs/2612.11660>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Acting Without Knowing\: Multimodal Models Do Not Yet Understand the Consequences of Their Actions](<https://arxiv.org/abs/2612.10187>) | Preprint | OpenAlex |
-| 2026‑12‑06 | [Sample-Efficient Self-Training and Self-Play for Large Language Models](<https://arxiv.org/abs/2612.10086>) | Preprint | OpenAlex |
 | 2026‑12‑06 | [More Than Just a Model\: Evaluating the Effect of Agent Harnesses on Safety](<https://arxiv.org/abs/2612.09954>) | Preprint | OpenAlex |
+| 2026‑12‑06 | [Sample-Efficient Self-Training and Self-Play for Large Language Models](<https://arxiv.org/abs/2612.10086>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [Causally De-duplicated On-Policy Distillation](<https://arxiv.org/abs/2612.08461>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [CreativeTrace\: Benchmarking the Provenance of Ideas in Long Multi-Party Deliberation](<https://deepmind.google/research/publications/275202/>) | Publication | OpenAlex, Official page |
 | 2026‑12‑04 | [Frugal-GS\: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam](<https://arxiv.org/abs/2612.06914>) | Preprint | OpenAlex |
@@ -1806,6 +1809,7 @@
 | 2026 | [XMob\: Accelerated Differentiable Mesoscopic Traffic Simulation in JAX](<https://research.google/pubs/xmob-accelerated-differentiable-mesoscopic-traffic-simulation-in-jax/>) | Publication | Official page |
 | 2026 | [Words Speak Louder Than Order\: A Behavioral Evaluation of Gemma 4](<https://research.google/pubs/words-speak-louder-than-order-a-behavioral-evaluation-of-gemma-4/>) | Publication | Verified affiliation, Official page |
 | 2026 | [Window Size Versus Accuracy Experiments in Voice Activity Detectors](<https://research.google/pubs/window-size-versus-accuracy-experiments-in-voice-activity-detectors/>) | Publication | Official page |
+| 2026 | [Why and How People Check Generative AI Output for Errors](<https://research.google/pubs/why-and-how-people-check-generative-ai-output-for-errors/>) | Publication | Official page |
 | 2026 | [Why Agentic Coding Feels More Draining Than Manual Coding](<https://research.google/pubs/why-agentic-coding-feels-more-draining-than-manual-coding/>) | Publication | Official page |
 | 2026 | [Who Controls the Curriculum for AI? The Limits of Participatory Design for Educational AI](<https://research.google/pubs/who-controls-the-curriculum-for-ai-the-limits-of-participatory-design-for-educational-ai/>) | Publication | Official page |
 | 2026 | [When “Correct” Is Not Safe\: Can We Trust Functionally Correct Patches Generated by Code Agents?](<https://research.google/pubs/when-correct-is-not-safe-can-we-trust-functionally-correct-patches-generated-by-code-agents-2/>) | Publication | Official page, OpenAlex |

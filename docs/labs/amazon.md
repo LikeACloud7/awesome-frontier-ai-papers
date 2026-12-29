@@ -1,8 +1,8 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `4131`
-- Latest: `2026-12-24`
+- Papers: `4134`
+- Latest: `2026-12-25`
 - [Back to README](../../README.md#amazon)
 
 ## No date
@@ -16,6 +16,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑25 | [PerFact\: Grounding Perceptual Facts for Compositional Video Reasoning](<https://arxiv.org/abs/2612.41779>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Spatial World Model\: Spatially Structured Latent Dynamics and Planning](<https://arxiv.org/abs/2612.41156>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Data-Centric Reward Model Debiasing via Annotation Auditing](<https://arxiv.org/abs/2612.40318>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Aggregate stable matching with money burning](<https://arxiv.org/abs/2605.07528>) | Article | OpenAlex |
@@ -42,6 +43,7 @@
 | 2026‑12‑21 | [HILT\: Hazard-Informed Localized Teaching for Safer Language Models](<https://arxiv.org/abs/2612.35995>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [ETHOGRAM\: Clustering Tool-Use Traces by Executable Behavior](<https://arxiv.org/abs/2612.35583>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Do as SIMON Says\: Agentic Self-Improving Motion Synthesis for Humanoid Robots](<https://arxiv.org/abs/2612.35514>) | Preprint | OpenAlex |
+| 2026‑12‑21 | [Artificial intelligence-assisted BCD technology development\: From physics-aware modeling to trustworthy closed-loop co-optimization](<https://doi.org/10.1016/j.mejo.2026.107661>) | Article | OpenAlex |
 | 2026‑12‑19 | [Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives](<https://arxiv.org/abs/2612.31943>) | Preprint | OpenAlex |
 | 2026‑12‑19 | [RACER2\: Proving AI Kernels Equivalent Across Hardware Vendors](<https://arxiv.org/abs/2612.32508>) | Preprint | OpenAlex |
 | 2026‑12‑19 | [Questions as Codes\: Correcting Multimodal Reasoning at Test Time](<https://arxiv.org/abs/2612.32278>) | Preprint | OpenAlex |
@@ -97,8 +99,8 @@
 | 2026‑12‑06 | [Finding Trigger Events in Video via Causal Abductive Reasoning](<https://doi.org/10.1007/978-981-92-8964-6_24>) | Conference paper | OpenAlex |
 | 2026‑12‑05 | [Causally De-duplicated On-Policy Distillation](<https://arxiv.org/abs/2612.08461>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [THING\: Driving Frozen Vision-Based Robot Policies by Active Touch](<https://arxiv.org/abs/2612.09138>) | Preprint | OpenAlex |
-| 2026‑12‑05 | [SPECTOR\: Spectral Tree Operator Realization for Time-Series Priors](<https://arxiv.org/abs/2612.08457>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [Remember Where It Was\: Language-Indexed Spatial Memory for Embodied Instruction Following](<https://arxiv.org/abs/2612.08462>) | Preprint | OpenAlex |
+| 2026‑12‑05 | [SPECTOR\: Spectral Tree Operator Realization for Time-Series Priors](<https://arxiv.org/abs/2612.08457>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [EventFM\: Zero-Shot Forecasting of What Happens When](<https://arxiv.org/abs/2612.08454>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [Echocabulary\: Label-Free Text-Queried Localization in Raw Radar](<https://arxiv.org/abs/2612.09178>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [General-purpose language models predict variant effects across molecular systems](<https://arxiv.org/abs/2612.07874>) | Preprint | OpenAlex |
@@ -107,11 +109,11 @@
 | 2026‑12‑04 | [Mitigating the Fairness Steering Tax by Complementing Prompting with Adaptive Activation Steering](<https://arxiv.org/abs/2612.06759>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [Auditable AI for Cross-Border Suspicious Transaction Detection\:An Explainable and Traceable Framework for Anti-Money Laundering Monitoring](<https://doi.org/10.21203/rs.3.rs-11969058/v1>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Diffusion-Based View Synthesis Revisited](<https://arxiv.org/abs/2612.06207>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs](<https://arxiv.org/abs/2612.06029>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [TimelyAD\: Audio Description Generation with Spoken-Time Awareness](<https://arxiv.org/abs/2612.06481>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Source-Grounded Risk Signal Extraction\: A Unified Semantic Ontology Framework for Cross-Domain Financial Regulatory Intelligence](<https://doi.org/10.2139/ssrn.7783824>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [RSI-Harness\: Optimizing the Harness Optimizer via Recursive Self-Improvement](<https://doi.org/10.20944/preprints202612.0332.v1>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Objects Have Consequences\: Effect-Aware Image Layered Decomposition for Object Removal and Insertion](<https://arxiv.org/abs/2612.05042>) | Preprint | OpenAlex |
-| 2026‑12‑03 | [Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs](<https://arxiv.org/abs/2612.06029>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Generalizing Multi-Modal Learning with Causal Complete Cause Discovery](<https://doi.org/10.1109/tpami.2026.3760005>) | Article | OpenAlex |
 | 2026‑12‑03 | [Claim-Level Evaluation and Discriminative Verification for Chest X-Ray Report Generation](<https://doi.org/10.3390/diagnostics16234106>) | Article | OpenAlex |
 | 2026‑12‑02 | [Safety-Conditioned Motion Tracking for Humanoid Robots](<https://arxiv.org/abs/2612.03087v1>) | Paper | Verified affiliation, OpenAlex |
@@ -122,6 +124,7 @@
 | 2026‑12‑01 | [Online activity prediction via generalized Indian buffet process models](<https://arxiv.org/abs/2505.19643>) | Article | OpenAlex |
 | 2026‑12‑01 | [Heteroscedasticity of Denoising Score Matching with Generalised Smooth Noise](<https://arxiv.org/abs/2508.01597>) | Article | OpenAlex |
 | 2026‑12‑01 | [Anchor\: Amortized KV-Cache Compaction for Procedural Skills](<https://arxiv.org/abs/2612.02283>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [When assets meet artificial intelligence\: Why digital asset management governance matters more than ever](<https://doi.org/10.69554/glsa9183>) | Article | OpenAlex |
 | 2026‑12‑01 | [Structured Multi-Modal Prompting for Vision-Language Reasoning in Complex Retail Scenes\: Out-of-Stock Prediction as a Case Study](<https://arxiv.org/abs/2612.00863>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [SparTrack3D\: Spatial Attention Distributions for Robust Tracking in 3D](<https://arxiv.org/abs/2612.01257>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Queueing-Aware Learning for Multi-Price Dynamic Pricing](<https://arxiv.org/abs/2612.02534>) | Preprint | OpenAlex |
@@ -1427,7 +1430,7 @@
 | 2026 | [Learning multi-step manipulation using symmetry-aware reinforcement learning](<https://www.amazon.science/publications/learning-multi-step-manipulation-using-symmetry-aware-reinforcement-learning>) | Publication | Official page |
 | 2026 | [Large lemma miners\: Can LLMs do induction proofs for hardware?](<https://www.amazon.science/publications/large-lemma-miners-can-llms-do-induction-proofs-for-hardware>) | Publication | OpenAlex, Official page |
 | 2026 | [LRBENCH and Judge-R1\: Principled evaluation and training of LLM-based judges for long-context reasoning](<https://www.amazon.science/publications/lrbench-and-judge-r1-principled-evaluation-and-training-of-llm-based-judges-for-long-context-reasoning>) | Publication | Official page, OpenAlex |
-| 2026 | [LLMDP-U\: Compiling LLM reasoning into persistent time-series anomaly detectors](<https://www.amazon.science/publications/llmdp-u-compiling-llm-reasoning-into-persistent-time-series-anomaly-detectors>) | Publication | Official page, OpenAlex |
+| 2026 | [LLMDP-U\: Compiling LLM reasoning into persistent time-series anomaly detectors](<https://www.amazon.science/publications/llmdp-u-compiling-llm-reasoning-into-persistent-time-series-anomaly-detectors>) | Publication | Official page, OpenAlex, Verified affiliation |
 | 2026 | [LLM-based playlist curation\: A music reasoning approach at scale](<https://www.amazon.science/publications/llm-based-playlist-curation-a-music-reasoning-approach-at-scale>) | Publication | Official page, OpenAlex |
 | 2026 | [LLM-assisted diagnostics for simulation–reality discrepancies in manufacturing systems](<https://www.amazon.science/publications/llm-assisted-diagnostics-for-simulation-reality-discrepancies-in-manufacturing-systems>) | Publication | Official page |
 | 2026 | [LFPformer\: Geometry-aware self-supervised electrophysiology representation learning](<https://www.amazon.science/publications/lfpformer-geometry-aware-self-supervised-electrophysiology-representation-learning>) | Publication | Official page |
@@ -2255,7 +2258,7 @@
 | 2025‑03‑28 | [The Role of Observability in Modern Cloud Database Architectures](<https://doi.org/10.32628/cseit25112709>) | Article | OpenAlex |
 | 2025‑03‑27 | [MemInsight\: Autonomous Memory Augmentation for LLM Agents](<https://arxiv.org/abs/2503.21760>) | Paper | Verified affiliation, OpenAlex |
 | 2025‑03‑26 | [Scalable High-Fidelity 3D Hand Shape Reconstruction via Graph-Image Frequency Mapping and Graph Frequency Decomposition](<https://doi.org/10.1109/tpami.2025.3554516>) | Article | OpenAlex |
-| 2025‑03‑25 | [Mario\: Multi-round Multiple-Aggregator Secure Aggregation with Robustness against Malicious Actors](<https://doi.org/10.1109/eurosp63326.2025.00069>) | Conference paper | OpenAlex |
+| 2025‑03‑25 | [Integrating Rules and Semantics for LLM-Based C-to-Rust Translation](<https://arxiv.org/abs/2508.06926v1>) | Paper | OpenAlex, Verified affiliation |
 | 2025‑03‑25 | [HeadEvolver\: Text to Head Avatars via Expressive and Attribute-Preserving Mesh Deformation](<https://doi.org/10.1109/3dv66043.2025.00025>) | Conference paper | OpenAlex |
 | 2025‑03‑25 | [GarmentDreamer\: 3DGS Guided Garment Synthesis with Diverse Geometry and Texture Details](<https://doi.org/10.1109/3dv66043.2025.00134>) | Conference paper | OpenAlex |
 | 2025‑03‑23 | [The critical impact of machine learning and artificial intelligence in financial modeling platforms for SMEs and financial institutions](<https://doi.org/10.30574/ijsra.2025.14.3.0751>) | Article | OpenAlex |

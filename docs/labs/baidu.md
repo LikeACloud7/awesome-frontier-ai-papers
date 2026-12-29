@@ -1,14 +1,15 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1246`
-- Latest: `2026-12-24`
+- Papers: `1247`
+- Latest: `2026-12-25`
 - [Back to README](../../README.md#baidu)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑25 | [Beyond the PCIe Bottleneck\: Attaching a KV Cache Memory Pool to the Scale-Up Fabric](<https://arxiv.org/abs/2612.41702>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [PanPipe\: Generalized Sequence Pipeline Parallelism across Attention Mechanisms for Long-Context LLM Training](<https://arxiv.org/abs/2612.40826>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Group Advantage-Invariance Policy Optimization](<https://arxiv.org/abs/2612.40728>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [Beyond Linear Exploration\: Tree-Guided Code Retrieval for Automated Program Repair](<https://arxiv.org/abs/2612.38524>) | Preprint | OpenAlex |

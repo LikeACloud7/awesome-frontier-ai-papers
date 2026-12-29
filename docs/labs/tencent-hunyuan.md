@@ -1,8 +1,8 @@
 # Tencent/Hunyuan Papers
 
 - Region: `China`
-- Papers: `4240`
-- Latest: `2026-12-24`
+- Papers: `4246`
+- Latest: `2026-12-25`
 - [Back to README](../../README.md#tencenthunyuan)
 
 ## No date
@@ -26,6 +26,12 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑25 | [Who Moved My Decode Memory? Recovering Lost KV Cache in Disaggregated LLM Serving](<https://arxiv.org/abs/2612.41918>) | Preprint | OpenAlex |
+| 2026‑12‑25 | [Understanding Unfaithful CoT through the Think-Say Gap](<https://arxiv.org/abs/2612.42162>) | Preprint | OpenAlex |
+| 2026‑12‑25 | [The Speed--Accuracy--Diversity Trilemma in Diffusion Language Models](<https://arxiv.org/abs/2612.41707>) | Preprint | OpenAlex |
+| 2026‑12‑25 | [AdMuse Image\: Image Ads Agent with Dual-Loop Optimisation](<https://arxiv.org/abs/2612.42008>) | Preprint | OpenAlex |
+| 2026‑12‑25 | [DSpine2\: Scaling Speculative Decoding with Hybrid Linear-Sparse Context and Layer-Wise Propagation](<https://arxiv.org/abs/2612.42290>) | Paper | Verified affiliation |
+| 2026‑12‑24 | [TerraWeld\: Persistent 3D Worlds from Imperfect Generated Views](<https://huggingface.co/papers/2612.42213>) | Preprint | Official page, OpenAlex |
 | 2026‑12‑24 | [What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast](<https://arxiv.org/abs/2612.40749>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Evolving Agent Expertise from Conversational Feedback](<https://arxiv.org/abs/2612.41207>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [DaCapo\: Unified Real-Time Character Replacement for Minute-Scale Videos](<https://arxiv.org/abs/2612.41409>) | Preprint | OpenAlex |
@@ -144,10 +150,10 @@
 | 2026‑12‑03 | [CodeV\: Taming Video Generation via Agentic Coding](<https://huggingface.co/papers/2612.07890>) | Preprint | Official page, OpenAlex |
 | 2026‑12‑03 | [Fast Training, Faster Inference\: Mask-Driven Multi-Token Prediction for Speech LLMs](<https://arxiv.org/abs/2612.06192>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [XPool\: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving](<https://arxiv.org/abs/2612.05921>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [MuddleBench\: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness](<https://arxiv.org/abs/2612.05041>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [WorldPrism\: 3D Consistency for Video World Models via Bidirectional Cross-Space Verification](<https://arxiv.org/abs/2612.04777>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [VideoPkg\: Bringing Code-as-Action to Small Video Agents](<https://arxiv.org/abs/2612.06392>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [RoBlock\: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation](<https://arxiv.org/abs/2612.04890>) | Preprint | OpenAlex |
-| 2026‑12‑03 | [MuddleBench\: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness](<https://arxiv.org/abs/2612.05041>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [TraceMetis\: Towards Agent Comprehensibility](<https://arxiv.org/abs/2612.05953v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑02 | [The True Teacher Is Data\: Matching Diffusion Rollouts to Data Distributions](<https://huggingface.co/papers/2612.05783>) | Preprint | OpenAlex, Official page |
 | 2026‑12‑02 | [Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP](<https://doi.org/10.1038/s41588-026-02846-x>) | Article | OpenAlex |

@@ -1,8 +1,8 @@
 # Meta/FAIR Papers
 
 - Region: `US`
-- Papers: `2070`
-- Latest: `2026-12-24`
+- Papers: `2072`
+- Latest: `2026-12-28`
 - [Back to README](../../README.md#metafair)
 
 ## No date
@@ -47,6 +47,8 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑28 | [Pushes in a Burst Share Their Clicks\: Randomized Evidence from a Notification Filter](<https://ai.meta.com/research/publications/pushes-in-a-burst-share-their-clicks-randomized-evidence-from-a-notification-filter/>) | Publication | Official page |
+| 2026‑12‑25 | [Can One Contract Teach a Switch? Contract-Conditioned Preference Training, and How Evaluations Manufacture Switches](<https://arxiv.org/abs/2612.41630>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Understanding User Reliance on AI with Smart Glasses in Procedural Tasks](<https://arxiv.org/abs/2612.40848>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [PercepTune\: Human-Perception-Guided Code Search for Graphics Programming](<https://arxiv.org/abs/2612.40376>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Machine Learning Interatomic Potentials for Accurate, Large-Scale Simulations of Materials](<https://doi.org/10.1021/acs.chemrev.6c00401>) | Review | OpenAlex |

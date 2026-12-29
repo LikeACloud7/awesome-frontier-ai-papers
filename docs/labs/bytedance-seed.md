@@ -1,8 +1,8 @@
 # ByteDance/Seed Papers
 
 - Region: `China`
-- Papers: `2067`
-- Latest: `2026-12-24`
+- Papers: `2069`
+- Latest: `2026-12-25`
 - [Back to README](../../README.md#bytedanceseed)
 
 ## No date
@@ -17,7 +17,9 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑25 | [Conditional Flow Matching\: Statistical Guarantees and Stability of Generation](<https://arxiv.org/abs/2612.42058>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [The Limits of Quadratic Intuition\: Hessian Rotation in Large-Step LLM Optimization](<https://arxiv.org/abs/2612.40275>) | Preprint | OpenAlex |
+| 2026‑12‑24 | [RSI-Scale\: Evolving Agentic Data Synthesis Systems at Scale in Minutes](<https://arxiv.org/abs/2612.40527v1>) | Paper | Verified affiliation |
 | 2026‑12‑23 | [See2Work\: Benchmarking Working Agents in Realistic Visual Workspaces](<https://arxiv.org/abs/2612.39200>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [Open-World 4D Visual Grounding in Dynamic Point Cloud Sequences](<https://arxiv.org/abs/2612.36647>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [HoltSeer\: Exponential Smoothing for Robust Cache-then-Forecast in Highly Accelerated Diffusion Sampling](<https://arxiv.org/abs/2612.34558v1>) | Paper | Verified affiliation, OpenAlex |

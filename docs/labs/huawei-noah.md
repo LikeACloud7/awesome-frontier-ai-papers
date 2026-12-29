@@ -1,8 +1,8 @@
 # Huawei/Noah Papers
 
 - Region: `China`
-- Papers: `4502`
-- Latest: `2026-12-24`
+- Papers: `4523`
+- Latest: `2026-12-25`
 - [Back to README](../../README.md#huaweinoah)
 
 ## No date
@@ -15,6 +15,8 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑25 | [SourceKV\: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing](<https://arxiv.org/abs/2612.41824>) | Preprint | OpenAlex |
+| 2026‑12‑25 | [Soccer4D\: Monocular Match Reconstruction via Specialist Perception and Vision-Language Reasoning](<https://arxiv.org/abs/2612.42206>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [REFORGE\: \\underline{Re}thinking KV Management \\underline{for} Efficient \\underline{Ge}nerative Recommendation Serving](<https://arxiv.org/abs/2612.40988>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [PlateauTree\: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs](<https://arxiv.org/abs/2612.40521>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [NumericBridge\: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale](<https://arxiv.org/abs/2612.41334>) | Preprint | OpenAlex |
@@ -23,6 +25,7 @@
 | 2026‑12‑23 | [MEM-GEPA\: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory](<https://arxiv.org/abs/2612.40020>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [InkFlow\: Beyond Style Transfer via Writing Flow Learning for Online Handwriting Generation](<https://arxiv.org/abs/2612.39032>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [Vary the Statement, Not the Attempt\: Maximizing Software Engineering Agent Distillation via Statement Portfolios](<https://arxiv.org/abs/2612.38031>) | Preprint | OpenAlex |
+| 2026‑12‑22 | [Task-aware sparse LoRA for time series forecasting with limited data](<https://doi.org/10.1016/j.patcog.2026.115585>) | Article | OpenAlex |
 | 2026‑12‑22 | [SFFS\: Sparse FlashAttention with FP8 Softmax](<https://arxiv.org/abs/2612.36450>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [PanelPatch\: Editing Manga Layouts through Dialogue](<https://arxiv.org/abs/2612.36238>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [KV Revisit --- Write Less, Reuse More on Multi-User Ascend Appliances](<https://arxiv.org/abs/2612.36911>) | Preprint | OpenAlex |
@@ -132,6 +135,7 @@
 | 2026‑12‑03 | [Test-Centric Code Generation\: Enhancing Test Diversity, Reliability, and Utilization](<https://arxiv.org/abs/2612.05192>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [FastLVU\: Fast Long-Video Understanding via Parametric Memory Retrieval](<https://arxiv.org/abs/2612.06169>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Efficient Generative Video Compression with Causal Latent Modeling](<https://arxiv.org/abs/2612.05520>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [MMSearchArt\: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures](<https://arxiv.org/abs/2612.05121v3>) | Paper | Verified affiliation |
 | 2026‑12‑02 | [StratEdit\: Curbing Overthinking Across 8B-550B LLMs via &lt;0\.3% Static Weight Edits Without RL](<https://arxiv.org/abs/2612.04220>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [DLA\: Decomposed Latent Attention for Looped Language Models](<https://arxiv.org/abs/2612.02990>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [AscendInfraBench\: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs](<https://arxiv.org/abs/2612.03065>) | Preprint | OpenAlex |
@@ -1865,6 +1869,7 @@
 | 2025‑10‑27 | [Towards a Hybrid Hierarchical Digital Twin Architecture for the 6G Compute Continuum](<https://doi.org/10.23919/cnsm67658.2025.11297525>) | Conference paper | OpenAlex |
 | 2025‑10‑27 | [Reinforcement Learning-based Orchestration of XR applications in Distributed 6G Cloud Infrastructures](<https://doi.org/10.23919/cnsm67658.2025.11297485>) | Conference paper | OpenAlex |
 | 2025‑10‑27 | [Utility-Agnostic Virtual Power Plant Operation\: Architecture, Challenges, and Essential Features](<https://doi.org/10.1109/mpe.2025.3588838>) | Article | OpenAlex |
+| 2025‑10‑27 | [Multi-Personality Generation of LLMs at Decoding-time](<https://arxiv.org/abs/2511.01891v4>) | Paper | Verified affiliation |
 | 2025‑10‑25 | [TriCLIP-3D\: A Unified Parameter-Efficient Framework for Tri-Modal 3D Visual Grounding based on CLIP](<https://doi.org/10.1145/3746027.3755836>) | Article | OpenAlex |
 | 2025‑10‑25 | [LVLM-MIR\: Large Vision-Language Model with Parameter-Efficient Fine-Tuning for Multimodal Interleaved Reasoning](<https://doi.org/10.1145/3746027.3762002>) | Article | OpenAlex |
 | 2025‑10‑25 | [Human-Activity AGV Quality Assessment\: A Benchmark Dataset and an Objective Evaluation Metric](<https://doi.org/10.1145/3746027.3754731>) | Article | OpenAlex |
@@ -1880,8 +1885,10 @@
 | 2025‑10‑25 | [CHORD\: Customizing Hybrid-precision On-device Model for Sequential Recommendation with Device-cloud Collaboration](<http://arxiv.org/abs/2510.03038>) | Conference paper | OpenAlex |
 | 2025‑10‑25 | [An Innovative Industry Program on Multimedia in A New AI Era](<https://doi.org/10.1145/3746027.3764185>) | Conference paper | OpenAlex |
 | 2025‑10‑25 | [A Comprehensive Model for Visual Fatigue Assessment in 3D Light Field Displays Based on Eye Movement Data Analysis](<https://doi.org/10.1145/3746027.3755675>) | Article | OpenAlex |
+| 2025‑10‑23 | [AsyncHZP\: Hierarchical ZeRO Parallelism with Asynchronous Scheduling for Scalable LLM Training](<https://arxiv.org/abs/2510.20111v1>) | Paper | Verified affiliation |
 | 2025‑10‑22 | [Kairos\: Deterministic Scheduling Enhanced by User Collaboration for Deep Learning Workloads](<https://doi.org/10.1109/tpds.2025.3624245>) | Article | OpenAlex |
 | 2025‑10‑22 | [DARS\: Dysarthria-Aware Rhythm-Style Synthesis for ASR Enhancement](<http://arxiv.org/abs/2603.01369>) | Conference paper | OpenAlex |
+| 2025‑10‑22 | [From Large to Small\: Transferring CUDA Optimization Expertise via Reasoning Graph](<https://arxiv.org/abs/2510.19873v1>) | Paper | Verified affiliation |
 | 2025‑10‑21 | [Reactive motion planning framework based on control barrier function and sampling-based MPC for humanoid upper-body robots](<https://doi.org/10.1007/s11431-025-3053-1>) | Article | OpenAlex |
 | 2025‑10‑21 | [Investigating Sparsity of Self-Attention](<https://doi.org/10.3233/faia251302>) | Book chapter | OpenAlex |
 | 2025‑10‑21 | [N for Parameter\: Efficient Multi-Scale Neural Audio Super Resolution with GAN](<https://doi.org/10.3233/faia250821>) | Book chapter | OpenAlex |
@@ -1934,17 +1941,21 @@
 | 2025‑10‑14 | [Universal Adaptive Environment Discovery](<http://arxiv.org/abs/2510.12547>) | Preprint | OpenAlex |
 | 2025‑10‑14 | [Intelligent IEMS for DSO based on cloud-edge collaboration architecture](<https://doi.org/10.1049/icp.2025.1712>) | Conference paper | OpenAlex |
 | 2025‑10‑14 | [Detecting Power Analysis Attacks With Machine Learning Through Voltage Differential Monitoring](<https://doi.org/10.1109/tcad.2025.3621410>) | Article | OpenAlex |
+| 2025‑10‑14 | [ECG-Mamba-V2\: Architectural Refinements to a Bidirectional State Space Model for Multi-Label 12-Lead ECG Classification](<https://arxiv.org/abs/2510.13046v3>) | Paper | Verified affiliation |
 | 2025‑10‑13 | [More than A Point\: Capturing Uncertainty with Adaptive Affordance Heatmaps for Spatial Grounding in Robotic Tasks](<http://arxiv.org/abs/2510.10912>) | Preprint | OpenAlex |
 | 2025‑10‑13 | [Comparative Explanations via Counterfactual Reasoning in Recommendations](<http://arxiv.org/abs/2510.10920>) | Preprint | OpenAlex |
 | 2025‑10‑13 | [ChipGPT\: How far are we from natural language hardware design](<https://huggingface.co/papers/2305.14019>) | Paper | Hugging Face |
+| 2025‑10‑13 | [ProofFlow\: A Dependency Graph Approach to Faithful Proof Autoformalization](<https://arxiv.org/abs/2510.15981v1>) | Paper | Verified affiliation |
 | 2025‑10‑13 | [GeoVLMath\: Enhancing Geometry Reasoning in Vision-Language Models via Cross-Modal Reward for Auxiliary Line Creation](<https://huggingface.co/papers/2510.11020>) | Paper | Hugging Face |
 | 2025‑10‑12 | [DRIFT\: Decompose, Retrieve, Illustrate, then Formalize Theorems](<http://arxiv.org/abs/2510.10815>) | Preprint | OpenAlex |
 | 2025‑10‑11 | [New patent text similarity methods with a comprehensive understanding of SAO semantics](<https://doi.org/10.1016/j.wpi.2025.102403>) | Article | OpenAlex |
+| 2025‑10‑11 | [Large Language Model Sourcing\: A Survey](<https://arxiv.org/abs/2510.10161v2>) | Paper | Verified affiliation |
 | 2025‑10‑10 | [LogEval\: A comprehensive benchmark suite for LLMs in log analysis](<https://doi.org/10.1007/s10664-025-10701-6>) | Article | OpenAlex |
 | 2025‑10‑09 | [PReMM\: LLM-Based Program Repair for Multi-method Bugs via Divide and Conquer](<https://doi.org/10.1145/3763097>) | Article | OpenAlex |
 | 2025‑10‑09 | [Multi-SBoRA\: regional and non-overlapping weight updates for multi-concept customization of diffusion models](<https://doi.org/10.1007/s00530-025-02008-9>) | Article | OpenAlex |
 | 2025‑10‑09 | [CG-Bench\: Can Language Models Assist Call Graph Construction in the Real World?](<https://doi.org/10.1145/3759425.3763379>) | Article | OpenAlex |
 | 2025‑10‑09 | [Beyond Textual CoT\: Interleaved Text-Image Chains with Deep Confidence Reasoning for Image Editing](<http://arxiv.org/abs/2510.08157>) | Preprint | OpenAlex |
+| 2025‑10‑09 | [Faver\: Boosting LLM-based RTL Generation with Function Abstracted Verifiable Middleware](<https://arxiv.org/abs/2510.08664v1>) | Paper | Verified affiliation |
 | 2025‑10‑08 | [Physics‐Driven Deep Neural Networks for Solving the Optimal Transport Problem Associated With the Monge–Ampère Equation](<https://doi.org/10.1049/cit2.70067>) | Article | OpenAlex |
 | 2025‑10‑07 | [Untangling Component Imbalance in Hybrid Linear Attention Conversion Methods](<http://arxiv.org/abs/2510.05901>) | Preprint | OpenAlex |
 | 2025‑10‑07 | [The Safety Challenge of World Models for Embodied AI Agents\: A Review](<http://arxiv.org/abs/2510.05865>) | Preprint | OpenAlex |
@@ -1958,6 +1969,7 @@
 | 2025‑10‑01 | [A Color Preserving Tone Mapping Framework in the Intrinsic Domain](<https://doi.org/10.1088/1742-6596/3128/1/012008>) | Conference paper | OpenAlex |
 | 2025‑10‑01 | [It Takes Two\: Your GRPO Is Secretly DPO](<https://arxiv.org/abs/2510.00977>) | Preprint | OpenAlex |
 | 2025‑10‑01 | [Exploring Vision-Based Active 3D Object Detection by Informativeness Characterization](<https://doi.org/10.1109/tip.2025.3613927>) | Article | OpenAlex |
+| 2025‑10‑01 | [Feature Identification for Hierarchical Contrastive Learning](<https://arxiv.org/abs/2510.00837v1>) | Paper | Verified affiliation |
 | 2025‑09‑30 | [Revealing the Power of Post-Training for Small Language Models via Knowledge Distillation](<https://huggingface.co/papers/2509.26497>) | Technical report | Official page |
 | 2025‑09‑29 | [Grid-Like Error-Correcting Codes for Matrix Multiplication with Better Correcting Capability](<https://doi.org/10.1109/itw62417.2025.11240450>) | Conference paper | OpenAlex |
 | 2025‑09‑29 | [Prompt and Parameter Co-Optimization for Large Language Models](<http://arxiv.org/abs/2509.24245>) | Preprint | OpenAlex |
@@ -1973,12 +1985,15 @@
 | 2025‑09‑28 | [Field Trial of Telecom-Grade Sub-50ms Protection in Wave-Length Switched Optical Networks for Lossless Large Language Model Multi-Datacenter Distributed Training](<https://doi.org/10.1109/ecoc66593.2025.11263402>) | Conference paper | OpenAlex |
 | 2025‑09‑28 | [Experimental Validation of Machine Learning-Aided Nonlinearity-Tailored Carrier Phase Estimation for Subcarrier Multiplexing Systems](<https://doi.org/10.1109/ecoc66593.2025.11263294>) | Conference paper | OpenAlex |
 | 2025‑09‑28 | [Evolution Towards High-Dimensional Reconfigurable Optical Add-Drop Multiplexer/Optical Cross-Connect (ROADM/OXC)](<https://doi.org/10.1109/ecoc66593.2025.11263253>) | Conference paper | OpenAlex |
+| 2025‑09‑28 | [AssertGen\: Enhancement of LLM-aided Assertion Generation through Cross-Layer Signal Bridging](<https://arxiv.org/abs/2509.23674v1>) | Paper | Verified affiliation |
+| 2025‑09‑28 | [AssertFix\: Empowering Automated Assertion Fix via Large Language Models](<https://arxiv.org/abs/2509.23972v1>) | Paper | Verified affiliation |
 | 2025‑09‑27 | [Takeover Performance Prediction Based on Function-Based Causal Inference in Level-3 Autonomous Vehicles](<https://doi.org/10.1177/03611981251356997>) | Article | OpenAlex |
 | 2025‑09‑27 | [Decision Potential Surface\: A Theoretical and Practical Approximation of Large Language Model Decision Boundary](<https://arxiv.org/abs/2510.03271>) | Preprint | OpenAlex |
 | 2025‑09‑26 | [SINQ\: Sinkhorn-Normalized Quantization for Calibration-Free Low-Precision LLM Weights](<https://huggingface.co/papers/2509.22944>) | Paper | Hugging Face |
 | 2025‑09‑26 | [Rethinking Large Language Model Distillation\: A Constrained Markov Decision Process Perspective](<https://huggingface.co/papers/2509.22921>) | Technical report | Official page, Hugging Face |
 | 2025‑09‑26 | [Fine-tuning Done Right in Model Editing](<https://huggingface.co/papers/2509.22072>) | Paper | Hugging Face |
 | 2025‑09‑24 | [Network Specification Mining With High Fidelity, Scalability, and Readability](<https://doi.org/10.1109/ton.2025.3607440>) | Article | OpenAlex |
+| 2025‑09‑24 | [AMLA\: MUL by ADD in FlashAttention Rescaling](<https://arxiv.org/abs/2509.25224v1>) | Paper | Verified affiliation |
 | 2025‑09‑23 | [Translating Images to Road Network\: A Sequence-to-Sequence Perspective](<https://doi.org/10.1109/tpami.2025.3612940>) | Article | OpenAlex |
 | 2025‑09‑22 | [Transformer-based multimodal learning for predicting mechanical properties in heat-treated stainless steel](<https://doi.org/10.1016/j.matdes.2025.114800>) | Article | OpenAlex |
 | 2025‑09‑22 | [MetaSel\: A Test Selection Approach for Fine-Tuned DNN Models](<http://arxiv.org/abs/2503.17534>) | Article | OpenAlex |
@@ -1987,6 +2002,7 @@
 | 2025‑09‑19 | [TopoMatch\: A Hierarchy-Aware Subgraph Matching Framework for Efficient Circuit Pattern Recognition](<https://doi.org/10.1109/iccs66653.2025.11569657>) | Conference paper | OpenAlex |
 | 2025‑09‑19 | [GPU-Based Polarimetric ISAR Echo Simulation for Space Targets](<https://doi.org/10.1109/icicsp66564.2025.11338231>) | Conference paper | OpenAlex |
 | 2025‑09‑18 | [AI-Assisted Online Compensation of SRS Effects in OTDR Traces for Super C+L-Band Systems](<https://doi.org/10.1109/lpt.2025.3611823>) | Article | OpenAlex |
+| 2025‑09‑18 | [DeepAssert\: An LLM-Aided Verification Framework with Fine-Grained Assertion Generation for Modules with Extracted Module Specifications](<https://arxiv.org/abs/2509.14668v1>) | Paper | Verified affiliation |
 | 2025‑09‑17 | [Air Quality Prediction With a Meteorology-Guided Modality-Decoupled Spatiotemporal Network](<https://doi.org/10.1109/tai.2025.3610393>) | Article | OpenAlex |
 | 2025‑09‑15 | [Integrating diverse experimental information to assist protein complex structure prediction by GRASP](<https://doi.org/10.1038/s41592-025-02820-1>) | Article | OpenAlex |
 | 2025‑09‑15 | [On the Predictability of the Best V2X Path for Infrastructure-Assisted Automated Driving](<https://doi.org/10.1109/cscn67557.2025.11230595>) | Conference paper | OpenAlex |
@@ -2038,6 +2054,8 @@
 | 2025‑08‑25 | [Toward Generalizable Ranging Error Mitigation\: A Multi-Source Domain Adaptation Approach](<https://doi.org/10.1109/lcomm.2025.3602662>) | Article | OpenAlex |
 | 2025‑08‑25 | [Vision-Based Adaptive Control of Robotic Arm Using MN-MD3+BC](<https://doi.org/10.3390/app151910569>) | Article | OpenAlex |
 | 2025‑08‑25 | [Swarm Trajectory Planning Using Dynamic Corridors for Dead Zone Avoidance](<https://doi.org/10.1142/s2301385027500166>) | Article | OpenAlex |
+| 2025‑08‑25 | [The Evolution of Thought\: Tracking LLM Overthinking via Reasoning Dynamics Analysis](<https://arxiv.org/abs/2508.17627v2>) | Paper | Verified affiliation |
+| 2025‑08‑25 | [LLMulator\: Generalizable Cost Modeling for Dataflow Accelerators with Input-Adaptive Control Flow](<https://arxiv.org/abs/2508.17826v1>) | Paper | Verified affiliation |
 | 2025‑08‑23 | [TransGI\: Real-Time Dynamic Global Illumination With Object-Centric Neural Transfer Model](<https://doi.org/10.1109/tvcg.2025.3596146>) | Article | OpenAlex |
 | 2025‑08‑23 | [Channel-Adaptive Autoencoder Architecture for Terahertz Aerospace Communications](<https://doi.org/10.1109/tvt.2025.3601728>) | Article | OpenAlex |
 | 2025‑08‑22 | [Demystifying Cross-Language C/C++ Binaries\: A Robust Software Component Analysis Approach](<https://doi.org/10.1109/ase63991.2025.00148>) | Conference paper | OpenAlex |
@@ -2063,14 +2081,17 @@
 | 2025‑08‑17 | [Fast, Slow, and Tool-augmented Thinking for LLMs\: A Review](<https://arxiv.org/abs/2508.12265>) | Preprint | OpenAlex |
 | 2025‑08‑15 | [BISLearner\: Block-Aware Index Selection using Attention-Based Reinforcement Learning for Data Analytics](<https://doi.org/10.1145/3760773>) | Article | OpenAlex |
 | 2025‑08‑15 | [AI Agentic Programming\: A Survey of Techniques, Challenges, and Opportunities](<https://huggingface.co/papers/2508.11126>) | Paper | Hugging Face |
+| 2025‑08‑14 | [Reverse Physician-AI Relationship\: Full-process Clinical Diagnosis Driven by a Large Language Model](<https://arxiv.org/abs/2508.10492v1>) | Paper | Verified affiliation |
 | 2025‑08‑13 | [Perses\: Unlocking Privilege Escalation for Small LLMs via Extensible Heterogeneity](<https://doi.org/10.1145/3708821.3736189>) | Conference paper | OpenAlex |
 | 2025‑08‑11 | [Quantifying the Mutual Requirements Driving AI and 6G Co-Evolution](<https://doi.org/10.13052/2794-7254.014>) | Article | OpenAlex |
 | 2025‑08‑11 | [Masked autoencoders are robust data augmentors](<https://doi.org/10.1117/12.3072371>) | Conference paper | OpenAlex |
+| 2025‑08‑11 | [TRIDE\: A Text-assisted Radar-Image weather-aware fusion network for Depth Estimation](<https://arxiv.org/abs/2508.08038v2>) | Paper | Verified affiliation |
 | 2025‑08‑10 | [RESM\: Capturing sequence and structure encoding of RNAs by mapped transfer learning from ESM (evolutionary scale modeling) protein language model](<https://doi.org/10.1101/2025.08.09.669469>) | Preprint | OpenAlex |
 | 2025‑08‑10 | [TurnGuide\: Enhancing Meaningful Full Duplex Spoken Interactions via Dynamic Turn-Level Text-Speech Interleaving](<https://arxiv.org/abs/2508.07375>) | Preprint | OpenAlex |
 | 2025‑08‑08 | [Explore the Effect of Data Selection on Poison Efficiency in Backdoor Attacks](<https://doi.org/10.1109/tdsc.2025.3596981>) | Article | OpenAlex |
 | 2025‑08‑07 | [Multimodal LLM-assisted Evolutionary Search for Programmatic Control Policies](<http://arxiv.org/abs/2508.05433>) | Preprint | OpenAlex |
 | 2025‑08‑07 | [Meta Learning of the Effective Cost Per Mille](<https://doi.org/10.1109/acdsa65407.2025.11165978>) | Conference paper | OpenAlex |
+| 2025‑08‑07 | [Understanding and Mitigating Errors of LLM-Generated RTL Code](<https://arxiv.org/abs/2508.05266v2>) | Paper | Verified affiliation |
 | 2025‑08‑04 | [Prefill-Decode Aggregation or Disaggregation? Unifying Both for Goodput-Optimized LLM Serving](<http://arxiv.org/abs/2508.01989>) | Preprint | OpenAlex |
 | 2025‑08‑04 | [CauKer\: Classification Time Series Foundation Models Can Be Pretrained on Synthetic Data](<http://arxiv.org/abs/2508.02879>) | Preprint | OpenAlex |
 | 2025‑08‑04 | [A Cooperative Statistical Approach for Abnormal Node Detection with Adversary Resistance](<https://doi.org/10.1109/icccn65249.2025.11133799>) | Conference paper | OpenAlex |
@@ -2492,7 +2513,7 @@
 | 2025‑03‑26 | [Spatio-Temporal Enhancement-Based Spiking Neural Network for Morphological Neuron Classification](<https://doi.org/10.1109/tetci.2025.3549763>) | Article | OpenAlex |
 | 2025‑03‑26 | [Towards On-the-Fly Code Performance Profiling](<https://doi.org/10.1145/3725212>) | Article | OpenAlex |
 | 2025‑03‑25 | [NTIRE 2025 Challenge on UGC Video Enhancement\: Methods and Results](<https://doi.org/10.1109/cvprw67362.2025.00139>) | Conference paper | OpenAlex |
-| 2025‑03‑25 | [Mario\: Multi-round Multiple-Aggregator Secure Aggregation with Robustness against Malicious Actors](<https://doi.org/10.1109/eurosp63326.2025.00069>) | Conference paper | OpenAlex |
+| 2025‑03‑25 | [Integrating Rules and Semantics for LLM-Based C-to-Rust Translation](<https://arxiv.org/abs/2508.06926v1>) | Paper | OpenAlex, Verified affiliation |
 | 2025‑03‑25 | [Design of Intelligent Report Automatic Generation System and Optimization of Generative Algorithm in Power Business Scenarios](<https://doi.org/10.1109/actce66599.2025.00036>) | Article | OpenAlex |
 | 2025‑03‑25 | [Empirical mode decomposition with multivariable time series feature learning for QoS prediction](<https://doi.org/10.1016/j.knosys.2025.113174>) | Article | OpenAlex |
 | 2025‑03‑24 | [Multi-Objective Scheduling in Wireless Networks With Deep Reinforcement Learning](<https://doi.org/10.1109/wcnc61545.2025.10978611>) | Conference paper | OpenAlex |

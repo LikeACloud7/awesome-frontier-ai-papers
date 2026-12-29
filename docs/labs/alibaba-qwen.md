@@ -1,8 +1,8 @@
 # Alibaba/Qwen Papers
 
 - Region: `China`
-- Papers: `4382`
-- Latest: `2026-12-24`
+- Papers: `4384`
+- Latest: `2026-12-25`
 - [Back to README](../../README.md#alibabaqwen)
 
 ## No date
@@ -21,6 +21,8 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑25 | [Noise-tolerant Interest-Chain Distillation from Heterogeneous Evidence for LLM-based Recommendation Systems](<https://arxiv.org/abs/2612.42006>) | Preprint | OpenAlex |
+| 2026‑12‑25 | [LongSpeak\: Mitigating Error Accumulation in Continuous Autoregressive Models for Long-Form TTS](<https://arxiv.org/abs/2612.42061>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Learning Action Manifold With Multi-View Latent Priors for Robotic Manipulation](<https://arxiv.org/abs/2605.11832>) | Article | OpenAlex |
 | 2026‑12‑24 | [Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis](<https://arxiv.org/abs/2612.40441>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Plan Where You Can Predict\: Continuous Visual Semantics for Video Generation](<https://arxiv.org/abs/2612.41068>) | Preprint | OpenAlex |
@@ -143,13 +145,13 @@
 | 2026‑12‑01 | [Dianjin-DocBench\: A Full-Spectrum Benchmark for Financial Document OCR](<https://arxiv.org/abs/2612.08145>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Video-PiD\: One-Step High Resolution Streaming Pixel Diffusion Renderer for Video World Models](<https://arxiv.org/abs/2612.01206v1>) | Paper | Verified affiliation |
 | 2026‑11‑30 | [World As a Program\: Programmable Spatial Reasoning for Multimodal LLMs](<https://arxiv.org/abs/2611.40532>) | Preprint | OpenAlex |
+| 2026‑11‑30 | [GroupRef\: Benchmarking and Improving Identity-Faithful Video Generation with Multi-Person References](<https://arxiv.org/abs/2611.41197>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Where You Put It Matters\: Characterizing Positional Sensitivity in Large Audio Language Models](<https://arxiv.org/abs/2611.41267>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [TutorialGUI\: Towards Generalizable GUI Agents via Tutorial-Driven Skill Learning](<https://arxiv.org/abs/2611.41263>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Stable3R\: Streaming 3D Reconstruction with Stable Geometric References](<https://arxiv.org/abs/2611.41722>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [Progress-Aware On-Policy Distillation for Multimodal Agents](<https://arxiv.org/abs/2611.40952>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [OmniPreRank\: Progressive Computation Reuse for Pre-Ranking as a Step towards Unified Ranking](<https://arxiv.org/abs/2611.40289>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [OmniMemBench\: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory](<https://arxiv.org/abs/2611.41580>) | Preprint | OpenAlex |
-| 2026‑11‑30 | [GroupRef\: Benchmarking and Improving Identity-Faithful Video Generation with Multi-Person References](<https://arxiv.org/abs/2611.41197>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [DriveStreamBench\: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video](<https://arxiv.org/abs/2611.40972>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [DUPLEX\: A Dual-Plane Architecture for Monitored and Staged Repo-Level Code Repair](<https://arxiv.org/abs/2611.40186>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [DRFAF\: Sparse-Aware Service Bundle Recommendation with Dual Receptive Field and Adaptive Fusion](<https://doi.org/10.1007/978-981-92-8606-5_8>) | Conference paper | OpenAlex |
@@ -2765,7 +2767,7 @@
 | 2025‑03‑26 | [FlowCheck\: Decoupling Checkpointing and Training of Large-Scale Models](<https://doi.org/10.1145/3689031.3696088>) | Conference paper | OpenAlex |
 | 2025‑03‑26 | [Qwen2\.5-Omni Technical Report](<https://arxiv.org/abs/2503.20215>) | Paper | Verified affiliation |
 | 2025‑03‑25 | [NTIRE 2025 Challenge on UGC Video Enhancement\: Methods and Results](<https://doi.org/10.1109/cvprw67362.2025.00139>) | Conference paper | OpenAlex |
-| 2025‑03‑25 | [Mario\: Multi-round Multiple-Aggregator Secure Aggregation with Robustness against Malicious Actors](<https://doi.org/10.1109/eurosp63326.2025.00069>) | Conference paper | OpenAlex |
+| 2025‑03‑25 | [Integrating Rules and Semantics for LLM-Based C-to-Rust Translation](<https://arxiv.org/abs/2508.06926v1>) | Paper | OpenAlex, Verified affiliation |
 | 2025‑03‑25 | [VividTalk\: One-Shot Audio-Driven Talking Head Generation Based on 3D Hybrid Prior](<https://doi.org/10.1109/3dv66043.2025.00071>) | Conference paper | OpenAlex |
 | 2025‑03‑24 | [Qwen2\.5-VL-32B\: Smarter and Lighter](<https://qwenlm.github.io/blog/qwen2.5-vl-32b/>) | Technical report | Official page |
 | 2025‑03‑21 | [PaRUS\: A Virtual Reality Shopping Method Focusing on Contextual Information between Products and Real Usage Scenes](<https://doi.org/10.1109/tvcg.2025.3549539>) | Article | OpenAlex |
