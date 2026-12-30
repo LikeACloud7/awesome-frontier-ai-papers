@@ -1,14 +1,15 @@
 # Apple Papers
 
 - Region: `US`
-- Papers: `1637`
-- Latest: `2026-12-25`
+- Papers: `1638`
+- Latest: `2026-12-28`
 - [Back to README](../../README.md#apple)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑28 | [Roll Out and Roll Back\: Diffusion LLMs are Their Own Efficiency Teachers](<https://arxiv.org/abs/2605.16941>) | Article | OpenAlex |
 | 2026‑12‑25 | [Can One Contract Teach a Switch? Contract-Conditioned Preference Training, and How Evaluations Manufacture Switches](<https://arxiv.org/abs/2612.41630>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Formal Theorem Proving with Lean World Models](<https://arxiv.org/abs/2612.34760>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [Strategy Discovery, APE-Systems and Provable Separation from Planless LLMs](<https://arxiv.org/abs/2612.30682>) | Preprint | OpenAlex |

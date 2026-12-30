@@ -1,7 +1,7 @@
 # Meta/FAIR Papers
 
 - Region: `US`
-- Papers: `2072`
+- Papers: `2075`
 - Latest: `2026-12-28`
 - [Back to README](../../README.md#metafair)
 
@@ -41,13 +41,15 @@
 | n\.d\. | [FaceMap](<https://github.com/facebookresearch/FaceMap/blob/main/paper/FaceMap__Distortion_Driven_Perceptual_Facial_Saliency_Maps.pdf>) | Technical report | Official repo |
 | n\.d\. | [Explaining Mispredictions of Machine Learning Models using Rule Induction](<https://github.com/facebookresearch/mmd/blob/main/paper/FSE21-ML-Misprediction-Preprint.pdf>) | Technical report | Official repo |
 | n\.d\. | [Env variables](<https://github.com/facebookresearch/MLGym/blob/main/assets/mlgym_paper_diagram.pdf>) | Technical report | Official repo |
-| n\.d\. | [Brain Perception Decoder\: Reconstructing Long-Form Videos, Sounds and Language from fMRI](<https://github.com/facebookresearch/brain-perception-decoder/blob/main/paper/brain_perception_decoder.pdf>) | Technical report | Official repo |
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2026‑12‑28 | [Pushes in a Burst Share Their Clicks\: Randomized Evidence from a Notification Filter](<https://ai.meta.com/research/publications/pushes-in-a-burst-share-their-clicks-randomized-evidence-from-a-notification-filter/>) | Publication | Official page |
+| 2026‑12‑28 | [Code2Pref\: Visual Code as an Interface for Constructing Multimodal Preference](<https://arxiv.org/abs/2612.45136>) | Preprint | OpenAlex |
+| 2026‑12‑27 | [Brain Perception Decoder\: Reconstructing Long-Form Videos, Sounds and Language from fMRI](<https://github.com/facebookresearch/brain-perception-decoder/blob/main/paper/brain_perception_decoder.pdf>) | Technical report | Official repo, OpenAlex |
+| 2026‑12‑27 | [Statistical Inference for Prompt-Dependent Pareto Ranking in Multi-Objective LLM Evaluation](<https://arxiv.org/abs/2612.43646>) | Preprint | OpenAlex |
 | 2026‑12‑25 | [Can One Contract Teach a Switch? Contract-Conditioned Preference Training, and How Evaluations Manufacture Switches](<https://arxiv.org/abs/2612.41630>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Understanding User Reliance on AI with Smart Glasses in Procedural Tasks](<https://arxiv.org/abs/2612.40848>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [PercepTune\: Human-Perception-Guided Code Search for Graphics Programming](<https://arxiv.org/abs/2612.40376>) | Preprint | OpenAlex |
@@ -84,6 +86,7 @@
 | 2026‑12‑07 | [Learning Semantic and Co-engagement Aware Embedding for Item-to-Item Recommendation](<https://arxiv.org/abs/2612.10396>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [Causally De-duplicated On-Policy Distillation](<https://arxiv.org/abs/2612.08461>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [Neural Microphone-Beamforming Fusion for Array-Agnostic Speech Enhancement with Smart Glasses](<https://arxiv.org/abs/2612.07338>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [PTMO\: Enable Neural Network for Elastic Matryoshka Inference at Low-Cost](<https://arxiv.org/abs/2612.05351v2>) | Paper | Verified affiliation |
 | 2026‑12‑02 | [LinearSpec\: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models](<https://arxiv.org/abs/2612.02985>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [RLEF\: Reinforcement Learning from Ecosystem Feedback for LLM-Powered Industrial Retrieval](<https://arxiv.org/abs/2612.03359>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [LongSTVG\: A Large-Scale Benchmark for Long-Form Spatio-Temporal Video Grounding](<https://arxiv.org/abs/2612.03197>) | Preprint | OpenAlex |

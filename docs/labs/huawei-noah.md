@@ -1,8 +1,8 @@
 # Huawei/Noah Papers
 
 - Region: `China`
-- Papers: `4523`
-- Latest: `2026-12-25`
+- Papers: `4529`
+- Latest: `2026-12-29`
 - [Back to README](../../README.md#huaweinoah)
 
 ## No date
@@ -15,6 +15,10 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑29 | [Learning Electronic Structure through the Intrinsic Geometry of Quantum States](<https://doi.org/10.26434/chemrxiv.15010691/v2>) | Preprint | OpenAlex |
+| 2026‑12‑29 | [When the Gate Does Not Gate\: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models](<https://arxiv.org/abs/2612.46477v1>) | Paper | Verified affiliation |
+| 2026‑12‑28 | [CodeWorld-Bench\: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis](<https://arxiv.org/abs/2612.45348>) | Preprint | OpenAlex |
+| 2026‑12‑27 | [YiMu\: Direct Your Avatar in Real Time with Versatile Control](<https://huggingface.co/papers/2612.45409>) | Preprint | Official page |
 | 2026‑12‑25 | [SourceKV\: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing](<https://arxiv.org/abs/2612.41824>) | Preprint | OpenAlex |
 | 2026‑12‑25 | [Soccer4D\: Monocular Match Reconstruction via Specialist Perception and Vision-Language Reasoning](<https://arxiv.org/abs/2612.42206>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [REFORGE\: \\underline{Re}thinking KV Management \\underline{for} Efficient \\underline{Ge}nerative Recommendation Serving](<https://arxiv.org/abs/2612.40988>) | Preprint | OpenAlex |
@@ -136,6 +140,7 @@
 | 2026‑12‑03 | [FastLVU\: Fast Long-Video Understanding via Parametric Memory Retrieval](<https://arxiv.org/abs/2612.06169>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [Efficient Generative Video Compression with Causal Latent Modeling](<https://arxiv.org/abs/2612.05520>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [MMSearchArt\: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures](<https://arxiv.org/abs/2612.05121v3>) | Paper | Verified affiliation |
+| 2026‑12‑03 | [HyperInfraRSI\: Evidence-Guided Optimization of Distributed Model Training](<https://arxiv.org/abs/2612.05885v1>) | Paper | Verified affiliation |
 | 2026‑12‑02 | [StratEdit\: Curbing Overthinking Across 8B-550B LLMs via &lt;0\.3% Static Weight Edits Without RL](<https://arxiv.org/abs/2612.04220>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [DLA\: Decomposed Latent Attention for Looped Language Models](<https://arxiv.org/abs/2612.02990>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [AscendInfraBench\: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs](<https://arxiv.org/abs/2612.03065>) | Preprint | OpenAlex |
@@ -147,9 +152,10 @@
 | 2026‑12‑02 | [PACER\: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching](<https://arxiv.org/abs/2612.02987>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Re-enact, Don't Reconstruct\: Compiling Human Videos into Physically Grounded Humanoid Data](<https://arxiv.org/abs/2612.01632>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [LegoReview\: Scaling Code Review Data with Verification from Pull Request Histories](<https://arxiv.org/abs/2612.00862>) | Preprint | OpenAlex |
-| 2026‑12‑01 | [CruxSearch\: Benchmarking Reasoning-Intensive Multimodal Agentic Search](<https://arxiv.org/abs/2612.02042>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [ContextWorld\: Benchmarking In-Context Dynamics Adaptation in Latent World Models](<https://arxiv.org/abs/2612.01530>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [CruxSearch\: Benchmarking Reasoning-Intensive Multimodal Agentic Search](<https://arxiv.org/abs/2612.02042>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [CP-MOPD\: Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation](<https://arxiv.org/abs/2612.01698>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [When Engineering Outruns Intelligence\: Rethinking Instruction-Guided Navigation](<https://arxiv.org/abs/2507.20021>) | Article | OpenAlex |
 | 2026‑12‑01 | [VeriPower\: A Spiral Approach to Agentic Chip Design and Verification](<https://arxiv.org/abs/2612.01084>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [GAS\: An I/O-Efficient GPU-Centric ANNS System Toward Billion-Scale Datasets](<https://doi.org/10.1109/tcad.2026.3724797>) | Article | OpenAlex |
 | 2026‑12‑01 | [From incident narratives to reliability decisions\: Incident-informed human reliability analysis with Trust-Calibrated Bayesian networks](<https://doi.org/10.1016/j.ress.2026.114024>) | Article | OpenAlex |
@@ -1330,8 +1336,8 @@
 | 2026‑03‑01 | [Computation-efficient deep learning for computer vision\: A survey](<http://arxiv.org/abs/2308.13998>) | Article | OpenAlex |
 | 2026‑03‑01 | [Lightweight Weather-Regime-Conditioned Rolling Dispatch for Off-Grid PV-Battery-Diesel Communication Sites](<https://doi.org/10.1109/fine71157.2026.00033>) | Conference paper | OpenAlex |
 | 2026‑03‑01 | [Transforming Video Subjective Testing with Training, Engagement, and Real-Time Feedback](<https://doi.org/10.1109/wacvw68408.2026.00109>) | Conference paper | OpenAlex |
-| 2026‑03‑01 | [Principled Fast and Meta Knowledge Learners for Continual Reinforcement Learning](<http://arxiv.org/abs/2603.00903>) | Preprint | OpenAlex |
 | 2026‑03‑01 | [FedBNR\: A Fully Global Federated Gaussian Process](<https://doi.org/10.1007/s10994-025-06936-5>) | Article | OpenAlex |
+| 2026‑03‑01 | [Principled Fast and Meta Knowledge Learners for Continual Reinforcement Learning](<http://arxiv.org/abs/2603.00903>) | Preprint | OpenAlex |
 | 2026‑03‑01 | [Deep semi-supervised learning for radar intra-pulse signal modulation classification with consistency regularization](<https://doi.org/10.1016/j.jiixd.2026.02.002>) | Article | OpenAlex |
 | 2026‑03‑01 | [An AI-Driven Intelligent Decision-Making and Collaborative Optimization Framework for 6G Mobile Communication Networks](<https://doi.org/10.1109/ciml69155.2026.11692692>) | Conference paper | OpenAlex |
 | 2026‑03‑01 | [A Principle-Driven Adaptive Policy for Group Cognitive Stimulation Dialogue for Elderly with Cognitive Impairment](<https://doi.org/10.48550/arxiv.2603.10034>) | Preprint | OpenAlex |

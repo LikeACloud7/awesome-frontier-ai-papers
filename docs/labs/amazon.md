@@ -1,8 +1,8 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `4134`
-- Latest: `2026-12-25`
+- Papers: `4147`
+- Latest: `2026-12-28`
 - [Back to README](../../README.md#amazon)
 
 ## No date
@@ -16,6 +16,15 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑28 | [Where Does LLM Routing Gain Come From? A Recoverability Plateau in Query-Based Routing](<https://arxiv.org/abs/2612.44314>) | Preprint | OpenAlex |
+| 2026‑12‑28 | [The Label Is Not the Truth\: Rethinking How We Evaluate LLM Judges for Enterprise Agents](<https://arxiv.org/abs/2612.45506>) | Preprint | OpenAlex |
+| 2026‑12‑28 | [LexA\: Scaling Language Model Adaptation Beyond GPU Memory](<https://arxiv.org/abs/2612.45385>) | Preprint | OpenAlex |
+| 2026‑12‑28 | [Human-LLM Boundaries in Business Application Generation\: How LLMs Fill Decisions the Specification Leaves Open](<https://arxiv.org/abs/2612.44328>) | Preprint | OpenAlex |
+| 2026‑12‑28 | [Fixed-Budget Target-Time Best-Arm Identification in Temporally Evolving Bandits](<https://arxiv.org/abs/2612.45596>) | Preprint | OpenAlex |
+| 2026‑12‑27 | [Active Rule Discovery for Data Agents via Equality Queries](<https://arxiv.org/abs/2612.43406>) | Preprint | OpenAlex |
+| 2026‑12‑27 | [FastLoop\: Accelerating Inference of Looped Language Models](<https://arxiv.org/abs/2612.43564>) | Preprint | OpenAlex |
+| 2026‑12‑27 | [Beyond Two-Tower, Back to Local\: Reproducing and Benchmarking ContextGNN for Top-K Recommendation](<https://arxiv.org/abs/2612.43341>) | Preprint | OpenAlex |
+| 2026‑12‑26 | [Encoder-Heavy and Sparse\: Allocating Capacity in Encoder-Decoder Protein Language Models](<https://arxiv.org/abs/2612.43002>) | Preprint | OpenAlex |
 | 2026‑12‑25 | [PerFact\: Grounding Perceptual Facts for Compositional Video Reasoning](<https://arxiv.org/abs/2612.41779>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Spatial World Model\: Spatially Structured Latent Dynamics and Planning](<https://arxiv.org/abs/2612.41156>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Data-Centric Reward Model Debiasing via Annotation Auditing](<https://arxiv.org/abs/2612.40318>) | Preprint | OpenAlex |
@@ -30,8 +39,8 @@
 | 2026‑12‑23 | [Composed Document Image Retrieval via Edit-Localized Patch Prediction](<https://arxiv.org/abs/2612.38339>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [BEYOND\: A Dataset for Seven Layers of Human Interaction Understanding beyond Action Recognition](<https://arxiv.org/abs/2612.38095>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [Discovering temporal structure\: an overview of hierarchical reinforcement learning](<https://arxiv.org/abs/2506.14045>) | Article | OpenAlex |
-| 2026‑12‑22 | [Spectral Latent World Models for Cadence-Flexible Planning](<https://arxiv.org/abs/2612.37900>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [Scale-aware Identifiers for Generative Recommendation](<https://arxiv.org/abs/2612.36146>) | Preprint | OpenAlex |
+| 2026‑12‑22 | [Spectral Latent World Models for Cadence-Flexible Planning](<https://arxiv.org/abs/2612.37900>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [RAP\: Resolution-Aware World-Model Planning via Error-Guided Early Stopping](<https://arxiv.org/abs/2612.37619>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [Learning When to Stop\: A Convergence-Predictor Cascade with Cold-Start Exits for Industrial Active Learning](<https://arxiv.org/abs/2612.37991>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [LEAH\: Jointly Training LLM Agents to Act and Revise Their Harness](<https://arxiv.org/abs/2612.36154>) | Preprint | OpenAlex |
@@ -1200,7 +1209,7 @@
 | 2026 | [Agentic simulacra for synthetic construction management data generation](<https://www.amazon.science/publications/agentic-simulacra-for-synthetic-construction-management-data-generation>) | Publication | Official page |
 | 2026 | [Agentic prompt optimization with visual contrastive reasoning for fine-grained classification](<https://www.amazon.science/publications/agentic-prompt-optimization-with-visual-contrastive-reasoning-for-fine-grained-classification>) | Publication | Official page |
 | 2026 | [Agent-Ops\: A multi-agent orchestration framework for end-to-end SOP automation in e-commerce operations](<https://www.amazon.science/publications/agent-ops-a-multi-agent-orchestration-framework-for-end-to-end-sop-automation-in-e-commerce-operations>) | Publication | Official page, OpenAlex |
-| 2026 | [A framework for prompt optimization and translation across foundation models](<https://www.amazon.science/publications/a-framework-for-prompt-optimization-and-translation-across-foundation-models>) | Publication | Official page |
+| 2026 | [A framework for prompt optimization and translation across foundation models](<https://www.amazon.science/publications/a-framework-for-prompt-optimization-and-translation-across-foundation-models>) | Publication | Official page, OpenAlex |
 | 2026 | [Substrate-portable execution for production LLM workflows](<https://www.amazon.science/publications/substrate-portable-execution-for-production-llm-workflows>) | Publication | Verified affiliation, OpenAlex, Official page |
 | 2026 | [ReCodeAgent\: A multi-agent workflow for language-agnostic translation and validation of large-scale repositories](<https://www.amazon.science/publications/recodeagent-a-multi-agent-workflow-for-language-agnostic-translation-and-validation-of-large-scale-repositories>) | Publication | OpenAlex, Official page |
 | 2026 | [ToolGraph as a Q-function for test-time scaling of tool-use agents](<https://www.amazon.science/publications/toolgraph-as-a-q-function-for-test-time-scaling-of-tool-use-agents>) | Publication | Official page, OpenAlex |
@@ -1293,6 +1302,7 @@
 | 2026 | [TACTFUL\: Tactile-driven exploration for object localization and identification in confined environments](<https://www.amazon.science/publications/tactful-tactile-driven-exploration-for-object-localization-and-identification-in-confined-environments>) | Publication | Official page |
 | 2026 | [T2PO\: Uncertainty-guided exploration control for stable multi-turn agentic reinforcement learning](<https://www.amazon.science/publications/t2po-uncertainty-guided-exploration-control-for-stable-multi-turn-agentic-reinforcement-learning>) | Publication | Official page |
 | 2026 | [SynthAVE\: Scalable synthetic labeling for e-commerce with LLM-arena validation](<https://www.amazon.science/publications/synthave-scalable-synthetic-labeling-for-e-commerce-with-llm-arena-validation>) | Publication | Official page, Verified affiliation |
+| 2026 | [Sustaining operational readiness in AI-accelerated development\: Integrating agentic production support with specification-driven development](<https://www.amazon.science/publications/sustaining-operational-readiness-in-ai-accelerated-development-integrating-agentic-production-support-with-specification-driven-development>) | Publication | Official page |
 | 2026 | [Surface-form neural sparse retrieval\: Robust fuzzy matching for industrial music search](<https://www.amazon.science/publications/surface-form-neural-sparse-retrieval-robust-fuzzy-matching-for-industrial-music-search>) | Publication | Official page, OpenAlex |
 | 2026 | [Supplement generation training for enhancing agentic task performance](<https://www.amazon.science/publications/supplement-generation-training-for-enhancing-agentic-task-performance>) | Publication | Official page, OpenAlex |
 | 2026 | [Super Weights in LLMs and the Failure of Selective Training](<https://arxiv.org/abs/2607.08733>) | Preprint | Official page |
@@ -1313,6 +1323,7 @@
 | 2026 | [Self-improvement for fast, high-quality plan generation](<https://www.amazon.science/publications/self-improvement-for-fast-high-quality-plan-generation>) | Publication | Official page |
 | 2026 | [Select, label, evaluate\: Active testing in NLP](<https://www.amazon.science/publications/select-label-evaluate-active-testing-in-nlp>) | Publication | Official page |
 | 2026 | [Scaling robotics to 200 developers\: C++ planning and the lessons learned](<https://www.amazon.science/publications/scaling-robotics-to-200-developers-c-planning-and-the-lessons-learned>) | Publication | Official page |
+| 2026 | [Scaling fleet-wide network configuration review with a deployed multi-agent LLM rule-authoring system](<https://www.amazon.science/publications/scaling-fleet-wide-network-configuration-review-with-a-deployed-multi-agent-llm-rule-authoring-system>) | Publication | Official page |
 | 2026 | [Scalable visual attribute recognition in e-commerce products via automated synthetic label generation](<https://www.amazon.science/publications/scalable-visual-attribute-recognition-in-e-commerce-products-via-automated-synthetic-label-generation>) | Publication | Official page |
 | 2026 | [Scalable cross-embodiment dexterous grasping via morphology-prior diffusion](<https://www.amazon.science/publications/scalable-cross-embodiment-dexterous-grasping-via-morphology-prior-diffusion>) | Publication | Official page |
 | 2026 | [Scalable Explainability for Music Recommendation via Precomputed Reasoning](<https://www.amazon.science/publications/scalable-explainability-for-music-recommendation-via-precomputed-reasoning>) | Publication | Official page, OpenAlex |
@@ -1385,6 +1396,7 @@
 | 2026 | [Optimal and scalable MAPF via multi-marginal optimal transport and schrödinger bridges](<https://www.amazon.science/publications/optimal-and-scalable-mapf-via-multi-marginal-optimal-transport-and-schrodinger-bridges>) | Publication | Official page |
 | 2026 | [Online data selection for instruction tuning via Gaussian processes](<https://www.amazon.science/publications/online-data-selection-for-instruction-tuning-via-gaussian-processes>) | Publication | Official page |
 | 2026 | [Online boundary-aware memory for case-based reasoning agents](<https://www.amazon.science/publications/online-boundary-aware-memory-for-case-based-reasoning-agents>) | Publication | Official page |
+| 2026 | [On the clock\: Towards punctual and productive time-budgeted AI agents](<https://www.amazon.science/publications/on-the-clock-towards-punctual-and-productive-time-budgeted-ai-agents>) | Publication | Official page |
 | 2026 | [On recursive resolution\: Scalable ground truth for self-improving AI systems](<https://www.amazon.science/publications/on-recursive-resolution-scalable-ground-truth-for-self-improving-ai-systems>) | Publication | Official page |
 | 2026 | [Offline reinforcement learning for warehouse SLAM throughput control](<https://www.amazon.science/publications/offline-reinforcement-learning-for-warehouse-slam-throughput-control>) | Publication | Official page |
 | 2026 | [OPTIMUS\: Optimal offline bidding strategy for manual targeting advertising campaigns](<https://www.amazon.science/publications/optimus-optimal-offline-bidding-strategy-for-manual-targeting-advertising-campaigns>) | Publication | Official page, OpenAlex |
@@ -1549,6 +1561,7 @@
 | 2026 | [Diagnostic knowledge graphs\: Automated benchmark construction and deterministic evaluation for multi-step reasoning agents](<https://www.amazon.science/publications/diagnostic-knowledge-graphs-automated-benchmark-construction-and-deterministic-evaluation-for-multi-step-reasoning-agents>) | Publication | Official page |
 | 2026 | [DiTailed\: Ensuring visual object consistency in text-image-to-image flow matching models](<https://www.amazon.science/publications/ditailed-ensuring-visual-object-consistency-in-text-image-to-image-flow-matching-models>) | Publication | Official page, OpenAlex |
 | 2026 | [Detecting hallucinations in SpeechLLMs at inference time using attention maps](<https://www.amazon.science/publications/detecting-hallucinations-in-speechllms-at-inference-time-using-attention-maps>) | Publication | Official page |
+| 2026 | [Detecting and mitigating non-deterministic answer flips for reliable LLM inference](<https://www.amazon.science/publications/detecting-and-mitigating-non-deterministic-answer-flips-for-reliable-llm-inference>) | Publication | Official page |
 | 2026 | [Deployment risk assessment using diff-aware features\: A case study at Prime Video](<https://www.amazon.science/publications/deployment-risk-assessment-using-diff-aware-features-a-case-study-at-prime-video>) | Publication | Official page, OpenAlex, Verified affiliation |
 | 2026 | [Deploying programmatic tool calling with pre-execution validation for production agentic systems](<https://www.amazon.science/publications/deploying-programmatic-tool-calling-with-pre-execution-validation-for-production-agentic-systems>) | Publication | Official page |
 | 2026 | [Dependence-aware label aggregation for LLM-as-a-judge via Ising models](<https://www.amazon.science/publications/dependence-aware-label-aggregation-for-llm-as-a-judge-via-ising-models>) | Publication | Official page |

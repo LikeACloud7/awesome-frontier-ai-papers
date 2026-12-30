@@ -1,8 +1,8 @@
 # DeepSeek Papers
 
 - Region: `China`
-- Papers: `63`
-- Latest: `2026-12-16`
+- Papers: `64`
+- Latest: `2026-12-29`
 - [Back to README](../../README.md#deepseek)
 
 ## No date
@@ -19,6 +19,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑29 | [TetraBack\: Identifying and Correcting Optimization Bias in Microscaled 4-bit Training](<https://arxiv.org/abs/2612.45839>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [Toy Challenge\: How Well Have Visual Agents Mastered Basic Action Abilities?](<https://arxiv.org/abs/2612.26079v2>) | Paper | Verified affiliation |
 | 2026‑12‑14 | [Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models](<https://arxiv.org/abs/2612.22854v1>) | Paper | Verified affiliation |
 | 2026‑12‑14 | [RiverBio\: Benchmark for Biodiversity Understanding and Ecological Reasoning](<https://arxiv.org/abs/2612.21481v1>) | Paper | Verified affiliation |

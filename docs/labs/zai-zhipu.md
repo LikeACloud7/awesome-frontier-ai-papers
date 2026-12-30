@@ -1,8 +1,8 @@
 # Z\.ai/Zhipu Papers
 
 - Region: `China`
-- Papers: `176`
-- Latest: `2026-12-15`
+- Papers: `177`
+- Latest: `2026-12-27`
 - [Back to README](../../README.md#zaizhipu)
 
 ## No date
@@ -16,6 +16,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑27 | [QwenQPU\: A Large Language Model with an Internal Quantum Processing Unit](<https://arxiv.org/abs/2612.44012>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [TutorForge\: Learning to Assist, Not to Tell---A Self-Calibrating Multi-Turn Tutor for the Assistance Dilemma](<https://arxiv.org/abs/2612.24061>) | Preprint | OpenAlex |
 | 2026‑12‑06 | [CityLoop\: Sandbox for Tool-Grounded Urban Navigation](<https://arxiv.org/abs/2612.09755>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Artificial Intelligence for Electric Power System (AI EPS)\: Basic Concepts, Key Technologies and Future Prospects](<https://doi.org/10.1016/j.pges.2026.100007>) | Article | OpenAlex |

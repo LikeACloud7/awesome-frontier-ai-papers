@@ -1,8 +1,8 @@
 # Tencent/Hunyuan Papers
 
 - Region: `China`
-- Papers: `4246`
-- Latest: `2026-12-25`
+- Papers: `4263`
+- Latest: `2026-12-29`
 - [Back to README](../../README.md#tencenthunyuan)
 
 ## No date
@@ -26,6 +26,21 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑29 | [When Requirements Leave Choices Open\: How Coding Agents Ask, Assume, and Implement](<https://arxiv.org/abs/2612.46079>) | Preprint | OpenAlex |
+| 2026‑12‑29 | [Two Birds, One Token\: A Shared Representation for Unified World Modeling and Policy Learning in Minecraft](<https://arxiv.org/abs/2612.46165>) | Preprint | OpenAlex |
+| 2026‑12‑29 | [Deixis\: Following Counterfactual Robot Instructions through Two Points](<https://arxiv.org/abs/2612.46275>) | Preprint | OpenAlex |
+| 2026‑12‑29 | [CANVAS\: Exploring LLM-Assisted Model-Driven Engineering for Transactional Business Logic](<https://arxiv.org/abs/2612.46038>) | Preprint | OpenAlex |
+| 2026‑12‑29 | [A knowledge-guided temporal-language-action framework for hierarchical ventilator management\: Bridging multimodal data for explainable decision-making](<https://doi.org/10.1016/j.engappai.2026.117049>) | Article | OpenAlex |
+| 2026‑12‑28 | [SOLPA\: Learning Proactive Assistance from Video with Optional Task Graphs](<https://arxiv.org/abs/2612.44506>) | Preprint | OpenAlex |
+| 2026‑12‑28 | [Polyphony\: Recursive Self-Improvement for Agent Red-Teaming](<https://arxiv.org/abs/2612.44660>) | Preprint | OpenAlex |
+| 2026‑12‑28 | [MemDist\: Memory-Guided Self-Distillation for Recursive Agentic Post-Training](<https://arxiv.org/abs/2612.44208>) | Preprint | OpenAlex |
+| 2026‑12‑28 | [InvFace\: Privacy-Preserving Face Recognition using Identity-Distilling Inversion](<https://arxiv.org/abs/2612.44538>) | Preprint | OpenAlex |
+| 2026‑12‑28 | [CodeVFX\: Programmable Proxies for Controllable and Editable Visual Effects](<https://arxiv.org/abs/2612.44984>) | Preprint | OpenAlex |
+| 2026‑12‑27 | [Reelvolve\: Recursively Self-Evolving Code-Video Agents](<https://huggingface.co/papers/2612.45391>) | Preprint | Official page |
+| 2026‑12‑27 | [AlgoEng\: Can LLM Agents Speed Up Published Algorithm Implementations?](<https://arxiv.org/abs/2612.43668>) | Preprint | OpenAlex |
+| 2026‑12‑26 | [Cyrene\: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement](<https://arxiv.org/abs/2612.42782>) | Preprint | OpenAlex |
+| 2026‑12‑26 | [CORVA\: Contract-Orchestrated Visual Agents for Machine Learning Engineering](<https://arxiv.org/abs/2612.42961>) | Preprint | OpenAlex |
+| 2026‑12‑26 | [AdMuse Playable\: An Agent for Automated Interactive Ad Production](<https://arxiv.org/abs/2612.42888>) | Preprint | OpenAlex |
 | 2026‑12‑25 | [Who Moved My Decode Memory? Recovering Lost KV Cache in Disaggregated LLM Serving](<https://arxiv.org/abs/2612.41918>) | Preprint | OpenAlex |
 | 2026‑12‑25 | [Understanding Unfaithful CoT through the Think-Say Gap](<https://arxiv.org/abs/2612.42162>) | Preprint | OpenAlex |
 | 2026‑12‑25 | [The Speed--Accuracy--Diversity Trilemma in Diffusion Language Models](<https://arxiv.org/abs/2612.41707>) | Preprint | OpenAlex |
@@ -35,6 +50,7 @@
 | 2026‑12‑24 | [What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast](<https://arxiv.org/abs/2612.40749>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Evolving Agent Expertise from Conversational Feedback](<https://arxiv.org/abs/2612.41207>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [DaCapo\: Unified Real-Time Character Replacement for Minute-Scale Videos](<https://arxiv.org/abs/2612.41409>) | Preprint | OpenAlex |
+| 2026‑12‑24 | [CounterPhys\: Benchmarking Physical Intuition in Multi-Mechanism Counterfactual Video Reasoning](<https://arxiv.org/abs/2612.43170>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning](<https://arxiv.org/abs/2612.40912>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [AXEL\: Axial Attention with Centered Linear Compensation for Efficient Video Diffusion](<https://arxiv.org/abs/2612.41284>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [3DGameAgentBench\: Evaluating Coding Agents under Changing Game Requirements](<https://arxiv.org/abs/2612.41291>) | Preprint | OpenAlex |
@@ -59,6 +75,7 @@
 | 2026‑12‑21 | [Contrastive Self-Distillation from User Feedback](<https://arxiv.org/abs/2612.35151>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Beyond Code Generation\: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization](<https://arxiv.org/abs/2612.34655>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Attention Meets Artifacts\: Bi-level Temporal Re-Alignment for AIGV Detection](<https://arxiv.org/abs/2612.34654>) | Preprint | OpenAlex |
+| 2026‑12‑21 | [Joi C1\: Real-Time Causal Streaming Avatar Generation and Full-Duplex Interactive Intelligence](<https://arxiv.org/abs/2612.35768>) | Paper | Verified affiliation |
 | 2026‑12‑20 | [Hy World 3\: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation](<https://huggingface.co/papers/2612.34622>) | Preprint | Official page |
 | 2026‑12‑20 | [WeavePace\: Multiscale Wavelet Flow for Adaptive Action Pacing in Vision-Language-Action Models](<https://arxiv.org/abs/2612.33332>) | Preprint | OpenAlex |
 | 2026‑12‑20 | [VCDesign\: Finite-Budget Intervention Design for Virtual Cells](<https://arxiv.org/abs/2612.33392>) | Preprint | OpenAlex |
@@ -162,8 +179,8 @@
 | 2026‑12‑02 | [CrossIRT\: From Fragmented Agent Leaderboards to Transferable Process Signals](<https://arxiv.org/abs/2612.04148>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [SKILLTIDE\: Managing the Tencent Machine Learning Platform Agent with Evolving Skills](<https://arxiv.org/abs/2612.04441v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑01 | [UnboundRun\: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory](<https://huggingface.co/papers/2612.02942>) | Preprint | Official page, OpenAlex |
-| 2026‑12‑01 | [How Do Recurrent and Attention Layers Divide Labor in Hybrid Language Models?](<https://arxiv.org/abs/2612.01267>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Benchmarking the Residual\: What Long-Horizon Evaluations Add Beyond Matched Short-Task Performance](<https://arxiv.org/abs/2607.27283>) | Article | OpenAlex |
+| 2026‑12‑01 | [How Do Recurrent and Attention Layers Divide Labor in Hybrid Language Models?](<https://arxiv.org/abs/2612.01267>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Crab$^{+}$\: A Scalable and Unified Audio-Visual Scene Understanding Model with Explicit Cooperation](<http://arxiv.org/abs/2603.04128>) | Article | OpenAlex |
 | 2026‑12‑01 | [3AGameFactory-GameBench\: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](<https://arxiv.org/abs/2612.01413>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Yuanbao-Reranker v1\.5\: Joint Pruning of FFN Width, Attention Heads, and Layer](<https://arxiv.org/abs/2612.01429>) | Preprint | OpenAlex |
