@@ -1,8 +1,8 @@
 # Alibaba/Qwen Papers
 
 - Region: `China`
-- Papers: `4405`
-- Latest: `2026-12-29`
+- Papers: `4412`
+- Latest: `2026-12-30`
 - [Back to README](../../README.md#alibabaqwen)
 
 ## No date
@@ -21,17 +21,24 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑30 | [When Do Spatial Relations Become Predictable in Diffusion Models?](<https://arxiv.org/abs/2612.47597>) | Preprint | OpenAlex |
+| 2026‑12‑30 | [Object-Specific Spatial Biases in Diffusion Noise](<https://arxiv.org/abs/2612.47593>) | Preprint | OpenAlex |
+| 2026‑12‑30 | [LGMem\: Lightweight Graph Memory for Long-Term Conversational Agents](<https://arxiv.org/abs/2612.48131>) | Preprint | OpenAlex |
+| 2026‑12‑30 | [A Hybrid Real and Simulated Multi-modal Dataset of 3D Spatial Environments and Multi-band Wireless Channels for Urban Rail Transit](<https://doi.org/10.1038/s41597-026-08906-5>) | Data paper | OpenAlex |
 | 2026‑12‑29 | [TideSVC\: Disentangled Bilingual Singing Voice Conversion with Pitch-Aware Interaction and Unified Streaming](<https://arxiv.org/abs/2612.45736>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [StrokeForm\: Semantic Co-Speech Gesture Generation with Kinematically Grounded Motion Tokens](<https://arxiv.org/abs/2612.46211>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [SimpleAD\: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving](<https://arxiv.org/abs/2612.46121>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [OpenGradeBench\: A Teacher-Rubric Benchmark for Multimodal Open-Ended Response Grading](<https://arxiv.org/abs/2612.46110>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [Neural-to-Symbolic Web Content Extraction at Billion Scale](<https://arxiv.org/abs/2612.46084>) | Preprint | OpenAlex |
+| 2026‑12‑29 | [MAS-World\: Benchmarking Long-Horizon Multi-Agent Systems in a Shared Game World](<https://arxiv.org/abs/2612.46738>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [EduGrade-All\: Diagnosing Multimodal LLMs at Knowledge-Point Granularity on Authentic K-12 Student Work](<https://arxiv.org/abs/2612.46072>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [BenchAudit\: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks](<https://arxiv.org/abs/2612.45996>) | Preprint | OpenAlex |
+| 2026‑12‑29 | [A Deep Dive into Privileged Critics for Agentic RL](<https://arxiv.org/abs/2612.46772>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [WaterCraft\: Proprioceptive Fluid-Field Inference Enables Autonomous Marine Navigation](<https://arxiv.org/abs/2612.44639>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [The Complexity of Exact Quantization with Scaled Codebooks](<https://arxiv.org/abs/2612.45115>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [SolidGeoGen\: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation](<https://arxiv.org/abs/2612.45237>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [QRPE\: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution](<https://arxiv.org/abs/2612.44586>) | Preprint | OpenAlex |
+| 2026‑12‑28 | [OrgLaw\: Bridging Organizational Topology and Context Representation via Scaling Laws](<https://arxiv.org/abs/2612.44876>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [LeGend\: Towards 3D Lesion Grounding in Multimodal Large Language Models](<https://arxiv.org/abs/2612.44471>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [Demystifying Spatiotemporal Scaling Laws of Multimodal Video Embeddings](<https://arxiv.org/abs/2612.44878>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation](<https://arxiv.org/abs/2612.44940>) | Preprint | OpenAlex |

@@ -1,8 +1,8 @@
 # Google/DeepMind Papers
 
 - Region: `US`
-- Papers: `6200`
-- Latest: `2026-12-29`
+- Papers: `6205`
+- Latest: `2026-12-30`
 - [Back to README](../../README.md#googledeepmind)
 
 ## No date
@@ -15,8 +15,12 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑30 | [RigSDF\: Real-Time Signed Distance Fields for Skinned Articulated Rigs](<https://arxiv.org/abs/2612.48117>) | Preprint | OpenAlex |
+| 2026‑12‑30 | [Pre-generation Readout of Retrieved Answer Content in Decoder-Only Language Models](<https://arxiv.org/abs/2612.47696>) | Preprint | OpenAlex |
+| 2026‑12‑30 | [An Agentic Meta-Prompting Approach for Robots to Infer Human Perceptions of Their Behavior](<https://arxiv.org/abs/2612.47575>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [PanGlyph\: Expanding VLMs to the long tail of writing systems](<https://arxiv.org/abs/2612.45915>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [Is Preventing Model Distillation Possible? A Theoretical Perspective](<https://arxiv.org/abs/2612.45912>) | Preprint | OpenAlex |
+| 2026‑12‑28 | [Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models](<https://arxiv.org/abs/2612.45073>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space](<https://arxiv.org/abs/2612.45361>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [Making Waves in the Cloud\: A Paradigm Shift for Atmosphere and Ocean Modeling through Compiler Technology](<https://arxiv.org/abs/2612.44516>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [Programmatic Reasoning with Structural Schema\: A Unified Framework for Multi-Table Inference](<https://arxiv.org/abs/2612.44086>) | Preprint | OpenAlex |
@@ -77,8 +81,8 @@
 | 2026‑12‑14 | [Training Health Agents for Proactive User Understanding](<https://arxiv.org/abs/2612.21495>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Global Fidelity Hides Queue Churn\: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review](<https://arxiv.org/abs/2612.23208>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists](<https://arxiv.org/abs/2612.22663>) | Preprint | OpenAlex |
-| 2026‑12‑13 | [A PTAS for the Minimum Sum of Radii Problem](<https://arxiv.org/abs/2612.20647>) | Preprint | OpenAlex |
 | 2026‑12‑13 | [ArchEval v1\: Evaluating AI Agents on Open-Ended Computer Architecture Design](<https://arxiv.org/abs/2612.21142>) | Preprint | OpenAlex |
+| 2026‑12‑13 | [A PTAS for the Minimum Sum of Radii Problem](<https://arxiv.org/abs/2612.20647>) | Preprint | OpenAlex |
 | 2026‑12‑12 | [Mind and Moral Status Attribution in Large Language Models](<https://arxiv.org/abs/2612.19509>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [Structure-based prediction of kinase signalling across evolution](<https://doi.org/10.64898/2026.12.10.772706>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [When to Trust a Signal\: Optimal Stopping Beyond Secretaries](<https://arxiv.org/abs/2612.18137>) | Preprint | OpenAlex |
@@ -103,6 +107,7 @@
 | 2026‑12‑08 | [SkewGuard\: Lineage-Guided Localization of Silent Feature Inconsistencies in Forecasting Pipelines](<https://arxiv.org/abs/2612.13786>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [Measuring What Matters\: Introducing LLM-as-a-Judge Metrics for Ambient Medical AI Scribe](<https://arxiv.org/abs/2612.12392>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [JSIR\: A Reversible Intermediate Representation for JavaScript Analysis and Transformation](<https://arxiv.org/abs/2612.14022>) | Preprint | OpenAlex |
+| 2026‑12‑08 | [Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics](<https://arxiv.org/abs/2612.13548v4>) | Paper | Verified affiliation |
 | 2026‑12‑07 | [Predicting Transcriptional Responses to Diverse Perturbations with CellGemma](<https://doi.org/10.64898/2026.12.02.770332>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [RoboCodeVerse\: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation](<https://arxiv.org/abs/2612.10470>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [A Constant-Competitive Algorithm for Stochastic Online Metric Matching](<https://arxiv.org/abs/2612.12210>) | Preprint | OpenAlex |
@@ -2390,8 +2395,8 @@
 | 2025‑11‑07 | [Mind the Gap\.\.\. or Not? How Translation Errors and Evaluation Details Skew Multilingual Results](<https://arxiv.org/abs/2511.05162v2>) | Paper | OpenAlex, Verified affiliation |
 | 2025‑11‑06 | [Premature Trust\: How Student Overreliance on GenAI is Seeding Tomorrow’s Security Gaps](<https://doi.org/10.1145/3769694.3771124>) | Conference paper | OpenAlex |
 | 2025‑11‑06 | [Accelerating scientific discovery with the common task framework](<http://arxiv.org/abs/2511.04001>) | Preprint | OpenAlex |
-| 2025‑11‑05 | [We need accountability in human–AI agent relationships](<https://doi.org/10.1038/s44387-025-00041-7>) | Article | OpenAlex |
 | 2025‑11‑05 | [Current validation practice undermines surgical AI development](<https://arxiv.org/abs/2511.03769v3>) | Paper | Verified affiliation, OpenAlex |
+| 2025‑11‑05 | [We need accountability in human–AI agent relationships](<https://doi.org/10.1038/s44387-025-00041-7>) | Article | OpenAlex |
 | 2025‑11‑04 | [Dynamic Reflections\: Probing Video Representations with Text Alignment](<https://deepmind.google/research/publications/193694/>) | Publication | Official page, Hugging Face, Verified affiliation |
 | 2025‑11‑03 | [SemBench\: A Benchmark for Semantic Query Processing Engines](<https://research.google/pubs/sembench-a-benchmark-for-semantic-query-processing-engines-2/>) | Publication | OpenAlex, Official page, Verified affiliation |
 | 2025‑11‑03 | [Self-Harmony\: Learning to Harmonize Self-Supervision and Self-Play in Test-Time Reinforcement Learning](<http://arxiv.org/abs/2511.01191>) | Preprint | OpenAlex |

@@ -1,8 +1,8 @@
 # Huawei/Noah Papers
 
 - Region: `China`
-- Papers: `4529`
-- Latest: `2026-12-29`
+- Papers: `4535`
+- Latest: `2026-12-30`
 - [Back to README](../../README.md#huaweinoah)
 
 ## No date
@@ -15,15 +15,20 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑30 | [Empowering Video Generators with High Dynamic Range via Decoupled Diffusion](<https://arxiv.org/abs/2612.47711>) | Preprint | OpenAlex |
+| 2026‑12‑30 | [AI4Plasma IV\: Surrogate-Assisted Multiobjective Optimization of Capacitively Coupled Plasma Processing](<https://arxiv.org/abs/2612.47605>) | Preprint | OpenAlex |
+| 2026‑12‑29 | [WiGS\: WiFi-Informed Gaussian Splatting for Physically Grounded Reconstruction and Relighting](<https://arxiv.org/abs/2612.47329>) | Preprint | OpenAlex |
+| 2026‑12‑29 | [When Does Encoder Depth Improve Speech Deepfake Detection? A Study Across Neural Audio Codecs and Bitrates](<https://arxiv.org/abs/2612.46938>) | Preprint | OpenAlex |
+| 2026‑12‑29 | [Recursive Self-Improvement for Chip Design\: From AI-Assisted EDA Toward the Compute Flywheel](<https://arxiv.org/abs/2612.46393>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [Learning Electronic Structure through the Intrinsic Geometry of Quantum States](<https://doi.org/10.26434/chemrxiv.15010691/v2>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [When the Gate Does Not Gate\: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models](<https://arxiv.org/abs/2612.46477v1>) | Paper | Verified affiliation |
 | 2026‑12‑28 | [CodeWorld-Bench\: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis](<https://arxiv.org/abs/2612.45348>) | Preprint | OpenAlex |
 | 2026‑12‑27 | [YiMu\: Direct Your Avatar in Real Time with Versatile Control](<https://huggingface.co/papers/2612.45409>) | Preprint | Official page |
 | 2026‑12‑25 | [SourceKV\: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing](<https://arxiv.org/abs/2612.41824>) | Preprint | OpenAlex |
 | 2026‑12‑25 | [Soccer4D\: Monocular Match Reconstruction via Specialist Perception and Vision-Language Reasoning](<https://arxiv.org/abs/2612.42206>) | Preprint | OpenAlex |
+| 2026‑12‑24 | [NumericBridge\: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale](<https://arxiv.org/abs/2612.41334>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [REFORGE\: \\underline{Re}thinking KV Management \\underline{for} Efficient \\underline{Ge}nerative Recommendation Serving](<https://arxiv.org/abs/2612.40988>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [PlateauTree\: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs](<https://arxiv.org/abs/2612.40521>) | Preprint | OpenAlex |
-| 2026‑12‑24 | [NumericBridge\: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale](<https://arxiv.org/abs/2612.41334>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [MO-GEPA\: Pareto-Aware Multi-Objective Search in Reflective Text Evolution](<https://arxiv.org/abs/2612.41428>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Coding Agents as Task Compilers\: From Specifications to State-Centric Visual Control Specialists](<https://arxiv.org/abs/2612.40577>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [MEM-GEPA\: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory](<https://arxiv.org/abs/2612.40020>) | Preprint | OpenAlex |
@@ -92,6 +97,7 @@
 | 2026‑12‑11 | [Small-Data-Driven Design of Compositionally Complex Low-Melting-Point Alloys](<https://doi.org/10.1088/3050-287x/aecd9e>) | Article | OpenAlex |
 | 2026‑12‑11 | [Low-Complexity Multi-Channel Target Speaker Extraction on Hearables with Seamless Speaker Enrollment](<https://arxiv.org/abs/2612.18019>) | Preprint | OpenAlex |
 | 2026‑12‑11 | [Gen-Fi\: A Generative Data Framework for Wireless Foundation Models](<https://doi.org/10.1145/3857966>) | Article | OpenAlex |
+| 2026‑12‑11 | [GMMoE\: An Optimization for Mixture-of-Experts Model Based on Neural-Network Processing Units](<https://doi.org/10.1109/tpds.2026.3762107>) | Article | OpenAlex |
 | 2026‑12‑10 | [From Solving Data Tasks to Learning a Data Space\: Benchmarking Learning Capabilities of Data Agents](<https://arxiv.org/abs/2612.16865>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving](<https://arxiv.org/abs/2612.16206>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [A Ray-Tracing GPU Simulator Calibrated Through LLM Agents](<https://arxiv.org/abs/2612.17039>) | Preprint | OpenAlex |
@@ -113,8 +119,8 @@
 | 2026‑12‑08 | [AnyTool-Agent\: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization](<https://arxiv.org/abs/2612.12533v1>) | Paper | Verified affiliation |
 | 2026‑12‑07 | [Evolutionary perspectives on the evaluation of LLM-based AI agents\: a comprehensive survey](<http://arxiv.org/abs/2506.11102>) | Article | OpenAlex |
 | 2026‑12‑07 | [Recursive Task Evolution\: Learner-Guided Task Construction for Terminal Agents](<https://huggingface.co/papers/2612.10994>) | Preprint | Official page |
-| 2026‑12‑07 | [Zodiac\: Revisiting Centralized Flow Scheduling for Network Load Balancing in LLM Training](<https://doi.org/10.1109/ton.2026.3761091>) | Article | OpenAlex |
 | 2026‑12‑07 | [HOI-GPT\: Agentic 4D Hand-Object Reconstruction](<https://arxiv.org/abs/2612.11062>) | Preprint | OpenAlex |
+| 2026‑12‑07 | [Zodiac\: Revisiting Centralized Flow Scheduling for Network Load Balancing in LLM Training](<https://doi.org/10.1109/ton.2026.3761091>) | Article | OpenAlex |
 | 2026‑12‑07 | [CATS\: Evaluating Agentic LLMs Without Rollouts via Capability-Aware Trajectory Scoring](<https://arxiv.org/abs/2612.11019>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [BizTrans-Bench\: A Traceable, Layered Benchmark for Evaluating LLM Translation in Real-World Business Scenarios](<https://arxiv.org/abs/2612.10447>) | Preprint | OpenAlex |
 | 2026‑12‑07 | [Text-Residual Visual Token Pruning for Efficient Vision-Language Models via Reinforcement Learning](<https://arxiv.org/abs/2612.10406v1>) | Paper | Verified affiliation |
@@ -151,11 +157,11 @@
 | 2026‑12‑02 | [Preserving Regularity in Finite-Precision Transformer Approximation](<https://arxiv.org/abs/2612.04218>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [PACER\: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching](<https://arxiv.org/abs/2612.02987>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Re-enact, Don't Reconstruct\: Compiling Human Videos into Physically Grounded Humanoid Data](<https://arxiv.org/abs/2612.01632>) | Preprint | OpenAlex |
-| 2026‑12‑01 | [LegoReview\: Scaling Code Review Data with Verification from Pull Request Histories](<https://arxiv.org/abs/2612.00862>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [ContextWorld\: Benchmarking In-Context Dynamics Adaptation in Latent World Models](<https://arxiv.org/abs/2612.01530>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [LegoReview\: Scaling Code Review Data with Verification from Pull Request Histories](<https://arxiv.org/abs/2612.00862>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [CruxSearch\: Benchmarking Reasoning-Intensive Multimodal Agentic Search](<https://arxiv.org/abs/2612.02042>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [CP-MOPD\: Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation](<https://arxiv.org/abs/2612.01698>) | Preprint | OpenAlex |
-| 2026‑12‑01 | [When Engineering Outruns Intelligence\: Rethinking Instruction-Guided Navigation](<https://arxiv.org/abs/2507.20021>) | Article | OpenAlex |
+| 2026‑12‑01 | [When Geometry Matches Language\: A Controlled Re-evaluation of InstructNav for ObjectNav](<https://arxiv.org/abs/2507.20021>) | Article | OpenAlex |
 | 2026‑12‑01 | [VeriPower\: A Spiral Approach to Agentic Chip Design and Verification](<https://arxiv.org/abs/2612.01084>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [GAS\: An I/O-Efficient GPU-Centric ANNS System Toward Billion-Scale Datasets](<https://doi.org/10.1109/tcad.2026.3724797>) | Article | OpenAlex |
 | 2026‑12‑01 | [From incident narratives to reliability decisions\: Incident-informed human reliability analysis with Trust-Calibrated Bayesian networks](<https://doi.org/10.1016/j.ress.2026.114024>) | Article | OpenAlex |

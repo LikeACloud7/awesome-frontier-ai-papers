@@ -51,8 +51,8 @@
 | 2026‑12‑27 | [Brain Perception Decoder\: Reconstructing Long-Form Videos, Sounds and Language from fMRI](<https://github.com/facebookresearch/brain-perception-decoder/blob/main/paper/brain_perception_decoder.pdf>) | Technical report | Official repo, OpenAlex |
 | 2026‑12‑27 | [Statistical Inference for Prompt-Dependent Pareto Ranking in Multi-Objective LLM Evaluation](<https://arxiv.org/abs/2612.43646>) | Preprint | OpenAlex |
 | 2026‑12‑25 | [Can One Contract Teach a Switch? Contract-Conditioned Preference Training, and How Evaluations Manufacture Switches](<https://arxiv.org/abs/2612.41630>) | Preprint | OpenAlex |
-| 2026‑12‑24 | [Understanding User Reliance on AI with Smart Glasses in Procedural Tasks](<https://arxiv.org/abs/2612.40848>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [PercepTune\: Human-Perception-Guided Code Search for Graphics Programming](<https://arxiv.org/abs/2612.40376>) | Preprint | OpenAlex |
+| 2026‑12‑24 | [Understanding User Reliance on AI with Smart Glasses in Procedural Tasks](<https://arxiv.org/abs/2612.40848>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Machine Learning Interatomic Potentials for Accurate, Large-Scale Simulations of Materials](<https://doi.org/10.1021/acs.chemrev.6c00401>) | Review | OpenAlex |
 | 2026‑12‑21 | [Universal Brain Model\: scaling a single architecture across recording devices](<https://arxiv.org/abs/2612.34411>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Leveraging Compression to Construct Transferable Bitrate Ladders](<http://arxiv.org/abs/2512.12952>) | Article | OpenAlex |
@@ -91,10 +91,10 @@
 | 2026‑12‑02 | [RLEF\: Reinforcement Learning from Ecosystem Feedback for LLM-Powered Industrial Retrieval](<https://arxiv.org/abs/2612.03359>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [LongSTVG\: A Large-Scale Benchmark for Long-Form Spatio-Temporal Video Grounding](<https://arxiv.org/abs/2612.03197>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Directed Upstream Learning\: Steering Auxiliary Models for Frozen Recommenders](<https://arxiv.org/abs/2612.04678>) | Preprint | OpenAlex |
+| 2026‑12‑01 | [DominoPlanner\: Making Physical Dynamics Programmable in Video Generation](<https://arxiv.org/abs/2612.02403>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Sentient Design\: Crafting Intelligent Interfaces With AI\: Josh Clark and Veronika Kindred\: \[Book Review\]](<https://doi.org/10.1109/tpc.2026.3737367>) | Book review | OpenAlex |
 | 2026‑12‑01 | [Remote Haptic Localization Through Wrist‐Based Actuation\: Experimental Characterization and Biomechanical Modeling](<https://doi.org/10.1002/aisy.70667>) | Article | OpenAlex |
 | 2026‑12‑01 | [Recovering Humans in Context\: Joint 4D Scene and Human Body Reconstruction from Monocular Video](<https://arxiv.org/abs/2612.02040>) | Preprint | OpenAlex |
-| 2026‑12‑01 | [DominoPlanner\: Making Physical Dynamics Programmable in Video Generation](<https://arxiv.org/abs/2612.02403>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [DepthTCM\: Efficient depth compression via a physics-aware transformer–CNN mixed architecture](<http://arxiv.org/abs/2603.21233>) | Article | OpenAlex |
 | 2026‑11‑30 | [No Reset\: Evaluating and Training Persistent Agents on Task Sequences](<https://arxiv.org/abs/2611.41417>) | Preprint | OpenAlex |
 | 2026‑11‑30 | [When Context Changes the Reading\: Causal Audits of Document Transcription](<https://arxiv.org/abs/2612.00531>) | Preprint | OpenAlex |

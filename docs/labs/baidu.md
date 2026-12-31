@@ -1,14 +1,15 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1251`
-- Latest: `2026-12-29`
+- Papers: `1252`
+- Latest: `2026-12-30`
 - [Back to README](../../README.md#baidu)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑30 | [Enabling LLM-Guided Algorithm Development in a Production MIP Solver](<https://arxiv.org/abs/2612.47670>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [Patches Hide Tests to Write\: Deriving Trainable Test-Generation Tasks from Existing SWE Environments](<https://arxiv.org/abs/2612.46058>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [One Action Protocol for All Robots](<https://arxiv.org/abs/2612.45982>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [Calibrating Long-Range Attention with Semantic Needles for Long-Context Pretraining Data Selection](<https://arxiv.org/abs/2612.45860>) | Preprint | OpenAlex |

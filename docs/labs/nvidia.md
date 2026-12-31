@@ -1,8 +1,8 @@
 # NVIDIA Papers
 
 - Region: `US`
-- Papers: `2526`
-- Latest: `2026-12-29`
+- Papers: `2529`
+- Latest: `2026-12-30`
 - [Back to README](../../README.md#nvidia)
 
 ## No date
@@ -17,10 +17,13 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑30 | [BrowSA\: Semantic Aware Sparse Attention for Web Agents with KV cache packing](<https://arxiv.org/abs/2612.47797>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [Lightning Vision\: A Roadmap to the Accuracy-Efficiency Frontier of Reasoning Vision-Language Models through On-Policy Distillation](<https://arxiv.org/abs/2612.46155>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [History Matching and Well Placement on the Norne Field with Neural Operators](<https://doi.org/10.21203/rs.3.rs-12241189/v1>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [Accounting for Surrogate Error in Ensemble History Matching of the Norne Field](<https://doi.org/10.21203/rs.3.rs-12241180/v1>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [Making Waves in the Cloud\: A Paradigm Shift for Atmosphere and Ocean Modeling through Compiler Technology](<https://arxiv.org/abs/2612.44516>) | Preprint | OpenAlex |
+| 2026‑12‑28 | [Look Ahead Together, Act Locally\: Learning a Shared Predictive Brain for Multi-Robot Manipulation](<https://arxiv.org/abs/2612.45387>) | Preprint | OpenAlex |
+| 2026‑12‑28 | [Extending the Receptive Field of Genomic Foundation Models through Positional Adaptation and Sparse Pretraining](<https://doi.org/10.64898/2026.12.17.774749>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Inner PieceS\: Temporally Consistent Depth for Dynamic Regions via Piecewise-Rigid Motion Averaging](<https://arxiv.org/abs/2612.40637>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [StreamRender-H3\: Interactive Coding Worlds with Real-time Streaming Diffusion Render](<https://arxiv.org/abs/2612.39090>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations](<https://arxiv.org/abs/2612.40066v1>) | Paper | Verified affiliation |
@@ -58,8 +61,8 @@
 | 2026‑12‑15 | [Count the Books, Not the Words\: Scaling Laws for Neural PDE Surrogates in Physics](<https://arxiv.org/abs/2612.25545>) | Preprint | OpenAlex |
 | 2026‑12‑15 | [VisualReasoningGym\: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images](<https://arxiv.org/abs/2612.24740v1>) | Paper | Verified affiliation |
 | 2026‑12‑14 | [Towards accurate extreme event likelihoods from diffusion model climate emulators](<https://arxiv.org/abs/2605.03802>) | Article | OpenAlex |
-| 2026‑12‑14 | [Streaming Parallax Imaging and Direct Ptychography for Tuning Defocused, Large-Step 4D-STEM Scans](<https://arxiv.org/abs/2612.22062>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [RSI-Audit\: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement](<https://arxiv.org/abs/2612.22670>) | Preprint | OpenAlex |
+| 2026‑12‑14 | [Streaming Parallax Imaging and Direct Ptychography for Tuning Defocused, Large-Step 4D-STEM Scans](<https://arxiv.org/abs/2612.22062>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [NeMo Safe Synthesizer\: Multimodal Synthetic Time Series Generation for Sensitive Data](<https://arxiv.org/abs/2612.23422>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Learning Local Solution Maps for Nonlinear Finite Element Static Condensation](<https://arxiv.org/abs/2612.21304>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Language Models Reject Claims Made in Their Own Explanations](<https://arxiv.org/abs/2612.22117>) | Preprint | OpenAlex |
@@ -130,6 +133,7 @@
 | 2026‑12‑02 | [Fantastic ML Discoveries and Where to Find Them\: Expert-Verified Evaluation of Agents at the Frontier of ML Research](<https://arxiv.org/abs/2612.03329>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Safety-Conditioned Motion Tracking for Humanoid Robots](<https://arxiv.org/abs/2612.03087v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑02 | [EmbodiVerse\: Benchmarking General Physical Intelligence for Open-World Embodiments](<https://arxiv.org/abs/2612.04362>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [CrashTransfer\: Evaluating Autonomous Vehicle Safety with Dashcam Crash-Conditioned World Models](<https://arxiv.org/abs/2612.03058>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Cadence\: Regulating the Speculation Externality in LLM Serving](<https://arxiv.org/abs/2612.04294>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [CASC\: Cross-Attention Safety Critic for Failure Prediction and Mitigation](<https://arxiv.org/abs/2612.04466>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [USDCraft v2\: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](<https://arxiv.org/abs/2612.03411>) | Preprint | OpenAlex |
@@ -138,7 +142,6 @@
 | 2026‑12‑02 | [Paired Evaluation of Reader- and Question-Level Response Information for Eye-Tracking-Based Reading-Comprehension Prediction](<https://arxiv.org/abs/2612.03188>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Neural physics\: a scalable differentiable CFD solver](<https://spiral.imperial.ac.uk/handle/10044/1/157168>) | Report | OpenAlex |
 | 2026‑12‑02 | [Fast and Adaptive Visual Memory for Video and World Models](<https://arxiv.org/abs/2612.04174>) | Preprint | OpenAlex |
-| 2026‑12‑02 | [CrashTransfer\: Evaluating Autonomous Vehicle Safety with Dashcam Crash-Conditioned World Models](<https://arxiv.org/abs/2612.03058>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [Thinking Needs Forgetting\: A Quantum Language Model Cannot Afford To](<https://arxiv.org/abs/2612.03170v1>) | Paper | Verified affiliation |
 | 2026‑12‑02 | [Rover\: Interaction-Preserving Video Reshooting](<https://arxiv.org/abs/2612.04354v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑02 | [DexScale\: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale](<https://arxiv.org/abs/2612.04162v1>) | Paper | Verified affiliation |

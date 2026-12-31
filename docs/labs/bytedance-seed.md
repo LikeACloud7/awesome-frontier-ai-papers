@@ -1,8 +1,8 @@
 # ByteDance/Seed Papers
 
 - Region: `China`
-- Papers: `2070`
-- Latest: `2026-12-27`
+- Papers: `2071`
+- Latest: `2026-12-29`
 - [Back to README](../../README.md#bytedanceseed)
 
 ## No date
@@ -17,6 +17,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑29 | [Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling](<https://arxiv.org/abs/2612.46670>) | Preprint | OpenAlex |
 | 2026‑12‑27 | [DesignX\: Coding and Generation for Recommendation-Based Visual Design](<https://arxiv.org/abs/2612.43775>) | Preprint | OpenAlex |
 | 2026‑12‑25 | [Conditional Flow Matching\: Statistical Guarantees and Stability of Generation](<https://arxiv.org/abs/2612.42058>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [The Limits of Quadratic Intuition\: Hessian Rotation in Large-Step LLM Optimization](<https://arxiv.org/abs/2612.40275>) | Preprint | OpenAlex |
@@ -962,9 +963,9 @@
 | 2025‑10‑20 | [Objects Disentangled Implicit Neural Representation for Image Coding](<https://doi.org/10.1145/3746278.3759393>) | Conference paper | OpenAlex |
 | 2025‑10‑19 | [Embedding Atlas\: Low-Friction, Interactive Embedding Visualization](<https://machinelearning.apple.com/research/embedding-atlas>) | Publication | Official page, OpenAlex |
 | 2025‑10‑19 | [Flash-Vstream\: Efficient Real-Time Understanding for Long Video Streams](<http://arxiv.org/abs/2506.23825>) | Conference paper | OpenAlex |
+| 2025‑10‑19 | [MikuDance\: Animating Character Art With Mixed Motion Dynamics](<http://arxiv.org/abs/2411.08656>) | Conference paper | OpenAlex |
 | 2025‑10‑19 | [Star\: Spatial-Temporal Augmentation with Text-to-Video Models for Real-World Video Super-Resolution](<http://arxiv.org/abs/2501.02976>) | Conference paper | OpenAlex |
 | 2025‑10‑19 | [OmniHuman-1\: Rethinking the Scaling-Up of One-Stage Conditioned Human Animation Models](<http://arxiv.org/abs/2502.01061>) | Conference paper | OpenAlex |
-| 2025‑10‑19 | [MikuDance\: Animating Character Art With Mixed Motion Dynamics](<http://arxiv.org/abs/2411.08656>) | Conference paper | OpenAlex |
 | 2025‑10‑19 | [Less-to-More Generalization\: Unlocking More Controllability by In-Context Generation](<http://arxiv.org/abs/2504.02160>) | Conference paper | OpenAlex |
 | 2025‑10‑19 | [Hi3dgen\: High-Fidelity 3D Geometry Generation From Images Via Normal Bridging](<http://arxiv.org/abs/2503.22236>) | Conference paper | OpenAlex |
 | 2025‑10‑19 | [Randomized Autoregressive Visual Generation](<http://arxiv.org/abs/2411.00776>) | Conference paper | OpenAlex |

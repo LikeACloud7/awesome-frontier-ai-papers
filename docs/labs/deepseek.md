@@ -1,8 +1,8 @@
 # DeepSeek Papers
 
 - Region: `China`
-- Papers: `64`
-- Latest: `2026-12-29`
+- Papers: `66`
+- Latest: `2026-12-30`
 - [Back to README](../../README.md#deepseek)
 
 ## No date
@@ -19,11 +19,13 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑30 | [ReconViaGen-Agent\: Enhancing Open-Weight VLMs for Editable Scene Reconstruction](<https://arxiv.org/abs/2612.48539v1>) | Paper | Verified affiliation |
 | 2026‑12‑29 | [TetraBack\: Identifying and Correcting Optimization Bias in Microscaled 4-bit Training](<https://arxiv.org/abs/2612.45839>) | Preprint | OpenAlex |
 | 2026‑12‑16 | [Toy Challenge\: How Well Have Visual Agents Mastered Basic Action Abilities?](<https://arxiv.org/abs/2612.26079v2>) | Paper | Verified affiliation |
 | 2026‑12‑14 | [Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models](<https://arxiv.org/abs/2612.22854v1>) | Paper | Verified affiliation |
 | 2026‑12‑14 | [RiverBio\: Benchmark for Biodiversity Understanding and Ecological Reasoning](<https://arxiv.org/abs/2612.21481v1>) | Paper | Verified affiliation |
 | 2026‑12‑03 | [Lower Cost, Better Actions\: ManipISA for Open-Weight Robot Agents](<https://arxiv.org/abs/2612.05002v1>) | Paper | Verified affiliation |
+| 2026‑12‑02 | [A Pilot of Robots' Last Exam](<https://arxiv.org/abs/2612.04318v1>) | Paper | Verified affiliation |
 | 2026‑11‑24 | [RubikSQL-HB\: Agentic Text-to-SQL with Knowledge in the Loop](<https://arxiv.org/abs/2611.32772>) | Preprint | OpenAlex |
 | 2026‑11‑18 | [Openhagen Worlds\: Calibrated Environments for Measuring and Training Scientific Discovery Agents](<https://arxiv.org/abs/2611.24711v1>) | Paper | Verified affiliation |
 | 2026‑10‑07 | [StoreBench\: A Live-Commerce Environment for Evaluating and Training Autonomous Operator Agents](<https://arxiv.org/abs/2610.10942v1>) | Paper | Verified affiliation |

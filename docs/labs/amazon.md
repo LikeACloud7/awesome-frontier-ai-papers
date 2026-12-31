@@ -1,8 +1,8 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `4147`
-- Latest: `2026-12-28`
+- Papers: `4155`
+- Latest: `2026-12-30`
 - [Back to README](../../README.md#amazon)
 
 ## No date
@@ -16,6 +16,10 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑30 | [Thinking Without Speaking\: A Survey on Latent and Implicit Reasoning in Multimodal Foundation Models](<https://doi.org/10.20944/preprints202612.3315.v1>) | Preprint | OpenAlex |
+| 2026‑12‑30 | [Predicting long COVID symptom trajectories in women with a disentangled large language model representation](<https://doi.org/10.1371/journal.pdig.0001519>) | Article | OpenAlex |
+| 2026‑12‑30 | [DECAF\: Cost-based Dynamic Agentic Planning under Budget Constraints](<https://arxiv.org/abs/2612.47551>) | Preprint | OpenAlex |
+| 2026‑12‑29 | [A Mechanized Theory of Modularity](<https://arxiv.org/abs/2612.47100>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [Where Does LLM Routing Gain Come From? A Recoverability Plateau in Query-Based Routing](<https://arxiv.org/abs/2612.44314>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [The Label Is Not the Truth\: Rethinking How We Evaluate LLM Judges for Enterprise Agents](<https://arxiv.org/abs/2612.45506>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [LexA\: Scaling Language Model Adaptation Beyond GPU Memory](<https://arxiv.org/abs/2612.45385>) | Preprint | OpenAlex |
@@ -26,6 +30,7 @@
 | 2026‑12‑27 | [Beyond Two-Tower, Back to Local\: Reproducing and Benchmarking ContextGNN for Top-K Recommendation](<https://arxiv.org/abs/2612.43341>) | Preprint | OpenAlex |
 | 2026‑12‑26 | [Encoder-Heavy and Sparse\: Allocating Capacity in Encoder-Decoder Protein Language Models](<https://arxiv.org/abs/2612.43002>) | Preprint | OpenAlex |
 | 2026‑12‑25 | [PerFact\: Grounding Perceptual Facts for Compositional Video Reasoning](<https://arxiv.org/abs/2612.41779>) | Preprint | OpenAlex |
+| 2026‑12‑25 | [Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference](<https://arxiv.org/abs/2612.41823v1>) | Paper | Verified affiliation |
 | 2026‑12‑24 | [Spatial World Model\: Spatially Structured Latent Dynamics and Planning](<https://arxiv.org/abs/2612.41156>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Data-Centric Reward Model Debiasing via Annotation Auditing](<https://arxiv.org/abs/2612.40318>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Aggregate stable matching with money burning](<https://arxiv.org/abs/2605.07528>) | Article | OpenAlex |
@@ -53,9 +58,9 @@
 | 2026‑12‑21 | [ETHOGRAM\: Clustering Tool-Use Traces by Executable Behavior](<https://arxiv.org/abs/2612.35583>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Do as SIMON Says\: Agentic Self-Improving Motion Synthesis for Humanoid Robots](<https://arxiv.org/abs/2612.35514>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Artificial intelligence-assisted BCD technology development\: From physics-aware modeling to trustworthy closed-loop co-optimization](<https://doi.org/10.1016/j.mejo.2026.107661>) | Article | OpenAlex |
+| 2026‑12‑19 | [Questions as Codes\: Correcting Multimodal Reasoning at Test Time](<https://arxiv.org/abs/2612.32278>) | Preprint | OpenAlex |
 | 2026‑12‑19 | [Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives](<https://arxiv.org/abs/2612.31943>) | Preprint | OpenAlex |
 | 2026‑12‑19 | [RACER2\: Proving AI Kernels Equivalent Across Hardware Vendors](<https://arxiv.org/abs/2612.32508>) | Preprint | OpenAlex |
-| 2026‑12‑19 | [Questions as Codes\: Correcting Multimodal Reasoning at Test Time](<https://arxiv.org/abs/2612.32278>) | Preprint | OpenAlex |
 | 2026‑12‑19 | [PocketGraph\: Just-in-Time Knowledge Graphs for Efficient RAG](<https://arxiv.org/abs/2612.31845>) | Preprint | OpenAlex |
 | 2026‑12‑19 | [PATH-GRPO\: Placement-Aware Teacher Hinting for Data-Scarce Multi-Turn Agents](<https://arxiv.org/abs/2612.32529>) | Preprint | OpenAlex |
 | 2026‑12‑19 | [Learning to Scale at Test Time\: RL from LLM Feedback Loops](<https://arxiv.org/abs/2612.32382>) | Preprint | OpenAlex |
@@ -64,6 +69,7 @@
 | 2026‑12‑18 | [Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation](<https://arxiv.org/abs/2612.30247>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [PromptDub\: Multimodal Director Prompts for Expressive Dubbing Resynthesis](<https://arxiv.org/abs/2612.29967>) | Preprint | OpenAlex |
 | 2026‑12‑18 | [HYBRID TRANSFORMER–REINFORCEMENT LEARNING ARCHITECTURE FOR INTELLIGENT FUNCTION SCHEDULING IN SERVERLESS COMPUTING](<https://doi.org/10.30574/ijsra.2026.21.3.2140>) | Article | OpenAlex |
+| 2026‑12‑18 | [One Model, Two Speeds\: Self-Distilling Reasoning Marginals into Calibrated Decision Modes](<https://arxiv.org/abs/2612.31084v1>) | Paper | Verified affiliation |
 | 2026‑12‑18 | [AgentCore RL Toolkit\: Scalable and Portable Reinforcement Learning for Long-Horizon LLM Agents](<https://arxiv.org/abs/2612.31645v1>) | Paper | Verified affiliation |
 | 2026‑12‑17 | [How Far Does the First Post Go? LLM and Human Diagnosis of Performance Problems Reported by FPGA HLS Developers](<https://arxiv.org/abs/2612.27861>) | Preprint | OpenAlex |
 | 2026‑12‑17 | [Refuto\: Testing Formalized Mathematics by Interpretation](<https://arxiv.org/abs/2612.29792>) | Preprint | OpenAlex |
@@ -1209,7 +1215,7 @@
 | 2026 | [Agentic simulacra for synthetic construction management data generation](<https://www.amazon.science/publications/agentic-simulacra-for-synthetic-construction-management-data-generation>) | Publication | Official page |
 | 2026 | [Agentic prompt optimization with visual contrastive reasoning for fine-grained classification](<https://www.amazon.science/publications/agentic-prompt-optimization-with-visual-contrastive-reasoning-for-fine-grained-classification>) | Publication | Official page |
 | 2026 | [Agent-Ops\: A multi-agent orchestration framework for end-to-end SOP automation in e-commerce operations](<https://www.amazon.science/publications/agent-ops-a-multi-agent-orchestration-framework-for-end-to-end-sop-automation-in-e-commerce-operations>) | Publication | Official page, OpenAlex |
-| 2026 | [A framework for prompt optimization and translation across foundation models](<https://www.amazon.science/publications/a-framework-for-prompt-optimization-and-translation-across-foundation-models>) | Publication | Official page, OpenAlex |
+| 2026 | [A framework for prompt optimization and translation across foundation models](<https://www.amazon.science/publications/a-framework-for-prompt-optimization-and-translation-across-foundation-models>) | Publication | Official page, OpenAlex, Verified affiliation |
 | 2026 | [Substrate-portable execution for production LLM workflows](<https://www.amazon.science/publications/substrate-portable-execution-for-production-llm-workflows>) | Publication | Verified affiliation, OpenAlex, Official page |
 | 2026 | [ReCodeAgent\: A multi-agent workflow for language-agnostic translation and validation of large-scale repositories](<https://www.amazon.science/publications/recodeagent-a-multi-agent-workflow-for-language-agnostic-translation-and-validation-of-large-scale-repositories>) | Publication | OpenAlex, Official page |
 | 2026 | [ToolGraph as a Q-function for test-time scaling of tool-use agents](<https://www.amazon.science/publications/toolgraph-as-a-q-function-for-test-time-scaling-of-tool-use-agents>) | Publication | Official page, OpenAlex |
@@ -1374,6 +1380,7 @@
 | 2026 | [Practical multilingual product title optimization at scale with small language models](<https://www.amazon.science/publications/practical-multilingual-product-title-optimization-at-scale-with-small-language-models>) | Publication | Official page |
 | 2026 | [Post-hoc alignment of LLM-judges to human judgment distribution](<https://www.amazon.science/publications/post-hoc-alignment-of-llm-judges-to-human-judgment-distribution>) | Publication | Official page |
 | 2026 | [Positional task conditioning for scalable defect detection across product families in large product catalogs](<https://www.amazon.science/publications/positional-task-conditioning-for-scalable-defect-detection-across-product-families-in-large-product-catalogs>) | Publication | Verified affiliation, Official page |
+| 2026 | [Position\: Safety analysis for self-improving agents requires causal inference](<https://www.amazon.science/publications/position-safety-analysis-for-self-improving-agents-requires-causal-inference>) | Publication | Official page |
 | 2026 | [PolyLingua\: Margin-based inter-class transformer for robust cross-domain language detection](<https://www.amazon.science/publications/polylingua-margin-based-inter-class-transformer-for-robust-cross-domain-language-detection>) | Publication | Official page |
 | 2026 | [Poison once, exploit forever\: Environment-injected memory poisoning attacks on web agents](<https://www.amazon.science/publications/poison-once-exploit-forever-environment-injected-memory-poisoning-attacks-on-web-agents>) | Publication | Official page |
 | 2026 | [Playgen-Mog\: Framework for diverse multi-agent play generation via mixture-of-Gaussians trajectory prediction](<https://www.amazon.science/publications/playgen-mog-framework-for-diverse-multi-agent-play-generation-via-mixture-of-gaussians-trajectory-prediction>) | Publication | Official page |
@@ -1413,6 +1420,7 @@
 | 2026 | [Multi-objective reinforcement learning for large-scale tote allocation in human-robot collaborative fulfillment centers](<https://www.amazon.science/publications/multi-objective-reinforcement-learning-for-large-scale-tote-allocation-in-human-robot-collaborative-fulfillment-centers>) | Publication | Official page |
 | 2026 | [Multi-modal knowledge preserving adapter for embedding backward compatibility](<https://www.amazon.science/publications/multi-modal-knowledge-preserving-adapter-for-embedding-backward-compatibility>) | Publication | OpenAlex, Official page |
 | 2026 | [Multi-metric adaptive experimental design under a fixed budget with validation](<https://www.amazon.science/publications/multi-metric-adaptive-experimental-design-under-a-fixed-budget-with-validation>) | Publication | Official page |
+| 2026 | [Multi-layer frequency-selective surface design for RF interference mitigation](<https://www.amazon.science/publications/multi-layer-frequency-selective-surface-design-for-rf-interference-mitigation>) | Publication | Official page |
 | 2026 | [Multi-domain marker aggregation for threat detection in cloud environments](<https://www.amazon.science/publications/multi-domain-marker-aggregation-for-threat-detection-in-cloud-environments>) | Publication | Official page |
 | 2026 | [Multi-Objective Ranking for Live-Streaming\: Balancing Fresh and Delayed Signals with Segment-Aware Targeting](<https://arxiv.org/abs/2608.04455>) | Preprint | Official page, OpenAlex |
 | 2026 | [Model merging does not require uniform LoRA ranks](<https://www.amazon.science/publications/model-merging-does-not-require-uniform-lora-ranks>) | Publication | Official page |

@@ -1,8 +1,8 @@
 # OpenAI Papers
 
 - Region: `US`
-- Papers: `588`
-- Latest: `2026-12-23`
+- Papers: `590`
+- Latest: `2026-12-30`
 - [Back to README](../../README.md#openai)
 
 ## No date
@@ -19,6 +19,8 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑30 | [GPT-6 as a Universal Foundation Model for Protein Biology\: Beyond Specialized Models](<https://doi.org/10.64898/2026.12.20.775594>) | Preprint | OpenAlex |
+| 2026‑12‑28 | [Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models](<https://arxiv.org/abs/2612.45073>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [Animating worlds](<https://openai.com/index/animating-worlds>) | Research post | Official page |
 | 2026‑12‑21 | [The next generation of game development](<https://openai.com/index/next-generation-game-development>) | Research post | Official page |
 | 2026‑12‑18 | [Staying in the loop\: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>) | Research post | Official page |
