@@ -1,8 +1,8 @@
 # MiniMax Papers
 
 - Region: `China`
-- Papers: `49`
-- Latest: `2026-12-24`
+- Papers: `50`
+- Latest: `2026-12-31`
 - [Back to README](../../README.md#minimax)
 
 ## No date
@@ -20,6 +20,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑31 | [RegBench\: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning](<https://arxiv.org/abs/2612.49873>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Infinitely many positive solutions to the critical Neumann problem by minimax principle](<https://arxiv.org/abs/2612.40187v1>) | Paper | Verified affiliation |
 | 2026‑12‑16 | [Noisy Latent Semantics Matter\: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](<https://arxiv.org/abs/2612.27231v1>) | Paper | Verified affiliation |
 | 2026‑12‑14 | [Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models](<https://arxiv.org/abs/2612.22854v1>) | Paper | Verified affiliation |

@@ -1,14 +1,15 @@
 # Apple Papers
 
 - Region: `US`
-- Papers: `1638`
-- Latest: `2026-12-28`
+- Papers: `1639`
+- Latest: `2026-12-31`
 - [Back to README](../../README.md#apple)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑31 | [One Objective Is Not Enough\: Benchmarking Complementary Learning Objectives for Robust World Models](<https://arxiv.org/abs/2612.49893>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [Roll Out and Roll Back\: Diffusion LLMs are Their Own Efficiency Teachers](<https://arxiv.org/abs/2605.16941>) | Article | OpenAlex |
 | 2026‑12‑25 | [Can One Contract Teach a Switch? Contract-Conditioned Preference Training, and How Evaluations Manufacture Switches](<https://arxiv.org/abs/2612.41630>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Formal Theorem Proving with Lean World Models](<https://arxiv.org/abs/2612.34760>) | Preprint | OpenAlex |

@@ -1,7 +1,7 @@
 # OpenAI Papers
 
 - Region: `US`
-- Papers: `590`
+- Papers: `600`
 - Latest: `2026-12-30`
 - [Back to README](../../README.md#openai)
 
@@ -40,7 +40,6 @@
 | 2026‑11‑18 | [Research acceleration\: The jagged frontier](<https://openai.com/index/research-acceleration-jagged-frontier>) | Research post | Official page |
 | 2026‑11‑18 | [Managing frontier AI risk\: From training to deployment](<https://openai.com/index/managing-frontier-ai-risk>) | Research post | Official page |
 | 2026‑11‑18 | [Advancing chip design with OpenAI models](<https://openai.com/index/advancing-chip-design-with-our-models>) | Research post | Official page |
-| 2026‑11‑18 | [Researching AI Law](<https://doi.org/10.1515/ijli-2026-0044>) | Article | OpenAlex |
 | 2026‑11‑16 | [Strengthening the fight against online child sexual abuse with new tools and support](<https://openai.com/index/strengthening-online-child-safety>) | Research post | Official page |
 | 2026‑11‑16 | [Science at the Frontier\: How scientists use ChatGPT](<https://openai.com/index/science-at-the-frontier>) | Research post | Official page |
 | 2026‑11‑16 | [Our first phase of embedded assessments](<https://openai.com/index/our-first-phase-of-embedded-assessments>) | Research post | Official page |
@@ -57,6 +56,7 @@
 | 2026‑11‑04 | [TritonParse\: Multi-IR Provenance and Reproducible Debugging for Triton Kernel Compilation](<https://doi.org/10.1145/3845814.3850058>) | Conference paper | OpenAlex |
 | 2026‑11‑03 | [Accelerating engineering for the physical world](<https://openai.com/index/accelerating-engineering-for-the-physical-world>) | Research post | Official page |
 | 2026‑11‑02 | [LifeVal](<https://openai.com/index/lifeval>) | Research post | Official page |
+| 2026‑11‑01 | [Researching AI Law](<https://doi.org/10.1515/ijli-2026-0044>) | Article | OpenAlex |
 | 2026‑10‑30 | [Community safety report and new protections for teens](<https://openai.com/index/community-safety-report-and-new-protections-for-teens>) | Research post | Official page |
 | 2026‑10‑29 | [An updated Model Spec for more capable and beneficial AI](<https://openai.com/index/updated-model-spec>) | Research post | Official page |
 | 2026‑10‑27 | [White House Accord on Super Intelligence\: Joint Commitment on Frontier Responsibilities](<https://doi.org/10.70777/si.v3i4.18908>) | Article | OpenAlex |
@@ -70,10 +70,17 @@
 | 2026‑10‑16 | [Distributed AI agents enable comprehensive discovery of biological insights at scale](<https://doi.org/10.64898/2026.10.15.759436>) | Preprint | OpenAlex |
 | 2026‑10‑15 | [Bringing GPT-Rosalind to academic research labs](<https://openai.com/index/introducing-the-rosalind-academic-plan>) | Research post | Official page |
 | 2026‑10‑15 | [Exploring The Empirical Privacy Landscape of Synthetic Data](<https://arxiv.org/abs/2610.22659>) | Preprint | OpenAlex |
+| 2026‑10‑10 | [COMPASS\: The 2nd International Workshop on Socio-technical Approaches to Content Moderation and Platform Governance](<https://dl.acm.org/doi/10.1145/3785651.3818816>) | Conference paper | OpenAlex |
 | 2026‑10‑08 | [Disrupting AI-enabled “false front” operations](<https://openai.com/index/disrupting-ai-enabled-false-front-operations>) | Research post | Official page |
 | 2026‑10‑06 | [Sharing AI progress in mathematics](<https://openai.com/index/sharing-ai-progress-in-mathematics>) | Research post | Official page |
 | 2026‑10‑06 | [Advancing computer use with Ironclad](<https://openai.com/index/advancing-computer-use-with-ironclad>) | Research post | Official page |
 | 2026‑10‑05 | [Our approach to EU text provenance rules](<https://openai.com/index/eu-text-provenance>) | Research post | Official page |
+| 2026‑09‑29 | [Weight-sparse transformers have interpretable circuits](<http://arxiv.org/abs/2511.13653>) | Conference paper | OpenAlex |
+| 2026‑09‑29 | [Multi-Objective Preference Optimization\: Improving Human Alignment of Generative Models](<https://arxiv.org/abs/2505.10892>) | Conference paper | OpenAlex |
+| 2026‑09‑29 | [EVMbench\: Evaluating AI Agents on Smart Contract Security](<http://arxiv.org/abs/2603.04915>) | Conference paper | OpenAlex |
+| 2026‑09‑29 | [AudioChat\: Unified Audio Storytelling, Editing, and Understanding with Transfusion Forcing](<http://arxiv.org/abs/2602.17097>) | Conference paper | OpenAlex |
+| 2026‑09‑29 | [Decoupling the "What" and "Where" With Polar Coordinate Positional Embeddings](<https://arxiv.org/abs/2509.10534>) | Conference paper | OpenAlex |
+| 2026‑09‑29 | [Thoughtbubbles\: an Unsupervised Method for Parallel Thinking in Latent Space](<http://arxiv.org/abs/2510.00219>) | Conference paper | OpenAlex |
 | 2026‑09‑29 | [A Robust Optimization Guided Pruning Framework for Vision and Large Language Models](<https://proceedings.mlr.press/v306/afriat26a.html>) | Conference paper | OpenAlex |
 | 2026‑09‑28 | [What if automating AI R&amp;D triggers an intelligence explosion?](<https://www.microsoft.com/en-us/research/publication/what-if-automating-ai-rd-triggers-an-intelligence-explosion/>) | Publication | Verified affiliation, OpenAlex, Official page |
 | 2026‑09‑28 | [Towards safety cases for frontier AI training](<https://openai.com/index/towards-safety-cases-for-frontier-ai-training>) | Research post | Official page |
@@ -101,6 +108,7 @@
 | 2026‑08‑18 | [LifeSciBench\: Evaluating Language Models on Realistic, Expert-Level Tasks in the Life Sciences](<https://doi.org/10.64898/2026.08.13.744657>) | Preprint | OpenAlex |
 | 2026‑08‑12 | [The Attacker Moves Second\: Stronger Adaptive Attacks Bypass Defenses Against Llm Jailbreaks and Prompt Injections](<http://arxiv.org/abs/2510.09023>) | Conference paper | OpenAlex |
 | 2026‑08‑12 | [How Organizations Use AI\: Evidence from ChatGPT](<https://arxiv.org/abs/2608.12236>) | Preprint | OpenAlex |
+| 2026‑08‑11 | [The Next Challenge for Agentic Cybersecurity\: A Realistic, Contamination-Free Reverse Engineering Benchmark](<https://arxiv.org/abs/2608.11469>) | Preprint | OpenAlex |
 | 2026‑08‑11 | [Critical Path Guided Decision Making with CALLIGATOR](<https://doi.org/10.1145/3789240.3829103>) | Conference paper | OpenAlex |
 | 2026‑08‑04 | [Scientific computing in the age of agentic AI\: an exploratory field report](<https://doi.org/10.64898/2026.07.29.741496>) | Preprint | OpenAlex |
 | 2026‑08‑01 | [Ten advances in mathematics and theoretical computer science](<https://openai.com/index/ten-advances-in-mathematics>) | Research post | Official page |
@@ -119,8 +127,8 @@
 | 2026‑07‑09 | [Role Steering of Language Models for Social Simulations](<https://arxiv.org/abs/2608.00023>) | Preprint | OpenAlex |
 | 2026‑07‑08 | [Separating signal from noise in coding evaluations](<https://openai.com/index/separating-signal-from-noise-coding-evaluations>) | Research post | Official page |
 | 2026‑07‑01 | [Composite-Core Coupled Magnetics for Efficient, High-Density Vertical Power Delivery to Ultra-High-Current AI Processors](<https://doi.org/10.1109/compel69601.2026.11798389>) | Conference paper | OpenAlex |
-| 2026‑06‑30 | [Introducing GeneBench-Pro](<https://openai.com/index/introducing-genebench-pro>) | Research post | Official page |
 | 2026‑06‑30 | [GeneBench-Pro\: Evaluating Multistage Statistical Reasoning\\\\in Genomics, Quantitative Biology, and Translational Biomedicine](<https://doi.org/10.64898/2026.06.29.735386>) | Preprint | OpenAlex |
+| 2026‑06‑30 | [Introducing GeneBench-Pro](<https://openai.com/index/introducing-genebench-pro>) | Research post | Official page |
 | 2026‑06‑25 | [The Shift to Agentic AI\: Evidence from Codex](<https://arxiv.org/abs/2606.26959>) | Preprint | OpenAlex |
 | 2026‑06‑19 | [Reference-Based Distillation Detection in LLMs](<https://arxiv.org/abs/2607.09692>) | Preprint | OpenAlex |
 | 2026‑06‑18 | [LLM-Assisted Reanalysis of Unsolved Rare Disease Genomes Increases Diagnostic Yield](<https://doi.org/10.1056/aics2501343>) | Article | OpenAlex |
@@ -148,13 +156,13 @@
 | 2026‑05‑16 | [Moving Laggards\: Nudges and Training for Enterprise AI Adoption](<https://doi.org/10.1257/rct.18651>) | Study registration | OpenAlex |
 | 2026‑05‑14 | [Helping ChatGPT better recognize context in sensitive conversations](<https://openai.com/index/chatgpt-recognize-context-in-sensitive-conversations>) | Research post | Official page |
 | 2026‑05‑12 | [What Parameter Golf taught us about AI-assisted research](<https://openai.com/index/what-parameter-golf-taught-us>) | Research post | Official page |
-| 2026‑05‑11 | [ExploitGym\: Can AI Agents Turn Security Vulnerabilities into Real Attacks?](<https://arxiv.org/abs/2605.11086v1>) | Paper | OpenAlex, Verified affiliation |
 | 2026‑05‑11 | [Positive Alignment\: Artificial Intelligence for Human Flourishing](<https://arxiv.org/abs/2605.10310v3>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑05‑11 | [ExploitGym\: Can AI Agents Turn Security Vulnerabilities into Real Attacks?](<https://arxiv.org/abs/2605.11086v1>) | Paper | OpenAlex, Verified affiliation |
 | 2026‑05‑07 | [Introducing Trusted Contact in ChatGPT](<https://openai.com/index/introducing-trusted-contact-in-chatgpt>) | Research post | Official page |
 | 2026‑05‑07 | [One Turn Too Late\: Response-Aware Defense Against Hidden Malicious Intent in Multi-Turn Dialogue](<https://arxiv.org/abs/2605.05630>) | Preprint | OpenAlex |
+| 2026‑05‑05 | [Resilient AI Supercomputer Networking using MRC and SRv6](<https://arxiv.org/abs/2605.04333v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑05‑05 | [GPT-5\.5 Instant System Card](<https://openai.com/index/gpt-5-5-instant-system-card>) | Publication | Official page |
 | 2026‑05‑05 | [Advancing youth safety and wellbeing in EMEA](<https://openai.com/index/advancing-youth-safety-in-emea>) | Research post | Official page |
-| 2026‑05‑05 | [Resilient AI Supercomputer Networking using MRC and SRv6](<https://arxiv.org/abs/2605.04333v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑04‑30 | [Representation Fréchet Loss for Visual Generation](<https://arxiv.org/abs/2604.28190>) | Preprint | OpenAlex |
 | 2026‑04‑30 | [Uhura\: A Benchmark for Evaluating Scientific Question Answering and Truthfulness in Low-Resource African Languages](<http://arxiv.org/abs/2412.00948>) | Conference paper | OpenAlex |
 | 2026‑04‑29 | [Where the goblins came from](<https://openai.com/index/where-the-goblins-came-from>) | Research post | Official page |
@@ -162,7 +170,6 @@
 | 2026‑04‑27 | [How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use\: A Longitudinal Randomized Controlled Study](<http://arxiv.org/abs/2503.17473>) | Preprint | OpenAlex |
 | 2026‑04‑23 | [GPT-5\.5 System Card](<https://openai.com/index/gpt-5-5-system-card>) | Publication | Official page |
 | 2026‑04‑23 | [GeneBench\: Assessing AI Agents for Multi-Stage Inference Problems in Genomics and Quantitative Biology](<https://doi.org/10.64898/2026.04.22.720113>) | Article | OpenAlex |
-| 2026‑04‑22 | [Evaluating large language models for accuracy incentivizes hallucinations](<https://doi.org/10.1038/s41586-026-10549-w>) | Article | OpenAlex |
 | 2026‑04‑22 | [Introducing OpenAI Privacy Filter](<https://openai.com/index/introducing-openai-privacy-filter>) | Research post | Official page |
 | 2026‑04‑20 | [Latent Denoising Makes Good Tokenizers](<http://arxiv.org/abs/2507.15856>) | Conference paper | OpenAlex |
 | 2026‑04‑20 | [Let's (not) just put things in Context\: Test-Time Training for Long-Context LLMs](<https://www.microsoft.com/en-us/research/publication/lets-not-just-put-things-in-context-test-time-training-for-long-context-llms/>) | Publication | Official page, OpenAlex |
@@ -218,10 +225,10 @@
 | 2026‑01‑20 | [Our approach to age prediction](<https://openai.com/index/our-approach-to-age-prediction>) | Research post | Official page |
 | 2026‑01‑19 | [A Literature Review on Data Democratization, Self-Service Business Intelligence, and Data Literacy](<https://doi.org/10.4018/ijban.398838>) | Article | OpenAlex |
 | 2026‑01‑01 | [Legal Alignment for Safe and Ethical AI](<https://doi.org/10.2139/ssrn.6036657>) | Preprint | OpenAlex |
-| 2026‑01‑01 | [GPT as a Measurement Tool](<https://doi.org/10.2139/ssrn.6246332>) | Preprint | OpenAlex |
 | 2026‑01‑01 | [What Should Physics Foundation Model Benchmarks Measure?](<https://doi.org/10.1109/mcse.2026.3698434>) | Article | OpenAlex |
-| 2026‑01‑01 | [The pangenome\: a statistical model, not a fixed biological property](<https://doi.org/10.1093/bioadv/vbag069>) | Article | OpenAlex |
 | 2026‑01‑01 | [Imaginative Perception Tokens Enhance Spatial Reasoning in Multimodal Language Models](<https://arxiv.org/abs/2606.03988>) | Conference paper | OpenAlex |
+| 2026‑01‑01 | [GPT as a Measurement Tool](<https://doi.org/10.2139/ssrn.6246332>) | Preprint | OpenAlex |
+| 2026‑01‑01 | [The pangenome\: a statistical model, not a fixed biological property](<https://doi.org/10.1093/bioadv/vbag069>) | Article | OpenAlex |
 | 2026‑01‑01 | [Findings of the MAGMaR 2026 Shared Task](<https://arxiv.org/abs/2606.12295>) | Preprint | OpenAlex |
 | 2026‑01‑01 | [A Resource-Rational Account of Human Eye Movements During Immersive Visual Search](<https://doi.org/10.1162/opmi.a.322>) | Article | OpenAlex |
 | 2026‑01‑01 | [The Difference Between Data Science, Statistics, Machine Learning, and Artificial Intelligence](<https://doi.org/10.1007/978-3-032-18312-5_7>) | Book chapter | OpenAlex |
@@ -237,7 +244,7 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2025‑12‑25 | [Human-AI Interaction Alignment\: Designing, Evaluating, and Evolving Value-Centered AI For Reciprocal Human-AI Futures](<https://arxiv.org/abs/2512.21551v1>) | Paper | OpenAlex, Verified affiliation |
-| 2025‑12‑20 | [Monitoring Monitorability](<https://arxiv.org/abs/2512.18311>) | Paper | Verified affiliation |
+| 2025‑12‑20 | [Monitoring Monitorability](<https://arxiv.org/abs/2512.18311>) | Paper | Verified affiliation, OpenAlex |
 | 2025‑12‑19 | [OpenAI GPT-5 System Card](<https://arxiv.org/abs/2601.03267v2>) | Paper | Verified affiliation |
 | 2025‑12‑18 | [Updating our Model Spec with teen protections](<https://openai.com/index/updating-model-spec-with-teen-protections>) | Research post | Official page |
 | 2025‑12‑18 | [Evaluating chain-of-thought monitorability](<https://openai.com/index/evaluating-chain-of-thought-monitorability>) | Research post | Official page |
@@ -292,21 +299,24 @@
 | 2025‑09‑15 | [How people are using ChatGPT](<https://openai.com/index/how-people-are-using-chatgpt>) | Research post | Official page |
 | 2025‑09‑15 | [Addendum to GPT-5 system card\: GPT-5-Codex](<https://openai.com/index/gpt-5-system-card-addendum-gpt-5-codex>) | Publication | Official page |
 | 2025‑09‑14 | [Novel Paradigm for Privacy-Preserving Data Sharing and Anonymization in Smart Homes](<https://doi.org/10.1109/icaifi66942.2025.11326168>) | Conference paper | OpenAlex |
-| 2025‑09‑08 | [Measuring and Mitigating (Over)reliance to Build Human-Compatible AI](<https://www.microsoft.com/en-us/research/publication/measuring-and-mitigating-overreliance-to-build-human-compatible-ai/>) | Publication | OpenAlex, Official page |
-| 2025‑09‑05 | [Why language models hallucinate](<https://openai.com/index/why-language-models-hallucinate>) | Research post | Official page |
+| 2025‑09‑08 | [Measuring and Mitigating (Over)reliance to Build Human-Compatible AI](<https://www.microsoft.com/en-us/research/publication/measuring-and-mitigating-overreliance-to-build-human-compatible-ai/>) | Publication | OpenAlex, Official page, Verified affiliation |
+| 2025‑09‑04 | [Why language models hallucinate](<https://openai.com/index/why-language-models-hallucinate>) | Research post | OpenAlex, Official page, Verified affiliation |
 | 2025‑09‑02 | [Building more helpful ChatGPT experiences for everyone](<https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone>) | Research post | Official page |
 | 2025‑08‑27 | [OpenAI and Anthropic share findings from a joint safety evaluation](<https://openai.com/index/openai-anthropic-safety-evaluation>) | Research post | Official page |
 | 2025‑08‑27 | [Collective alignment\: public input on our Model Spec](<https://openai.com/index/collective-alignment-aug-2025-updates>) | Research post | Official page |
 | 2025‑08‑26 | [Helping people when they need it most](<https://openai.com/index/helping-people-when-they-need-it-most>) | Research post | Official page |
+| 2025‑08‑25 | [A Taxonomy of Transcendence](<https://arxiv.org/abs/2508.17669v1>) | Paper | Verified affiliation |
 | 2025‑08‑22 | [Accelerating life sciences research](<https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences>) | Research post | Official page |
 | 2025‑08‑07 | [From hard refusals to safe-completions\: toward output-centric safety training](<https://openai.com/index/gpt-5-safe-completions>) | Research post | Official page, OpenAlex |
 | 2025‑08‑07 | [GPT-5 System Card](<https://openai.com/index/gpt-5-system-card>) | Publication | Official page |
 | 2025‑08‑05 | [gpt-oss-120b &amp; gpt-oss-20b Model Card](<https://openai.com/index/gpt-oss-model-card>) | Publication | Official page, Hugging Face |
 | 2025‑08‑05 | [Estimating worst case frontier risks of open weight LLMs](<https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms>) | Publication | Official page |
 | 2025‑08‑04 | [What we’re optimizing ChatGPT for](<https://openai.com/index/optimizing-chatgpt>) | Research post | Official page |
+| 2025‑08‑01 | [Power Stabilization for AI Training Datacenters](<https://www.microsoft.com/en-us/research/publication/power-stabilization-for-ai-training-datacenters/>) | Publication | Official page, Verified affiliation |
 | 2025‑07‑22 | [Pioneering an AI clinical copilot with Penda Health](<https://openai.com/index/ai-clinical-copilot-penda-health>) | Research post | Official page |
 | 2025‑07‑20 | [Deliberative Alignment\: Reasoning Enables Safer Language Models](<https://doi.org/10.70777/si.v2i3.15159>) | Article | OpenAlex |
 | 2025‑07‑17 | [ChatGPT agent System Card](<https://openai.com/index/chatgpt-agent-system-card>) | Publication | Official page |
+| 2025‑07‑15 | [Chain of Thought Monitorability\: A New and Fragile Opportunity for AI Safety](<https://arxiv.org/abs/2507.11473v2>) | Paper | Verified affiliation |
 | 2025‑07‑09 | [Predicting Online Purchases Using Six Machine Learning Models Based on Customer Demographics](<https://doi.org/10.1109/icdici66477.2025.11135228>) | Conference paper | OpenAlex |
 | 2025‑07‑09 | [Forecasting Cloud Storage Costs using Machine Learning on usage Patterns](<https://doi.org/10.1109/icdici66477.2025.11135182>) | Conference paper | OpenAlex |
 | 2025‑07‑09 | [Rift\: a Real-Time Machine Learning Framework for Predicting Payment Gateway Transaction Failures](<https://doi.org/10.1109/icdici66477.2025.11135004>) | Conference paper | OpenAlex |

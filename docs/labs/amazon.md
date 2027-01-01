@@ -1,8 +1,8 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `4155`
-- Latest: `2026-12-30`
+- Papers: `4167`
+- Latest: `2027-01-01`
 - [Back to README](../../README.md#amazon)
 
 ## No date
@@ -12,12 +12,28 @@
 | n\.d\. | [Brute force approach to calculate the coset probability](<https://github.com/amazon-science/LatticeAlgorithms.jl/blob/main/examples/papers/Approximate_maximum_likelihood_decoding_with_K_minimum_weight_matchings/plots/fig_qubit_surf_a.pdf>) | Technical report | Official repo |
 | n\.d\. | [the paper "Meta-Learning the Difference\: Preparing Large Language Models for Efficient Adaptation"](<https://github.com/amazon-science/meta-learning-the-difference/blob/main/paper.pdf>) | Technical report | Official repo |
 
+## 2027
+
+| Date | Paper | Type | Source |
+|---|---|---|---|
+| 2027‑01‑01 | [LARA-MAPE\: Layer-Wise Asymmetric Rank Allocation and Multi-Turn Post-Editing for Low-Resource Neural Machine Translation](<https://doi.org/10.32604/cmc.2026.090650>) | Article | OpenAlex |
+| 2027 | [TCA-Pay\: Deploying time-aware cross-attention for payment-method recommendation over private wallets at e-commerce checkout](<https://www.amazon.science/publications/tca-pay-deploying-time-aware-cross-attention-for-payment-method-recommendation-over-private-wallets-at-e-commerce-checkout>) | Publication | Official page |
+| 2027 | [Same concept, different depths\: Why coordinates matter for INLP](<https://www.amazon.science/publications/same-concept-different-depths-why-coordinates-matter-for-inlp>) | Publication | Official page |
+| 2027 | [SPARQL-planned single-hop traversal over a live knowledge graph for multi-hop question answering](<https://www.amazon.science/publications/sparql-planned-single-hop-traversal-over-a-live-knowledge-graph-for-multi-hop-question-answering>) | Publication | Official page |
+| 2027 | [Multi-horizon causal effect estimation in dynamic e-commerce systems](<https://www.amazon.science/publications/multi-horizon-causal-effect-estimation-in-dynamic-e-commerce-systems>) | Publication | Official page |
+| 2027 | [How many agents can an LLM route over? Accuracy, latency, and cost in a production multi-agent routing system](<https://www.amazon.science/publications/how-many-agents-can-an-llm-route-over-accuracy-latency-and-cost-in-a-production-multi-agent-routing-system>) | Publication | Official page |
+| 2027 | [EAGating\: Structured event conditioning for time-series foundation models](<https://www.amazon.science/publications/eagating-structured-event-conditioning-for-time-series-foundation-models>) | Publication | Official page |
+| 2027 | [A knowledge-grounded autonomous agent for deep-dive analytics over enterprise data lakes](<https://www.amazon.science/publications/a-knowledge-grounded-autonomous-agent-for-deep-dive-analytics-over-enterprise-data-lakes>) | Publication | Official page |
+
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑31 | [Securing AI Compute Orchestration Pipelines\: A DevSecAIOps Reference Architecture](<https://doi.org/10.4018/979-8-2600-2070-8.ch010>) | Book chapter | OpenAlex |
+| 2026‑12‑31 | [Distributed training of 3D seismic foundation models at scale](<https://doi.org/10.1190/image2026-4528361.1>) | Conference paper | OpenAlex |
 | 2026‑12‑30 | [Thinking Without Speaking\: A Survey on Latent and Implicit Reasoning in Multimodal Foundation Models](<https://doi.org/10.20944/preprints202612.3315.v1>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [Predicting long COVID symptom trajectories in women with a disentangled large language model representation](<https://doi.org/10.1371/journal.pdig.0001519>) | Article | OpenAlex |
+| 2026‑12‑30 | [From Mind to Action\: Reinforcement Fine-Tuning based E-commerce Customer Behavior Prediction with Theory of Mind](<https://arxiv.org/abs/2612.48600>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [DECAF\: Cost-based Dynamic Agentic Planning under Budget Constraints](<https://arxiv.org/abs/2612.47551>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [A Mechanized Theory of Modularity](<https://arxiv.org/abs/2612.47100>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [Where Does LLM Routing Gain Come From? A Recoverability Plateau in Query-Based Routing](<https://arxiv.org/abs/2612.44314>) | Preprint | OpenAlex |
@@ -115,9 +131,9 @@
 | 2026‑12‑05 | [Causally De-duplicated On-Policy Distillation](<https://arxiv.org/abs/2612.08461>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [THING\: Driving Frozen Vision-Based Robot Policies by Active Touch](<https://arxiv.org/abs/2612.09138>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [Remember Where It Was\: Language-Indexed Spatial Memory for Embodied Instruction Following](<https://arxiv.org/abs/2612.08462>) | Preprint | OpenAlex |
+| 2026‑12‑05 | [Echocabulary\: Label-Free Text-Queried Localization in Raw Radar](<https://arxiv.org/abs/2612.09178>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [SPECTOR\: Spectral Tree Operator Realization for Time-Series Priors](<https://arxiv.org/abs/2612.08457>) | Preprint | OpenAlex |
 | 2026‑12‑05 | [EventFM\: Zero-Shot Forecasting of What Happens When](<https://arxiv.org/abs/2612.08454>) | Preprint | OpenAlex |
-| 2026‑12‑05 | [Echocabulary\: Label-Free Text-Queried Localization in Raw Radar](<https://arxiv.org/abs/2612.09178>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [General-purpose language models predict variant effects across molecular systems](<https://arxiv.org/abs/2612.07874>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [Visual Autoregressive Modeling Through Online Multi-Scale Preference Optimization for Low-Level Image Perception](<https://arxiv.org/abs/2612.06785>) | Preprint | OpenAlex |
 | 2026‑12‑04 | [OmniStage\: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry](<https://arxiv.org/abs/2612.06925>) | Preprint | OpenAlex |
@@ -134,6 +150,7 @@
 | 2026‑12‑02 | [Safety-Conditioned Motion Tracking for Humanoid Robots](<https://arxiv.org/abs/2612.03087v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑02 | [CORO-V\: Consistent Orientations of Multiple Objects in Video](<https://arxiv.org/abs/2612.04204>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [WikiVideoQA\: Linking Videos to Encyclopedic Knowledge](<https://arxiv.org/abs/2612.04507>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [AutoRankCS\: Automatic Ranking of Clustering Systems through LLM Judges](<https://arxiv.org/abs/2612.04124v1>) | Paper | Verified affiliation |
 | 2026‑12‑01 | [Using LLMs for market research](<https://doi.org/10.1007/s11129-026-09317-x>) | Article | OpenAlex |
 | 2026‑12‑01 | [SealKV\: Accurate Low-Bit KV Compression for Faster LLM Inference](<https://arxiv.org/abs/2612.02036>) | Preprint | OpenAlex |
 | 2026‑12‑01 | [Online activity prediction via generalized Indian buffet process models](<https://arxiv.org/abs/2505.19643>) | Article | OpenAlex |
@@ -883,7 +900,6 @@
 | 2026‑03‑19 | [Beyond Charts - Financial Prediction With Language Model &amp; Time Series](<https://doi.org/10.1109/isdfs69419.2026.11459034>) | Conference paper | OpenAlex |
 | 2026‑03‑19 | [Adaptive Layerwise Perturbation\: Unifying Off-Policy Corrections for LLM RL](<https://arxiv.org/abs/2603.19470>) | Paper | Verified affiliation |
 | 2026‑03‑18 | [Profit-Oriented Production and Pricing Optimization for Manufacturing Enterprises Using Proximal Policy Optimization](<https://doi.org/10.71222/zsm3tb33>) | Article | OpenAlex |
-| 2026‑03‑17 | [VIGIL\: Towards Edge-Extended Agentic AI for Enterprise IT Support](<http://arxiv.org/abs/2603.16110>) | Article | OpenAlex |
 | 2026‑03‑16 | [AI Agents as Universal Task Solvers](<https://doi.org/10.3390/e28030332>) | Article | OpenAlex |
 | 2026‑03‑14 | [Schema-Guided Scene-Graph Reasoning Based on Multi-Agent Large Language Model System](<https://doi.org/10.1609/aaai.v40i36.40285>) | Article | OpenAlex |
 | 2026‑03‑14 | [Harnessing Vision-Language Models for Time Series Anomaly Detection](<https://doi.org/10.1609/aaai.v40i26.39319>) | Article | OpenAlex |
@@ -1261,6 +1277,7 @@
 | 2026 | [Vendster\: An evaluation arena to investigate how forecasting tool quality affects LLM agent behaviors in buyer–vendor negotiation](<https://www.amazon.science/publications/time-series-forecasters-are-ranked-almost-entirely-by-accuracy-metrics-but-a-forecasts-decision-value-its-effect-on-the-downstream-decision-need-not-track-accuracy-and-is-rarely-measured-this-problem-compounds-as-large-language-model-llm-agents-increasingly-consume-forecasters-as-tools-mediating-them-through-stochastic-opaque-policies-we-present-vendster-an-evaluation-arena-measuring-how-a-forecasters-bias-and-prediction-interval-width-change-the-outcome-of-a-buyer-vendor-discount-negotiation-between-two-llm-agents-in-the-reference-instance-vendster-m5-sampling-base-demand-patterns-from-the-m5-dataset-we-evaluate-two-frontier-closed-llm-families-claude-opus-4-6-and-gpt5-6-sol-and-two-open-ones-deepseek-v3-2-and-qwen3-235b-a22b-modelgenerated-forecasts-raise-sales-target-attainment-by-up-to-17-percentage-points-p-0-001-yet-standard-forecast-evaluation-metrics-such-as-relwql-and-mase-do-not-predict-negotiation-outcomes-at-a-statistically-significant-level-to-isolate-the-causal-structure-we-substitute-in-synthetic-forecasts-with-controlled-bias-and-interval-width-under-prediction-bias-significantly-improves-outcomes-for-agents-that-react-more-to-the-forecasts-dose-response-slopes-0-387-and-0-416-p-0-001-interval-width-has-no-statistically-significant-effect-at-zero-bias-these-findings-indicate-that-the-direction-of-forecast-bias-and-agent-forecastreactivity-are-more-strongly-associated-with-downstream-outcomes-than-forecast-accuracy-vendster-is-fully-customizable-and-released-under-cc-by-nc-4-0-at-https-github-com-amazon-science-vendster>) | Publication | Verified affiliation, OpenAlex, Official page |
 | 2026 | [Validation-gated architecture search for self-organizing multi-agent orchestration](<https://www.amazon.science/publications/validation-gated-architecture-search-for-self-organizing-multi-agent-orchestration>) | Publication | Official page |
 | 2026 | [VOFA\: Visual object goal pushing with force-adaptive control for humanoids](<https://www.amazon.science/publications/vofa-visual-object-goal-pushing-with-force-adaptive-control-for-humanoids>) | Publication | Official page |
+| 2026 | [VIGIL\: Towards edge-extended agentic AI for enterprise IT support](<https://www.amazon.science/publications/vigil-towards-edge-extended-agentic-ai-for-enterprise-it-support>) | Publication | OpenAlex, Official page |
 | 2026 | [VERGE\: Formal refinement and guidance engine for verifiable LLM reasoning](<https://www.amazon.science/publications/verge-formal-refinement-and-guidance-engine-for-verifiable-llm-reasoning>) | Publication | Official page |
 | 2026 | [VCNAC\: A variable-channel neural audio codec for mono, stereo, and surround sound](<https://www.amazon.science/publications/vcnac-a-variable-channel-neural-audio-codec-for-mono-stereo-and-surround-sound>) | Publication | Official page |
 | 2026 | [User embeddings are superpositions of interpretable behavioral modes](<https://www.amazon.science/publications/user-embeddings-are-superpositions-of-interpretable-behavioral-modes>) | Publication | Official page |
@@ -1657,7 +1674,7 @@
 | 2026 | [Are we merging the right models? Impact of expert training duration on model merging for LLMs](<https://www.amazon.science/publications/are-we-merging-the-right-models-impact-of-expert-training-duration-on-model-merging-for-llms>) | Publication | Official page |
 | 2026 | [Anchored mixture-of-experts for efficient time series forecasting](<https://www.amazon.science/publications/anchored-mixture-of-experts-for-efficient-time-series-forecasting>) | Publication | Official page |
 | 2026 | [Anchored FLoE\: A business-guardrailed ensemble framework of foundation and local-trained models for demand forecasting](<https://www.amazon.science/publications/anchored-floe-a-business-guardrailed-ensemble-framework-of-foundation-and-local-trained-models-for-demand-forecasting>) | Publication | Official page, OpenAlex |
-| 2026 | [Analyzing seismic workflows with large language models\: A case study on error detection](<https://www.amazon.science/publications/analyzing-seismic-workflows-with-large-language-models-a-case-study-on-error-detection>) | Publication | Official page |
+| 2026 | [Analyzing seismic workflows with large language models\: A case study on error detection](<https://www.amazon.science/publications/analyzing-seismic-workflows-with-large-language-models-a-case-study-on-error-detection>) | Publication | Official page, OpenAlex |
 | 2026 | [Amortizing AI training carbon footprint\: Challenges, limitations, and a path forward](<https://www.amazon.science/publications/amortizing-ai-training-carbon-footprint-challenges-limitations-and-a-path-forward>) | Publication | Official page |
 | 2026 | [Amazon Ergo 1\.0\: Frontier Model Safety Evaluation Report](<https://www.amazon.science/publications/amazon-ergo-1-0-frontier-model-safety-evaluation-report>) | Publication | Official page |
 | 2026 | [AlignFlow\: Improving flow-based generative models with semi-discrete optimal transport](<https://www.amazon.science/publications/alignflow-improving-flow-based-generative-models-with-semi-discrete-optimal-transport>) | Publication | Official page |

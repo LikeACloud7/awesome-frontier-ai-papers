@@ -1,8 +1,8 @@
 # Tencent/Hunyuan Papers
 
 - Region: `China`
-- Papers: `4273`
-- Latest: `2026-12-30`
+- Papers: `4276`
+- Latest: `2026-12-31`
 - [Back to README](../../README.md#tencenthunyuan)
 
 ## No date
@@ -26,8 +26,11 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑31 | [Awakening Verbalizer Forensics\: Training-Free Readout Alignment for AI-Generated Image Detection in MLLMs](<https://arxiv.org/abs/2612.49913>) | Preprint | OpenAlex |
+| 2026‑12‑31 | [Across the Beam, Along the Path\: Learning to Survive Beam Search in Generative Recommendation](<https://arxiv.org/abs/2612.49878>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [SketchFactory\: A Unified Framework for Learning and Evaluating Sketch-to-Code Generation](<https://arxiv.org/abs/2612.47949>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [RG-VLN\: Benchmarking Underspecified Request Grounding in Vision-Language Navigation](<https://arxiv.org/abs/2612.47997>) | Preprint | OpenAlex |
+| 2026‑12‑30 | [Infographics as a Visual Language\: Learning through Context and Reconstruction](<https://arxiv.org/abs/2612.48212>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [Coverage Is Not Credit\: Auditing Tool-Use Decisions and Text Planning in Agentic Reinforcement Learning](<https://arxiv.org/abs/2612.48111>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [BeyondHit\: Training a Reference-Guided Agent for Product Grid Advertising with DC-GRPO](<https://arxiv.org/abs/2612.48115>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [Youtu-VL-GUI\: A Compact GUI-Only Agent Toward High-Performance Computer Use](<https://huggingface.co/papers/2612.48633>) | Preprint | Official page |
@@ -54,8 +57,8 @@
 | 2026‑12‑25 | [Understanding Unfaithful CoT through the Think-Say Gap](<https://arxiv.org/abs/2612.42162>) | Preprint | OpenAlex |
 | 2026‑12‑25 | [The Speed--Accuracy--Diversity Trilemma in Diffusion Language Models](<https://arxiv.org/abs/2612.41707>) | Preprint | OpenAlex |
 | 2026‑12‑25 | [AdMuse Image\: Image Ads Agent with Dual-Loop Optimisation](<https://arxiv.org/abs/2612.42008>) | Preprint | OpenAlex |
-| 2026‑12‑25 | [DSpine2\: Scaling Speculative Decoding with Hybrid Linear-Sparse Context and Layer-Wise Propagation](<https://arxiv.org/abs/2612.42290>) | Paper | Verified affiliation |
 | 2026‑12‑24 | [TerraWeld\: Persistent 3D Worlds from Imperfect Generated Views](<https://huggingface.co/papers/2612.42213>) | Preprint | Official page, OpenAlex |
+| 2026‑12‑24 | [DSpine2\: Scaling Speculative Decoding with Hybrid Linear-Sparse Context and Layer-Wise Propagation](<https://huggingface.co/papers/2612.42290>) | Preprint | Verified affiliation, Official page |
 | 2026‑12‑24 | [3DGameAgentBench\: Evaluating Coding Agents under Changing Game Requirements](<https://arxiv.org/abs/2612.41291>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast](<https://arxiv.org/abs/2612.40749>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Evolving Agent Expertise from Conversational Feedback](<https://arxiv.org/abs/2612.41207>) | Preprint | OpenAlex |
@@ -178,14 +181,14 @@
 | 2026‑12‑03 | [Fast Training, Faster Inference\: Mask-Driven Multi-Token Prediction for Speech LLMs](<https://arxiv.org/abs/2612.06192>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [XPool\: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving](<https://arxiv.org/abs/2612.05921>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [MuddleBench\: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness](<https://arxiv.org/abs/2612.05041>) | Preprint | OpenAlex |
-| 2026‑12‑03 | [WorldPrism\: 3D Consistency for Video World Models via Bidirectional Cross-Space Verification](<https://arxiv.org/abs/2612.04777>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [VideoPkg\: Bringing Code-as-Action to Small Video Agents](<https://arxiv.org/abs/2612.06392>) | Preprint | OpenAlex |
+| 2026‑12‑03 | [WorldPrism\: 3D Consistency for Video World Models via Bidirectional Cross-Space Verification](<https://arxiv.org/abs/2612.04777>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [RoBlock\: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation](<https://arxiv.org/abs/2612.04890>) | Preprint | OpenAlex |
 | 2026‑12‑03 | [TraceMetis\: Towards Agent Comprehensibility](<https://arxiv.org/abs/2612.05953v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑02 | [The True Teacher Is Data\: Matching Diffusion Rollouts to Data Distributions](<https://huggingface.co/papers/2612.05783>) | Preprint | OpenAlex, Official page |
 | 2026‑12‑02 | [Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP](<https://doi.org/10.1038/s41588-026-02846-x>) | Article | OpenAlex |
-| 2026‑12‑02 | [Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition](<https://arxiv.org/abs/2612.03742>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [DiffusionPOND\: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](<https://arxiv.org/abs/2612.03900>) | Preprint | OpenAlex |
+| 2026‑12‑02 | [Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition](<https://arxiv.org/abs/2612.03742>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [CrossIRT\: From Fragmented Agent Leaderboards to Transferable Process Signals](<https://arxiv.org/abs/2612.04148>) | Preprint | OpenAlex |
 | 2026‑12‑02 | [SKILLTIDE\: Managing the Tencent Machine Learning Platform Agent with Evolving Skills](<https://arxiv.org/abs/2612.04441v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑01 | [UnboundRun\: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory](<https://huggingface.co/papers/2612.02942>) | Preprint | Official page, OpenAlex |

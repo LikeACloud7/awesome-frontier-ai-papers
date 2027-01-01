@@ -1,8 +1,8 @@
 # Google/DeepMind Papers
 
 - Region: `US`
-- Papers: `6205`
-- Latest: `2026-12-30`
+- Papers: `6217`
+- Latest: `2027`
 - [Back to README](../../README.md#googledeepmind)
 
 ## No date
@@ -11,12 +11,29 @@
 |---|---|---|---|
 | n\.d\. | [Propeller\: A Profile Guided, Relinking Optimizer for Warehouse-Scale Applications](<https://research.google/pubs/propeller-a-profile-guided-relinking-optimizer-for-warehouse-scale-applications/>) | Publication | Official page |
 
+## 2027
+
+| Date | Paper | Type | Source |
+|---|---|---|---|
+| 2027 | [Who’s Doing the Thinking Now? Reflexivity and Oversight in GenAI-Mediated Decision-Making](<https://research.google/pubs/whos-doing-the-thinking-now-reflexivity-and-oversight-in-genai-mediated-decision-making/>) | Publication | Official page |
+| 2027 | [The Decision-Accountability Gap\: Symbolic Oversight Theory and Pivot to Human-in-the-Accountability-Loop (HIAL)](<https://research.google/pubs/the-decision-accountability-gap-symbolic-oversight-theory-and-pivot-to-human-in-the-accountability-loop-hial/>) | Publication | Official page |
+| 2027 | [Depth-CoT Tradeoffs in Transformers\: A Look at Path Following](<https://research.google/pubs/depth-cot-tradeoffs-in-transformers-a-look-at-path-following/>) | Publication | Official page |
+| 2027 | [Code Churn and Coding Agents\: How Much, Why, and By Whom](<https://research.google/pubs/code-churn-and-coding-agents-how-much-why-and-by-whom/>) | Publication | Official page |
+| 2027 | [AI-Driven High-Risk Implementation Prediction for Enterprise Digital Transformation Governance Using Machine Learning](<https://research.google/pubs/ai-driven-high-risk-implementation-prediction-for-enterprise-digital-transformation-governance-using-machine-learning/>) | Publication | Official page |
+| 2027 | [A Realistic Benchmark Dataset for Multi-Model Resume Screening and Candidate Ranking](<https://research.google/pubs/a-realistic-benchmark-dataset-for-multi-model-resume-screening-and-candidate-ranking/>) | Publication | Official page |
+| 2027 | [A 3D Scene Graphs Survey\: Open Challenges and Future Directions](<https://research.google/pubs/a-3d-scene-graphs-survey-open-challenges-and-future-directions/>) | Publication | Official page |
+
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑30 | [Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication](<https://arxiv.org/abs/2612.48473>) | Preprint | OpenAlex |
+| 2026‑12‑30 | [Self-Critic Reinforcement Learning\: Learning to Critique Transfers to Generation](<https://arxiv.org/abs/2612.49345>) | Preprint | OpenAlex |
+| 2026‑12‑30 | [ScoutNVS\: Learning Where to Look for Long-Context Real-Time View Synthesis](<https://arxiv.org/abs/2612.49472>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [RigSDF\: Real-Time Signed Distance Fields for Skinned Articulated Rigs](<https://arxiv.org/abs/2612.48117>) | Preprint | OpenAlex |
+| 2026‑12‑30 | [Prediction Error Is Not Change\: What Teaches a World Model to Notice That the World Changed](<https://arxiv.org/abs/2612.48619>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [Pre-generation Readout of Retrieved Answer Content in Decoder-Only Language Models](<https://arxiv.org/abs/2612.47696>) | Preprint | OpenAlex |
+| 2026‑12‑30 | [Discovering Covert Group-Conditional Behavior in LLMs](<https://arxiv.org/abs/2612.49353>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [An Agentic Meta-Prompting Approach for Robots to Infer Human Perceptions of Their Behavior](<https://arxiv.org/abs/2612.47575>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [PanGlyph\: Expanding VLMs to the long tail of writing systems](<https://arxiv.org/abs/2612.45915>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [Is Preventing Model Distillation Possible? A Theoretical Perspective](<https://arxiv.org/abs/2612.45912>) | Preprint | OpenAlex |
@@ -48,8 +65,8 @@
 | 2026‑12‑21 | [GenDynA\: Generating 4D Surface Dynamics for Static Avatars from Video Diffusion Priors](<https://arxiv.org/abs/2612.35497>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Convex Information-Theoretic Formulation for Source-Free Multiple-Source Domain Adaptation](<https://arxiv.org/abs/2612.35825>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Continual Learning from a Year of News\: How Data Exposure Shapes Fact Acquisition and Forgetting in LLMs](<https://arxiv.org/abs/2612.34737>) | Preprint | OpenAlex |
+| 2026‑12‑20 | [How Much Is Inferred? Measuring Lexically-Grounded Inferential Distance in Datasets and Models](<https://research.google/pubs/how-much-is-inferred-measuring-lexically-grounded-inferential-distance-in-datasets-and-models/>) | Publication | OpenAlex, Official page |
 | 2026‑12‑20 | [On-Demand Feed-Forward 4D Gaussian Splatting](<https://arxiv.org/abs/2612.32778>) | Preprint | OpenAlex |
-| 2026‑12‑20 | [How Much Is Inferred? Measuring Lexically-Grounded Inferential Distance in Datasets and Models](<https://arxiv.org/abs/2612.33079>) | Preprint | OpenAlex |
 | 2026‑12‑20 | [AGENTIC OPTICAL CHEMICAL STRUCTURE RECOGNITION WITH RECOGNIZER-CONSENSUS GUARDRAILS FOR HEAVILY DEGRADED DEPICTIONS](<https://doi.org/10.26434/chemrxiv.15014514/v1>) | Preprint | OpenAlex |
 | 2026‑12‑20 | [Varia\: Multi-Dimensional and Pass-Targeted Differential Testing of Machine Learning Compilers](<https://arxiv.org/abs/2612.32772v1>) | Paper | Verified affiliation |
 | 2026‑12‑19 | [The beta window, betatone filters, and FIR auditory filterbanks](<https://arxiv.org/abs/2612.32453>) | Preprint | OpenAlex |
@@ -777,7 +794,7 @@
 | 2026‑08‑01 | [Desiderata for Foundation Models in Social Robots\: Capturing Embodied and Social Aspects for Benchmarking](<https://doi.org/10.1109/ro-man72286.2026.11714781>) | Conference paper | OpenAlex |
 | 2026‑08‑01 | [Challenges and Strategic Drivers in 3D IC Failure Analysis\: Closing the Critical Gaps using Designs for Analysis](<https://doi.org/10.1007/s11668-026-02506-6>) | Article | OpenAlex |
 | 2026‑08‑01 | [A Hybrid Deep Learning-Based Sales Forecasting Model Using Market Regulatory Features](<https://doi.org/10.1109/icscsa69367.2026.11708013>) | Conference paper | OpenAlex |
-| 2026‑07‑31 | [Reproducing LightMem\: Naive RAG Is Just as Good for Memory Management](<https://doi.org/10.48550/arxiv.2607.29104>) | Preprint | OpenAlex |
+| 2026‑07‑31 | [Reproducing LightMem\: When Does Memory Construction Help Over Raw-Turn Retrieval?](<https://arxiv.org/abs/2607.29104>) | Conference paper | OpenAlex |
 | 2026‑07‑31 | [Assessing immunization system performance through coverage, dropout, and health facility density in Kenya from 2020-2024](<https://doi.org/10.7189/001c.163795>) | Article | OpenAlex |
 | 2026‑07‑30 | [Gemini Robotics-ER 2 Model Card](<https://deepmind.google/models/model-cards/gemini-robotics-er-2/>) | Model card | Official page |
 | 2026‑07‑30 | [Gemini Robotics On-Device 2 Model Card](<https://deepmind.google/models/model-cards/gemini-robotics-on-device-2/>) | Model card | Official page |
@@ -1121,8 +1138,8 @@
 | 2026‑05‑12 | [Large Language Models (LLMs) for fisheries management research\: understanding potential and navigating risks](<https://doi.org/10.1007/s11160-026-10058-z>) | Article | OpenAlex |
 | 2026‑05‑12 | [Formalize, Don't Optimize\: The Heuristic Trap in LLM-Generated Combinatorial Solvers](<https://arxiv.org/abs/2605.12421>) | Preprint | OpenAlex |
 | 2026‑05‑12 | [Analytical Modeling of Set-Associative Caches for Optimizing Tensor Operations](<https://doi.org/10.1145/3815112>) | Article | OpenAlex |
-| 2026‑05‑11 | [ExploitGym\: Can AI Agents Turn Security Vulnerabilities into Real Attacks?](<https://arxiv.org/abs/2605.11086v1>) | Paper | OpenAlex, Verified affiliation |
 | 2026‑05‑11 | [Positive Alignment\: Artificial Intelligence for Human Flourishing](<https://arxiv.org/abs/2605.10310v3>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑05‑11 | [ExploitGym\: Can AI Agents Turn Security Vulnerabilities into Real Attacks?](<https://arxiv.org/abs/2605.11086v1>) | Paper | OpenAlex, Verified affiliation |
 | 2026‑05‑11 | [Tensor Product Representation Probes Reveal Shared Structure Across Linear Directions](<https://arxiv.org/abs/2605.09967>) | Preprint | OpenAlex |
 | 2026‑05‑11 | [SleepWalk\: A Three-Tier Benchmark for Stress-Testing Instruction-Guided Vision-Language Navigation](<https://arxiv.org/abs/2605.10376>) | Preprint | OpenAlex |
 | 2026‑05‑11 | [RelFlexformer\: Efficient Attention 3D-Transformers for Integrable Relative Positional Encodings](<https://arxiv.org/abs/2605.10706>) | Preprint | OpenAlex |

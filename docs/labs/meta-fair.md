@@ -1,8 +1,8 @@
 # Meta/FAIR Papers
 
 - Region: `US`
-- Papers: `2075`
-- Latest: `2026-12-28`
+- Papers: `2079`
+- Latest: `2027-01-01`
 - [Back to README](../../README.md#metafair)
 
 ## No date
@@ -42,10 +42,19 @@
 | n\.d\. | [Explaining Mispredictions of Machine Learning Models using Rule Induction](<https://github.com/facebookresearch/mmd/blob/main/paper/FSE21-ML-Misprediction-Preprint.pdf>) | Technical report | Official repo |
 | n\.d\. | [Env variables](<https://github.com/facebookresearch/MLGym/blob/main/assets/mlgym_paper_diagram.pdf>) | Technical report | Official repo |
 
+## 2027
+
+| Date | Paper | Type | Source |
+|---|---|---|---|
+| 2027‑01‑01 | [Proof is the Way for AI Security](<https://ai.meta.com/research/publications/proof-is-the-way-for-ai-security/>) | Publication | Official page |
+
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑31 | [One Objective Is Not Enough\: Benchmarking Complementary Learning Objectives for Robust World Models](<https://arxiv.org/abs/2612.49893>) | Preprint | OpenAlex |
+| 2026‑12‑31 | [Multimodal Retrieval-Augmented Generation for Interactive Product Assembly Assistance\: A Vision-Language Approach](<https://doi.org/10.57159/jcmm.5.6.261057>) | Article | OpenAlex |
+| 2026‑12‑30 | [Meta-Rubrics\: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation](<https://arxiv.org/abs/2612.49083>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [Pushes in a Burst Share Their Clicks\: Randomized Evidence from a Notification Filter](<https://ai.meta.com/research/publications/pushes-in-a-burst-share-their-clicks-randomized-evidence-from-a-notification-filter/>) | Publication | Official page |
 | 2026‑12‑28 | [Code2Pref\: Visual Code as an Interface for Constructing Multimodal Preference](<https://arxiv.org/abs/2612.45136>) | Preprint | OpenAlex |
 | 2026‑12‑27 | [Brain Perception Decoder\: Reconstructing Long-Form Videos, Sounds and Language from fMRI](<https://github.com/facebookresearch/brain-perception-decoder/blob/main/paper/brain_perception_decoder.pdf>) | Technical report | Official repo, OpenAlex |

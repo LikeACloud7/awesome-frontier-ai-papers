@@ -1,7 +1,7 @@
 # ByteDance/Seed Papers
 
 - Region: `China`
-- Papers: `2071`
+- Papers: `2072`
 - Latest: `2026-12-29`
 - [Back to README](../../README.md#bytedanceseed)
 
@@ -41,6 +41,7 @@
 | 2026‑12‑09 | [Can Language Models Learn When to Draw Scalar Implicatures?](<https://arxiv.org/abs/2612.14399>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [SG-GRPO\: Spatially Guided Group-Relative Policy Optimization for GUI Agents](<https://arxiv.org/abs/2612.14921>) | Preprint | OpenAlex |
 | 2026‑12‑09 | [LORE\: Learning to Omit Redundant Experts](<https://arxiv.org/abs/2612.15200>) | Preprint | OpenAlex |
+| 2026‑12‑09 | [Variance-Aware Sequence Policy Optimization](<https://arxiv.org/abs/2612.14253v1>) | Paper | Verified affiliation |
 | 2026‑12‑07 | [Task Vector Reuse Along Pre-Training Trajectories\: Predicting and Accelerating Post-Training Evaluation](<https://arxiv.org/abs/2612.11879v1>) | Paper | Verified affiliation |
 | 2026‑12‑07 | [Building a Contract-Guided Agent for Big Data at ByteDance\: Evidence, Plans, and Verified Outcomes](<https://arxiv.org/abs/2612.10222v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑05 | [AgenticST\: Rethinking Style Transfer with Multi-Agent Collaboration](<https://arxiv.org/abs/2612.19124>) | Preprint | OpenAlex |

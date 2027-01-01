@@ -1,20 +1,23 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1252`
-- Latest: `2026-12-30`
+- Papers: `1257`
+- Latest: `2026-12-31`
 - [Back to README](../../README.md#baidu)
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑31 | [Fenjue &amp; Sharinga\: Dual-Loop Verifiable Recursive Self-Improvement for Extreme Single-Stream and Multi-Concurrency LLM Serving](<https://arxiv.org/abs/2612.50314v1>) | Paper | Verified affiliation |
+| 2026‑12‑31 | [Fast Tokens, Slow Agents\: Diagnosing and Eliminating Harness Bottlenecks in Visual-Feedback Coding Agents](<https://arxiv.org/abs/2612.50341v1>) | Paper | Verified affiliation |
 | 2026‑12‑30 | [Enabling LLM-Guided Algorithm Development in a Production MIP Solver](<https://arxiv.org/abs/2612.47670>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [Patches Hide Tests to Write\: Deriving Trainable Test-Generation Tasks from Existing SWE Environments](<https://arxiv.org/abs/2612.46058>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [One Action Protocol for All Robots](<https://arxiv.org/abs/2612.45982>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [Calibrating Long-Range Attention with Semantic Needles for Long-Context Pretraining Data Selection](<https://arxiv.org/abs/2612.45860>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [RoPE-Filter\: Identifying Long-Range Dependencies for Long-Context Data Selection](<https://arxiv.org/abs/2612.45342>) | Preprint | OpenAlex |
 | 2026‑12‑25 | [Beyond the PCIe Bottleneck\: Attaching a KV Cache Memory Pool to the Scale-Up Fabric](<https://arxiv.org/abs/2612.41702>) | Preprint | OpenAlex |
+| 2026‑12‑24 | [Rethinking SAR–Optical Prealignment With Foundation Models for Template Matching](<https://doi.org/10.1109/tgrs.2026.3767145>) | Article | OpenAlex |
 | 2026‑12‑24 | [PanPipe\: Generalized Sequence Pipeline Parallelism across Attention Mechanisms for Long-Context LLM Training](<https://arxiv.org/abs/2612.40826>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Group Advantage-Invariance Policy Optimization](<https://arxiv.org/abs/2612.40728>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [Beyond Linear Exploration\: Tree-Guided Code Retrieval for Automated Program Repair](<https://arxiv.org/abs/2612.38524>) | Preprint | OpenAlex |
@@ -36,9 +39,11 @@
 | 2026‑12‑14 | [Unlimited SVG Works\: Trace On - Projection of Visual Worlds into SVG-Anything](<https://huggingface.co/papers/2612.24780>) | Preprint | Official page, Verified affiliation |
 | 2026‑12‑14 | [dMRI-Agent\: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows](<https://arxiv.org/abs/2612.22002>) | Preprint | OpenAlex |
 | 2026‑12‑14 | [Making Sense of the Indiscernible\: Multi-Class Counting and Localization via Joint Scoring and Adaptive Thresholding](<https://doi.org/10.1109/tip.2026.3761550>) | Article | OpenAlex |
+| 2026‑12‑13 | [Reason to Retrieve\: Enhancing Query Understanding through Decomposition and Interpretation](<http://arxiv.org/abs/2509.06544>) | Conference paper | OpenAlex |
 | 2026‑12‑13 | [Voice Cloning-Based Data Augmentation for Speaker Recognition](<https://doi.org/10.1145/3862739.3863362>) | Conference paper | OpenAlex |
 | 2026‑12‑13 | [Pseudo Label Refining for Semi-supervised Automatic Speech Recognition](<https://doi.org/10.1145/3862739.3863361>) | Conference paper | OpenAlex |
 | 2026‑12‑13 | [FastVigor\: Reliability-Aware Cache Replay with Controllable Trade-offs for Autoregressive Video Generation](<https://doi.org/10.1145/3862739.3863218>) | Conference paper | OpenAlex |
+| 2026‑12‑13 | [Beyond Pre-retrieval\: Query Understanding as the Central State in Iterative Retrieval](<https://doi.org/10.1145/3848000.3850174>) | Conference paper | OpenAlex |
 | 2026‑12‑12 | [CARTA\: Composing and Preserving Relational Structure for Deep-Search Training](<https://arxiv.org/abs/2612.20124>) | Preprint | OpenAlex |
 | 2026‑12‑12 | [Anchor-Segment Consolidation for Token-Efficient Omni-Model Video Understanding](<https://arxiv.org/abs/2612.19628>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Alcor\: CPU-Assisted Hot-Expert Load Balancing for Distributed MoE Inference](<https://arxiv.org/abs/2612.16088>) | Preprint | OpenAlex |
@@ -389,7 +394,7 @@
 | 2026‑04‑07 | [Neural Computers](<https://huggingface.co/papers/2604.06425>) | Paper | Hugging Face |
 | 2026‑04‑01 | [ONE-SHOT\: Compositional Human-Environment Video Synthesis via Spatial-Decoupled Motion Injection and Hybrid Context Integration](<http://arxiv.org/abs/2604.01043>) | Preprint | OpenAlex |
 | 2026‑04‑01 | [Dynamic Fairness-Oriented Voting Framework via Non-Linear Weighting](<https://doi.org/10.1109/icccs69761.2026.11613463>) | Conference paper | OpenAlex |
-| 2026‑03‑31 | [Cold-Starts in Generative Recommendation\: A Reproducibility Study](<http://arxiv.org/abs/2603.29845>) | Preprint | OpenAlex |
+| 2026‑03‑31 | [A Reproducibility Study of Cold-Start Recommendation in Generative Recommenders](<https://arxiv.org/abs/2603.29845>) | Conference paper | OpenAlex |
 | 2026‑03‑26 | [Understanding Image Retrieval Re-Ranking\: A Graph Neural Network Perspective](<https://doi.org/10.1145/3803010>) | Article | OpenAlex |
 | 2026‑03‑25 | [PP-OCRv5\: A Specialized 5M-Parameter Model Rivaling Billion-Parameter Vision-Language Models on OCR Tasks](<http://arxiv.org/abs/2603.24373>) | Article | OpenAlex |
 | 2026‑03‑21 | [Beyond action units\: Towards multi-cue facial emotion analysis](<https://doi.org/10.1016/j.patcog.2026.113519>) | Article | OpenAlex |
