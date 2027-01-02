@@ -1,7 +1,7 @@
 # Amazon Papers
 
 - Region: `US`
-- Papers: `4167`
+- Papers: `4171`
 - Latest: `2027-01-01`
 - [Back to README](../../README.md#amazon)
 
@@ -30,7 +30,10 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2026‑12‑31 | [Securing AI Compute Orchestration Pipelines\: A DevSecAIOps Reference Architecture](<https://doi.org/10.4018/979-8-2600-2070-8.ch010>) | Book chapter | OpenAlex |
+| 2026‑12‑31 | [Few-Shot Causal Effect Estimation for New Continuous Treatments via Foundation Model Embeddings](<https://arxiv.org/abs/2612.50951>) | Preprint | OpenAlex |
+| 2026‑12‑31 | [Distribution-Aware Componential Knowledge Alignment for Domain Incremental Learning](<https://doi.org/10.1109/tpami.2026.3769794>) | Article | OpenAlex |
 | 2026‑12‑31 | [Distributed training of 3D seismic foundation models at scale](<https://doi.org/10.1190/image2026-4528361.1>) | Conference paper | OpenAlex |
+| 2026‑12‑31 | [COAT\: Co-Optimizing Agent Trajectory Retrieval](<https://arxiv.org/abs/2612.50514>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [Thinking Without Speaking\: A Survey on Latent and Implicit Reasoning in Multimodal Foundation Models](<https://doi.org/10.20944/preprints202612.3315.v1>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [Predicting long COVID symptom trajectories in women with a disentangled large language model representation](<https://doi.org/10.1371/journal.pdig.0001519>) | Article | OpenAlex |
 | 2026‑12‑30 | [From Mind to Action\: Reinforcement Fine-Tuning based E-commerce Customer Behavior Prediction with Theory of Mind](<https://arxiv.org/abs/2612.48600>) | Preprint | OpenAlex |
@@ -66,6 +69,7 @@
 | 2026‑12‑22 | [Learning When to Stop\: A Convergence-Predictor Cascade with Cold-Start Exits for Industrial Active Learning](<https://arxiv.org/abs/2612.37991>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [LEAH\: Jointly Training LLM Agents to Act and Revise Their Harness](<https://arxiv.org/abs/2612.36154>) | Preprint | OpenAlex |
 | 2026‑12‑22 | [A Cost Audit of Model Calls, Consensus and Review in an Open-Source Agent System](<https://arxiv.org/abs/2612.40969>) | Preprint | OpenAlex |
+| 2026‑12‑22 | [Community-Grounded Memory\: Cold-Start Personalization for LLM Assistants from User Attributes](<https://arxiv.org/abs/2612.36431v1>) | Paper | Verified affiliation |
 | 2026‑12‑21 | [Which Memories Are Worth Consolidating? Selective Memory Consolidation for Language Model Agents](<https://arxiv.org/abs/2612.33999>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [SLS\: Structured Local Supervision for Fine-Grained Speech-Text Alignment](<https://arxiv.org/abs/2612.34272>) | Preprint | OpenAlex |
 | 2026‑12‑21 | [Probabilistic End-to-End Hierarchical Forecasting with Conditional Flow Matching](<https://arxiv.org/abs/2612.35874>) | Preprint | OpenAlex |

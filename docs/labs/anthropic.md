@@ -1,7 +1,7 @@
 # Anthropic Papers
 
 - Region: `US`
-- Papers: `430`
+- Papers: `433`
 - Latest: `2026-12-25`
 - [Back to README](../../README.md#anthropic)
 
@@ -86,13 +86,16 @@
 | 2026‑10‑01 | [Claude-shaped science](<https://www.anthropic.com/research/claude-shaped-science>) | Research post | Official page |
 | 2026‑10‑01 | [Invent a Dataset\: Measuring dataset generation abilities with zero seed](<https://arxiv.org/abs/2610.01674v1>) | Paper | Verified affiliation |
 | 2026‑10 | [Claude Haiku 5\.5 System Card](<https://www.anthropic.com/claude-haiku-5-5-system-card>) | Model card | Official page |
-| 2026‑09‑30 | [What work can robots do?](<https://www.anthropic.com/research/what-work-can-robots-do>) | Research post | Official page |
 | 2026‑09‑30 | [Conversational AI increases political knowledge as effectively as self-directed internet search](<https://arxiv.org/abs/2509.05219>) | Article | OpenAlex |
+| 2026‑09‑30 | [What work can robots do?](<https://www.anthropic.com/research/what-work-can-robots-do>) | Research post | Official page |
 | 2026‑09‑29 | [Who's in Charge? Disempowerment Patterns in Real-World LLM Usage](<http://arxiv.org/abs/2601.19062>) | Conference paper | OpenAlex |
 | 2026‑09‑29 | [Steering Out-of-Distribution Generalization with Concept Ablation Fine-Tuning](<http://arxiv.org/abs/2507.16795>) | Conference paper | OpenAlex |
 | 2026‑09‑29 | [Recontextualization Mitigates Specification Gaming without Modifying the Specification](<http://arxiv.org/abs/2512.19027>) | Conference paper | OpenAlex |
 | 2026‑09‑29 | [GLM-5\.3 and the spread of advanced cyber capabilities](<https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities>) | Research post | Official page |
 | 2026‑09‑29 | [What do you want from AI?](<https://www.anthropic.com/research/your-thoughts-on-ai>) | Research post | Official page |
+| 2026‑09‑29 | [Exploration Hacking\: Can LLMs Learn to Resist RL Training?](<https://arxiv.org/abs/2604.28182>) | Conference paper | OpenAlex |
+| 2026‑09‑29 | [Overthinking\: Amplifying Reasoning Weights to Extract Learned Secrets](<https://arxiv.org/abs/2607.08173>) | Conference paper | OpenAlex |
+| 2026‑09‑29 | [Comprehensive AI governance requires addressing non-model gains](<https://arxiv.org/abs/2606.00047>) | Conference paper | OpenAlex |
 | 2026‑09‑29 | [Bits That Count\: Quantifying and Predicting Capabilities of Language Models](<https://proceedings.mlr.press/v306/donoway26a.html>) | Conference paper | OpenAlex |
 | 2026‑09‑29 | [Constitutional adapters\: Inference-time interventions for misalignment and misuse](<https://arxiv.org/abs/2609.36657>) | Paper | Verified affiliation |
 | 2026‑09‑28 | [What if automating AI R&amp;D triggers an intelligence explosion?](<https://www.microsoft.com/en-us/research/publication/what-if-automating-ai-rd-triggers-an-intelligence-explosion/>) | Publication | Verified affiliation, OpenAlex, Official page |
@@ -224,7 +227,9 @@
 | 2026‑01‑01 | [Diagnostic Bias, Confidence Miscalibration, and Test-Retest Reliability of Three General-Purpose Multimodal Large Language Models for Wrist Radiograph Interpretation\: A Comparison of Claude Opus 4\.6, GPT-4o, and Gemini 2\.5 Pro](<https://doi.org/10.26502/josm.511500281>) | Article | OpenAlex |
 | 2026‑01‑01 | [Deprecation as Dispossession\: AI Model Discontinuation and the Emerging Civil Rights Gap](<https://doi.org/10.2139/ssrn.6729204>) | Preprint | OpenAlex |
 | 2026 | [Toward a test of medical AI superintelligence](<https://research.google/pubs/toward-a-test-of-medical-ai-superintelligence/>) | Publication | OpenAlex, Official page |
+| 2026 | [Modular Pretraining Enables Access Control](<https://alignment.anthropic.com/2026/modular-pretraining/>) | Research post | Official page, OpenAlex |
 | 2026 | [Automated Researchers Can Mitigate Well-Characterized Alignment Failures](<https://alignment.anthropic.com/2026/automated-alignment-researchers/>) | Research post | Official page, OpenAlex |
+| 2026 | [Introspection Adapters\: Training LLMs to Report Their Learned Behaviors](<https://alignment.anthropic.com/2026/introspection-adapters/>) | Research post | Official page, Verified affiliation, OpenAlex |
 | 2026 | [Teaching Claude why](<https://www.anthropic.com/research/teaching-claude-why>) | Publication | Official page |
 | 2026 | [Worse Together\: How Performance Breaks Down in Multi-User Multi-Agent Teams](<https://alignment.anthropic.com/2026/worse-together/>) | Research post | Official page, Verified affiliation, OpenAlex |
 | 2026 | [The Hot Mess of AI\: How Does Misalignment Scale with Model Intelligence and Task Complexity?](<https://alignment.anthropic.com/2026/hot-mess-of-ai/>) | Research post | Official page, OpenAlex |
@@ -243,10 +248,8 @@
 | 2026 | [Pre-deployment auditing can catch an overt saboteur](<https://alignment.anthropic.com/2026/auditing-overt-saboteur/>) | Research post | Official page |
 | 2026 | [Poisoning Fine-tuning Datasets of Constitutional Classifiers](<https://alignment.anthropic.com/2026/backdooring-classifiers/>) | Research post | Official page |
 | 2026 | [Petri 2\.0\: New Scenarios, New Model Comparisons, and Improved Eval-Awareness Mitigations](<https://alignment.anthropic.com/2026/petri-v2/>) | Research post | Official page |
-| 2026 | [Modular Pretraining Enables Access Control](<https://alignment.anthropic.com/2026/modular-pretraining/>) | Research post | Official page |
 | 2026 | [Model Spec Midtraining\: Improving How Alignment Training Generalizes](<https://alignment.anthropic.com/2026/msm/>) | Research post | Official page |
 | 2026 | [Measuring and improving coding audit realism with deployment resources](<https://alignment.anthropic.com/2026/coding-audit-realism/>) | Research post | Official page |
-| 2026 | [Introspection Adapters\: Training LLMs to Report Their Learned Behaviors](<https://alignment.anthropic.com/2026/introspection-adapters/>) | Research post | Official page, Verified affiliation |
 | 2026 | [Introducing the Conceptual Reasoning Index](<https://alignment.anthropic.com/2026/conceptual-reasoning-index/>) | Research post | Official page |
 | 2026 | [Helpful, Honest, and Harmless Robots](<https://alignment.anthropic.com/2026/hhh-robots/>) | Research post | Official page |
 | 2026 | [Fine-Tuned Lie Detectors Failed to Generalize](<https://alignment.anthropic.com/2026/lie-detectors/>) | Research post | Official page |
@@ -371,22 +374,22 @@
 | 2025 | [Putting up Bumpers](<https://alignment.anthropic.com/2025/bumpers/>) | Research post | Official page |
 | 2025 | [Open Source Replication of the Auditing Game Model Organism](<https://alignment.anthropic.com/2025/auditing-mo-replication/>) | Research post | Official page |
 | 2025 | [Monitoring Computer Use via Hierarchical Summarization](<https://alignment.anthropic.com/2025/summarization-for-monitoring/index.html>) | Research post | Official page |
-| 2025 | [Modifying LLM Beliefs with Synthetic Document Finetuning](<https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/>) | Research post | Official page |
-| 2025 | [Model-Internals Classifiers](<https://alignment.anthropic.com/2025/cheap-monitors/>) | Research post | Official page |
+| 2025 | [Modifying LLM beliefs with synthetic document fine-tuning](<https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/>) | Research post | Official page |
 | 2025 | [Inverse Scaling in Test-Time Compute](<https://alignment.anthropic.com/2025/inverse-scaling/>) | Research post | Official page, Verified affiliation |
 | 2025 | [Introducing Anthropic's Safeguards Research Team](<https://alignment.anthropic.com/2025/introducing-safeguards-research-team/index.html>) | Research post | Official page |
 | 2025 | [Inoculation Prompting\: Instructing LLMs to misbehave at train-time improves test-time alignment](<https://alignment.anthropic.com/2025/inoculation-prompting/>) | Research post | Official page, Verified affiliation, OpenAlex |
 | 2025 | [Findings from a Pilot Anthropic–OpenAI Alignment Evaluation Exercise](<https://alignment.anthropic.com/2025/openai-findings/>) | Research post | Official page |
-| 2025 | [Evaluating honesty and lie detection techniques on a diverse suite dishonest models](<https://alignment.anthropic.com/2025/honesty-elicitation/>) | Research post | Official page |
+| 2025 | [Evaluating honesty and lie detection techniques on a diverse suite of dishonest models](<https://alignment.anthropic.com/2025/honesty-elicitation/>) | Research post | Official page |
 | 2025 | [Enhancing Model Safety through Pretraining Data Filtering](<https://alignment.anthropic.com/2025/pretraining-data-filtering/>) | Research post | Official page |
 | 2025 | [Do reasoning models use their scratchpad like we do? Evidence from distilling paraphrases](<https://alignment.anthropic.com/2025/distill-paraphrases/>) | Research post | Official page |
+| 2025 | [Cost-effective Constitutional Classifiers via representation re-use](<https://alignment.anthropic.com/2025/cheap-monitors/>) | Research post | Official page |
 | 2025 | [Building and evaluating alignment auditing agents](<https://alignment.anthropic.com/2025/automated-auditing/>) | Research post | Official page |
 | 2025 | [Bloom\: an open source tool for automated behavioral evaluations](<https://alignment.anthropic.com/2025/bloom-auto-evals/>) | Research post | Official page |
 | 2025 | [Beyond Data Filtering\: Knowledge Localization for Capability Removal in LLMs](<https://alignment.anthropic.com/2025/selective-gradient-masking>) | Research post | Official page |
 | 2025 | [Believe It or Not\: How Deeply do LLMs Believe Implanted Facts?](<https://alignment.anthropic.com/2025/believe-it-or-not/>) | Research post | Official page |
 | 2025 | [Automated Researchers Can Subtly Sandbag](<https://alignment.anthropic.com/2025/automated-researchers-sandbag/>) | Research post | Official page |
 | 2025 | [Anthropic's Pilot Sabotage Risk Report](<https://alignment.anthropic.com/2025/sabotage-risk-report/>) | Research post | Official page |
-| 2025 | [Anthropic Fellows Program 2026](<https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/>) | Research post | Official page |
+| 2025 | [Anthropic Fellows Program for AI safety research\: Applications open for our next cohorts](<https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/>) | Research post | Official page |
 | 2025 | [Alignment Faking Revisited\: Improved Classifiers and Open Source Extensions](<https://alignment.anthropic.com/2025/alignment-faking-revisited/>) | Research post | Official page |
 
 ## 2024

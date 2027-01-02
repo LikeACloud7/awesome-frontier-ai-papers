@@ -35,8 +35,8 @@
 | 2026‑12‑30 | [Pre-generation Readout of Retrieved Answer Content in Decoder-Only Language Models](<https://arxiv.org/abs/2612.47696>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [Discovering Covert Group-Conditional Behavior in LLMs](<https://arxiv.org/abs/2612.49353>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [An Agentic Meta-Prompting Approach for Robots to Infer Human Perceptions of Their Behavior](<https://arxiv.org/abs/2612.47575>) | Preprint | OpenAlex |
-| 2026‑12‑29 | [PanGlyph\: Expanding VLMs to the long tail of writing systems](<https://arxiv.org/abs/2612.45915>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [Is Preventing Model Distillation Possible? A Theoretical Perspective](<https://arxiv.org/abs/2612.45912>) | Preprint | OpenAlex |
+| 2026‑12‑29 | [PanGlyph\: Expanding VLMs to the long tail of writing systems](<https://arxiv.org/abs/2612.45915>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models](<https://arxiv.org/abs/2612.45073>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space](<https://arxiv.org/abs/2612.45361>) | Preprint | OpenAlex |
 | 2026‑12‑28 | [Making Waves in the Cloud\: A Paradigm Shift for Atmosphere and Ocean Modeling through Compiler Technology](<https://arxiv.org/abs/2612.44516>) | Preprint | OpenAlex |

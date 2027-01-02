@@ -1,7 +1,7 @@
 # Microsoft Papers
 
 - Region: `US`
-- Papers: `4808`
+- Papers: `4813`
 - Latest: `2027-01-01`
 - [Back to README](../../README.md#microsoft)
 
@@ -125,6 +125,7 @@
 | n\.d\. | [Query Lower Bounds for Diffusion Sampling](<https://www.microsoft.com/en-us/research/publication/query-lower-bounds-for-diffusion-sampling/>) | Publication | Official page |
 | n\.d\. | [QiT\: Quantum-Inspired Transformer for Visual Recognition Task](<https://www.microsoft.com/en-us/research/publication/qit-quantum-inspired-transformer-for-visual-recognition-task/>) | Publication | Official page |
 | n\.d\. | [ProgramBench\: Can Language Models Rebuild Programs From Scratch?](<https://www.microsoft.com/en-us/research/publication/programbench-can-language-models-rebuild-programs-from-scratch/>) | Publication | Official page |
+| n\.d\. | [Process Rewarding via Solution-Space Alignment](<https://www.microsoft.com/en-us/research/publication/process-rewarding-via-solution-space-alignment/>) | Publication | Official page |
 | n\.d\. | [Pretext Reasoning\: Scaling the Building Blocks of Interleaved Multimodal Reasoning](<https://www.microsoft.com/en-us/research/publication/pretext-reasoning-scaling-the-building-blocks-of-interleaved-multimodal-reasoning/>) | Publication | Official page |
 | n\.d\. | [Predictor-Corrector Enhanced Transformers with Exponential Moving Average Coefficient Learning](<https://www.microsoft.com/en-us/research/publication/predictor-corrector-enhanced-transformers-with-exponential-moving-average-coefficient-learning/>) | Publication | Official page |
 | n\.d\. | [Predictive 4D Generation with Latent State Machines](<https://www.microsoft.com/en-us/research/publication/predictive-4d-generation-with-latent-state-machines/>) | Publication | Official page |
@@ -342,6 +343,7 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2027‑01‑01 | [LARA-MAPE\: Layer-Wise Asymmetric Rank Allocation and Multi-Turn Post-Editing for Low-Resource Neural Machine Translation](<https://doi.org/10.32604/cmc.2026.090650>) | Article | OpenAlex |
+| 2027‑01‑01 | [UrbanTrace\: LLM-Assisted Discovery and Semantics-Aware Integration of Spatial Data](<https://arxiv.org/abs/2607.25124>) | Article | OpenAlex |
 
 ## 2026
 
@@ -350,7 +352,10 @@
 | 2026‑12‑31 | [When Should AI Join In? Structuring and Pacing AI Agent Participation in Virtual Meetings](<https://arxiv.org/abs/2612.49926>) | Preprint | OpenAlex |
 | 2026‑12‑31 | [Timetable\: Serving LLM Agents with Efficiency Contexts](<https://arxiv.org/abs/2612.49771>) | Preprint | OpenAlex |
 | 2026‑12‑31 | [Spire\: Agentic Verification for Stronger Guarantees in Real-World Rust Systems](<https://arxiv.org/abs/2612.49650>) | Preprint | OpenAlex |
+| 2026‑12‑31 | [Procedo\: Learning Process References from Passing Runs to Evaluate Computer-Use Agents](<https://arxiv.org/abs/2612.50281>) | Preprint | OpenAlex |
+| 2026‑12‑31 | [Learning What to Improve\: Group-Level Gap Detection for Self-Evolving Agents](<https://arxiv.org/abs/2612.50973>) | Preprint | OpenAlex |
 | 2026‑12‑31 | [Language model personas express traits despite attenuated person-situation dynamics](<https://arxiv.org/abs/2612.50055>) | Preprint | OpenAlex |
+| 2026‑12‑31 | [GRADE\: Relevance-Aligned Grassmannian Subspace Compression for Dense Retrieval](<https://arxiv.org/abs/2612.50340>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [What Must an Agent Know Before Switching Tools? Certified Recovery after Partial Batch Execution](<https://arxiv.org/abs/2612.47799>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [When Does a Tool-Using Agent Probe Again? A Falsifiable Black-Box Test of Circuit-Breaker Behavior in a Single-Configuration Pilot](<https://arxiv.org/abs/2612.48064>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [Under the Hood Hardware Systems for Accelerator-Aware Workloads From Lab to Fleet](<https://doi.org/10.5120/ijca2700cd7e175f>) | Article | OpenAlex |
@@ -485,7 +490,7 @@
 | 2026‑12‑09 | [Scenario-based framework for clinician-led AI integration\: the ‘Machine-Brain-Heart’ model](<https://doi.org/10.1136/bmjinnov-2026-001670>) | Article | OpenAlex |
 | 2026‑12‑09 | [PUG\: Prior-Guided Anisotropy for Expressive 3D Gaussian Human Avatars](<https://arxiv.org/abs/2612.14184>) | Preprint | OpenAlex |
 | 2026‑12‑08 | [A universal log for medical AI](<https://arxiv.org/abs/2510.04033>) | Article | OpenAlex |
-| 2026‑12‑08 | [GenAI Evaluation Results are Largely Artifacts of Evaluation Design Choices\: Evidence from Audit Studies of Resume Screening](<https://www.microsoft.com/en-us/research/publication/genai-evaluation-results-are-largely-artifacts-of-evaluation-design-choices-evidence-from-audit-studies-of-resume-screening/>) | Publication | Official page, OpenAlex |
+| 2026‑12‑08 | [GenAI Evaluation Results are Largely Artifacts of Evaluation Design Choices\: Evidence from Audit Studies of Resume Screening](<https://www.microsoft.com/en-us/research/publication/genai-evaluation-results-are-largely-artifacts-of-evaluation-design-choices-evidence-from-audit-studies-of-resume-screening/>) | Publication | Official page, OpenAlex, Verified affiliation |
 | 2026‑12‑08 | [Vista\: A Detect-then-Verify Framework for Zero-Shot Multivariate Time Series Anomaly Detection](<https://www.microsoft.com/en-us/research/publication/vista-a-detect-then-verify-framework-for-zero-shot-multivariate-time-series-anomaly-detection/>) | Publication | OpenAlex, Official page |
 | 2026‑12‑08 | [Match While Alive\: A Survival View of On-Policy Trajectory Distillation](<https://www.microsoft.com/en-us/research/publication/match-while-alive-a-survival-view-of-on-policy-trajectory-distillation/>) | Publication | OpenAlex, Official page |
 | 2026‑12‑08 | [DIRA\: An Agentic Feedback Loop for Earth Mapping](<https://www.microsoft.com/en-us/research/publication/dira-an-agentic-feedback-loop-for-earth-mapping/>) | Publication | Official page, Verified affiliation |

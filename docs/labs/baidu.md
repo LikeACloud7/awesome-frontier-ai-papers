@@ -1,7 +1,7 @@
 # Baidu Papers
 
 - Region: `China`
-- Papers: `1257`
+- Papers: `1258`
 - Latest: `2026-12-31`
 - [Back to README](../../README.md#baidu)
 
@@ -9,8 +9,9 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
-| 2026‑12‑31 | [Fenjue &amp; Sharinga\: Dual-Loop Verifiable Recursive Self-Improvement for Extreme Single-Stream and Multi-Concurrency LLM Serving](<https://arxiv.org/abs/2612.50314v1>) | Paper | Verified affiliation |
-| 2026‑12‑31 | [Fast Tokens, Slow Agents\: Diagnosing and Eliminating Harness Bottlenecks in Visual-Feedback Coding Agents](<https://arxiv.org/abs/2612.50341v1>) | Paper | Verified affiliation |
+| 2026‑12‑31 | [WebDevHorizon\: Evaluating Coding Agents on Complete Web Feature Delivery](<https://arxiv.org/abs/2612.50184>) | Preprint | OpenAlex |
+| 2026‑12‑31 | [Fenjue &amp; Sharinga\: Dual-Loop Verifiable Recursive Self-Improvement for Extreme Single-Stream and Multi-Concurrency LLM Serving](<https://arxiv.org/abs/2612.50314v1>) | Paper | Verified affiliation, OpenAlex |
+| 2026‑12‑31 | [Fast Tokens, Slow Agents\: Diagnosing and Eliminating Harness Bottlenecks in Visual-Feedback Coding Agents](<https://arxiv.org/abs/2612.50341v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑30 | [Enabling LLM-Guided Algorithm Development in a Production MIP Solver](<https://arxiv.org/abs/2612.47670>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [Patches Hide Tests to Write\: Deriving Trainable Test-Generation Tasks from Existing SWE Environments](<https://arxiv.org/abs/2612.46058>) | Preprint | OpenAlex |
 | 2026‑12‑29 | [One Action Protocol for All Robots](<https://arxiv.org/abs/2612.45982>) | Preprint | OpenAlex |

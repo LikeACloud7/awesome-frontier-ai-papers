@@ -1,8 +1,8 @@
 # Alibaba/Qwen Papers
 
 - Region: `China`
-- Papers: `4415`
-- Latest: `2026-12-30`
+- Papers: `4416`
+- Latest: `2026-12-31`
 - [Back to README](../../README.md#alibabaqwen)
 
 ## No date
@@ -21,6 +21,7 @@
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑31 | [EchoAlign\: Learning Personalized Style from Parts to Whole](<https://arxiv.org/abs/2612.50284>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [When Do Spatial Relations Become Predictable in Diffusion Models?](<https://arxiv.org/abs/2612.47597>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [SkyCUA\: Towards Real-Time Computer-Use Agents](<https://arxiv.org/abs/2612.48821>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [Omni Agents' Last Exam](<https://arxiv.org/abs/2612.48994>) | Preprint | OpenAlex |
@@ -58,11 +59,11 @@
 | 2026‑12‑24 | [Do Soft Prompts Reduce Capability Interference in Multi-Teacher On-Policy Distillation?](<https://arxiv.org/abs/2612.40580>) | Preprint | OpenAlex |
 | 2026‑12‑24 | [Beyond Consensus\: Anchoring Self-Evolving Reasoning in Code Execution](<https://arxiv.org/abs/2612.40227>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [CADFlow\: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](<https://huggingface.co/papers/2612.41332>) | Preprint | Official page, OpenAlex |
+| 2026‑12‑23 | [DESA\: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](<https://arxiv.org/abs/2612.39741>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [SkillCIR\: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval](<https://arxiv.org/abs/2612.38192>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [Search-ASR\: Training Speech Agents to Search for Entity-Aware Speech Recognition](<https://arxiv.org/abs/2612.38649>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [NetScribe\: Learning to Write Robot Policy Networks from Expert Networks](<https://arxiv.org/abs/2612.40615>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [ExpCritic\: A Human-Aligned Judge Model for Speech Expressiveness via Bidirectional Synthetic Preference Augmentation](<https://arxiv.org/abs/2612.38581>) | Preprint | OpenAlex |
-| 2026‑12‑23 | [DESA\: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](<https://arxiv.org/abs/2612.39741>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [CRRBench\: Benchmarking LLMs on Rule-Conditioned Contract Risk Review](<https://arxiv.org/abs/2612.38322>) | Preprint | OpenAlex |
 | 2026‑12‑23 | [Agentic Sandboxes in the Wild\: Workloads, Resource Use, and Failures](<https://arxiv.org/abs/2612.38219v1>) | Paper | Verified affiliation, OpenAlex |
 | 2026‑12‑22 | [Imagining\: Text-Only Training for Streaming Omni-Modal Interaction](<https://huggingface.co/papers/2612.38500>) | Preprint | Official page, OpenAlex |

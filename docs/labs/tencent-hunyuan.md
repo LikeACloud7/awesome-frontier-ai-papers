@@ -1,8 +1,8 @@
 # Tencent/Hunyuan Papers
 
 - Region: `China`
-- Papers: `4276`
-- Latest: `2026-12-31`
+- Papers: `4277`
+- Latest: `2027-01-01`
 - [Back to README](../../README.md#tencenthunyuan)
 
 ## No date
@@ -21,6 +21,12 @@
 | n\.d\. | [Hunyuan-MT](<https://github.com/Tencent-Hunyuan/Hunyuan-MT/blob/main/Hunyuan_MT_Technical_Report.pdf>) | Technical report | Official repo |
 | n\.d\. | [FlashVDM](<https://github.com/Tencent-Hunyuan/FlashVDM/blob/main/assets/report.pdf>) | Technical report | Official repo |
 | n\.d\. | [CMB\: A Coding Memory Benchmark for Long-Horizon and Interleaved Coding Agents](<https://github.com/Tencent-Hunyuan/Hy-Memory/blob/main/docs/papers/CMB_A_Coding_Memory_Benchmark_for_Long_Horizon_and_Interleaved_Coding_Agents.pdf>) | Technical report | Official repo |
+
+## 2027
+
+| Date | Paper | Type | Source |
+|---|---|---|---|
+| 2027‑01‑01 | [SPAGS\: Sparse-View Articulated Object Reconstruction From Single State via Planar Gaussian Splatting](<https://arxiv.org/abs/2511.17092>) | Article | OpenAlex |
 
 ## 2026
 
@@ -135,8 +141,8 @@
 | 2026‑12‑11 | [Visual Reasoning in Foundation Models\: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap](<https://huggingface.co/papers/2612.20089>) | Preprint | OpenAlex, Official page |
 | 2026‑12‑11 | [WCB-Net\: an asymmetric network for cross-dataset polyp segmentation](<https://doi.org/10.3389/frai.2026.2023707>) | Article | OpenAlex |
 | 2026‑12‑11 | [TokCap\: All-in-Tokens Real-Time World-Grounded Video Motion Capture](<https://arxiv.org/abs/2612.19271>) | Preprint | OpenAlex |
-| 2026‑12‑10 | [BraidKV\: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving](<https://arxiv.org/abs/2612.16196>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books](<https://arxiv.org/abs/2612.16674>) | Preprint | OpenAlex |
+| 2026‑12‑10 | [BraidKV\: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving](<https://arxiv.org/abs/2612.16196>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [AgentHOI\: Multi- Agent Reasoning for Human-Object-Interaction Video Generation via Implicit Representation Alignment](<https://arxiv.org/abs/2607.22241>) | Article | OpenAlex |
 | 2026‑12‑10 | [Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models](<https://arxiv.org/abs/2612.17189>) | Preprint | OpenAlex |
 | 2026‑12‑10 | [CF-MoE\: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents](<https://arxiv.org/abs/2612.16587>) | Preprint | OpenAlex |

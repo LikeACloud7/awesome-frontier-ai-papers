@@ -1,7 +1,7 @@
 # Meta/FAIR Papers
 
 - Region: `US`
-- Papers: `2079`
+- Papers: `2081`
 - Latest: `2027-01-01`
 - [Back to README](../../README.md#metafair)
 
@@ -47,11 +47,13 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2027‑01‑01 | [Proof is the Way for AI Security](<https://ai.meta.com/research/publications/proof-is-the-way-for-ai-security/>) | Publication | Official page |
+| 2027‑01‑01 | [AI Enabled Joint 3D-Trajectory and Spectrum Optimization for Advanced Air Mobility](<https://doi.org/10.1109/tvt.2026.3770045>) | Article | OpenAlex |
 
 ## 2026
 
 | Date | Paper | Type | Source |
 |---|---|---|---|
+| 2026‑12‑31 | [Silent Influence\: How Minimal Inter-Agent Context Shapes LLM Behavior](<https://arxiv.org/abs/2612.51184>) | Preprint | OpenAlex |
 | 2026‑12‑31 | [One Objective Is Not Enough\: Benchmarking Complementary Learning Objectives for Robust World Models](<https://arxiv.org/abs/2612.49893>) | Preprint | OpenAlex |
 | 2026‑12‑31 | [Multimodal Retrieval-Augmented Generation for Interactive Product Assembly Assistance\: A Vision-Language Approach](<https://doi.org/10.57159/jcmm.5.6.261057>) | Article | OpenAlex |
 | 2026‑12‑30 | [Meta-Rubrics\: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation](<https://arxiv.org/abs/2612.49083>) | Preprint | OpenAlex |

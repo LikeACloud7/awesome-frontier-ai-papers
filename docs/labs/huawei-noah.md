@@ -1,7 +1,7 @@
 # Huawei/Noah Papers
 
 - Region: `China`
-- Papers: `4543`
+- Papers: `4544`
 - Latest: `2026-12-31`
 - [Back to README](../../README.md#huaweinoah)
 
@@ -16,8 +16,9 @@
 | Date | Paper | Type | Source |
 |---|---|---|---|
 | 2026‑12‑31 | [FD-ToolBench\: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery](<https://arxiv.org/abs/2612.50110>) | Preprint | OpenAlex |
+| 2026‑12‑31 | [Decoupling Time and State\: Non-Autonomous Semi-Linear Caching for Diffusion and Flow Transformers](<https://arxiv.org/abs/2612.50343>) | Preprint | OpenAlex |
 | 2026‑12‑31 | [DChord\: Schema-Aware Speculative Decoding for Structured Generation](<https://arxiv.org/abs/2612.49951>) | Preprint | OpenAlex |
-| 2026‑12‑30 | [StreamSearch\:What to Search and When to Answer in Streaming Video](<https://arxiv.org/abs/2612.49018>) | Preprint | OpenAlex |
+| 2026‑12‑30 | [StreamSearch\: What to Search and When to Answer in Streaming Video](<https://arxiv.org/abs/2612.49018>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [LoopEdit\: Breaking Reasoning Loop Attractors via Single-Token Weight Editing](<https://arxiv.org/abs/2612.48787>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [ICLDuo\: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation](<https://arxiv.org/abs/2612.48670>) | Preprint | OpenAlex |
 | 2026‑12‑30 | [Empowering Video Generators with High Dynamic Range via Decoupled Diffusion](<https://arxiv.org/abs/2612.47711>) | Preprint | OpenAlex |
